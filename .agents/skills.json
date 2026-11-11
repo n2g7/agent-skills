@@ -1,0 +1,289 @@
+{
+  "entries": [
+    {
+      "path": "."
+    },
+    {
+      "path": "agent-squad/alex"
+    },
+    {
+      "path": "agent-squad/aria"
+    },
+    {
+      "path": "agent-squad/dep"
+    },
+    {
+      "path": "agent-squad/luna"
+    },
+    {
+      "path": "agent-squad/mason"
+    },
+    {
+      "path": "agent-squad/max"
+    },
+    {
+      "path": "agent-squad/quinn"
+    },
+    {
+      "path": "agent-squad/rex"
+    },
+    {
+      "path": "app-builder/templates"
+    },
+    {
+      "path": "design-it/3d-ui"
+    },
+    {
+      "path": "design-it/ai-native-ui"
+    },
+    {
+      "path": "design-it/aurora-ui"
+    },
+    {
+      "path": "design-it/bento-ui"
+    },
+    {
+      "path": "design-it/brutalism"
+    },
+    {
+      "path": "design-it/brutalist-typography"
+    },
+    {
+      "path": "design-it/card-based-design"
+    },
+    {
+      "path": "design-it/claymorphism"
+    },
+    {
+      "path": "design-it/color-blocking"
+    },
+    {
+      "path": "design-it/command-center-ui"
+    },
+    {
+      "path": "design-it/cyber-y2k"
+    },
+    {
+      "path": "design-it/cyberpunk-ui"
+    },
+    {
+      "path": "design-it/dark-mode"
+    },
+    {
+      "path": "design-it/dashboard-design"
+    },
+    {
+      "path": "design-it/data-dense-design"
+    },
+    {
+      "path": "design-it/duotone-design"
+    },
+    {
+      "path": "design-it/editorial-design"
+    },
+    {
+      "path": "design-it/flat-design-2"
+    },
+    {
+      "path": "design-it/flat-design"
+    },
+    {
+      "path": "design-it/floating-ui"
+    },
+    {
+      "path": "design-it/frutiger-aero"
+    },
+    {
+      "path": "design-it/glassmorphism"
+    },
+    {
+      "path": "design-it/gradient-design"
+    },
+    {
+      "path": "design-it/high-contrast"
+    },
+    {
+      "path": "design-it/holographic-ui"
+    },
+    {
+      "path": "design-it/isometric-design"
+    },
+    {
+      "path": "design-it/layered-design"
+    },
+    {
+      "path": "design-it/material-design"
+    },
+    {
+      "path": "design-it/maximalism"
+    },
+    {
+      "path": "design-it/minimalism"
+    },
+    {
+      "path": "design-it/monochromatic-ui"
+    },
+    {
+      "path": "design-it/neo-brutalism"
+    },
+    {
+      "path": "design-it/neumorphism"
+    },
+    {
+      "path": "design-it/retro-design"
+    },
+    {
+      "path": "design-it/retro-futurism"
+    },
+    {
+      "path": "design-it/sci-fi-interface"
+    },
+    {
+      "path": "design-it/skeuomorphism"
+    },
+    {
+      "path": "design-it/soft-pastel"
+    },
+    {
+      "path": "design-it/spatial-computing-ui"
+    },
+    {
+      "path": "design-it/spatial-design"
+    },
+    {
+      "path": "design-it/swiss-design"
+    },
+    {
+      "path": "design-it/synthwave"
+    },
+    {
+      "path": "design-it/tile-design"
+    },
+    {
+      "path": "design-it/typography-first"
+    },
+    {
+      "path": "design-it/vaporwave"
+    },
+    {
+      "path": "design-it/vibrant-maximalism"
+    },
+    {
+      "path": "design-it/widget-based-design"
+    },
+    {
+      "path": "design-it/y2k-design"
+    },
+    {
+      "path": "game-development/2d-games"
+    },
+    {
+      "path": "game-development/3d-games"
+    },
+    {
+      "path": "game-development/game-art"
+    },
+    {
+      "path": "game-development/game-audio"
+    },
+    {
+      "path": "game-development/game-design"
+    },
+    {
+      "path": "game-development/mobile-games"
+    },
+    {
+      "path": "game-development/multiplayer"
+    },
+    {
+      "path": "game-development/pc-games"
+    },
+    {
+      "path": "game-development/vr-ar"
+    },
+    {
+      "path": "game-development/web-games"
+    },
+    {
+      "path": "idea-evaluator/idea-evaluator-con"
+    },
+    {
+      "path": "idea-evaluator/idea-evaluator-pro"
+    },
+    {
+      "path": "libreoffice"
+    },
+    {
+      "path": "monopoly/patterns"
+    },
+    {
+      "path": "monopoly/scale-benchmarks"
+    },
+    {
+      "path": "monopoly/security-checklist"
+    },
+    {
+      "path": "monopoly/tech-matrix"
+    },
+    {
+      "path": "pentest-tools/src-hunter"
+    },
+    {
+      "path": "reverse-engineering/dsl-vm-reverse"
+    },
+    {
+      "path": "security"
+    },
+    {
+      "path": "skills"
+    },
+    {
+      "path": "super-code/bash"
+    },
+    {
+      "path": "super-code/c"
+    },
+    {
+      "path": "super-code/cpp"
+    },
+    {
+      "path": "super-code/csharp"
+    },
+    {
+      "path": "super-code/dart"
+    },
+    {
+      "path": "super-code/elixir"
+    },
+    {
+      "path": "super-code/go"
+    },
+    {
+      "path": "super-code/java"
+    },
+    {
+      "path": "super-code/kotlin"
+    },
+    {
+      "path": "super-code/php"
+    },
+    {
+      "path": "super-code/python"
+    },
+    {
+      "path": "super-code/ruby"
+    },
+    {
+      "path": "super-code/rust"
+    },
+    {
+      "path": "super-code/scala"
+    },
+    {
+      "path": "super-code/swift"
+    },
+    {
+      "path": "super-code/typescript"
+    }
+  ]
+}

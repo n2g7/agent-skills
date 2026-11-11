@@ -20,7 +20,7 @@ Resolve catalog path in order: `.agents/skills/_catalog/` (project submodule), t
 4. **Return** 1 primary and 1 to 3 supporting skill IDs (topic or domain experts plus pipeline siblings that this run needs).
 5. **Load** those `SKILL.md` files one at a time, only if they match this run. Follow the sibling. Do not copy it into this skill.
 6. **Cap 4** loaded sibling skills. If teaching later needs `learn` or `explain-like-socrates` and the slot is full, drop a research-ingest sibling and update the list.
-7. **Record** chosen IDs in `.expert/<topic-slug>/STATE.md` under `composed_skills:`. Later chats reuse that set. Do not re-scan 1,700 skills.
+7. **Record** chosen IDs in `.expert/<topic-slug>/STATE.md` under `composed_skills:`. Later chats reuse that set. Do not re-scan 2,600 skills.
 
 Skip placeholders whose catalog description is still "Describe what this skill does…".
 

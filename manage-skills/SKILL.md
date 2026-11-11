@@ -19,6 +19,7 @@ Each skill lives in its own subdirectory with a `SKILL.md` file containing YAML 
 | Agents | `~/.agents/skills/<name>/SKILL.md` | `.agents/skills/<name>/SKILL.md` |
 | Cursor | `~/.cursor/skills/<name>/SKILL.md` | `.cursor/skills/<name>/SKILL.md` |
 | Claude | `~/.claude/skills/<name>/SKILL.md` | `.claude/skills/<name>/SKILL.md` |
+| Antigravity (agy) | `~/.gemini/config/skills/<name>/SKILL.md` (+ `~/.gemini/config/skills.json` manifest) | `.agents/skills/<name>/SKILL.md` (+ `.agents/skills.json`) |
 | Windsurf | `~/.windsurf/rules/<name>/<name>.md` | `.windsurf/rules/<name>/<name>.md` |
 | Cline | `~/.cline/rules/<name>/<name>.md` | `.cline/rules/<name>/<name>.md` |
 | Continue | `~/.continue/rules/<name>/<name>.md` | `.continue/rules/<name>/<name>.md` |
@@ -32,6 +33,8 @@ Each skill lives in its own subdirectory with a `SKILL.md` file containing YAML 
 | Codex | `~/.codex/AGENTS.md` | `.codex/AGENTS.md` |
 | Aider | `~/.aider.conf.yml` | `.aider.conf.yml` |
 | Augment | `~/augment-guidelines.md` | `augment-guidelines.md` |
+
+Antigravity notes: it scans one level deep; use a `skills.json` manifest (`{"entries":[{"path":"/abs/folder"}]}`) for folders elsewhere or nested skills. Avoid `~/.gemini/antigravity-cli/skills/` and `~/.gemini/skills/` for big libraries: they override everything and can't be excluded. Run `/skills reload` after changes.
 
 ### Cursor plugins (read-only)
 

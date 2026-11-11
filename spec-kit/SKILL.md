@@ -10,9 +10,11 @@ date_added: "2026-09-13"
 
 # Spec Kit (Plan Mode)
 
-Run GitHub Spec Kit's Spec-Driven Development loop **inside Cursor Plan Mode**. Produce a richer `CreatePlan`. Do not write code until the user approves the plan.
+Run GitHub Spec Kit's Spec-Driven Development loop **inside your agent's plan mode**. Produce a richer `CreatePlan` (or your agent's plan artifact). Do not write code until the user approves the plan.
 
-This skill is a Plan Mode dispatcher. It does **not** install `specify-cli`, does **not** run `specify init`, and does **not** replace per-project `.cursor/skills/speckit-*` skills.
+**Agent mapping:** "Plan Mode" and "`CreatePlan`" below use Cursor's names. In other agents use the equivalent: Antigravity CLI `--mode plan` (or `/plan`) and its plan artifact; Claude Code plan mode; otherwise write the plan as one message (or `plan.md`) and stop for approval.
+
+This skill is a Plan Mode dispatcher. It does **not** install `specify-cli`, does **not** run `specify init`, and does **not** replace per-project `speckit-*` skills that `specify init` writes for an agent (e.g. `.cursor/skills/speckit-*`).
 
 ## Naming collisions
 
@@ -165,7 +167,7 @@ Official install remains:
 
 ```bash
 uv tool install specify-cli
-specify init . --integration cursor-agent
+specify init . --integration cursor-agent   # or the integration for your agent
 ```
 
 That path is per-project scaffolding. Use it only when the user asked to initialize Spec Kit in the repo. This skill covers Plan Mode methodology without that install.

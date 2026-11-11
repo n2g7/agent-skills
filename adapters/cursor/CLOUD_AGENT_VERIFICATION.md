@@ -43,9 +43,9 @@ Use skill-recommender: which skill should I use for a Python CLI tool?
 **Local script:**
 
 ```bash
-bash https://raw.githubusercontent.com/n2g7/agent-skills/main/scripts/setup-project-submodule.sh /path/to/your-project
+curl -fsSL https://raw.githubusercontent.com/n2g7/agent-skills/main/adapters/cursor/setup-project-submodule.sh | bash -s -- /path/to/your-project
 # Or from a clone:
-bash ~/.agents/skills/scripts/setup-project-submodule.sh /path/to/your-project
+bash ~/.agents/skills/adapters/cursor/setup-project-submodule.sh /path/to/your-project
 ```
 
 **Manual:**
