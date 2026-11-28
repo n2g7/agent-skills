@@ -1313,6 +1313,7 @@
     "skill-scanner",
     "skill-security-audit",
     "skill-writer",
+    "spec-kit-files",
     "sshepherd",
     "super-code",
     "system-prompt-lookup",
@@ -2307,6 +2308,7 @@
     "shellcheck-configuration",
     "skill-optimizer",
     "skin-health-analyzer",
+    "spec-kit-files",
     "sql-optimization-patterns",
     "startup-analyst",
     "startup-business-analyst-market-opportunity",
@@ -2422,6 +2424,7 @@
     "skin-health-analyzer",
     "software-architecture",
     "spec-kit",
+    "spec-kit-files",
     "triage-requests",
     "tune-monitor",
     "xvary-stock-research"
@@ -2652,7 +2655,8 @@
     "handoff",
     "latex-paper-conversion",
     "pdf-conversion-router",
-    "skill-issue"
+    "skill-issue",
+    "spec-kit-files"
   ],
   "ansoff": [
     "ansoff-matrix"
@@ -3981,6 +3985,7 @@
     "memory-forensics",
     "repo-maintainer",
     "shipping-artifacts",
+    "spec-kit-files",
     "survey-generator",
     "weather-data-reproducibility",
     "web-artifacts-builder"
@@ -4195,6 +4200,7 @@
     "shipping-artifacts",
     "skill-reviewer",
     "spec-kit",
+    "spec-kit-files",
     "sprint",
     "sprint-plan",
     "sql-queries",
@@ -9118,7 +9124,8 @@
     "odoo-upgrade-advisor",
     "pentest-checklist",
     "saas-mvp-launcher",
-    "shipping-and-launch"
+    "shipping-and-launch",
+    "spec-kit-files"
   ],
   "checklists": [
     "agent-squad/mason",
@@ -9392,7 +9399,8 @@
   "clarify": [
     "ask-questions-if-underspecified",
     "idea-os",
-    "spec-kit"
+    "spec-kit",
+    "spec-kit-files"
   ],
   "clarifying": [
     "brave-man",
@@ -12234,6 +12242,9 @@
   ],
   "constitucional": [
     "advogado-especialista"
+  ],
+  "constitution": [
+    "spec-kit-files"
   ],
   "constitutional": [
     "llm-application-dev-prompt-optimize"
@@ -20924,6 +20935,7 @@
     "pptx",
     "pptx-official",
     "sops-encryption",
+    "spec-kit-files",
     "telegram-bot-messaging",
     "the-honoured-one",
     "unslop-file",
@@ -26020,6 +26032,7 @@
     "service-mesh",
     "similarity-search-patterns",
     "soc2-compliance",
+    "spec-kit-files",
     "swiftui-liquid-glass",
     "tdd-workflows-tdd-green",
     "vendor-management",
@@ -28651,6 +28664,7 @@
     "convertkit-automation",
     "drizzle-migration-conflict",
     "spec-kit",
+    "spec-kit-files",
     "taisly-social-media-posting"
   ],
   "klaviyo": [
@@ -29212,7 +29226,8 @@
   "leave": [
     "developer-churn",
     "hr-pro",
-    "odoo-hr-payroll-setup"
+    "odoo-hr-payroll-setup",
+    "spec-kit-files"
   ],
   "lecun": [
     "yann-lecun",
@@ -32810,7 +32825,8 @@
     "brooks-sweep",
     "design-it/dark-mode",
     "liuguang-banlan-ui",
-    "spec-kit"
+    "spec-kit",
+    "spec-kit-files"
   ],
   "model": [
     "advanced-evaluation",
@@ -34070,6 +34086,7 @@
     "anywrite",
     "bdistill-behavioral-xray",
     "bdistill-knowledge-extraction",
+    "spec-kit-files",
     "tdd-workflows-tdd-green",
     "triage"
   ],
@@ -38130,6 +38147,7 @@
     "seo-programmatic",
     "site-architecture",
     "spec-kit",
+    "spec-kit-files",
     "sprint-plan",
     "sql-optimization-patterns",
     "sql-sentinel",
@@ -40106,6 +40124,7 @@
     "seo-aeo-orchestrator",
     "since-cutoff",
     "spec-driven-development",
+    "spec-kit-files",
     "squirrel",
     "supabase-automation",
     "systems-programming-rust-project",
@@ -44597,6 +44616,7 @@
     "observability-and-instrumentation",
     "pre-ship-gate",
     "seo-aeo-orchestrator",
+    "spec-kit-files",
     "testdriver-e2e-testing",
     "wiki-onboarding",
     "wiki-vitepress",
@@ -44924,6 +44944,7 @@
     "mesh-memory",
     "professional-proofreader",
     "robius-state-management",
+    "spec-kit-files",
     "youtube-transcript"
   ],
   "save-rate": [
@@ -47545,6 +47566,7 @@
     "skill-development",
     "software-architecture",
     "spec-kit",
+    "spec-kit-files",
     "sprint",
     "sprint-plan",
     "sql-queries",
@@ -48146,6 +48168,7 @@
     "socialclaw",
     "software-architecture",
     "spec-kit",
+    "spec-kit-files",
     "sprint",
     "sprint-plan",
     "sql-queries",
@@ -48907,6 +48930,7 @@
     "ai-native-cli",
     "planning-and-task-breakdown",
     "spec-kit",
+    "spec-kit-files",
     "to-issues",
     "track-management",
     "writing-plans"
@@ -48927,7 +48951,11 @@
     "spec-driven-loop"
   ],
   "spec-kit": [
-    "spec-kit"
+    "spec-kit",
+    "spec-kit-files"
+  ],
+  "spec-kit-files": [
+    "spec-kit-files"
   ],
   "spec-to-code-compliance": [
     "spec-to-code-compliance"
@@ -49078,7 +49106,8 @@
     "spec-to-code-compliance"
   ],
   "specify": [
-    "spec-kit"
+    "spec-kit",
+    "spec-kit-files"
   ],
   "speckit": [
     "spec-kit",
@@ -49761,7 +49790,8 @@
     "traderspy-trading-signals"
   ],
   "stay": [
-    "neon-object-storage"
+    "neon-object-storage",
+    "spec-kit-files"
   ],
   "stays": [
     "pre-ship-gate"
@@ -51714,6 +51744,7 @@
     "shopify-automation",
     "snowflake-development",
     "spec-kit",
+    "spec-kit-files",
     "square-automation",
     "stripe-automation",
     "subagent-driven-development",
@@ -52647,6 +52678,7 @@
     "skill-suggester",
     "spec-driven-loop",
     "spec-kit",
+    "spec-kit-files",
     "sred-work-summary",
     "styleseed-design-review",
     "unship",
@@ -55371,6 +55403,7 @@
     "skill-development",
     "software-architecture",
     "spec-kit",
+    "spec-kit-files",
     "sprint",
     "sprint-plan",
     "sql-queries",
@@ -55712,6 +55745,7 @@
     "smartui-skill",
     "smtp-penetration-testing",
     "spec-kit",
+    "spec-kit-files",
     "sprint",
     "sprint-plan",
     "sql-queries",
@@ -58427,6 +58461,7 @@
     "resumable-implementation-contracts",
     "spec-driven-loop",
     "spec-kit",
+    "spec-kit-files",
     "sred-work-summary",
     "track-management",
     "tree-ring-memory",
@@ -58894,6 +58929,7 @@
     "skill-development",
     "skill-writer",
     "software-architecture",
+    "spec-kit-files",
     "ste-writing",
     "swiftui-expert-skill",
     "triage",
@@ -58933,6 +58969,7 @@
     "seo-aeo-landing-page-writer",
     "seo-aeo-meta-description-generator",
     "seo-content-writer",
+    "spec-kit-files",
     "squirrel",
     "wjttc-builder"
   ],

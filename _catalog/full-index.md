@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-2614 skills.
+2615 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -2209,6 +2209,7 @@
 | `spec-driven-development` | General & Miscellaneous | Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exi  |
 | `spec-driven-loop` | General & Miscellaneous | Freeze PRD, technical design, and acceptance criteria before medium-to-large Codex work; coordinate agents with expli  |
 | `spec-kit` | Productivity & Workflow | This skill should be used when the user asks to "use Spec Kit", "spec-driven development", "/speckit", "specify then   |
+| `spec-kit-files` | Productivity & Workflow | This skill should be used when the user asks to "write Spec Kit files", "spec-kit-files", "save a spec kit plan", "wr  |
 | `spec-to-code-compliance` | Legal & Compliance | Verifies code implements exactly what documentation specifies for blockchain audits. Use when comparing code against   |
 | `speckit-updater` | General & Miscellaneous | SpecKit Safe Update |
 | `speed` | General & Miscellaneous | Launch RSVP speed reader for text |
