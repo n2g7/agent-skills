@@ -39,6 +39,7 @@ Treat Cursor Plan Mode as the **container**. Treat Spec Kit specify/clarify/plan
 - Updating an existing Spec Kit install or templates — use `speckit-updater`
 - User explicitly asked to run official `specify init` / project-local `/speckit-*` skills
 - Already in Agent Mode with an approved plan and the task is "just implement"
+- The deliverable is Spec Kit files on disk for another agent to implement — use `spec-kit-files`
 
 ## Mode detection
 
@@ -145,7 +146,7 @@ Optional persist to specs/ only if .specify/ exists or the user asked for Spec K
 
 ## After approval (Agent Mode)
 
-1. Persist `specs/<n>-<short-name>/` **only if** `.specify/` already exists **or** the user asked for Spec Kit files. Never require `specify-cli`.
+1. Persist `specs/<n>-<short-name>/` **only if** `.specify/` already exists **or** the user asked for Spec Kit files. Never require `specify-cli`. A full file handoff (constitution if needed, spec, plan, tasks, checklist, and analysis) is `spec-kit-files`, not this step.
 2. Implement from the approved task list. Follow [references/implement.md](references/implement.md).
 3. Converge is optional: compare code to spec/design/tasks; append missing tasks; do not silently rewrite the spec.
 
