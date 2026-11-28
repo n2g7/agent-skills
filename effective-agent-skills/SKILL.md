@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: effective-agent-skills
 description: "Author and review high-quality agent skills with triggers, progressive disclosure, and safety notes."
 category: development

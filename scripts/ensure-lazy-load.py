@@ -12,14 +12,15 @@ LAZY_FLAG = "disable-model-invocation: true"
 META_DIRS = {"_catalog", "scripts"}
 # Explicit install overrides that must stay model-invocable (FR-013).
 # Without this, ensure_lazy() stamps disable-model-invocation: true.
-ALLOW_MODEL_INVOCATION = {"resume-ats-review"}
+ALLOW_MODEL_INVOCATION = {"resume-ats-review", "skill-recommender"}  # recommender = always-visible finder
 
 
 def ensure_lazy(path: str) -> bool:
     with open(path, encoding="utf-8") as f:
         content = f.read()
-    if LAZY_FLAG in content:
-        return False
+    fm = re.match(r"^---\s*\n(.*?)\n---", content, re.S)
+    if fm and re.search(r"^disable-model-invocation:\s*true", fm.group(1), re.M):
+        return False  # flag must be in frontmatter, not just mentioned in the body
     m = re.match(r"^---\s*\n", content)
     if not m:
         new = f"---\n{LAZY_FLAG}\n---\n\n{content}"

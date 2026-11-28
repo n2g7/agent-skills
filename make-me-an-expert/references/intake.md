@@ -12,7 +12,7 @@ Ask: this **repo**, the **named topic**, or **both**?
 - **Topic only**: ignore the repo except as the write target for `.expert/`.
 - **Both**: research the topic. Bind worked examples to this repo.
 
-If the workspace is this skills library (about 1,700 skills): do not bulk-read it. Catalog and structure first. Then targeted reads only.
+If the workspace is this skills library (about 2,600 skills): do not bulk-read it. Catalog and structure first. Then targeted reads only.
 
 Derive `<topic-slug>` (lowercase, hyphenated). Confirm if it is ambiguous.
 

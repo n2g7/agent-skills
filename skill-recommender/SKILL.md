@@ -1,33 +1,36 @@
 ---
 name: skill-recommender
 description: >-
-  Recommends which agent skills to use from the user's skill library (1,700+
-  skills). Works from ~/.agents/skills/, project .agents/skills/ submodule,
-  or when this repo is the workspace root. Use when the user asks which skill
-  to use, wants skill suggestions for a task, or says "what skill should I
-  use for X". Does NOT load or execute other skills — only recommends skill
-  IDs and explains why. Never read other SKILL.md files unless the user
-  explicitly asks to use a recommended skill afterward.
-disable-model-invocation: true
+  Finds the right skill in this 2,600+ skill library by searching its
+  _catalog index, and opens one skill by name when asked. Use when the user
+  asks which skill to use, says "use skill X" / "/X" for a skill that isn't
+  loaded, or wants skill suggestions for a task. Never bulk-read SKILL.md files.
 ---
 
 # Skill Recommender
 
+## Fast path (do this, then stop)
+
+1. Run `python3 <root>/skill-recommender/search.py <2-4 keywords>` (root on the box: `/workspace/agent-skills`). Up to 2 more searches with other keywords if needed.
+2. Pick from those result lines. **Do not open, grep or `head` any `SKILL.md`, and do not parse the catalog JSON yourself.**
+3. Answer in the format below. Total budget: about 3 tool calls.
+
 Help the user pick the right skill(s) from their library. **Never load or invoke recommended skills** unless the user explicitly asks you to use one afterward.
+
+This is the only skill in the library that the model sees automatically (no `disable-model-invocation`). Every other skill is lazy: it shows up as a slash command / by-name skill but adds nothing to context until called.
 
 ## Skill library location
 
-Resolve the skills root in this order:
+Resolve the skills root from the first path that exists (any agent):
 
 1. **Project submodule:** `.agents/skills/<skill-id>/SKILL.md` (when embedded in a code repo)
 2. **This repo as workspace:** `<skill-id>/SKILL.md` at repo root (standalone skills repo)
-3. **Global install (local only):** `~/.agents/skills/<skill-id>/SKILL.md`
+3. **Global install:** `~/.agents/skills/<skill-id>/SKILL.md`
+4. **Antigravity (agy) via manifest:** the folder listed in `~/.gemini/config/skills.json` (on the box: `/workspace/agent-skills/`)
 
-Resolve the catalog directory the same way:
+The catalog is always `_catalog/` inside that root.
 
-- Submodule: `.agents/skills/_catalog/`
-- Standalone repo: `_catalog/` (relative to repo root)
-- Global: `~/.agents/skills/_catalog/`
+Skill IDs in `_catalog/skills-index.json` are paths relative to the root, so nested skills look like `design-it/bento-ui` or `super-code/python`. The file to open is `<root>/<id>/SKILL.md`.
 
 Catalog (generated index of all skills):
 
@@ -37,20 +40,27 @@ Catalog (generated index of all skills):
 | [_catalog/top-skills.md](../_catalog/top-skills.md) | Best-documented skills per category |
 | [_catalog/categories.md](../_catalog/categories.md) | Full list grouped by category |
 | [_catalog/general-subcategories.md](../_catalog/general-subcategories.md) | 270+ uncategorized skills, sub-grouped |
-| [_catalog/full-index.md](../_catalog/full-index.md) | Alphabetical lookup of all 1,432 skills |
+| [_catalog/full-index.md](../_catalog/full-index.md) | Alphabetical lookup of every skill |
 | [_catalog/skills-index.json](../_catalog/skills-index.json) | Machine search by keyword |
 | [_catalog/keyword-index.json](../_catalog/keyword-index.json) | Keyword → skill ID mapping |
 
-**Total:** 1,700+ skills across 34+ primary categories.
+**Total:** 2,600+ skills (see `total` in `skills-index.json`) across 34+ primary categories.
 
 ## On-demand loading policy
 
-Every skill in this library sets `disable-model-invocation: true`. When recommending:
+Every other skill in this library sets `disable-model-invocation: true`. When recommending:
 
-1. Search `_catalog/` only — do not open skill folders during recommendation.
+1. Search with `search.py` / `_catalog/` only — do not open skill folders during recommendation.
 2. Return skill IDs and rationale.
 3. Tell the user how to invoke the chosen skill explicitly.
 4. Read `<skill-id>/SKILL.md` **only after** the user confirms they want to use it.
+
+## Open a skill by name
+
+When the user names a skill ("use `bento-ui`", "/bento-ui") and your agent hasn't already loaded it:
+
+1. Look the name up in `_catalog/skills-index.json` (match `id`, or `name` for nested skills).
+2. Read exactly that one `<root>/<id>/SKILL.md` and follow it. Do not open neighbours.
 
 ## Recommendation workflow
 
@@ -64,39 +74,19 @@ Extract from their message:
 - **Tools/platforms** mentioned (Expo, n8n, Playwright, Odoo, etc.)
 - **Language** if relevant (Python, TypeScript, Rust, etc.)
 
-### 2. Search the catalog
+### 2. Search the catalog (lean)
 
-Use this priority order (read only what you need):
-
-1. **Quick match** — Check the decision guide in [_catalog/README.md](../_catalog/README.md)
-2. **Category browse** — Open the matching section in [_catalog/top-skills.md](../_catalog/top-skills.md) for curated picks
-3. **Keyword search** — Grep `_catalog/skills-index.json` or `_catalog/keyword-index.json` for domain terms
-4. **Broad category** — Fall back to [_catalog/categories.md](../_catalog/categories.md)
-5. **Obscure/general** — Check [_catalog/general-subcategories.md](../_catalog/general-subcategories.md)
-
-Search command examples (use the catalog path that matches your layout):
+Run the bundled search first. It ranks all skills by keyword and prints one line each:
 
 ```bash
-# Standalone skills repo or cwd at skills root
-CATALOG="_catalog/skills-index.json"
-# Submodule in a project:
-# CATALOG=".agents/skills/_catalog/skills-index.json"
-# Global install:
-# CATALOG="$HOME/.agents/skills/_catalog/skills-index.json"
-
-python3 -c "
-import json, os
-catalog = os.environ.get('CATALOG', '_catalog/skills-index.json')
-data = json.load(open(catalog))
-for s in data['skills']:
-    t = f\"{s['id']} {s['description']}\".lower()
-    if 'playwright' in t:
-        print(s['id'], '-', s['category'])
-"
-
-# Or ripgrep the catalog folder
-rg -i "playwright" _catalog/
+python3 <root>/skill-recommender/search.py python cli        # e.g. /workspace/agent-skills
+python3 <root>/skill-recommender/search.py -n 30 react testing
 ```
+
+- Do **at most 3 searches** with different keywords, then recommend. Don't keep exploring.
+- **Never read the big catalog files whole** (`skills-index.json`, `keyword-index.json`, `categories.md`, `full-index.md` are 350 KB–1.2 MB). Use `search.py` or `rg` on them.
+- Small, readable on demand: `_catalog/README.md` (decision guide), sections of `_catalog/top-skills.md`.
+- To confirm a candidate, read only its catalog line, not its `SKILL.md`.
 
 ### 3. Rank candidates
 
@@ -156,11 +146,11 @@ Tell the agent: "Use the `skill-id` skill" or "@skill-id" — do not auto-load u
 
 ## Special cases
 
-### Cursor built-in skills
-Skills in `~/.cursor/skills-cursor/` are Cursor-managed (create-skill, create-rule, babysit, canvas, etc.). Recommend those for Cursor-specific tasks (hooks, rules, automations, PR babysitting).
-
-### Plugin cache skills
-Figma, Cloudflare, etc. may also appear under `~/.cursor/plugins/cache/`. Mention both if relevant.
+### Agent built-in skills
+Each agent ships its own skills outside this library. Mention them when the task is about that agent itself:
+- **Cursor:** `~/.cursor/skills-cursor/` (create-skill, create-rule, babysit, canvas, ...) and plugin skills under `~/.cursor/plugins/cache/`.
+- **Antigravity (agy):** built-ins such as `agy-customizations`, `antigravity-guide`, `run-workflow`; run `/skills` to list them.
+- **Claude Code / Codex:** their own `~/.claude/skills/`, `~/.codex/` setups.
 
 ### Placeholder skills
 Many skills still have template descriptions ("Describe what this skill does..."). Warn the user and suggest better-documented alternatives from `top-skills.md`.
@@ -190,5 +180,6 @@ The catalog in `_catalog/` was auto-generated from all SKILL.md frontmatter. To 
 
 ```bash
 python3 _catalog/regenerate.py
-# Or: ls */SKILL.md | wc -l
+# agy users: also re-run python3 adapters/antigravity/gen-skills-manifest.py
+# Count: ls */SKILL.md */*/SKILL.md | wc -l
 ```
