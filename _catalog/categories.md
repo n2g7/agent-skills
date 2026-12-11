@@ -1,6 +1,6 @@
 # Skills by Category
 
-Total: 2614 skills across 35 categories.
+Total: 2615 skills across 35 categories.
 
 
 ## General & Miscellaneous (872)
@@ -1404,7 +1404,7 @@ Total: 2614 skills across 35 categories.
 - **`wp-guard`** — Review generated or changed WordPress plugins, themes, and blocks for security, internationalization, performance, an...
 - **`xss-html-injection`** — Execute comprehensive client-side injection vulnerability assessments on web applications to identify XSS and HTML in...
 
-## Productivity & Workflow (138)
+## Productivity & Workflow (139)
 
 - **`10-andruia-skill-smith`** — Ingeniero de Sistemas de Andru.ia. Diseña, redacta y despliega nuevas habilidades (skills) dentro del repositorio sig...
 - **`agentfolio`** — Skill for discovering and researching autonomous AI agents, tools, and ecosystems using the AgentFolio directory.
@@ -1526,6 +1526,7 @@ Total: 2614 skills across 35 categories.
 - **`skill-suggester`** — Scan prompt history for recurring patterns and unmet needs, then propose new skills or command templates
 - **`social-proof-architect`** — One sentence - what this skill does and when to invoke it
 - **`spec-kit`** — This skill should be used when the user asks to "use Spec Kit", "spec-driven development", "/speckit", "specify then ...
+- **`spec-kit-files`** — This skill should be used when the user asks to "write Spec Kit files", "spec-kit-files", "save a spec kit plan", "wr...
 - **`squirrel`** — Full-cycle AI coding skill: plans, builds, tests, lints, fixes bugs, and writes production-grade docs. Auto-detects p...
 - **`subject-line-psychologist`** — One sentence - what this skill does and when to invoke it
 - **`teach`** — Teach the user a new skill or concept, within this workspace.
