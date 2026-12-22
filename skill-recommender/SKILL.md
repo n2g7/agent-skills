@@ -134,7 +134,7 @@ Tell the agent: "Use the `skill-id` skill" or "@skill-id" — do not auto-load u
 | API, backend, GraphQL, gRPC | Backend & API | `api-design-principles`, `nodejs-backend-patterns` |
 | Git, PR, commit, worktree | Git & Version Control | `iterate-pr`, `git-advanced-workflows` |
 | Monitoring, SLO, OpenTelemetry | Observability & Monitoring | `observability-monitoring-slo-implement` |
-| Startup, MVP, SaaS, pricing | Business & Startup | `saas-mvp-launcher`, `startup-business-analyst-business-case` |
+| Startup, MVP, SaaS, pricing, validation, pitch, competitors, positioning | Business & Startup | `startup-design`, `startup-competitors`, `startup-positioning`, `startup-pitch` |
 | Write a new skill | Productivity & Workflow | `skill-writer`, `10-andruia-skill-smith` |
 | Apple HIG, SwiftUI, macOS | Apple HIG & Design | `hig-foundations`, `swiftui-view-refactor` |
 | Odoo, ERP | Odoo & ERP | `odoo-module-developer` |

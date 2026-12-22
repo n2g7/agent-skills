@@ -1,6 +1,6 @@
 # Skills Catalog Overview
 
-**Total skills:** 2615  
+**Total skills:** 2619  
 **Location:** repo root, `~/.agents/skills/`, or `.agents/skills/` submodule
 
 ## How to use this catalog
@@ -39,10 +39,10 @@ Refresh: `python3 _catalog/regenerate.py`
 | Observability & Monitoring | 24 | `datadog`, `design-it/command-center-ui`, `ebpf-observability` |
 | Languages: TypeScript/JavaScript | 23 | `animejs-animation`, `applicationinsights-web-ts`, `bun-development` |
 | Cloudflare | 21 | `agents-sdk`, `cdn-setup`, `cloudflare` |
+| Business & Startup | 20 | `business-analyst`, `identity-access-management`, `kpi-dashboard-design` |
 | Git & Version Control | 19 | `app-store-changelog`, `commit`, `conductor-revert` |
 | Google Cloud | 19 | `cloud-architect`, `cloud-devops`, `cloud-iam-deep` |
 | Legal & Compliance | 18 | `accessibility-compliance-accessibility-audit`, `ai-md`, `akf-trust-metadata` |
-| Business & Startup | 16 | `business-analyst`, `identity-access-management`, `kpi-dashboard-design` |
 | Apple HIG & Design | 14 | `hig-components-content`, `hig-components-controls`, `hig-components-dialogs` |
 | Odoo & ERP | 13 | `odoo-accounting-setup`, `odoo-edi-connector`, `odoo-hr-payroll-setup` |
 | Game Development | 10 | `game-development`, `game-development/2d-games`, `game-development/3d-games` |

@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-2615 skills.
+2619 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -2238,9 +2238,13 @@
 | `startup-business-analyst-financial-projections` | Business & Startup | Create detailed 3-5 year financial model with revenue, costs, cash |
 | `startup-business-analyst-market-opportunity` | Business & Startup | Generate comprehensive market opportunity analysis with TAM/SAM/SOM |
 | `startup-canvas` | Product Management | This skill should be used when the user asks to \"startup canvas\". Generate a Startup Canvas combining Product Strat  |
+| `startup-competitors` | Business & Startup | Deep competitive intelligence for any market. Analyzes competitors' products, pricing, customer sentiment, GTM strate  |
+| `startup-design` | Business & Startup | Design, validate, and plan a startup from scratch. Covers market research, competitive analysis, business model, bran  |
 | `startup-financial-modeling` | Business & Startup | Build comprehensive 3-5 year financial models with revenue projections, cost structures, cash flow analysis, and scen  |
 | `startup-it-troubleshooting` | Business & Startup | Practical IT troubleshooting playbooks for small teams without dedicated |
 | `startup-metrics-framework` | Business & Startup | Comprehensive guide to tracking, calculating, and optimizing key performance metrics for different startup business m  |
+| `startup-pitch` | Business & Startup | Build investor-ready pitch scripts in multiple formats (10-min, 5-min, 2-min, 1-min elevator, investor email). Produc  |
+| `startup-positioning` | Business & Startup | Market positioning strategy using the April Dunford framework, enriched with JTBD discovery, Moore positioning statem  |
 | `statsmodels` | Languages: Python | Statsmodels is Python's premier library for statistical modeling, providing tools for estimation, inference, and diag  |
 | `ste-writing` | General & Miscellaneous | Rewrite prose (docs, READMEs, PR descriptions, error messages, release notes, comments — never code) into ASD-STE100   |
 | `steve-jobs` | General & Miscellaneous | Agente que simula Steve Jobs — cofundador da Apple, CEO da Pixar, fundador da NeXT, o maior designer de produtos tecn  |

@@ -22,11 +22,17 @@
   "1-3-star": [
     "shopify-review-triage"
   ],
+  "1-min": [
+    "startup-pitch"
+  ],
   "10-andruia-skill-smith": [
     "10-andruia-skill-smith"
   ],
   "10-k": [
     "longbridge-content"
+  ],
+  "10-min": [
+    "startup-pitch"
   ],
   "10-q": [
     "longbridge-content"
@@ -73,6 +79,9 @@
   ],
   "1edtech": [
     "oneroster-csv-validator"
+  ],
+  "2-min": [
+    "startup-pitch"
   ],
   "20-andruia-niche-intelligence": [
     "20-andruia-niche-intelligence"
@@ -153,7 +162,8 @@
     "odoo-purchase-workflow"
   ],
   "30-day": [
-    "linkedin-content-generator"
+    "linkedin-content-generator",
+    "startup-design"
   ],
   "30-minute": [
     "multi-agent-task-orchestrator"
@@ -200,6 +210,9 @@
   ],
   "489": [
     "ai-dev-jobs-mcp"
+  ],
+  "5-min": [
+    "startup-pitch"
   ],
   "5-phase": [
     "phase-gated-debugging"
@@ -405,6 +418,9 @@
   ],
   "accelerates": [
     "cicd-automation-workflow-automate"
+  ],
+  "accelerators": [
+    "startup-pitch"
   ],
   "accept": [
     "apify-actorization",
@@ -712,6 +728,7 @@
     "quality-nonconformance",
     "robius-event-action",
     "screenstudio-alt",
+    "startup-design",
     "summarize-interview",
     "summarize-meeting"
   ],
@@ -1201,6 +1218,7 @@
     "security/aws-compliance-checker",
     "skill-check",
     "spec-to-code-compliance",
+    "startup-competitors",
     "test-guard",
     "threat-hunting",
     "traderspy-trading-signals",
@@ -2030,6 +2048,10 @@
     "make-me-an-expert",
     "model-compression-exploration",
     "riffkit",
+    "startup-competitors",
+    "startup-design",
+    "startup-pitch",
+    "startup-positioning",
     "working-with-coreai"
   ],
   "alt": [
@@ -2048,7 +2070,8 @@
   ],
   "alternatives": [
     "before-you-build",
-    "seo-competitor-pages"
+    "seo-competitor-pages",
+    "startup-positioning"
   ],
   "alternatives-pages": [
     "alternatives-pages"
@@ -2312,7 +2335,10 @@
     "sql-optimization-patterns",
     "startup-analyst",
     "startup-business-analyst-market-opportunity",
+    "startup-competitors",
+    "startup-design",
     "startup-financial-modeling",
+    "startup-positioning",
     "swot-analysis",
     "variant-analysis",
     "vulnerability-scanner",
@@ -2425,6 +2451,7 @@
     "software-architecture",
     "spec-kit",
     "spec-kit-files",
+    "startup-competitors",
     "triage-requests",
     "tune-monitor",
     "xvary-stock-research"
@@ -2461,6 +2488,7 @@
     "seo-content-auditor",
     "seo-keyword-strategist",
     "seo-structure-architect",
+    "startup-competitors",
     "ui-update",
     "wjttc-builder"
   ],
@@ -2837,6 +2865,9 @@
     "skill-optimizer",
     "software-architecture",
     "source-driven-development",
+    "startup-competitors",
+    "startup-pitch",
+    "startup-positioning",
     "supabase",
     "system-prompt-lookup",
     "systematic-debugging",
@@ -2857,7 +2888,8 @@
   ],
   "anything": [
     "agentphone",
-    "computer-vision-expert"
+    "computer-vision-expert",
+    "startup-design"
   ],
   "anytype": [
     "anywrite"
@@ -3676,6 +3708,9 @@
   "apresentador": [
     "steve-jobs"
   ],
+  "april": [
+    "startup-positioning"
+  ],
   "aquisicao": [
     "growth-engine"
   ],
@@ -4206,6 +4241,7 @@
     "sql-queries",
     "stakeholder-map",
     "startup-canvas",
+    "startup-design",
     "strategy",
     "strategy-red-team",
     "summarize-interview",
@@ -5322,7 +5358,9 @@
     "monte-carlo-remediation",
     "obsidian-clipper-template-creator",
     "pptx",
-    "pptx-official"
+    "pptx-official",
+    "startup-pitch",
+    "startup-positioning"
   ],
   "avaliacao": [
     "leiloeiro-avaliacao"
@@ -6370,6 +6408,9 @@
     "esl-price-sync",
     "game-development/mobile-games"
   ],
+  "battle": [
+    "startup-competitors"
+  ],
   "battle-tested": [
     "ai-md",
     "infinite-gratitude",
@@ -7337,6 +7378,7 @@
     "not-a-vibe-coder",
     "popup-cro",
     "product-name",
+    "startup-design",
     "ui-setup"
   ],
   "brand-guidelines": [
@@ -7835,6 +7877,7 @@
     "slack-bot-builder",
     "stakeholder-map",
     "startup-financial-modeling",
+    "startup-pitch",
     "stitch-loop",
     "supply-chain-security",
     "sveltekit",
@@ -8115,6 +8158,7 @@
     "startup-analyst",
     "startup-business-analyst-business-case",
     "startup-canvas",
+    "startup-design",
     "startup-metrics-framework",
     "whatsapp-automation",
     "whatsapp-cloud-api"
@@ -8150,7 +8194,9 @@
     "design-it/maximalism",
     "polars",
     "security-bluebook-builder",
-    "site-architecture"
+    "site-architecture",
+    "startup-pitch",
+    "startup-positioning"
   ],
   "buttons": [
     "telegram-bot-messaging",
@@ -8463,6 +8509,7 @@
     "lean-canvas",
     "product-strategy",
     "startup-canvas",
+    "startup-design",
     "strategy"
   ],
   "canvas-design": [
@@ -8565,6 +8612,7 @@
     "privacy-mask",
     "seo-image-gen",
     "social-metadata-hardening",
+    "startup-competitors",
     "trello-automation",
     "vibecode-production-qa-validator"
   ],
@@ -8696,6 +8744,8 @@
     "makepad-reference",
     "monte-carlo-storage-cost-analysis",
     "resume-ats-review",
+    "startup-competitors",
+    "startup-positioning",
     "top-web-vulnerabilities"
   ],
   "cats": [
@@ -9140,7 +9190,8 @@
     "woo-guard"
   ],
   "checkpoint": [
-    "agent-harness-fault-injection"
+    "agent-harness-fault-injection",
+    "startup-design"
   ],
   "checkpointed": [
     "accint-frames"
@@ -9232,7 +9283,8 @@
   "choose": [
     "cloudflare",
     "neon-postgres-branches",
-    "pdf-conversion-router"
+    "pdf-conversion-router",
+    "startup-positioning"
   ],
   "chooses": [
     "parallel-search-mcp",
@@ -11058,6 +11110,7 @@
     "loopy",
     "magic-ui-generator",
     "model-compression-exploration",
+    "startup-competitors",
     "traderspy-market-screener",
     "unship",
     "xvary-stock-research"
@@ -11079,7 +11132,8 @@
     "monte-carlo-validation-notebook",
     "seo-aeo-blog-writer",
     "seo-competitor-pages",
-    "smartui-skill"
+    "smartui-skill",
+    "startup-competitors"
   ],
   "compatibility": [
     "accessibility-compliance-accessibility-audit",
@@ -11108,7 +11162,8 @@
     "idea-darwin"
   ],
   "competing": [
-    "developer-seo"
+    "developer-seo",
+    "startup-competitors"
   ],
   "competition": [
     "competitive-landscape"
@@ -11126,6 +11181,9 @@
     "pm-pricing-strategy",
     "seo-plan",
     "startup-analyst",
+    "startup-competitors",
+    "startup-design",
+    "startup-positioning",
     "usage-based-pricing"
   ],
   "competitive-analysis": [
@@ -11148,7 +11206,8 @@
     "openclaw-github-repo-commander",
     "pm-competitor-analysis",
     "seo-competitor-pages",
-    "seo-dataforseo"
+    "seo-dataforseo",
+    "startup-competitors"
   ],
   "competitor-ad-intelligence": [
     "competitor-ad-intelligence"
@@ -11171,7 +11230,9 @@
     "competitor-tracking",
     "developer-listening",
     "pm-competitor-analysis",
-    "positioning-ideas"
+    "positioning-ideas",
+    "startup-competitors",
+    "startup-positioning"
   ],
   "compile": [
     "compile-knowledge",
@@ -11242,6 +11303,7 @@
     "service-mesh-observability",
     "skill-porter",
     "ssh-penetration-testing",
+    "startup-positioning",
     "systems-programming-rust-project",
     "unity-ai-game-creator",
     "verification-before-completion",
@@ -11749,6 +11811,7 @@
     "crossframe-review",
     "daily-gift",
     "explain-like-socrates",
+    "startup-design",
     "teach",
     "web-project-brainstorming"
   ],
@@ -13284,6 +13347,7 @@
     "seo-competitor-pages",
     "social-metadata-hardening",
     "ssh-penetration-testing",
+    "startup-design",
     "tanstack-query-expert",
     "temporal-golang-pro",
     "temporal-python-pro",
@@ -13331,7 +13395,9 @@
   "craft": [
     "emil-design-eng",
     "loopy",
-    "review-animations"
+    "review-animations",
+    "startup-pitch",
+    "startup-positioning"
   ],
   "crafting": [
     "llm-application-dev-prompt-optimize",
@@ -13485,6 +13551,7 @@
     "social-content",
     "sred-work-summary",
     "startup-business-analyst-financial-projections",
+    "startup-pitch",
     "stitch-ui-design",
     "strategy",
     "systemd-services",
@@ -14221,6 +14288,8 @@
     "pricing-strategy",
     "revops",
     "segment-cdp",
+    "startup-competitors",
+    "startup-design",
     "summarize-interview"
   ],
   "customer-journey-map": [
@@ -14586,6 +14655,7 @@
     "snowflake-development",
     "spark-optimization",
     "sql-pro",
+    "startup-competitors",
     "swiftui-view-refactor",
     "tanstack-query-expert",
     "testng-skill",
@@ -14826,7 +14896,8 @@
     "n8n-code-javascript"
   ],
   "day": [
-    "slideops"
+    "slideops",
+    "startup-pitch"
   ],
   "days": [
     "last30days"
@@ -15099,7 +15170,8 @@
   ],
   "deck": [
     "2slides-ppt-generator",
-    "slideops"
+    "slideops",
+    "startup-pitch"
   ],
   "decker-wattenhofer": [
     "lightning-channel-factories",
@@ -15176,6 +15248,7 @@
     "prisma-expert",
     "scientific-writing",
     "seo-page",
+    "startup-competitors",
     "typescript-expert"
   ],
   "deep-module": [
@@ -15267,6 +15340,7 @@
     "metrics-dashboard",
     "north-star",
     "north-star-metric",
+    "startup-positioning",
     "tdd-workflows-tdd-red"
   ],
   "defined": [
@@ -15286,7 +15360,8 @@
   ],
   "definition": [
     "expo-module",
-    "seo-aeo-blog-writer"
+    "seo-aeo-blog-writer",
+    "startup-design"
   ],
   "definitions": [
     "aws-ecs-fargate",
@@ -15403,7 +15478,8 @@
   "demo": [
     "form-cro",
     "huggingface-lora-space-builder",
-    "sales-enablement"
+    "sales-enablement",
+    "startup-pitch"
   ],
   "democratizes": [
     "zapier-make-patterns"
@@ -15862,6 +15938,7 @@
     "spec-driven-loop",
     "spline-3d-integration",
     "sre-dashboards",
+    "startup-design",
     "stitch-design-taste",
     "stitch-ui-design",
     "tailwind-design-system",
@@ -16503,10 +16580,14 @@
     "pptx-official",
     "prototype",
     "scanning-tools",
-    "startup-metrics-framework"
+    "startup-metrics-framework",
+    "startup-positioning"
   ],
   "differential-review": [
     "differential-review"
+  ],
+  "differentiate": [
+    "startup-positioning"
   ],
   "differentiated": [
     "positioning-ideas"
@@ -16514,7 +16595,8 @@
   "differentiation": [
     "competitive-landscape",
     "pm-competitor-analysis",
-    "seo-cannibalization-detector"
+    "seo-cannibalization-detector",
+    "startup-positioning"
   ],
   "difficult": [
     "code-documentation-code-explain"
@@ -16762,6 +16844,8 @@
     "red-team-tools",
     "scanning-tools",
     "seo-aeo-orchestrator",
+    "startup-design",
+    "startup-positioning",
     "vexor-cli",
     "weather-pipeline-performance-diagnosis"
   ],
@@ -17067,6 +17151,7 @@
     "scientific-writing",
     "security-bluebook-builder",
     "startup-business-analyst-business-case",
+    "startup-positioning",
     "verify-citations",
     "verify-document",
     "write-prd"
@@ -17497,6 +17582,9 @@
     "gdb-cli",
     "memory-forensics",
     "odoo-backup-strategy"
+  ],
+  "dunford": [
+    "startup-positioning"
   ],
   "dunning": [
     "billing-automation",
@@ -18017,6 +18105,9 @@
     "design-it/material-design",
     "linux-privilege-escalation"
   ],
+  "elevator": [
+    "startup-pitch"
+  ],
   "elf": [
     "ida-reverse"
   ],
@@ -18063,6 +18154,9 @@
   "elon-musk": [
     "elon-musk"
   ],
+  "else": [
+    "startup-competitors"
+  ],
   "email": [
     "agentmail",
     "brevo-automation",
@@ -18084,7 +18178,8 @@
     "outreachagent",
     "people-data",
     "postmark-automation",
-    "sendgrid-automation"
+    "sendgrid-automation",
+    "startup-pitch"
   ],
   "email-issue-fixer": [
     "email-issue-fixer"
@@ -18515,6 +18610,9 @@
   ],
   "enough": [
     "paywall-upgrade-cro"
+  ],
+  "enriched": [
+    "startup-positioning"
   ],
   "enriching": [
     "threat-intelligence"
@@ -19620,7 +19718,8 @@
     "monetization",
     "monetization-strategy",
     "optim-agent",
-    "prioritize-assumptions"
+    "prioritize-assumptions",
+    "startup-design"
   ],
   "expert": [
     "3d-web-experience",
@@ -19944,7 +20043,8 @@
     "plotly"
   ],
   "explore": [
-    "model-compression-exploration"
+    "model-compression-exploration",
+    "startup-design"
   ],
   "explorer": [
     "aws-cost-optimizer"
@@ -20577,6 +20677,7 @@
     "seo-competitor-pages",
     "shopify-review-triage",
     "spec-driven-development",
+    "startup-competitors",
     "team-collaboration-issue",
     "test-driven-development",
     "tools-page-seo-optimizer",
@@ -20811,6 +20912,9 @@
   "figma-automation": [
     "figma-automation"
   ],
+  "figure": [
+    "startup-positioning"
+  ],
   "figures": [
     "plotly",
     "seaborn"
@@ -21021,6 +21125,7 @@
     "quant-analyst",
     "startup-analyst",
     "startup-business-analyst-financial-projections",
+    "startup-design",
     "startup-financial-modeling"
   ],
   "find": [
@@ -21047,6 +21152,7 @@
     "seo-aeo-keyword-research",
     "since-cutoff",
     "skill-issue",
+    "startup-positioning",
     "using-superpowers",
     "variant-analysis",
     "viboscope"
@@ -21285,6 +21391,7 @@
     "monetization-strategy",
     "omentir-linkedin-outreach",
     "polars",
+    "startup-positioning",
     "workorai"
   ],
   "fitness-analyzer": [
@@ -21780,6 +21887,7 @@
     "office-productivity",
     "seo-images",
     "seo-snippet-hunter",
+    "startup-pitch",
     "xiaohongshu-content-strategist"
   ],
   "formatter": [
@@ -21979,6 +22087,7 @@
     "slack-bot-builder",
     "slo-implementation",
     "source-driven-development",
+    "startup-positioning",
     "sveltekit",
     "using-neon",
     "web-project-brainstorming"
@@ -22367,6 +22476,9 @@
     "traderspy-market-briefing",
     "traderspy-position-check",
     "traderspy-technical-analysis"
+  ],
+  "fundraising": [
+    "startup-pitch"
   ],
   "funnels": [
     "analytics-product",
@@ -23317,7 +23429,8 @@
     "find-complementary-founders",
     "gtm-strategy",
     "identify-assumptions-new",
-    "plan-launch"
+    "plan-launch",
+    "startup-design"
   ],
   "goal": [
     "apify-integration-development",
@@ -23748,7 +23861,8 @@
     "open-source-marketing",
     "pricing-strategy",
     "referral-program",
-    "seo-aeo-orchestrator"
+    "seo-aeo-orchestrator",
+    "startup-competitors"
   ],
   "growth-engine": [
     "growth-engine"
@@ -23787,7 +23901,8 @@
   "gtm": [
     "auri-core",
     "gtm-motions",
-    "gtm-strategy"
+    "gtm-strategy",
+    "startup-competitors"
   ],
   "gtm-motions": [
     "gtm-motions"
@@ -24135,6 +24250,7 @@
     "lookdev",
     "monte-carlo-storage-cost-analysis",
     "payment-integration",
+    "startup-design",
     "typescript-pro"
   ],
   "handling": [
@@ -24285,7 +24401,8 @@
     "blueprint",
     "code-simplification",
     "email-systems",
-    "glasser"
+    "glasser",
+    "startup-design"
   ],
   "hasdata": [
     "hasdata"
@@ -24337,6 +24454,7 @@
     "pptx",
     "pptx-official",
     "rich-elicitation",
+    "startup-design",
     "writing-plans"
   ],
   "hcl": [
@@ -24927,6 +25045,8 @@
     "monetization-strategy",
     "monte-carlo-asset-health",
     "seo-fundamentals",
+    "startup-pitch",
+    "startup-positioning",
     "styleseed-design-review",
     "technical-tutorials",
     "traderspy-trading-signals",
@@ -25586,6 +25706,7 @@
     "identify-assumptions-existing",
     "identify-assumptions-new",
     "spec-driven-development",
+    "startup-design",
     "write-prd"
   ],
   "idea-autopsy": [
@@ -25742,6 +25863,7 @@
     "hf-cloud-aws-context-discovery",
     "identity-federation",
     "sendgrid-automation",
+    "startup-design",
     "weather-data-reproducibility",
     "weather-observation-fetching",
     "windows-ad"
@@ -27249,6 +27371,7 @@
     "jobgpt",
     "malware-analyst",
     "seek-and-analyze-video",
+    "startup-competitors",
     "threat-intelligence",
     "yann-lecun-tecnico"
   ],
@@ -27525,7 +27648,8 @@
   "interviews": [
     "interview-coach",
     "interview-me",
-    "skill-router"
+    "skill-router",
+    "startup-design"
   ],
   "intigriti": [
     "report-writing"
@@ -27725,8 +27849,15 @@
   "investments": [
     "threat-mitigation-mapping"
   ],
+  "investor": [
+    "startup-pitch"
+  ],
   "investor-ready": [
-    "startup-business-analyst-business-case"
+    "startup-business-analyst-business-case",
+    "startup-pitch"
+  ],
+  "investors": [
+    "startup-pitch"
   ],
   "invitations": [
     "outlook-calendar-automation"
@@ -28054,6 +28185,7 @@
     "serply-search-mcp",
     "setup-matt-pocock-skills",
     "squirrel",
+    "startup-pitch",
     "strategy-red-team"
   ],
   "itself": [
@@ -28372,6 +28504,7 @@
     "interview-script",
     "market-segments",
     "sentiment-analysis",
+    "startup-positioning",
     "summarize-interview",
     "user-segmentation",
     "value-proposition"
@@ -28872,7 +29005,9 @@
     "landing-page-generator"
   ],
   "landscape": [
-    "competitive-analysis"
+    "competitive-analysis",
+    "startup-competitors",
+    "startup-design"
   ],
   "lanes": [
     "competitor-analysis",
@@ -29181,6 +29316,7 @@
   "lean": [
     "brainstorm-experiments-new",
     "lean-canvas",
+    "startup-design",
     "traderspy-market-briefing"
   ],
   "lean-canvas": [
@@ -29378,7 +29514,9 @@
   ],
   "leverages": [
     "faf-go",
-    "incident-response-smart-fix"
+    "incident-response-smart-fix",
+    "startup-pitch",
+    "startup-positioning"
   ],
   "leveraging": [
     "git-pr-workflows-git-workflow",
@@ -29544,6 +29682,7 @@
     "planning-with-files",
     "sast-scanning",
     "seo-technical",
+    "startup-design",
     "ste-writing",
     "unslop-commit",
     "unslop-review"
@@ -31196,6 +31335,8 @@
     "seo-aeo-content-cluster",
     "seo-aeo-keyword-research",
     "stakeholder-map",
+    "startup-competitors",
+    "startup-positioning",
     "threat-mitigation-mapping"
   ],
   "mapped": [
@@ -31312,6 +31453,9 @@
     "quant-analyst",
     "startup-analyst",
     "startup-business-analyst-market-opportunity",
+    "startup-competitors",
+    "startup-design",
+    "startup-positioning",
     "traderspy-market-briefing",
     "xvary-stock-research"
   ],
@@ -31655,6 +31799,7 @@
     "github-actions-advanced",
     "prioritize-assumptions",
     "robius-matrix-integration",
+    "startup-competitors",
     "vmware-vcenter-attack"
   ],
   "matrix-sdk": [
@@ -31995,6 +32140,7 @@
     "meeting-distiller-pro",
     "meeting-notes",
     "outlook-calendar-automation",
+    "startup-pitch",
     "summarize-meeting",
     "zoom-automation"
   ],
@@ -32005,7 +32151,8 @@
     "meeting-notes"
   ],
   "meetings": [
-    "microsoft-teams-automation"
+    "microsoft-teams-automation",
+    "startup-pitch"
   ],
   "meets": [
     "requesting-code-review",
@@ -32245,6 +32392,7 @@
     "pm-marketing-ideas",
     "product-marketing-context",
     "slack-automation",
+    "startup-positioning",
     "twilio-communications",
     "value-prop-statements"
   ],
@@ -32739,6 +32887,9 @@
   "mmx-cli": [
     "mmx-cli"
   ],
+  "moat": [
+    "startup-competitors"
+  ],
   "moatmri": [
     "moatmri"
   ],
@@ -32880,6 +33031,7 @@
     "skills/x402-express-wrapper",
     "startup-business-analyst-financial-projections",
     "startup-canvas",
+    "startup-design",
     "tokenwise",
     "trl-training",
     "working-with-coreai",
@@ -33342,6 +33494,9 @@
   "moodle-external-api-development": [
     "moodle-external-api-development"
   ],
+  "moore": [
+    "startup-positioning"
+  ],
   "more": [
     "codebase-design",
     "design-it/vibrant-maximalism",
@@ -33715,6 +33870,7 @@
     "security-scanning-security-dependencies",
     "seo-cannibalization-detector",
     "skill-improver",
+    "startup-pitch",
     "telegram-bot-messaging",
     "tools-page-seo-optimizer",
     "uniprot-database",
@@ -33923,12 +34079,14 @@
   ],
   "narrative": [
     "doc2math",
-    "pptx-deck-creation"
+    "pptx-deck-creation",
+    "startup-pitch"
   ],
   "narratives": [
     "code-documentation-code-explain",
     "data-storytelling",
-    "podcast-generation"
+    "podcast-generation",
+    "startup-pitch"
   ],
   "narrowly": [
     "cowork-to-code-bridge"
@@ -34087,6 +34245,9 @@
     "bdistill-behavioral-xray",
     "bdistill-knowledge-extraction",
     "spec-kit-files",
+    "startup-competitors",
+    "startup-pitch",
+    "startup-positioning",
     "tdd-workflows-tdd-green",
     "triage"
   ],
@@ -34125,6 +34286,7 @@
     "seo-dataforseo",
     "skill-development",
     "skill-suggester",
+    "startup-design",
     "us-property-data",
     "user-segmentation"
   ],
@@ -34288,6 +34450,9 @@
   ],
   "networkx": [
     "networkx"
+  ],
+  "neumeier": [
+    "startup-positioning"
   ],
   "neumorphism": [
     "design-it/neumorphism"
@@ -35446,6 +35611,9 @@
   "online": [
     "defuddle"
   ],
+  "onliness": [
+    "startup-positioning"
+  ],
   "only": [
     "accesslint-diff",
     "agy-delegate",
@@ -35981,6 +36149,7 @@
     "pakistan-payments-stack",
     "resume-ats-review",
     "seo-aeo-orchestrator",
+    "startup-pitch",
     "web-media-getter"
   ],
   "optionally": [
@@ -36259,7 +36428,8 @@
     "pdf",
     "pdf-official",
     "prototype",
-    "skill-issue"
+    "skill-issue",
+    "startup-positioning"
   ],
   "outages": [
     "ai-sre-incident-response"
@@ -36296,6 +36466,9 @@
     "seo-content-refresher",
     "source-driven-development",
     "ui-update"
+  ],
+  "outline": [
+    "startup-pitch"
   ],
   "outlines": [
     "seo-content-planner",
@@ -36340,6 +36513,8 @@
     "recon-scope-triage",
     "research-prompt",
     "security-bluebook-builder",
+    "startup-pitch",
+    "startup-positioning",
     "wiki-vitepress",
     "xss-html-injection",
     "youtube-transcript",
@@ -36906,7 +37081,8 @@
   ],
   "partners": [
     "co-marketing",
-    "gtm-motions"
+    "gtm-motions",
+    "startup-pitch"
   ],
   "partnership": [
     "co-marketing",
@@ -38051,7 +38227,8 @@
     "wjttc-tester"
   ],
   "pitch": [
-    "frontend-slides-frontend-slides"
+    "frontend-slides-frontend-slides",
+    "startup-pitch"
   ],
   "pitch-psychologist": [
     "pitch-psychologist"
@@ -38151,6 +38328,7 @@
     "sprint-plan",
     "sql-optimization-patterns",
     "sql-sentinel",
+    "startup-design",
     "to-issues",
     "track-management",
     "trading-ledger",
@@ -38291,6 +38469,9 @@
   ],
   "player": [
     "game-development/game-design"
+  ],
+  "players": [
+    "startup-competitors"
   ],
   "playful": [
     "design-it/claymorphism",
@@ -38652,6 +38833,7 @@
     "advanced-evaluation",
     "competitor-alternatives",
     "risk-manager",
+    "startup-positioning",
     "tools-page-seo-optimizer"
   ],
   "positioning": [
@@ -38662,6 +38844,8 @@
     "market-product",
     "positioning-ideas",
     "product-marketing-context",
+    "startup-design",
+    "startup-positioning",
     "traderspy-technical-analysis"
   ],
   "positioning-ideas": [
@@ -38918,7 +39102,8 @@
   "practice": [
     "learn",
     "local-legal-seo-audit",
-    "network-101"
+    "network-101",
+    "startup-pitch"
   ],
   "practices": [
     "agent-development",
@@ -39153,16 +39338,19 @@
     "premium-3d-website"
   ],
   "prep": [
-    "examprep-ai"
+    "examprep-ai",
+    "startup-pitch"
   ],
   "preparation": [
     "examprep-ai",
     "ml-pipeline-workflow",
-    "pentest-checklist"
+    "pentest-checklist",
+    "startup-pitch"
   ],
   "prepare": [
     "interview",
     "loopy",
+    "startup-pitch",
     "taisly-social-media-posting"
   ],
   "prepares": [
@@ -39176,7 +39364,8 @@
   ],
   "present": [
     "auto-research",
-    "improve-codebase-architecture"
+    "improve-codebase-architecture",
+    "startup-pitch"
   ],
   "presentation": [
     "2slides-ppt-generator",
@@ -39292,7 +39481,8 @@
   ],
   "previous": [
     "short",
-    "sred-work-summary"
+    "sred-work-summary",
+    "startup-design"
   ],
   "price": [
     "buywhere-product-catalog",
@@ -39332,6 +39522,8 @@
     "saas-pricing-strategist",
     "sales-automator",
     "shopify-review-triage",
+    "startup-competitors",
+    "startup-design",
     "usage-based-pricing"
   ],
   "pricing-strategy": [
@@ -39401,7 +39593,10 @@
   ],
   "prior": [
     "accint-solve",
-    "blueprint"
+    "blueprint",
+    "startup-competitors",
+    "startup-pitch",
+    "startup-positioning"
   ],
   "prioritised": [
     "seo-aeo-content-cluster"
@@ -39650,6 +39845,9 @@
     "agent-squad/mason",
     "clarity-gate",
     "semgrep-rule-variant-creator",
+    "startup-competitors",
+    "startup-pitch",
+    "startup-positioning",
     "wiki-architect"
   ],
   "producing": [
@@ -39717,6 +39915,8 @@
     "seo-image-gen",
     "setup-metrics",
     "startup-canvas",
+    "startup-design",
+    "startup-positioning",
     "strategy",
     "system-prompt-lookup",
     "tools-page-seo-optimizer",
@@ -39898,6 +40098,7 @@
     "odoo-woocommerce-bridge",
     "saas-pricing-strategist",
     "shopify-automation",
+    "startup-competitors",
     "stripe-automation"
   ],
   "produtividade": [
@@ -39953,7 +40154,8 @@
     "ideal-customer-profile",
     "linkedin-automation",
     "linkedin-profile-optimizer",
-    "python-performance-optimization"
+    "python-performance-optimization",
+    "startup-competitors"
   ],
   "profilers": [
     "python-performance-optimization"
@@ -39978,6 +40180,7 @@
     "odoo-performance-tuner",
     "performance-optimization",
     "performance-profiling",
+    "startup-competitors",
     "swiftui-performance-audit"
   ],
   "profunda": [
@@ -40166,6 +40369,7 @@
   ],
   "projections": [
     "projection-patterns",
+    "startup-design",
     "startup-financial-modeling"
   ],
   "projects": [
@@ -40397,6 +40601,7 @@
   ],
   "proposition": [
     "crossframe-debate",
+    "startup-positioning",
     "value-prop-statements",
     "value-proposition"
   ],
@@ -40844,7 +41049,8 @@
     "metasploit-framework"
   ],
   "pursuing": [
-    "idea-evaluator"
+    "idea-evaluator",
+    "startup-design"
   ],
   "push": [
     "azure-messaging-webpubsub-java",
@@ -41919,6 +42125,7 @@
     "security-bluebook-builder",
     "seo-dataforseo",
     "skill-optimizer",
+    "startup-competitors",
     "telegram-bot-builder",
     "testdriver-e2e-testing",
     "tokenwise",
@@ -42411,7 +42618,8 @@
     "referral-program"
   ],
   "refine": [
-    "diagram-generator"
+    "diagram-generator",
+    "startup-positioning"
   ],
   "refined": [
     "user-personas"
@@ -43066,6 +43274,9 @@
     "native-data-fetching",
     "ontoly-software-graph",
     "plugin-dev-agent-creator",
+    "startup-competitors",
+    "startup-pitch",
+    "startup-positioning",
     "testdriver-e2e-testing",
     "wgm"
   ],
@@ -43220,6 +43431,8 @@
     "research-users",
     "scientific-writing",
     "seo-aeo-keyword-research",
+    "startup-competitors",
+    "startup-design",
     "tavily-web",
     "ui-ux-designer",
     "user-personas",
@@ -43496,6 +43709,9 @@
   "resume-ats-review": [
     "resume-ats-review"
   ],
+  "resuming": [
+    "startup-design"
+  ],
   "resumos": [
     "context-agent"
   ],
@@ -43517,6 +43733,9 @@
     "developer-churn",
     "onboarding-cro",
     "weather-data-lifecycle-management"
+  ],
+  "rethink": [
+    "startup-positioning"
   ],
   "retries": [
     "n8n-error-handling",
@@ -44127,7 +44346,8 @@
     "crewai"
   ],
   "roleplay": [
-    "elon-musk"
+    "elon-musk",
+    "startup-pitch"
   ],
   "roles": [
     "ai-dev-jobs-mcp",
@@ -44426,6 +44646,9 @@
     "zendesk-automation",
     "zoho-crm-automation",
     "zoom-automation"
+  ],
+  "rubric": [
+    "startup-pitch"
   ],
   "rubrics": [
     "advanced-evaluation"
@@ -44821,7 +45044,8 @@
     "market-sizing",
     "market-sizing-analysis",
     "sam-altman",
-    "startup-business-analyst-market-opportunity"
+    "startup-business-analyst-market-opportunity",
+    "startup-design"
   ],
   "sam-altman": [
     "sam-altman"
@@ -44984,6 +45208,7 @@
     "seo-plan",
     "seo-schema",
     "seo-sitemap",
+    "startup-design",
     "time-ledger"
   ],
   "sbom": [
@@ -45425,7 +45650,8 @@
     "marketing-ideas",
     "marketing-psychology",
     "odoo-sales-crm-expert",
-    "revops"
+    "revops",
+    "startup-pitch"
   ],
   "scrape": [
     "apify-brand-reputation-monitoring",
@@ -45459,7 +45685,8 @@
     "frontend-slides-frontend-slides",
     "mcp-tool-developer",
     "re-create",
-    "saas-mvp-launcher"
+    "saas-mvp-launcher",
+    "startup-design"
   ],
   "screen": [
     "design-it/widget-based-design",
@@ -45532,7 +45759,8 @@
     "linux-shell-scripting",
     "makepad-splash",
     "seo-aeo-schema-generator",
-    "shellcheck-configuration"
+    "shellcheck-configuration",
+    "startup-pitch"
   ],
   "scripted": [
     "antigravity-maintainer-batch-release"
@@ -45570,6 +45798,7 @@
     "sales-automator",
     "sales-enablement",
     "selenium-skill",
+    "startup-pitch",
     "test-framework-migration-skill",
     "unity-developer",
     "weaviate",
@@ -46208,7 +46437,8 @@
     "pdf-official"
   ],
   "seed": [
-    "startup-metrics-framework"
+    "startup-metrics-framework",
+    "startup-pitch"
   ],
   "seedance": [
     "film-crew"
@@ -46547,7 +46777,8 @@
     "longbridge-market-data",
     "maxia",
     "news-sentiment-engine",
-    "sentiment-analysis"
+    "sentiment-analysis",
+    "startup-competitors"
   ],
   "sentiment-analysis": [
     "sentiment-analysis"
@@ -47041,6 +47272,9 @@
     "longbridge-market-data",
     "notebooklm",
     "skill-optimizer",
+    "startup-competitors",
+    "startup-pitch",
+    "startup-positioning",
     "subagent-driven-development",
     "technical-change-tracker",
     "tmux",
@@ -47328,7 +47562,8 @@
   "sharpen": [
     "domain-modeling",
     "grill-me",
-    "grill-with-docs"
+    "grill-with-docs",
+    "startup-positioning"
   ],
   "sheets": [
     "google-sheets-automation",
@@ -47572,6 +47807,7 @@
     "sql-queries",
     "stakeholder-map",
     "startup-canvas",
+    "startup-positioning",
     "strategy",
     "strategy-red-team",
     "summarize-interview",
@@ -47655,6 +47891,7 @@
     "seo-authority-builder",
     "seo-content-auditor",
     "seo-technical",
+    "startup-competitors",
     "summarize-interview",
     "traderspy-market-briefing",
     "traderspy-trading-signals"
@@ -47940,6 +48177,7 @@
     "market-sizing",
     "market-sizing-analysis",
     "startup-analyst",
+    "startup-design",
     "unsloth-finetuning"
   ],
   "skeletal": [
@@ -48737,7 +48975,8 @@
   "som": [
     "market-sizing",
     "market-sizing-analysis",
-    "startup-business-analyst-market-opportunity"
+    "startup-business-analyst-market-opportunity",
+    "startup-design"
   ],
   "someone": [
     "check-identity-pack",
@@ -48858,7 +49097,8 @@
   "space": [
     "confluence-automation",
     "design-it/retro-futurism",
-    "runaway-guard"
+    "runaway-guard",
+    "startup-competitors"
   ],
   "spacecraft": [
     "design-it/sci-fi-interface"
@@ -49517,7 +49757,10 @@
     "google-sheets-automation",
     "google-slides-automation",
     "lesson-generator",
-    "markstream-angular"
+    "markstream-angular",
+    "startup-competitors",
+    "startup-pitch",
+    "startup-positioning"
   ],
   "standard": [
     "busybox-on-windows",
@@ -49614,7 +49857,9 @@
     "market-sizing-analysis",
     "startup-analyst",
     "startup-canvas",
-    "startup-metrics-framework"
+    "startup-design",
+    "startup-metrics-framework",
+    "startup-pitch"
   ],
   "startup-analyst": [
     "startup-analyst"
@@ -49631,6 +49876,16 @@
   "startup-canvas": [
     "startup-canvas"
   ],
+  "startup-competitors": [
+    "startup-competitors",
+    "startup-positioning"
+  ],
+  "startup-design": [
+    "startup-competitors",
+    "startup-design",
+    "startup-pitch",
+    "startup-positioning"
+  ],
   "startup-financial-modeling": [
     "startup-financial-modeling"
   ],
@@ -49639,6 +49894,12 @@
   ],
   "startup-metrics-framework": [
     "startup-metrics-framework"
+  ],
+  "startup-pitch": [
+    "startup-pitch"
+  ],
+  "startup-positioning": [
+    "startup-positioning"
   ],
   "startups": [
     "startup-financial-modeling",
@@ -49706,6 +49967,7 @@
     "xlsx-official"
   ],
   "statement": [
+    "startup-positioning",
     "verification-before-completion",
     "verify-document",
     "write-prd"
@@ -50142,6 +50404,9 @@
     "server-management",
     "shipping-and-launch",
     "startup-canvas",
+    "startup-competitors",
+    "startup-design",
+    "startup-positioning",
     "strategy",
     "strategy-red-team",
     "tools-page-seo-optimizer",
@@ -51539,7 +51804,8 @@
   "tam": [
     "market-sizing",
     "market-sizing-analysis",
-    "startup-business-analyst-market-opportunity"
+    "startup-business-analyst-market-opportunity",
+    "startup-design"
   ],
   "tamper": [
     "eol-resistor-calculator"
@@ -52308,6 +52574,7 @@
     "security-requirement-extraction",
     "semgrep-rule-variant-creator",
     "smartui-skill",
+    "startup-positioning",
     "systematic-debugging",
     "test-automator",
     "test-fixing",
@@ -52619,6 +52886,9 @@
     "progressive-web-app",
     "skill-router",
     "sred-project-organizer",
+    "startup-competitors",
+    "startup-pitch",
+    "startup-positioning",
     "time-ledger"
   ],
   "them": [
@@ -52721,6 +52991,7 @@
     "model-compression-exploration",
     "offers",
     "paywall-upgrade-cro",
+    "startup-competitors",
     "time-ledger",
     "unslop-commit",
     "unslop-review"
@@ -53763,6 +54034,7 @@
     "odoo-project-timesheet",
     "quit-sponsor",
     "radar-satellite-analysis",
+    "startup-competitors",
     "startup-metrics-framework",
     "time-ledger",
     "zoom-automation"
@@ -54201,6 +54473,7 @@
     "open-source-marketing",
     "progressive-web-app",
     "seo-dataforseo",
+    "startup-design",
     "technical-tutorials",
     "trigger-dev",
     "usage-based-pricing"
@@ -54247,6 +54520,9 @@
     "sharp-coder",
     "skill-issue",
     "skill-reviewer",
+    "startup-competitors",
+    "startup-pitch",
+    "startup-positioning",
     "testng-skill",
     "traderspy-trading-signals",
     "vitest-skill",
@@ -54829,6 +55105,7 @@
     "obsidian-clipper-template-creator",
     "plugin-structure",
     "production-code-audit",
+    "startup-competitors",
     "usage-based-pricing",
     "wiki-changelog",
     "wiki-onboarding",
@@ -54925,6 +55202,7 @@
   "unique": [
     "eas-update-insights",
     "product-name",
+    "startup-positioning",
     "tools-page-seo-optimizer"
   ],
   "uniswap": [
@@ -55751,6 +56029,10 @@
     "sql-queries",
     "stakeholder-map",
     "startup-canvas",
+    "startup-competitors",
+    "startup-design",
+    "startup-pitch",
+    "startup-positioning",
     "strategy",
     "strategy-red-team",
     "summarize-interview",
@@ -56060,6 +56342,8 @@
     "slack-bot-builder",
     "sqlmap-database-pentesting",
     "stakeholder-map",
+    "startup-competitors",
+    "startup-positioning",
     "stitch-loop",
     "strategy",
     "sympy",
@@ -56206,6 +56490,7 @@
     "seo-schema",
     "skill-check",
     "sql-injection-testing",
+    "startup-design",
     "verify-citations",
     "xss-html-injection"
   ],
@@ -56266,6 +56551,7 @@
     "seo-aeo-schema-generator",
     "seo-hreflang",
     "skill-creator",
+    "startup-design",
     "threat-hunting",
     "triage-validation",
     "tune-monitor",
@@ -56301,6 +56587,7 @@
     "offers",
     "paywall-upgrade-cro",
     "pricing-strategy",
+    "startup-positioning",
     "value-prop-statements",
     "value-proposition"
   ],
@@ -57464,6 +57751,10 @@
     "seo-aeo-meta-description-generator",
     "seo-aeo-schema-generator",
     "skill-development",
+    "startup-competitors",
+    "startup-design",
+    "startup-pitch",
+    "startup-positioning",
     "tdd",
     "technical-tutorials",
     "test-fixing",
@@ -57706,6 +57997,7 @@
     "shader-programming-glsl",
     "spline-3d-integration",
     "sql-injection-testing",
+    "startup-competitors",
     "stitch-ui-design",
     "sveltekit",
     "tavily-web",
@@ -58022,6 +58314,7 @@
     "skill-issue",
     "skill-router",
     "source-driven-development",
+    "startup-positioning",
     "ui-a11y",
     "verify-document",
     "vexor-cli",
@@ -58092,6 +58385,7 @@
     "design-it/minimalism"
   ],
   "who": [
+    "startup-competitors",
     "travel-health-analyzer"
   ],
   "whole": [
@@ -58793,6 +59087,9 @@
     "observability-and-instrumentation",
     "skill-optimizer",
     "smartui-skill",
+    "startup-competitors",
+    "startup-pitch",
+    "startup-positioning",
     "using-neon",
     "youtube-full"
   ],
@@ -58833,6 +59130,7 @@
   ],
   "worth": [
     "idea-evaluator",
+    "startup-design",
     "unslop-review"
   ],
   "would": [
@@ -58930,6 +59228,7 @@
     "skill-writer",
     "software-architecture",
     "spec-kit-files",
+    "startup-pitch",
     "ste-writing",
     "swiftui-expert-skill",
     "triage",
