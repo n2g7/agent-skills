@@ -1,6 +1,6 @@
 # Skills Catalog Overview
 
-**Total skills:** 2619  
+**Total skills:** 4148  
 **Location:** repo root, `~/.agents/skills/`, or `.agents/skills/` submodule
 
 ## How to use this catalog
@@ -18,38 +18,38 @@ Refresh: `python3 _catalog/regenerate.py`
 
 | Category | Count | Top examples |
 |----------|------:|--------------|
-| General & Miscellaneous | 872 | `00-andruia-consultant`, `20-andruia-niche-intelligence`, `acceptance-orchestrator` |
-| Automation & Integrations | 220 | `accesslint-audit`, `accint-solve`, `activecampaign-automation` |
-| AI & LLM | 157 | `adhx`, `advanced-evaluation`, `agent-creator` |
-| Security & Pentesting | 140 | `007`, `active-directory-attacks`, `agent-squad/luna` |
-| Productivity & Workflow | 139 | `10-andruia-skill-smith`, `agentfolio`, `anti-sycophancy` |
+| General & Miscellaneous | 1669 | `00-andruia-consultant`, `100-looks`, `20-andruia-niche-intelligence` |
+| Automation & Integrations | 399 | `3dstudio-ai-render`, `a4a`, `accesslint-audit` |
+| AI & LLM | 203 | `aas-compose-stack`, `adhx`, `advanced-evaluation` |
+| SEO & Marketing | 188 | `ai-search-visibility-check`, `ai-seo`, `ai-seo-report` |
+| Backend & API | 155 | `2slides-ppt-generator`, `agent-memory-discipline`, `agent-squad/aria` |
+| Security & Pentesting | 154 | `007`, `active-directory-attacks`, `agent-skill-guard` |
+| Productivity & Workflow | 153 | `10-andruia-skill-smith`, `accounting-audit-system-builder`, `agentfolio` |
 | Azure | 129 | `agent-framework-azure-ai-py`, `azure-ai-agents-persistent-dotnet`, `azure-ai-agents-persistent-java` |
-| Backend & API | 107 | `2slides-ppt-generator`, `agent-memory-discipline`, `agent-squad/aria` |
-| SEO & Marketing | 105 | `ai-seo`, `apify-brand-reputation-monitoring`, `apify-influencer-discovery` |
+| DevOps & CI/CD | 110 | `aegisops-ai`, `agent-squad/dep`, `agentic-actions-auditor` |
+| Frontend & UI | 108 | `3d-web-experience`, `affectui`, `animate-expo` |
 | Product Management | 103 | `ab-test-analysis`, `analyze-cohorts`, `analyze-feature-requests` |
-| DevOps & CI/CD | 92 | `aegisops-ai`, `agent-squad/dep`, `agentic-actions-auditor` |
-| Frontend & UI | 81 | `3d-web-experience`, `anti-slop-design`, `api-and-interface-design` |
-| Database | 59 | `angular-migration`, `asset-inventory`, `backend-dev-guidelines` |
-| Languages: Python | 39 | `agents-v2-py`, `astropy`, `async-python-patterns` |
-| Testing & QA | 37 | `ab-test-setup`, `ab-testing`, `brooks-sweep` |
-| Architecture & Design Patterns | 36 | `architect-review`, `architecture`, `architecture-decision-records` |
-| Mobile | 33 | `add-app-clip`, `android-dev`, `app-store-optimization` |
-| AWS | 30 | `amazon-alexa`, `aws-agentic-ai`, `aws-cdk-development` |
-| Media & Creative | 25 | `beatra-ai-video-studio`, `daily-gift`, `fal-audio` |
-| Observability & Monitoring | 24 | `datadog`, `design-it/command-center-ui`, `ebpf-observability` |
-| Languages: TypeScript/JavaScript | 23 | `animejs-animation`, `applicationinsights-web-ts`, `bun-development` |
-| Cloudflare | 21 | `agents-sdk`, `cdn-setup`, `cloudflare` |
-| Business & Startup | 20 | `business-analyst`, `identity-access-management`, `kpi-dashboard-design` |
-| Git & Version Control | 19 | `app-store-changelog`, `commit`, `conductor-revert` |
-| Google Cloud | 19 | `cloud-architect`, `cloud-devops`, `cloud-iam-deep` |
-| Legal & Compliance | 18 | `accessibility-compliance-accessibility-audit`, `ai-md`, `akf-trust-metadata` |
+| Database | 92 | `360-feedback-system`, `access-matrix`, `accounting-software-selection` |
+| Media & Creative | 87 | `ad-creative-video`, `animated-infographic`, `astra-rendered-draft-av-review` |
+| Languages: Python | 62 | `agentic-verify`, `agents-v2-py`, `ai-chat-export-to-obsidian` |
+| Testing & QA | 62 | `ab-test-setup`, `ab-testing`, `agentic-test-audit` |
+| Mobile | 53 | `add-app-clip`, `android-dev`, `app-store-optimization` |
+| Languages: Rust | 49 | `axum-development`, `bevy-ecs`, `bevy-ecs-expert` |
+| Architecture & Design Patterns | 42 | `architect-review`, `architecture`, `architecture-decision-records` |
+| AWS | 39 | `amazon-alexa`, `asin-mcp`, `aws-agentic-ai` |
+| Game Development | 36 | `asha-arena`, `audio-design`, `blender-genre-action-combat` |
+| Languages: TypeScript/JavaScript | 33 | `animejs-animation`, `applicationinsights-web-ts`, `approved-job-receipt` |
+| Git & Version Control | 32 | `agy-powerline`, `ai-travel-booking-safety`, `app-store-changelog` |
+| Legal & Compliance | 30 | `accessibility-compliance-accessibility-audit`, `ai-md`, `akf-trust-metadata` |
+| Business & Startup | 26 | `app-lifecycle`, `business-analyst`, `identity-access-management` |
+| Observability & Monitoring | 26 | `datadog`, `design-it/command-center-ui`, `ebpf-observability` |
+| Cloudflare | 22 | `a7s-analytics`, `agents-sdk`, `cdn-setup` |
+| Google Cloud | 22 | `cloud-architect`, `cloud-devops`, `cloud-iam-deep` |
 | Apple HIG & Design | 14 | `hig-components-content`, `hig-components-controls`, `hig-components-dialogs` |
+| Data & Analytics | 13 | `analytics`, `analytics-product`, `analytics-tracking` |
 | Odoo & ERP | 13 | `odoo-accounting-setup`, `odoo-edi-connector`, `odoo-hr-payroll-setup` |
-| Game Development | 10 | `game-development`, `game-development/2d-games`, `game-development/3d-games` |
-| Data & Analytics | 9 | `analytics`, `analytics-product`, `analytics-tracking` |
-| Languages: Java/Kotlin | 8 | `apk-reverse`, `earllm-build`, `java-pro` |
-| Languages: Rust | 8 | `bevy-ecs-expert`, `go-rust-reverse`, `makepad-skills` |
-| Blockchain & Web3 | 3 | `blockchain-developer`, `defi-protocol-templates`, `web3-testing` |
+| Languages: Java/Kotlin | 9 | `apk-reverse`, `earllm-build`, `java-pro` |
+| Blockchain & Web3 | 7 | `blockchain-developer`, `defi-protocol-templates`, `defi-yield-strategy-allocator` |
+| Cursor & IDE | 3 | `cursor-rig`, `deja-history`, `screenstudio-alt` |
 | Languages: Go | 3 | `dbos-golang`, `golang-pro`, `temporal-golang-pro` |
 | Languages: C#/.NET | 2 | `dotnet-reverse`, `m365-agents-dotnet` |
-| Cursor & IDE | 1 | `screenstudio-alt` |
