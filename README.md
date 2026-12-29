@@ -6,7 +6,7 @@ My curated, **agent-neutral**, **recommendation-enhanced** snapshot of the [Anti
 
 | | |
 |---|---|
-| **Skills** | 2,600+ `SKILL.md` playbooks (2,500+ at the root, ~100 nested) |
+| **Skills** | 4,100+ `SKILL.md` playbooks (4,000+ at the root, ~100 nested) |
 | **Upstream** | [antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills) (MIT) |
 | **License** | [MIT](LICENSE) (includes upstream attribution) |
 | **On-demand loading** | Every skill except `skill-recommender` uses `disable-model-invocation: true`: listed as a slash command, loaded only when you invoke it |

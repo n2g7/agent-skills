@@ -181,6 +181,9 @@
       "path": "game-development/3d-games"
     },
     {
+      "path": "game-development/engine-selection"
+    },
+    {
       "path": "game-development/game-art"
     },
     {
@@ -233,6 +236,9 @@
     },
     {
       "path": "security"
+    },
+    {
+      "path": "sendblue"
     },
     {
       "path": "skills"
