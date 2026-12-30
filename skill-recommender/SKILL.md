@@ -136,6 +136,7 @@ Tell the agent: "Use the `skill-id` skill" or "@skill-id" — do not auto-load u
 | Monitoring, SLO, OpenTelemetry | Observability & Monitoring | `observability-monitoring-slo-implement` |
 | Startup, MVP, SaaS, pricing, validation, pitch, competitors, positioning | Business & Startup | `startup-design`, `startup-competitors`, `startup-positioning`, `startup-pitch` |
 | Write a new skill | Productivity & Workflow | `skill-writer`, `10-andruia-skill-smith` |
+| Learn this repo's coding taste / conventions from git history | Productivity & Workflow | `code-taste` |
 | Apple HIG, SwiftUI, macOS | Apple HIG & Design | `hig-foundations`, `swiftui-view-refactor` |
 | Odoo, ERP | Odoo & ERP | `odoo-module-developer` |
 | Cloudflare Workers, Wrangler | Cloudflare | `cloudflare-workers-expert`, `hono` |

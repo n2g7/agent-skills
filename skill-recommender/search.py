@@ -10,7 +10,10 @@ args = sys.argv[1:]
 n = 15
 if len(args) >= 2 and args[0] == "-n":
     n, args = int(args[1]), args[2:]
-terms = [t.lower() for t in args if t.strip()]
+terms = []
+for t in args:
+    if t.strip():
+        terms.extend(x for x in re.split(r"[-_/\s]+", t.lower()) if x)
 if not terms:
     sys.exit(__doc__)
 

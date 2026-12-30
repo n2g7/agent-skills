@@ -1,13 +1,13 @@
 {
-  "total": 4148,
+  "total": 4149,
   "categories": {
     "General & Miscellaneous": 1669,
     "Automation & Integrations": 399,
     "AI & LLM": 203,
     "SEO & Marketing": 188,
     "Backend & API": 155,
+    "Productivity & Workflow": 154,
     "Security & Pentesting": 154,
-    "Productivity & Workflow": 153,
     "Azure": 129,
     "DevOps & CI/CD": 110,
     "Frontend & UI": 108,
@@ -21726,6 +21726,12 @@
       "id": "clean-code",
       "name": "clean-code",
       "description": "This skill embodies the principles of \\\"Clean Code\\\" by Robert C. Martin (Uncle Bob). Use it to transform \\\"code that works\\\" into \\\"code that is clean.\\",
+      "category": "Productivity & Workflow"
+    },
+    {
+      "id": "code-taste",
+      "name": "code-taste",
+      "description": "Learn a repository's coding taste from its own git history and write it as a block in the project's agent instructions (AGENTS.md, .hermes.md or CLAUDE.md). Mines corrections, refactors and style changes into concrete, evidence-backed coding conventions with confidence scores. Use when the user asks to \"learn the taste of this repo\", \"code-taste\", \"/code-taste\", \"derive coding conventions from git history\", \"update the taste block\", or wants coding style rules that come from real commits instead of generic best practices.",
       "category": "Productivity & Workflow"
     },
     {
