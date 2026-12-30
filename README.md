@@ -147,6 +147,10 @@ python3 scripts/ensure-lazy-load.py
 python3 _catalog/regenerate.py
 ```
 
+## Security skills and authorized use
+
+This library includes security and offensive-testing skills (the `Security & Pentesting` category, and files marked `risk: offensive`). They are here on purpose, and they are opt-in like everything else: `disable-model-invocation: true` keeps them out of an agent's context until someone calls one by name. Some files carry an "AUTHORIZED USE ONLY" warning at the top. Use them only on systems you own or have written permission to test.
+
 ## Security scan (SkillSpector)
 
 Static security audit of every skill (NVIDIA [SkillSpector](https://github.com/NVIDIA/SkillSpector), `--no-llm`). SkillSpector's built-in `--recursive` caps out below this library's size, so we scan per-skill in parallel:
