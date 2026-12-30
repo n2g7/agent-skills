@@ -1,5 +1,5 @@
 {
-  "total": 6683,
+  "total": 6682,
   "categories": {
     "General & Miscellaneous": 2344,
     "Automation & Integrations": 594,
@@ -9,7 +9,7 @@
     "SEO & Marketing": 270,
     "Productivity & Workflow": 258,
     "Security & Pentesting": 238,
-    "Database": 237,
+    "Database": 236,
     "Frontend & UI": 224,
     "Azure": 177,
     "Languages: Python": 135,
@@ -11682,12 +11682,6 @@
       "id": "port",
       "name": "port",
       "description": "Plan capped migration slices, track trunk drift, verify base syncs, and run isolated mutation audits for large rewrites. Use for /port. (gstack)",
-      "category": "Database"
-    },
-    {
-      "id": "postgres-best-practices",
-      "name": "postgres-best-practices",
-      "description": "Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizing Postgres queries, schema designs, or database configurations.",
       "category": "Database"
     },
     {

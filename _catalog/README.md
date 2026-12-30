@@ -1,6 +1,6 @@
 # Skills Catalog Overview
 
-**Total skills:** 6683  
+**Total skills:** 6682  
 **Location:** repo root, `~/.agents/skills/`, or `.agents/skills/` submodule
 
 ## How to use this catalog
@@ -26,7 +26,7 @@ Refresh: `python3 _catalog/regenerate.py`
 | SEO & Marketing | 270 | `ai-content-detection`, `ai-content-monetization`, `ai-decision-authority` |
 | Productivity & Workflow | 258 | `10-andruia-skill-smith`, `abc-xyz-segmentation`, `accounting-audit-system-builder` |
 | Security & Pentesting | 238 | `007`, `access-lifecycle`, `active-directory-attacks` |
-| Database | 237 | `360-feedback-system`, `access-matrix`, `accounting-software-selection` |
+| Database | 236 | `360-feedback-system`, `access-matrix`, `accounting-software-selection` |
 | Frontend & UI | 224 | `3d-web-experience`, `a11y-audit`, `a2ui` |
 | Azure | 177 | `agent-framework-azure-ai-py`, `aks-cost-optimization`, `aks-gpu-inference` |
 | Languages: Python | 135 | `3dsmax-scripting`, `ag2`, `agentic-verify` |

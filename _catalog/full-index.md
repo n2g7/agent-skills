@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-6683 skills.
+6682 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -4635,7 +4635,6 @@
 | `postel-writing` | General & Miscellaneous | Find posts going viral in the user's niche, write their own version in their voice for X (Twitter), LinkedIn, Bluesky  |
 | `poster-design-studio` | General & Miscellaneous | Install and use the official AI Poster Maker package, pinned by digest, for paid hosted work on the Beatra service. |
 | `postey-social-media-manager` | General & Miscellaneous | Draft one post with its own text per network in Postey, publish or schedule it after a yes, DM a link to people who c  |
-| `postgres-best-practices` | Database | Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimi  |
 | `postgres-js` | Database | Postgres.js is a PostgreSQL client for Node.js, Bun and Deno that builds safe parameterized queries from tagged templ  |
 | `postgres-patterns` | Security & Pentesting | PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best pr  |
 | `postgres-readonly-queries` | Database | Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth wr  |
