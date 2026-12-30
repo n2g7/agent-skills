@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-6657 skills.
+6654 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -69,7 +69,6 @@
 | `ad-creative` | General & Miscellaneous | Create, iterate, and scale paid ad creative for Google Ads, Meta, LinkedIn, TikTok, and similar platforms. Use when g  |
 | `ad-creative-video` | Media & Creative | Use for ad creative video requests such as “make a video ad”, “create an animated ad”. |
 | `adaptyv` | Backend & API | Uses the Adaptyv Bio Foundry API and Python SDK to design protein characterization experiments, estimate costs, submi  |
-| `add-app-clip` | Mobile | Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, app  |
 | `address-github-comments` | General & Miscellaneous | Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CLI. |
 | `adhx` | AI & LLM | Fetch any X/Twitter post as clean LLM-friendly JSON. Converts x.com, twitter.com, or adhx.com links into structured d  |
 | `admin-access-register` | Database | Admin account register: system, main and backup admin, seats, plan, 2FA, shared logins and access-review dates, as CS  |
@@ -322,7 +321,6 @@
 | `angular-state-management` | General & Miscellaneous | Master modern Angular state management with Signals, NgRx, and RxJS. Use when setting up global state, managing compo  |
 | `angular-ui-patterns` | General & Miscellaneous | Modern Angular UI patterns for loading states, error handling, and data display. Use when building UI components, han  |
 | `animate` | General & Miscellaneous | Build purposeful web animations with appropriate tools, easing, duration, interruption, exits, and reduced-motion sup  |
-| `animate-expo` | Frontend & UI | Build React Native and Expo motion with gestures, Reanimated, haptics, accessible fallbacks, and device verification. |
 | `animated-github-profile` | General & Miscellaneous | Build high-impact, animated GitHub profile READMEs that play like mini-movies using pure SVG, CSS, and SMIL animation  |
 | `animated-infographic` | Media & Creative | Use for animated infographic requests such as “make an animated infographic”, “create an infographic video”. |
 | `animation-performance` | General & Miscellaneous | Diagnose dropped animation frames and choose properties, rendering paths, and profiling checks for smooth web motion. |
@@ -2274,7 +2272,7 @@
 | `explorable-labs` | Automation & Integrations | Find and link to interactive primary-source labs across 33 disciplines (AI papers, SEC 10-K filings, patents, systems  |
 | `exploratory-data-analysis` | General & Miscellaneous | Performs bounded, local exploratory analysis of explicitly supported scientific files. Supports redacted CSV/TSV/JSON  |
 | `expo` | DevOps & CI/CD | Build, deploy, and update React Native apps with Expo. Covers file-based routing with Expo Router (stacks, tabs, draw  |
-| `expo-animation` | Mobile | Curated upstream guidance for Expo Animation; use when the workflow matches the user goal. |
+| `expo-animation` | Frontend & UI | Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right   |
 | `expo-api-routes` | Mobile | Guidelines for creating API routes in Expo Router with EAS Hosting |
 | `expo-app-clip` | Mobile | Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, app  |
 | `expo-brownfield` | Frontend & UI | Integrate Expo and React Native into an existing native iOS or Android app. Use when the user mentions brownfield, em  |
@@ -6260,7 +6258,6 @@
 | `us-watchlist-alerts` | General & Miscellaneous | Evaluate a US equity watchlist against user-defined price thresholds and report timestamped observations. |
 | `usage-based-pricing` | Backend & API | Design pricing models that developers understand, accept, and can predict. Trigger phrases: usage-based pricing, API   |
 | `usage-engineer` | AI & LLM | Cut wasted tokens in coding-agent sessions: compact long logs, stop identical retries, check stale project maps, and   |
-| `use-dom` | Mobile | Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native increment  |
 | `user-management` | General & Miscellaneous | Manage users, groups, and permissions on Linux systems. Configure sudo |
 | `user-personas` | Product Management | This skill should be used when the user asks to \"user personas\". Create refined user personas from research data. |
 | `user-research` | Data & Analytics | Expert guidance for user research, helping product teams conduct interviews, create personas, design surveys, run usa  |

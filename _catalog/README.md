@@ -1,6 +1,6 @@
 # Skills Catalog Overview
 
-**Total skills:** 6657  
+**Total skills:** 6654  
 **Location:** repo root, `~/.agents/skills/`, or `.agents/skills/` submodule
 
 ## How to use this catalog
@@ -33,7 +33,7 @@ Refresh: `python3 _catalog/regenerate.py`
 | Testing & QA | 126 | `ab-test-setup`, `ab-testing`, `agentic-test-audit` |
 | Media & Creative | 113 | `ad-creative-video`, `ai-video-generator`, `animated-infographic` |
 | Product Management | 103 | `ab-test-analysis`, `analyze-cohorts`, `analyze-feature-requests` |
-| Mobile | 87 | `add-app-clip`, `android-dev`, `app-store-optimization` |
+| Mobile | 84 | `android-dev`, `app-store-optimization`, `apple-hig-expert` |
 | Languages: TypeScript/JavaScript | 82 | `alpine`, `amqplib`, `animejs-animation` |
 | Architecture & Design Patterns | 80 | `ai-pricing`, `ai-ugc-ads`, `architect-review` |
 | Git & Version Control | 65 | `agenthub`, `agy-powerline`, `ai-travel-booking-safety` |

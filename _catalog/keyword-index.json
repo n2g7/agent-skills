@@ -1273,7 +1273,6 @@
     "aas-review-stack"
   ],
   "aasa": [
-    "add-app-clip",
     "expo-app-clip"
   ],
   "aave": [
@@ -1899,7 +1898,6 @@
     "accessibility",
     "accessible-animation",
     "affectui",
-    "animate-expo",
     "better-accessibility",
     "canonical-tag-checker",
     "chromajs",
@@ -3104,7 +3102,6 @@
     "ably",
     "accessible-list-reordering",
     "actix-web",
-    "add-app-clip",
     "agent-development",
     "agent-payment-x402",
     "agent-sandbox",
@@ -3418,9 +3415,6 @@
     "yjs",
     "zustand"
   ],
-  "add-app-clip": [
-    "add-app-clip"
-  ],
   "add-on": [
     "blender-addon-dev",
     "curviate-premium"
@@ -3461,6 +3455,7 @@
     "environments",
     "evolutionary-modular-architecture",
     "expo",
+    "expo-animation",
     "expo-brownfield",
     "feature-flags-architect",
     "fixing-accessibility",
@@ -6846,7 +6841,6 @@
     "product-engineering-start-here"
   ],
   "alongside": [
-    "add-app-clip",
     "changesets",
     "context-driven-development",
     "docusaurus",
@@ -8264,6 +8258,7 @@
     "diagram-animation",
     "diypets-creator",
     "excalibur",
+    "expo-animation",
     "generative-illustration",
     "kinetic-typography",
     "logo-animation",
@@ -8279,9 +8274,6 @@
     "text-message-animation",
     "tiled",
     "webgl-animation-threejs-animation"
-  ],
-  "animate-expo": [
-    "animate-expo"
   ],
   "animated": [
     "aceternity-ui",
@@ -8333,6 +8325,7 @@
     "video-director"
   ],
   "animating": [
+    "expo-animation",
     "fal-ai",
     "motion-patterns",
     "remotion-captions",
@@ -8455,6 +8448,7 @@
     "blender-render-automation",
     "building-native-ui",
     "dotlottie-bundle-validation",
+    "expo-animation",
     "fixing-motion-performance",
     "frontend-ui-dark-ts",
     "gemini-omni-flash-api",
@@ -9270,6 +9264,7 @@
     "design-space-explore",
     "ea",
     "esign-field-placement",
+    "expo-animation",
     "focused-fix",
     "human-gate",
     "leanrea",
@@ -10376,7 +10371,6 @@
   "app": [
     "100-looks",
     "aceternity-ui",
-    "add-app-clip",
     "adonisjs",
     "agent-runtime-gateway-smoke-test",
     "agentschat-bots",
@@ -10507,6 +10501,7 @@
     "entra-app-registration",
     "environments",
     "excalidraw",
+    "expo-animation",
     "expo-app-clip",
     "expo-brownfield",
     "expo-design-system",
@@ -10738,7 +10733,6 @@
     "container-security-hardening"
   ],
   "appclips": [
-    "add-app-clip",
     "expo-app-clip"
   ],
   "appdeploy": [
@@ -10837,7 +10831,6 @@
     "working-with-coreai"
   ],
   "apple-app-site-association": [
-    "add-app-clip",
     "expo-app-clip"
   ],
   "apple-container": [
@@ -12699,8 +12692,7 @@
     "papers-skill"
   ],
   "as-is": [
-    "expo-dom",
-    "use-dom"
+    "expo-dom"
   ],
   "as-of": [
     "cross-source-metric-reconciliation"
@@ -18755,7 +18747,6 @@
     "vietqr-emv-offline"
   ],
   "banner": [
-    "add-app-clip",
     "cookie-consent",
     "expo-app-clip",
     "legal-pages",
@@ -24093,7 +24084,6 @@
     "algo-trading",
     "alternatives-pages",
     "animate",
-    "animate-expo",
     "animated-github-profile",
     "ant-design",
     "anthropic-sdk",
@@ -24274,6 +24264,7 @@
     "excalibur",
     "expansion-retention",
     "expo",
+    "expo-animation",
     "expo-cicd-workflows",
     "expo-dev-client",
     "expo-native-ui",
@@ -32296,7 +32287,6 @@
     "clinvar-database"
   ],
   "clip": [
-    "add-app-clip",
     "alpha-cutout",
     "arcmira-find-quotes",
     "expo-app-clip",
@@ -33744,7 +33734,6 @@
     "unslop-file",
     "unslop-review",
     "us-import-supplier-research",
-    "use-dom",
     "using-lwc",
     "v0-dev",
     "variant-analysis",
@@ -36963,7 +36952,6 @@
     "ui-page",
     "ui-to-vue",
     "ui-ux-pro-max",
-    "use-dom",
     "ux-feedback",
     "v0-dev",
     "valtio",
@@ -44664,7 +44652,6 @@
     "eas-observe",
     "eas-simulator",
     "eas-workflows",
-    "expo-animation",
     "glycoengineering",
     "hf-cli",
     "longbridge-derivatives",
@@ -48032,6 +48019,7 @@
     "design-it/brutalist-typography",
     "developer-sandbox",
     "documentation-and-adrs",
+    "expo-animation",
     "feature-tracking",
     "feedback-analysis",
     "gcp-waf-cost-optimization",
@@ -48845,7 +48833,8 @@
     "codehealth-mcp"
   ],
   "degrades": [
-    "context-engineering"
+    "context-engineering",
+    "expo-animation"
   ],
   "dei": [
     "dei-dashboard"
@@ -51290,6 +51279,7 @@
   "determines": [
     "app-builder",
     "build-mcp-server",
+    "expo-animation",
     "incident-reporting-navigator"
   ],
   "determining": [
@@ -51767,7 +51757,6 @@
     "atlas-contract"
   ],
   "device": [
-    "animate-expo",
     "appium-skill",
     "capa-officer",
     "capacitor",
@@ -51775,6 +51764,7 @@
     "cloudflare-zero-trust",
     "distributed-training-accelerate",
     "expo",
+    "expo-animation",
     "fda-consultant-specialist",
     "fda-medtech-compliance-auditor",
     "ionic",
@@ -54585,7 +54575,6 @@
     "puppeteer",
     "solid-js",
     "svelte",
-    "use-dom",
     "xss-detection"
   ],
   "dom-based": [
@@ -62889,8 +62878,6 @@
     "tlc-discover"
   ],
   "expo": [
-    "add-app-clip",
-    "animate-expo",
     "building-native-ui",
     "expo",
     "expo-animation",
@@ -62921,8 +62908,7 @@
     "react-native-architecture",
     "react-native-expert",
     "react-native-patterns",
-    "upgrading-expo",
-    "use-dom"
+    "upgrading-expo"
   ],
   "expo-": [
     "expo-overview"
@@ -62961,6 +62947,9 @@
   ],
   "expo-examples": [
     "expo-examples"
+  ],
+  "expo-haptics": [
+    "expo-animation"
   ],
   "expo-mascot": [
     "expo-mascot"
@@ -64355,7 +64344,6 @@
     "youtube-transcript"
   ],
   "fallbacks": [
-    "animate-expo",
     "bifrost",
     "bifrost-gateway",
     "css-custom-property-invalid-values",
@@ -65164,6 +65152,7 @@
     "employee-suggestion-hub",
     "etsy-review-research",
     "events-activities",
+    "expo-animation",
     "feedback-analysis",
     "feedback-mastery",
     "fictiv",
@@ -65222,6 +65211,7 @@
     "design-it/floating-ui",
     "design-it/glassmorphism",
     "epic-design",
+    "expo-animation",
     "frontend-ui-engineering",
     "hotwire",
     "ios-screens",
@@ -67664,6 +67654,7 @@
     "cpp-testing",
     "dalle-api",
     "debugging-and-error-recovery",
+    "expo-animation",
     "expo-upgrade",
     "falco",
     "fictiv",
@@ -72791,12 +72782,13 @@
     "social-orchestrator"
   ],
   "gesture": [
+    "expo-animation",
     "react-native-reanimated"
   ],
   "gestures": [
-    "animate-expo",
     "appium",
     "apple-design",
+    "expo-animation",
     "motion-advanced",
     "react-native-reanimated"
   ],
@@ -73838,7 +73830,6 @@
     "eas-simulator",
     "eas-workflows",
     "email-sequence",
-    "expo-animation",
     "expo-overview",
     "fable-goal",
     "faf-context",
@@ -75753,7 +75744,6 @@
     "effect-smol-migration-guidance",
     "emil-design-eng",
     "entra-app-registration",
-    "expo-animation",
     "ffuf-web-fuzzing",
     "fine-tuning-axolotl",
     "fine-tuning-llama-factory",
@@ -76427,6 +76417,7 @@
   ],
   "handler": [
     "actix-web",
+    "expo-animation",
     "express",
     "hapi",
     "val-town",
@@ -76649,6 +76640,7 @@
     "build-mcp-server",
     "context7",
     "design-space-explore",
+    "expo-animation",
     "figure-view",
     "odw",
     "spec-to-3d"
@@ -76727,7 +76719,7 @@
     "load-balancer"
   ],
   "haptics": [
-    "animate-expo"
+    "expo-animation"
   ],
   "harbor": [
     "hf-share-trace"
@@ -79147,6 +79139,7 @@
     "experimental-design",
     "explain-interface",
     "exploded-view",
+    "expo-animation",
     "expo-web-to-native",
     "figmamcp",
     "find-community",
@@ -81916,6 +81909,7 @@
     "evolutionary-modular-architecture",
     "executing-plans",
     "expansion-retention",
+    "expo-animation",
     "figma-to-code",
     "finishing-a-development-branch",
     "game-development/engine-selection",
@@ -82952,8 +82946,7 @@
   "incrementally": [
     "expo-dom",
     "expo-web-to-native",
-    "incremental-implementation",
-    "use-dom"
+    "incremental-implementation"
   ],
   "increments": [
     "plan-session",
@@ -86742,7 +86735,6 @@
     "wizard"
   ],
   "invoked": [
-    "add-app-clip",
     "expo-app-clip",
     "red-green-proof"
   ],
@@ -86851,7 +86843,6 @@
     "qiskit"
   ],
   "ios": [
-    "add-app-clip",
     "appium",
     "appium-skill",
     "apple-hig-expert",
@@ -92915,7 +92906,6 @@
     "threejs-materials-lighting"
   ],
   "lightweight": [
-    "add-app-clip",
     "alpine",
     "apple-container",
     "azure-compute",
@@ -97518,6 +97508,7 @@
     "documentation-and-adrs",
     "duckdb",
     "evolutionary-modular-architecture",
+    "expo-animation",
     "feature-design-assistant",
     "foundry-iq",
     "git-workflow-and-versioning",
@@ -99482,7 +99473,6 @@
     "eas-observe",
     "eas-simulator",
     "eas-workflows",
-    "expo-animation",
     "footval-follow-matches-and-tables",
     "frontend-blueprint",
     "grants",
@@ -101165,7 +101155,6 @@
   "mentions": [
     "abc-xyz-segmentation",
     "academic-cv-builder",
-    "add-app-clip",
     "advanced-evaluation",
     "ai-cold-outreach",
     "ai-pricing",
@@ -102586,7 +102575,6 @@
     "trtc",
     "turbopack",
     "turnstile-spin",
-    "use-dom",
     "uv",
     "velero",
     "vertex-media-generation",
@@ -105448,7 +105436,6 @@
   "motion": [
     "accessible-animation",
     "aceternity-ui",
-    "animate-expo",
     "animation-performance",
     "animation-principles",
     "animation-vocabulary",
@@ -105470,6 +105457,7 @@
     "design-motion",
     "design-system",
     "design-taste-frontend",
+    "expo-animation",
     "expo-native-ui",
     "extract-taste",
     "figma",
@@ -107239,7 +107227,6 @@
     "akf-trust-metadata",
     "android-cicd",
     "android-dev",
-    "animate-expo",
     "apk-reverse",
     "appium",
     "autonomous-agent-harness",
@@ -107259,6 +107246,7 @@
     "docker-patterns",
     "drawio-diagrams",
     "expo",
+    "expo-animation",
     "expo-brownfield",
     "expo-design-system",
     "expo-dom",
@@ -107314,7 +107302,6 @@
     "to-tickets",
     "trtc-call",
     "turso",
-    "use-dom",
     "wails",
     "webapp-testing",
     "windows-desktop-e2e",
@@ -111240,6 +111227,7 @@
     "design-space-explore",
     "design-ux",
     "evm-token-decimals",
+    "expo-animation",
     "finite-batch-job",
     "gemini-deep-research",
     "genomic-coordinates",
@@ -114399,6 +114387,7 @@
     "doordash-group-orders",
     "doordash-order-playbooks",
     "event-staffing-ordering",
+    "expo-animation",
     "fictiv",
     "http-precondition-order-testing",
     "ldraw-aircraft",
@@ -117364,7 +117353,6 @@
   ],
   "parent": [
     "3proxy",
-    "add-app-clip",
     "expo-app-clip",
     "iceberg-snapshot-maintenance-review",
     "ldraw-render-views",
@@ -125372,6 +125360,7 @@
   ],
   "press": [
     "explorable-labs",
+    "expo-animation",
     "lazygit",
     "link-building",
     "micro-interaction",
@@ -128656,6 +128645,7 @@
     "censys",
     "chembl-database",
     "drugbank-database",
+    "expo-animation",
     "fixing-motion-performance",
     "google-analytics-automation",
     "hmdb-database",
@@ -133242,7 +133232,6 @@
     "agents-langchain",
     "agentscope",
     "android-cicd",
-    "animate-expo",
     "ant-design",
     "apollo-client",
     "appium",
@@ -133276,6 +133265,7 @@
     "evolutionary-modular-architecture",
     "excalidraw",
     "expo",
+    "expo-animation",
     "expo-brownfield",
     "expo-data-fetching",
     "expo-overview",
@@ -134397,7 +134387,7 @@
     "analytical-method-validation"
   ],
   "reanimated": [
-    "animate-expo",
+    "expo-animation",
     "expo-examples",
     "react-native",
     "react-native-expert",
@@ -141695,6 +141685,7 @@
     "decide",
     "ecc-recipes",
     "engineering-advanced-skills",
+    "expo-animation",
     "figmamcp",
     "figure-view",
     "finance-skills",
@@ -142793,6 +142784,7 @@
     "chi",
     "conform",
     "expo",
+    "expo-animation",
     "expo-api-routes",
     "expo-data-fetching",
     "expo-project-structure",
@@ -143896,7 +143888,6 @@
     "understand-explain",
     "understand-onboard",
     "unity",
-    "use-dom",
     "user-research",
     "uv",
     "uvicorn",
@@ -144196,6 +144187,7 @@
     "elysia",
     "embedded-agents-agent-sdk",
     "eu-ai-act-specialist",
+    "expo-animation",
     "extract",
     "fabric",
     "falkordb",
@@ -147325,6 +147317,7 @@
     "design-it/widget-based-design",
     "design-qa",
     "eu-uk-gmp-inspection-readiness",
+    "expo-animation",
     "expo-mascot",
     "ffmpeg-screen-recording-zoom-polish",
     "frontend-a11y",
@@ -153180,6 +153173,7 @@
     "data-scraper-agent",
     "excalibur",
     "exceljs",
+    "expo-animation",
     "expo-router",
     "general-counsel-advisor",
     "google-sheets-automation",
@@ -153283,7 +153277,6 @@
   ],
   "ship": [
     "ab-test-analysis",
-    "add-app-clip",
     "azure-app-onboard-prereq",
     "azure-deploy",
     "behavioral-modes",
@@ -153693,6 +153686,7 @@
     "epic-design",
     "example-skill",
     "experimental-design",
+    "expo-animation",
     "expo-project-structure",
     "find-community",
     "first-customers",
@@ -156352,7 +156346,6 @@
     "step-ca"
   ],
   "smart": [
-    "add-app-clip",
     "amazon-alexa",
     "azure-ai-vision-imageanalysis-java",
     "azure-ai-vision-imageanalysis-py",
@@ -158933,6 +158926,7 @@
     "azure-appservice-deploy",
     "azure-cloud-migrate",
     "azure-kubernetes/azure-kubernetes-app-deploy",
+    "expo-animation",
     "hunt-springboot",
     "java-coding-standards",
     "java-pro",
@@ -162626,6 +162620,9 @@
   "stutter": [
     "fixing-motion-performance"
   ],
+  "stutters": [
+    "expo-animation"
+  ],
   "style": [
     "100-looks",
     "2slides-ppt-generator",
@@ -165807,7 +165804,6 @@
   "target": [
     "accesslint-audit",
     "adaptyv",
-    "add-app-clip",
     "advanced-analytics-dashboard",
     "amass",
     "api-connector-builder",
@@ -168859,7 +168855,6 @@
   "their": [
     "aas-discover",
     "access-lifecycle",
-    "add-app-clip",
     "agent-launcher-orchestrator",
     "ai-directory-submitter",
     "aircrack-ng",
@@ -169433,6 +169428,7 @@
     "discernment-nudge",
     "doordash-order-playbooks",
     "eslint",
+    "expo-animation",
     "find-complementary-founders",
     "foragent-call",
     "genomic-coordinates",
@@ -169649,6 +169645,7 @@
     "curviate-inbox",
     "customer-inquiry-intake",
     "doordash-group-orders",
+    "expo-animation",
     "jan",
     "messages-ops",
     "react-native-reanimated",
@@ -170914,6 +170911,7 @@
     "constant-time-analysis",
     "design-how-make-motion",
     "design-system",
+    "expo-animation",
     "gifenc",
     "remotion-elements",
     "remotion-markup",
@@ -173533,6 +173531,7 @@
     "blender-hand-painted-style",
     "blender-vse-pipeline",
     "design-it/gradient-design",
+    "expo-animation",
     "fixing-motion-performance",
     "htmx",
     "hyperframes-registry",
@@ -177554,7 +177553,6 @@
     "eas-observe",
     "eas-simulator",
     "eas-workflows",
-    "expo-animation",
     "hf-cli",
     "ios-sync",
     "load-balancer",
@@ -177616,7 +177614,6 @@
   ],
   "url": [
     "a2a-card-lint",
-    "add-app-clip",
     "affine",
     "agentsvc",
     "ai-schema-generator",
@@ -177887,9 +177884,6 @@
     "blog-article-design",
     "hexagonal-architecture",
     "monte-carlo-monitoring-advisor"
-  ],
-  "use-dom": [
-    "use-dom"
   ],
   "use-of-funds": [
     "investor-materials"
@@ -178169,7 +178163,6 @@
     "act",
     "activepieces",
     "actix-web",
-    "add-app-clip",
     "ads",
     "advanced-evaluation",
     "adversarial-reviewer",
@@ -178593,7 +178586,6 @@
     "expense-report",
     "experiment-designer",
     "explain-like-socrates",
-    "expo-animation",
     "expo-app-clip",
     "expo-brownfield",
     "expo-cicd-workflows",
@@ -181663,7 +181655,6 @@
     "analytical-method-validation",
     "android-ui-journey-testing",
     "android_ui_verification",
-    "animate-expo",
     "azure-kubernetes/azure-kubernetes-app-deploy",
     "azure-security-keyvault-keys-dotnet",
     "be-delusional",
@@ -184434,7 +184425,6 @@
     "a2a-protocol",
     "a2ui",
     "ab-testing",
-    "add-app-clip",
     "ads",
     "adversarial-reviewer",
     "ag-ui",
@@ -185396,6 +185386,7 @@
     "entra-agent-id",
     "epic-design",
     "esign-field-placement",
+    "expo-animation",
     "expo-dom",
     "expo-web-to-native",
     "express",
@@ -185598,7 +185589,6 @@
     "ui-demo",
     "ui-ux-pro-max",
     "umami",
-    "use-dom",
     "uvicorn",
     "v0-dev",
     "vercel",
@@ -186170,7 +186160,6 @@
     "mobile-security-coder",
     "pake",
     "tauri",
-    "use-dom",
     "wails"
   ],
   "webvtt": [
@@ -186926,6 +186915,7 @@
     "emails",
     "eval-genius",
     "events",
+    "expo-animation",
     "file-write-crash-testing",
     "forecast-accuracy-review",
     "free-tools",
@@ -187010,6 +187000,7 @@
     "environments",
     "eval",
     "eval-genius",
+    "expo-animation",
     "fig",
     "find-community",
     "fp-types-ref",
@@ -188710,7 +188701,6 @@
     "ecc-recipes",
     "ecc-tools-cost-audit",
     "email-ops",
-    "expo-animation",
     "expo-cicd-workflows",
     "fabric",
     "fal-workflow",
@@ -190187,6 +190177,7 @@
     "deepagents",
     "design-an-interface",
     "dossier",
+    "expo-animation",
     "ffmpeg-bgm-auto-duck-loop",
     "ffmpeg-screen-recording-zoom-polish",
     "flowio",

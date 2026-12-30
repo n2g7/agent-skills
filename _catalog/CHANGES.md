@@ -5,6 +5,11 @@ Every change made after import is recorded here (newest first). Format: date —
 ## 2026-12-30 — provenance layer added
 - Added `ATTRIBUTION.md`, `_catalog/CHANGES.md`, `_catalog/license-audit.md`; extended `_catalog/sources.json` with legacy sources; README links.
 
+## 2026-12-30 — fuzzy dedupe B3, Expo family (PR #11)
+- `use-dom` → kept `expo-dom` (current expo/skills name; older renamed path dropped); both credited
+- `animate-expo` → kept `expo-animation` (official expo/skills copy with newer Reanimated fixes; description restored from current upstream); credits expo/skills + emilkowalski/skills
+- `add-app-clip` → kept `expo-app-clip` (current expo/skills copy with newer CLI commands); both credited
+
 ## 2026-12-30 — fuzzy dedupe B2, Hugging Face family (PR #11)
 - `hugging-face-papers` → kept `huggingface-papers` (direct huggingface/skills import, Apache-2.0); both credited
 - `hugging-face-vision-trainer` → kept `huggingface-vision-trainer` (newer: `hf jobs uv run` CLI, updated scripts); both credited

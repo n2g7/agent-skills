@@ -1,5 +1,5 @@
 {
-  "total": 6657,
+  "total": 6654,
   "categories": {
     "General & Miscellaneous": 2339,
     "Automation & Integrations": 594,
@@ -16,7 +16,7 @@
     "Testing & QA": 126,
     "Media & Creative": 113,
     "Product Management": 103,
-    "Mobile": 87,
+    "Mobile": 84,
     "Languages: TypeScript/JavaScript": 82,
     "Architecture & Design Patterns": 80,
     "Git & Version Control": 65,
@@ -14121,12 +14121,6 @@
       "category": "Frontend & UI"
     },
     {
-      "id": "animate-expo",
-      "name": "animate-expo",
-      "description": "Build React Native and Expo motion with gestures, Reanimated, haptics, accessible fallbacks, and device verification.",
-      "category": "Frontend & UI"
-    },
-    {
       "id": "ant-design",
       "name": "ant-design",
       "description": "Ant Design (antd) is a React component library of 70+ enterprise UI components (tables, forms, date pickers, modals, menus) with design-token theming through ConfigProvider. Use it to build admin panels, back-office tools and data-heavy dashboards: server-paginated tables with filters and bulk actions, validated forms, dark or branded themes, and antd inside Next.js without a flash of unstyled content. Triggers: \"antd table\", \"Ant Design form validation\", \"customize antd theme\", \"antd dark mode\", \"antd with Next.js App Router\", \"upgrade antd 5 to 6\".",
@@ -14358,6 +14352,12 @@
       "id": "excalidraw",
       "name": "excalidraw",
       "description": "Excalidraw is an open-source virtual whiteboard, shipped as a React component, for hand-drawn style diagrams. Use it to embed a whiteboard in a React or Next.js app, generate diagrams from code or Mermaid text, export PNG/SVG/.excalidraw files, or wire up collaboration. Triggers - \"add Excalidraw to my app\", \"generate an architecture diagram\", \"export a diagram as SVG\".",
+      "category": "Frontend & UI"
+    },
+    {
+      "id": "expo-animation",
+      "name": "expo-animation",
+      "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right \u2014 should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use animate.",
       "category": "Frontend & UI"
     },
     {
@@ -33183,12 +33183,6 @@
       "category": "Media & Creative"
     },
     {
-      "id": "add-app-clip",
-      "name": "add-app-clip",
-      "description": "Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Clip invoked from a URL alongside their parent app.",
-      "category": "Mobile"
-    },
-    {
       "id": "android-dev",
       "name": "android-dev",
       "description": "Production-grade Android app development guide covering native (Kotlin/Java), cross-platform (Flutter, RN, KMM), and hybrid architectures.",
@@ -33252,12 +33246,6 @@
       "id": "ebitengine-game",
       "name": "ebitengine-game",
       "description": "Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, pixel-art scaling, text, audio and desktop, WASM or mobile builds.",
-      "category": "Mobile"
-    },
-    {
-      "id": "expo-animation",
-      "name": "expo-animation",
-      "description": "Curated upstream guidance for Expo Animation; use when the workflow matches the user goal.",
       "category": "Mobile"
     },
     {
@@ -33666,12 +33654,6 @@
       "id": "upgrading-expo",
       "name": "upgrading-expo",
       "description": "Upgrade Expo SDK versions",
-      "category": "Mobile"
-    },
-    {
-      "id": "use-dom",
-      "name": "use-dom",
-      "description": "Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native incrementally.",
       "category": "Mobile"
     },
     {
