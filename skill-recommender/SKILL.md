@@ -1,7 +1,7 @@
 ---
 name: skill-recommender
 description: >-
-  Finds the right skill in this 4,100+ skill library by searching its
+  Finds the right skill in this 6,600+ skill library by searching its
   _catalog index, and opens one skill by name when asked. Use when the user
   asks which skill to use, says "use skill X" / "/X" for a skill that isn't
   loaded, or wants skill suggestions for a task. Never bulk-read SKILL.md files.
@@ -44,7 +44,7 @@ Catalog (generated index of all skills):
 | [_catalog/skills-index.json](../_catalog/skills-index.json) | Machine search by keyword |
 | [_catalog/keyword-index.json](../_catalog/keyword-index.json) | Keyword → skill ID mapping |
 
-**Total:** 4,100+ skills (see `total` in `skills-index.json`) across 35 primary categories.
+**Total:** 6,600+ skills (see `total` in `skills-index.json`) across 35 primary categories.
 
 ## On-demand loading policy
 

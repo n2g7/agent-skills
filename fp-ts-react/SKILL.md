@@ -5,6 +5,10 @@ description: "Practical patterns for using fp-ts with React - hooks, state, form
 risk: safe
 source: "https://github.com/whatiskadudoing/fp-ts-skills"
 date_added: "2026-02-27"
+version: "2.0.0"
+author: fp-ts-skills
+tags: [fp-ts, react, typescript, hooks, state-management, forms, data-fetching, remote-data, react-19, next-js]
+source_repo: whatiskadudoing/fp-ts-skills
 ---
 
 # Functional Programming in React

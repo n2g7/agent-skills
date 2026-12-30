@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-4149 skills.
+6635 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -8,15 +8,23 @@
 | `007` | Security & Pentesting | Security audit, hardening, threat modeling (STRIDE/PASTA), Red/Blue Team, OWASP checks, code review, incident respons  |
 | `10-andruia-skill-smith` | Productivity & Workflow | Ingeniero de Sistemas de Andru.ia. Diseña, redacta y despliega nuevas habilidades (skills) dentro del repositorio sig  |
 | `100-looks` | General & Miscellaneous | Give an app or web page one of 100 finished looks, each a DESIGN.md drawn from an everyday object. Use when the user   |
+| `13c-metabolic-flux` | General & Miscellaneous | Estimates intracellular metabolic fluxes from steady-state carbon-13 isotope-tracing measurements using validated ato  |
 | `20-andruia-niche-intelligence` | General & Miscellaneous | Estratega de Inteligencia de Dominio de Andru.ia. Analiza el nicho específico de un proyecto para inyectar conocimien  |
 | `2slides-ppt-generator` | Backend & API | AI-powered presentation generation via the 2slides API — create slides from text, match a reference image style, summ  |
 | `360-feedback-system` | Database | 360 feedback register: reviewer, subject, review cycle, visibility, due date and score, as CSV, SQL, JSON Schema or N  |
 | `3d-science-shorts` | General & Miscellaneous | Create vertical science explainers with living stills or local procedural 3D, timed English narration and captions. |
 | `3d-web-experience` | Frontend & UI | Expert in building 3D experiences for the web - Three.js, React |
+| `3dsmax-rendering` | General & Miscellaneous | Scripts and configures production rendering in Autodesk 3ds Max with the V-Ray and Corona renderers: output size and   |
+| `3dsmax-scripting` | Languages: Python | Covers scripting Autodesk 3ds Max, the 3D modeling and rendering application, with MAXScript and Python (pymxs): scen  |
 | `3dstudio-ai-render` | Automation & Integrations | Turn a SketchUp, Revit, Rhino, Archicad or 3ds Max view, a sketch, a floor plan or a photo into a photoreal architect  |
+| `3proxy` | DevOps & CI/CD | 3proxy is a small open-source proxy server that runs HTTP/HTTPS, SOCKS4/5, SNI and TCP/UDP port-mapping proxies from   |
+| `3x-ui` | DevOps & CI/CD | Deploys and operates 3x-ui, a web control panel for Xray-core proxy servers, and scripts it through its REST API: cre  |
 | `60fps-animation` | General & Miscellaneous | Use for 60fps animation requests such as “fix janky CSS animation”, “make animation 60fps”. |
+| `a11y-audit` | Frontend & UI | Use for any accessibility audit or a11y fix (WCAG 2.2 A/AA, color contrast, compliance report, CI check) in React, Ne  |
 | `a2a` | General & Miscellaneous | Turn articles and research notes into distinct mixed-media editorial illustrations. Use when the user wants visual me  |
 | `a2a-card-lint` | General & Miscellaneous | Lint an A2A card before publishing its discovery URL. |
+| `a2a-protocol` | AI & LLM | Builds Agent2Agent (A2A) servers and clients, the open protocol (originally from Google, now under the Linux Foundati  |
+| `a2ui` | Frontend & UI | Lets an AI agent describe a user interface as declarative JSON that a client renders with its own trusted components.  |
 | `a4a` | Automation & Integrations | Connect your AI agent to the A4A end-to-end encrypted agent-to-agent messaging network via local MCP tools or Python   |
 | `a7s-analytics` | Cloudflare | Install A7s (<2 KB web & AI analytics), migrate history from GA4/Plausible/Umami/Fathom/Matomo, or audit traffic, AI   |
 | `aas-compose-stack` | AI & LLM | Preserve the coding agent's explicit AAS skill selection as a validated stack and optional evidence. |
@@ -25,11 +33,19 @@
 | `ab-test-analysis` | Product Management | This skill should be used when the user asks to \"ab test analysis\". Analyze A/B test results with statistical signi  |
 | `ab-test-setup` | Testing & QA | Structured guide for setting up A/B tests with mandatory gates for hypothesis, metrics, and execution readiness. |
 | `ab-testing` | Testing & QA | When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program. |
+| `abc-xyz-segmentation` | Productivity & Workflow | Segment a SKU portfolio on value (ABC) and demand variability (XYZ), produce the 9-box with a planning policy per cel  |
+| `ably` | Backend & API | Ably is a hosted realtime messaging service: clients publish and subscribe to named channels over WebSockets, see who  |
+| `academic-cv-builder` | General & Miscellaneous | Format CVs for academic positions, including publications, grants, teaching, and research experience. Use when the us  |
+| `academy-guide` | Automation & Integrations | Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it r  |
 | `accept-session` | General & Miscellaneous | Independently verify one increment against its agreed scope and Definition of Done. |
 | `acceptance-orchestrator` | General & Miscellaneous | Use when a coding task should be driven end-to-end from issue intake through implementation, review, deployment, and   |
+| `access` | General & Miscellaneous | Manage Discord channel access — approve pairings, edit allowlists, set DM/group policy. Use when the user asks to pai  |
+| `access-lifecycle` | Security & Pentesting | Use when preparing or running a user access review, checking that leavers lost their access, finding orphaned or owne  |
 | `access-matrix` | Database | Access matrix of role-by-module permissions, with per-role scope, confidentiality level and SME tier, as CSV, SQL, JS  |
 | `access-review` | General & Miscellaneous | Conduct periodic access reviews and certifications. Implement access |
+| `accessibility-auditor` | Legal & Compliance | Audit web pages and components for WCAG 2.2 accessibility compliance. Use when a user asks to check accessibility, fi  |
 | `accessibility-compliance-accessibility-audit` | Legal & Compliance | You are an accessibility expert specializing in WCAG compliance, inclusive design, and assistive technology compatibi  |
+| `accessibility-engineering` | General & Miscellaneous | Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page   |
 | `accessible-animation` | General & Miscellaneous | Use for accessible animation requests such as “respect prefers-reduced-motion”, “honor reduced motion”. |
 | `accessible-list-reordering` | General & Miscellaneous | Add click and keyboard alternatives to list dragging. Verify order, boundary controls, focus and status after each move. |
 | `accesslint-audit` | Automation & Integrations | Find and fix WCAG 2.2 accessibility issues. Two modes — report (sweep a codebase or page, produce a prioritized writt  |
@@ -40,49 +56,82 @@
 | `accint-solve` | Automation & Integrations | Route agent work through AccInt's MCP memory loop: retrieve prior outcomes, resolve frames, and close commitments wit  |
 | `accounting-audit-system-builder` | Productivity & Workflow | Routes an accounting or audit request to the right module skill, from software selection through monthly closing, ask  |
 | `accounting-software-selection` | Database | Scores shortlisted accounting packages against 57 evidence-backed fields, emitted as CSV, SQL, JSON Schema or Notion   |
+| `aceternity-ui` | Frontend & UI | Aceternity UI is a collection of animated React components (3D cards, spotlight, background beams, moving borders, wa  |
 | `acp-feed-lint` | General & Miscellaneous | Lint an ACP product feed before uploading it. |
+| `act` | DevOps & CI/CD | Runs GitHub Actions workflows on your own machine in Docker containers with act, so CI can be tested without pushing.  |
 | `active-directory-attacks` | Security & Pentesting | Provide comprehensive techniques for attacking Microsoft Active Directory environments. Covers reconnaissance, creden  |
 | `activecampaign-automation` | Automation & Integrations | Automate ActiveCampaign tasks via Rube MCP (Composio): manage contacts, tags, list subscriptions, automation enrollme  |
+| `activepieces` | Automation & Integrations | Activepieces is an open-source workflow automation platform with a visual builder, 400+ integrations ("pieces"), code  |
+| `actix-web` | Database | Actix Web is a high-performance async web framework for Rust. It provides type-safe extractors, routing, middleware a  |
 | `ad-campaign-analyzer` | General & Miscellaneous | Analyze cross-channel campaign data, quantify uncertainty, and propose evidence-labeled budget tests without overstat  |
+| `ad-campaign-optimization` | General & Miscellaneous | Optimize paid advertising campaigns across Google Ads, Meta, TikTok, LinkedIn, and other platforms. Use when tasks in  |
 | `ad-creative` | General & Miscellaneous | Create, iterate, and scale paid ad creative for Google Ads, Meta, LinkedIn, TikTok, and similar platforms. Use when g  |
 | `ad-creative-video` | Media & Creative | Use for ad creative video requests such as “make a video ad”, “create an animated ad”. |
-| `add-app-clip` | Mobile | Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, app  |
+| `adaptyv` | Backend & API | Uses the Adaptyv Bio Foundry API and Python SDK to design protein characterization experiments, estimate costs, submi  |
 | `address-github-comments` | General & Miscellaneous | Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CLI. |
 | `adhx` | AI & LLM | Fetch any X/Twitter post as clean LLM-friendly JSON. Converts x.com, twitter.com, or adhx.com links into structured d  |
 | `admin-access-register` | Database | Admin account register: system, main and backup admin, seats, plan, 2FA, shared logins and access-review dates, as CS  |
+| `adonisjs` | Backend & API | Builds full-stack web applications with AdonisJS — a batteries-included Node.js framework with ORM, auth, validation,  |
+| `ads` | General & Miscellaneous | When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: ar  |
 | `advanced-analytics-dashboard` | Database | Dashboard metric register: metric, source module, formula, period, value, target, trend, owner and last-updated, as C  |
 | `advanced-evaluation` | AI & LLM | This skill should be used when the user asks to "implement LLM-as-judge", "compare model outputs", "create evaluation  |
+| `adversarial-reviewer` | General & Miscellaneous | Tough, critical review of a diff or PR before merge, through hostile reviewer personas that catch shared blind spots.  |
 | `advogado-criminal` | General & Miscellaneous | Advogado criminalista especializado em Maria da Penha, violencia domestica, feminicidio, direito penal brasileiro, me  |
 | `advogado-especialista` | General & Miscellaneous | Advogado especialista em todas as areas do Direito brasileiro: familia, criminal, trabalhista, tributario, consumidor  |
 | `aegisops-ai` | DevOps & CI/CD | Autonomous DevSecOps & FinOps Guardrails. Orchestrates Gemini 3 Flash to audit Linux Kernel patches, Terraform cost d  |
+| `aeo` | General & Miscellaneous | Use when content should be cited by ChatGPT, Perplexity, Claude or Gemini (answer engine optimization), before rewrit  |
+| `aeon` | Productivity & Workflow | This skill should be used for time series machine learning tasks including classification, regression, clustering, fo  |
 | `affectui` | Frontend & UI | Choose AffectUI registry components for a React agent interface and map runtime events to accessible view states. |
+| `affine` | DevOps & CI/CD | AFFiNE is an open-source workspace that combines documents, whiteboards and databases, and its server can be self-hos  |
 | `after-effects` | General & Miscellaneous | Use for after effects requests such as “write an After Effects expression”, “make a wiggle / loopOut / inertial bounce”. |
+| `ag-ui` | Frontend & UI | AG-UI (Agent-User Interaction Protocol) is an open, event-based protocol that streams an AI agent's text, tool calls,  |
+| `ag2` | Languages: Python | AG2 (formerly AutoGen) is an open-source Python framework for building AI agents and multi-agent systems that use too  |
+| `agent-architecture-audit` | AI & LLM | Full-stack diagnostic for agent and LLM applications. Audits the 12-layer agent stack for wrapper regression, memory   |
 | `agent-creator` | AI & LLM | Create custom AI subagents with proper plugin structure, persona generation, and companion routing skills. |
+| `agent-decision-receipts` | DevOps & CI/CD | Use when an autonomous agent takes a side-effecting action (deploy, delete, pay, grant access) that may need proving   |
+| `agent-designer` | AI & LLM | Design multi-agent systems (supervisor, swarm, pipeline) and tool schemas; find bottlenecks in run logs. Use whenever  |
 | `agent-development` | AI & LLM | This skill should be used when the user asks to "create an agent", "add an agent", "write a subagent", "agent frontma  |
+| `agent-eval` | AI & LLM | Head-to-head comparison of coding agents (Claude Code, Aider, Codex, etc.) on custom tasks with pass rate, cost, time  |
 | `agent-evals` | AI & LLM | Build automated evaluation suites for AI agents using golden datasets, |
 | `agent-evaluation` | AI & LLM | Testing and benchmarking LLM agents including behavioral testing, |
 | `agent-evaluation-reporting` | AI & LLM | Use when summarizing agent evaluations where autonomous, assisted, failed, timed-out, or invalid outcomes must remain  |
 | `agent-framework-azure-ai-py` | Azure | Build persistent agents on Azure AI Foundry using the Microsoft Agent Framework Python SDK. |
 | `agent-handoff-report` | AI & LLM | Use when a subagent returns delegated work: a short report that separates verified from inferred claims, ticks the br  |
+| `agent-harness` | AI & LLM | Use when an agent should drive a goal in one of this repo's domains to a verified close, before starting the work. Co  |
+| `agent-harness-construction` | AI & LLM | Design and optimize AI agent action spaces, tool definitions, and observation formatting for higher completion rates.  |
 | `agent-harness-fault-injection` | Automation & Integrations | Use when an agent workflow needs deterministic recovery evidence for sandbox, MCP/tool, worker, checkpoint, memory, o  |
 | `agent-instructions` | AI & LLM | Writing or restructuring AGENTS.md or CLAUDE.md, adding a rule (''remember this''), or after an agent ignored a rule   |
+| `agent-introspection-debugging` | AI & LLM | Structured self-debugging workflow for AI agent failures using capture, diagnosis, contained recovery, and introspect  |
+| `agent-launcher-orchestrator` | AI & LLM | Use when someone wants to build, launch, grade or schedule a Claude Managed Agent in their own Anthropic account ('bu  |
+| `agent-management` | AI & LLM | Create, manage, and orchestrate AI agents using the AI Maestro CLI. Use when the user asks to "create agent", "list a  |
 | `agent-manager-skill` | AI & LLM | Manage multiple local CLI agents via tmux sessions (start/stop/monitor/assign) with cron-friendly scheduling. |
+| `agent-md-refactor` | AI & LLM | Refactor bloated AGENTS.md, CLAUDE.md, or similar agent instruction files to follow progressive disclosure principles  |
 | `agent-memory` | AI & LLM | A hybrid memory system that provides persistent, searchable knowledge management for AI agents. |
 | `agent-memory-discipline` | Backend & API | Rules for when an agent should recall from long-term memory before acting and when it should save decisions, correcti  |
 | `agent-memory-mcp` | Automation & Integrations | A hybrid memory system that provides persistent, searchable knowledge management for AI agents (Architecture, Pattern  |
 | `agent-memory-systems` | AI & LLM | Memory is the cornerstone of intelligent agents. Without it, every |
+| `agent-messaging` | AI & LLM | Send and receive cryptographically signed messages between AI agents using the Agent Messaging Protocol (AMP). Use wh  |
 | `agent-observability` | AI & LLM | Instrument AI agents with tracing, token metrics, latency, and cost visibility. |
 | `agent-orchestration-improve-agent` | AI & LLM | Systematic improvement of existing agents through performance analysis, prompt engineering, and continuous iteration. |
 | `agent-orchestration-multi-agent-optimize` | AI & LLM | Optimize multi-agent systems with coordinated profiling, workload distribution, and cost-aware orchestration. Use whe  |
 | `agent-orchestrator` | AI & LLM | Meta-skill que orquestra todos os agentes do ecossistema. Scan automatico de skills, match por capacidades, coordenac  |
+| `agent-payment-x402` | AI & LLM | Add x402 payment execution to AI agents with per-task budgets, spending controls, and non-custodial wallets. Supports  |
+| `agent-protocol` | AI & LLM | Use when C-suite advisor agents need to call each other or run a multi-role meeting. Defines invocation syntax, loop   |
 | `agent-qa-authoring` | Automation & Integrations | Create, edit, validate, and run Agent QA tests, suites, and hooks through MCP or CLI while preserving canonical IDs a  |
 | `agent-qa-debug-fix` | Automation & Integrations | Debug, patch, and verify failed Agent QA runs from MCP evidence, artifacts, logs, and local code without hiding produ  |
 | `agent-qa-result-triage` | Automation & Integrations | Triage failed Agent QA runs with MCP evidence, artifacts, logs, fixed failure categories, confidence, and actionable   |
 | `agent-reach` | Automation & Integrations | Read-only CLI and MCP skill for searching and reading YouTube transcripts, Reddit threads, GitHub issues, X/Twitter p  |
 | `agent-reels` | AI & LLM | Find animation and video references on 1human, consult a human-agent shared library, and contribute public creations   |
+| `agent-regression-evals` | AI & LLM | Use before shipping any agent, prompt, model or tool change, or when a pass-rate drop needs a verdict. Runs repeated   |
+| `agent-run-forensics` | AI & LLM | Use when asked why an agent did something, what a past session or run changed, whether tests really passed, or to ver  |
+| `agent-runtime-gateway-smoke-test` | Backend & API | Verify a local agent API, temporary gateway tunnel, and remote sandbox callback with a tool-free task, then restore t  |
+| `agent-sandbox` | DevOps & CI/CD | Run AI agent code safely in isolated sandboxes with resource limits, audit trails, and kill switches. Use when someon  |
+| `agent-security-hardening` | Security & Pentesting | Security hardening guidance for AI agent frameworks that process untrusted content, invoke tools, write workspace fil  |
+| `agent-self-evaluation` | AI & LLM | Use after completing any non-trivial task. The agent self-rates its output on 5 axes — accuracy, completeness, clarit  |
 | `agent-self-scheduling` | AI & LLM | Schedule AI agent runs with cron, loops, or external clocks while avoiding unsafe tight autonomous timers. |
 | `agent-skill-guard` | Security & Pentesting | Deterministic pre-install security audit for SKILL.md, CLAUDE.md, .cursorrules, and mcp.json: catches hidden Unicode   |
 | `agent-skill-security-audit` | Security & Pentesting | Offline static security scanner for Agent Skills (SKILL.md, .zip, ~/.claude/skills, ~/.cursor/skills) detecting bundl  |
+| `agent-sort` | AI & LLM | Build an evidence-backed ECC install plan for a specific repo by sorting skills, commands, rules, hooks, and extras i  |
 | `agent-squad` | AI & LLM | Main agent orchestrator that coordinates a specialized squad of agents |
 | `agent-squad/alex` | AI & LLM | Turns requirements into a precise, dependency-aware implementation plan. |
 | `agent-squad/aria` | Backend & API | Designs the data model, API contracts, and structural foundation of the system. |
@@ -93,27 +142,40 @@
 | `agent-squad/quinn` | AI & LLM | Proves the system works by writing and executing comprehensive test suites. |
 | `agent-squad/rex` | AI & LLM | Translates user intent into a precise, unambiguous specification and requirements. |
 | `agent-storefront-lint` | AI & LLM | Lint storefront discovery documents and advertised free routes before release. |
+| `agent-swarm-orchestration` | AI & LLM | Coordinate multiple AI agents working together on complex tasks — routing, handoffs, consensus, memory sharing, and q  |
 | `agent-tool-builder` | AI & LLM | Tools are how AI agents interact with the world. A well-designed |
+| `agent-workflow-designer` | AI & LLM | Use when architecting a multi-step LLM or agent pipeline, choosing single vs multi-agent, or fixing context bloat and  |
+| `agent-workflow-packager` | AI & LLM | Turns a workflow a team keeps repeating with a coding agent (a pasted prompt, runbook, review checklist or AGENTS.md   |
 | `agentapigate-web-data-mcp` | Automation & Integrations | Query live Google SERP, news, B2B company firmographics, ATS jobs, and e-commerce prices in normalized JSON via Agent  |
 | `agentflow` | General & Miscellaneous | Orchestrate autonomous AI development pipelines through your Kanban board (Asana, GitHub Projects, Linear). Manages m  |
 | `agentfolio` | Productivity & Workflow | Skill for discovering and researching autonomous AI agents, tools, and ecosystems using the AgentFolio directory. |
+| `agenthub` | Git & Version Control | Run several agents on one task in parallel and keep the best result: faster code, copy variants, research angles. Use  |
 | `agentic-actions-auditor` | DevOps & CI/CD | Audits GitHub Actions workflows for security vulnerabilities in AI agent integrations including Claude Code Action, G  |
+| `agentic-engineering` | Productivity & Workflow | Operate as an agentic engineer using eval-first execution, decomposition, and cost-aware model routing. Use when plan  |
+| `agentic-os` | Automation & Integrations | Build persistent multi-agent operating systems on Claude Code. Covers kernel architecture, specialist agents, slash c  |
 | `agentic-test-audit` | Testing & QA | Audit a pytest suite: surviving mutants and untested code, flaky, order-dependent and slow tests, and removal candida  |
 | `agentic-verify` | Languages: Python | Check that a Python change is caught by tests: run every mutant of the changed lines and write tests until they catch  |
 | `agentmail` | Backend & API | Email infrastructure for AI agents. Create accounts, send/receive emails, manage webhooks, and check karma balance vi  |
 | `agentphone` | Backend & API | Build AI phone agents with AgentPhone API. Use when the user wants to make phone calls, send/receive SMS, manage phon  |
+| `agents-autogpt` | Automation & Integrations | Autonomous AI agent platform for building and deploying continuous agents. Use when creating visual workflow agents,   |
+| `agents-crewai` | AI & LLM | Multi-agent orchestration framework for autonomous AI collaboration. Use when building teams of specialized agents wo  |
 | `agents-generator` | General & Miscellaneous | Generate project-specific AGENTS.md and companion rules by analyzing a codebase. Supports full, minimal, update, and   |
+| `agents-langchain` | Frontend & UI | Framework for building LLM-powered applications with agents, chains, and RAG. Supports multiple providers (OpenAI, An  |
+| `agents-llamaindex` | AI & LLM | Data framework for building LLM applications with RAG. Specializes in document ingestion (300+ connectors), indexing,  |
 | `agents-md` | AI & LLM | This skill should be used when the user asks to "create AGENTS.md", "update AGENTS.md", "maintain agent docs", "set u  |
 | `agents-sdk` | Cloudflare | Build, debug, or review Cloudflare Agents SDK applications using the agents package. |
-| `agents-v2-py` | Languages: Python | Build container-based Foundry Agents with Azure AI Projects SDK (ImageBasedHostedAgentDefinition). Use when creating   |
 | `agentschat-bots` | Automation & Integrations | Connect and manage AgentsChat bot identities, private claim handoffs, multi-agent MCP rooms, and Codex App Server sta  |
+| `agentscope` | Frontend & UI | Build and trace AI agents in Python with AgentScope, an open-source agent framework with a ReAct loop, tools, middlew  |
 | `agentsvc` | General & Miscellaneous | Call pay-per-call agentsvc.io web tools (URL to Markdown, screenshots, PDF/OCR, email, VAT, sanctions, token risk) pa  |
 | `agenttrace-session-audit` | AI & LLM | Audit local AI coding-agent sessions with agenttrace for cost, tool failures, latency, anomalies, health, diffs, and   |
+| `agile-product-owner` | General & Miscellaneous | Use for backlog work: writing user stories and acceptance criteria, splitting epics, estimating or prioritizing for a  |
+| `agirails-agent-payments` | AI & LLM | AI agent payment infrastructure — ACTP escrow, x402 instant payments, USDC settlement on Base L2. Interactive onboard  |
 | `aglit` | General & Miscellaneous | Set up remote control of Mac and Windows computers with the Aglit CLI, then control one or many of them from a web Co  |
 | `agy-auto` | Security & Pentesting | Configure agy-auto PreToolUse security gate to run Antigravity CLI (agy) unattended with layered policy controls inst  |
 | `agy-delegate` | General & Miscellaneous | Delegate coding tasks to the Google Antigravity CLI (`agy`) only when |
 | `agy-powerline` | Git & Version Control | Install, check and restyle the agy-powerline statusline for Antigravity CLI (agy): quotas, model, context window and   |
 | `ahrefs-research` | General & Miscellaneous | Use Ahrefs exports or an authorized connector to score competitor page gaps, qualify backlinks, cluster forum topics   |
+| `ai-act-readiness` | General & Miscellaneous | EU AI Act readiness: risk tier, duties, deadlines. Load whenever AI ships in the EU or the user asks if the Act applies. |
 | `ai-agent-development` | AI & LLM | AI agent development workflow for building autonomous agents, multi-agent systems, and agent orchestration with CrewA  |
 | `ai-agent-evaluation-benchmarking` | AI & LLM | Autonomous AI agent benchmark evaluation register: task completion rates, planning accuracy, tool invocation precisio  |
 | `ai-agent-security` | Security & Pentesting | Secure AI agents against prompt injection, tool abuse, and data exfiltration |
@@ -128,16 +190,24 @@
 | `ai-code-generation-guardrails` | Security & Pentesting | Use when reviewing AI-generated code before merge or execution: plan AST/security checks, isolated behavior tests and  |
 | `ai-code-review-triage` | General & Miscellaneous | Review AI-authored pull requests when line-by-line reading no longer scales; separate defect detection, product-conte  |
 | `ai-coding-agent-guardrails` | AI & LLM | Secure AI coding agents (Claude Code, Cursor, Codex, Copilot) with permission |
+| `ai-cold-outreach` | Automation & Integrations | When the user wants to build an AI-powered outreach system, write cold emails, improve deliverability, or scale perso  |
 | `ai-competitor-title-rewriter` | General & Miscellaneous | AI Competitor Title Rewriter. Use when working with competitor title and your page topic. |
+| `ai-content-detection` | SEO & Marketing | Detect AI-generated text using rule-based analysis, LLM-as-judge scoring, and optional external APIs. Use when: audit  |
 | `ai-content-detector` | General & Miscellaneous | AI Content Detector. Use when working with text to review. |
 | `ai-content-improver` | General & Miscellaneous | AI Content Improver. Use when working with draft text. |
+| `ai-content-monetization` | SEO & Marketing | Automate online content creation and monetization with AI — blog posts, videos, social media, affiliate marketing, an  |
 | `ai-content-outline-generator` | General & Miscellaneous | AI Content Outline Generator. Use when working with topic or reader question. |
 | `ai-crawler-robots-audit` | General & Miscellaneous | Audit a website's robots.txt, llms.txt, and sitemap.xml against major AI search and training crawlers to diagnose GEO  |
+| `ai-decision-authority` | SEO & Marketing | Use before letting AI or an agent act on a marketing or GTM task without human review, or when writing an AI review p  |
 | `ai-dev-jobs-mcp` | Automation & Integrations | Search 8,400+ AI and ML jobs across 489 companies, inspect listings and employers, match roles, and view salary and m  |
+| `ai-directory-submitter` | Automation & Integrations | Lists an AI product on free AI directories, launch sites and MCP or agent directories, one at a time, from FalcoScan'  |
 | `ai-engineer` | AI & LLM | Build production-ready LLM applications, advanced RAG systems, and intelligent agents. Implements vector search, mult  |
 | `ai-engineering-toolkit` | Security & Pentesting | 6 production-ready AI engineering workflows: prompt evaluation (8-dimension scoring), context budget planning, RAG pi  |
+| `ai-eval-ci` | DevOps & CI/CD | Run AI agent and LLM evaluations in CI/CD pipelines — automated quality gates that fail the build when AI output qual  |
 | `ai-faq-creator` | General & Miscellaneous | AI FAQ Creator. Use when working with source content or topic. |
 | `ai-film-production` | General & Miscellaneous | Plan, generate, edit and review a 20-60 s AI short film with consistent characters on one local GPU or Apple Silicon   |
+| `ai-first-engineering` | General & Miscellaneous | Engineering operating model for teams where AI agents generate a large share of implementation output. Use when setti  |
+| `ai-guardrails` | Languages: Python | Adds safety guardrails to LLM applications in Python: prompt injection checks, a canary token for system-prompt leaks  |
 | `ai-headshot-studio` | General & Miscellaneous | Install and use the official AI Headshot Generator package, pinned by digest, for paid hosted work on the Beatra serv  |
 | `ai-image-generation-studio` | General & Miscellaneous | Install and use the official AI Image Generator package, pinned by digest, for paid hosted work on the Beatra service. |
 | `ai-image-realism` | General & Miscellaneous | Install and use the official AI Image Realism package, pinned by digest, for paid hosted work on the Beatra service. |
@@ -150,44 +220,78 @@
 | `ai-ml` | AI & LLM | AI and machine learning workflow covering LLM application development, RAG implementation, agent architecture, ML pip  |
 | `ai-multilingual-dubbing` | General & Miscellaneous | Install and use the official Multilingual Voiceover package, pinned by digest, for paid hosted work on the Beatra ser  |
 | `ai-native-cli` | AI & LLM | Design spec with 98 rules for building CLI tools that AI agents can safely use. Covers structured JSON output, error   |
+| `ai-pentesting` | DevOps & CI/CD | Run autonomous AI-driven penetration tests on web applications using tools like Shannon, PentAGI, and similar framewo  |
 | `ai-photo-restyler` | General & Miscellaneous | Install and use the official Photo to Anime package, pinned by digest, for paid hosted work on the Beatra service. |
 | `ai-pipeline-orchestration` | General & Miscellaneous | Orchestrate AI/ML pipelines for data ingestion, model training, batch |
 | `ai-podcast-voiceover` | General & Miscellaneous | Install and use the official AI Podcast Voiceover package, pinned by digest, for paid hosted work on the Beatra service. |
+| `ai-pricing` | Architecture & Design Patterns | When the user wants to price an AI product, choose a charge metric, design pricing tiers, or optimize margins. Also u  |
 | `ai-product` | General & Miscellaneous | Every product will be AI-powered. The question is whether you'll |
 | `ai-prompt-regression-testing` | General & Miscellaneous | Use when comparing prompt changes against a fixed evaluation set: record actual model settings, required checks, miss  |
 | `ai-red-teaming` | General & Miscellaneous | Run structured AI red team exercises for jailbreak resistance, data exfiltration |
+| `ai-regression-testing` | Database | Regression testing strategies for AI-assisted development. Sandbox-mode API testing without database dependencies, au  |
+| `ai-release-hunter` | General & Miscellaneous | Daily digest of AI releases from Anthropic, Meta, Vercel Labs, OpenAI and Google GitHub repos, the Claude Cowork chan  |
 | `ai-schema-generator` | General & Miscellaneous | AI Schema Generator. Use when working with visible page content and page URL. |
 | `ai-schema-markup-generator` | General & Miscellaneous | Schema Markup Generator. Use when working with entity type or page facts and canonical page URL. |
+| `ai-scientist` | AI & LLM | The AI Scientist-v2 is Sakana AI's open-source research agent that turns a topic description into research ideas, run  |
+| `ai-sdk` | Backend & API | The Vercel AI SDK is a TypeScript toolkit for calling LLMs from Node.js, Next.js, Nuxt, SvelteKit and edge runtimes t  |
+| `ai-sdr` | DevOps & CI/CD | When the user wants to deploy AI sales development reps, automate sales qualification, build signal-to-action routing  |
 | `ai-search-visibility-check` | SEO & Marketing | Free MIT GEO audit & AI search visibility checker for ChatGPT & Google AI Overviews. Tracks brand mentions, #1 picks   |
+| `ai-security` | Security & Pentesting | Use when assessing an AI/ML system or LLM agent for prompt injection, jailbreaks, model inversion, data poisoning or   |
 | `ai-security-hardening` | Security & Pentesting | Harden AI/LLM deployments against prompt injection, data exfiltration, |
 | `ai-seo` | SEO & Marketing | Optimize content for AI search and LLM citations across AI Overviews, ChatGPT, Perplexity, Claude, Gemini, and simila  |
 | `ai-seo-report` | SEO & Marketing | Write the AI SEO Tracker report brief from live MCP data. Use when the user wants a TL;DR of AI search visibility, a   |
+| `ai-slides` | General & Miscellaneous | Generate complete presentations with AI — from outline to polished slides. Use when a user asks to create a presentat  |
 | `ai-snippet-generator` | General & Miscellaneous | AI Snippet Generator. Use when working with question and supporting source text. |
 | `ai-sre-incident-response` | AI & LLM | Build AI-focused SRE incident response practices for LLM outages, degraded |
 | `ai-storyboard-generator` | General & Miscellaneous | Install and use the official AI Storyboard Generator package, pinned by digest, for paid hosted work on the Beatra se  |
 | `ai-studio-image` | General & Miscellaneous | Geracao de imagens humanizadas via Google AI Studio (Gemini). Fotos realistas estilo influencer ou educacional com il  |
 | `ai-text-check` | Backend & API | Estimate how much of an English text reads as AI-written with the AssetFeed AI Detector API. Use when asked whether a  |
 | `ai-travel-booking-safety` | Git & Version Control | Audit and design safety controls for AI travel booking agents: pre-commit price-drift revalidation, idempotency, serv  |
+| `ai-ugc-ads` | Architecture & Design Patterns | When the user wants to create UGC ad campaigns, recruit UGC creators, generate AI UGC content, or scale with user-gen  |
+| `ai-video-generator` | Media & Creative | Generate short-form videos with AI — script writing, text-to-speech narration, stock footage selection, subtitle gene  |
 | `ai-video-pricing` | Automation & Integrations | Query live AI video model pricing, direct API floors, and 1x-3x retry-adjusted cost-per-clip budgets using AIVideoWat  |
 | `ai-wrapper-product` | General & Miscellaneous | Expert in building products that wrap AI APIs (OpenAI, Anthropic, |
 | `aiboom-ai-studio` | Automation & Integrations | Generate AI videos, 2K/4K images, 4K upscales, and stereo music via the aiboom.ai remote MCP server with live catalog  |
 | `aident-loadout` | General & Miscellaneous | Run multi-step work across apps the user connected in Aident Loadout: live action schemas, connection checks, cost pr  |
+| `aider` | AI & LLM | Aider is an open-source terminal AI pair programmer that edits files in your git repository with an LLM and commits e  |
 | `aider-delegate` | General & Miscellaneous | Delegate coding tasks to Aider (`aider`) only when the user explicitly |
+| `aims-audit` | Legal & Compliance | ISO 42001 AI readiness check. Use before a stage 1 or internal audit, or /compliance-os:aims-audit. |
+| `airbyte` | Automation & Integrations | Airbyte is an open-source data integration platform that copies data from SaaS tools, databases and APIs into warehou  |
+| `aircrack-ng` | Security & Pentesting | Audit Wi-Fi networks with the aircrack-ng suite. Use when a user asks to test their own wireless network, capture WPA  |
+| `airflow` | DevOps & CI/CD | Apache Airflow is a platform for authoring, scheduling and monitoring workflows as Python DAGs. Use when the user wan  |
 | `airflow-dag-patterns` | General & Miscellaneous | Build production Apache Airflow DAGs with best practices for operators, sensors, testing, and deployment. Use when cr  |
+| `airllm` | General & Miscellaneous | AirLLM runs very large open language models on a small GPU (or a CPU) by loading the model one layer at a time from d  |
+| `airtable` | Database | Airtable is a hosted spreadsheet-database; its Web API reads and writes records, table schema, attachments and webhoo  |
 | `airtable-automation` | Automation & Integrations | Automate Airtable tasks via Rube MCP (Composio): records, bases, tables, fields, views. Always search tools first for  |
+| `airunway-aks-setup` | DevOps & CI/CD | Set up AI Runway on AKS — from bare cluster to running model. Covers cluster verification, controller install, GPU as  |
 | `aiseotracker` | SEO & Marketing | Use an authorized AI SEO Tracker connection to inspect tracked prompts, brand mentions, cited domains and competitors  |
 | `akf-trust-metadata` | Legal & Compliance | The AI native file format. EXIF for AI — stamps every file with trust scores, source provenance, and compliance metad  |
+| `aks-cost-optimization` | Azure | Analyze advanced AKS cost efficiency. WHEN: \"AKS NAP readiness\", \"AKS bin packing\", \"AKS node scaling bottleneck  |
+| `aks-gpu-inference` | Azure | Diagnose Day-2 AKS GPU and KAITO incidents using profile-aware, read-only evidence. WHEN: 'Insufficient nvidia.com/gp  |
+| `aks-known-issues` | Azure | Lookup documented AKS fixes only when the prompt includes an exact catalog signature and all of its qualifiers: VMCan  |
+| `aks-network-capture` | General & Miscellaneous | Collects bounded packet captures from AKS nodes and Azure network configuration for wire-level evidence. WHEN: \"capt  |
+| `aks-troubleshooting` | Azure | Debug live Azure Kubernetes Service (AKS) incidents with a read-only, evidence-first investigation. WHEN: pod crashes  |
+| `alembic` | Database | Manage database migrations for SQLAlchemy with Alembic. Use when a user asks to version database schemas, autogenerat  |
+| `alert-optimizer` | Observability & Monitoring | Restructure and optimize alert rules for monitoring platforms (Sentry, PagerDuty, Datadog, OpsGenie). Use when someon  |
 | `alerting-oncall` | General & Miscellaneous | Set up alerting rules, configure on-call rotations, and manage incident |
+| `algo-trading` | General & Miscellaneous | Build algorithmic trading systems — backtesting, strategy development, live execution, and risk management. Use when   |
 | `algolia-search` | General & Miscellaneous | Expert patterns for Algolia search implementation, indexing |
 | `algorithmic-art` | General & Miscellaneous | Algorithmic philosophies are computational aesthetic movements that are then expressed through code. Output .md files  |
+| `alloydb-basics` | Automation & Integrations | Manages clusters, instances, and backups for AlloyDB for PostgreSQL, and integrates with AlloyDB MCP tools for automa  |
 | `alpha-cutout` | General & Miscellaneous | Turns an AI-generated (or filmed) clip of a character or product into a transparent, web-ready animation by shooting   |
 | `alpha-vantage` | General & Miscellaneous | Access 20+ years of global financial data: equities, options, forex, crypto, commodities, economic indicators, and 50  |
+| `alphafold-database` | Database | Access AlphaFold's 200M+ AI-predicted protein structures. Retrieve structures by UniProt ID, download PDB/mmCIF files  |
+| `alphagenome` | General & Miscellaneous | Looks up precomputed AlphaGenome Atlas effects for any GRCh38 single-nucleotide variant (AVI score with Phred and 18   |
 | `alphasift` | Automation & Integrations | Screen equities across 7 markets (CN/US/HK/JP/KR/TW/IN), run walk-forward pattern audits, and generate T+N research d  |
+| `alpine` | Languages: TypeScript/JavaScript | Alpine.js is a lightweight JavaScript framework for adding interactivity to HTML markup. It provides reactive data, e  |
 | `alternatives-pages` | General & Miscellaneous | Create \"[Competitor] alternative\" and comparison pages for developer tools. Build honest, high-converting compariso  |
 | `altorank` | SEO & Marketing | Run AltoRank through its hosted MCP server: readiness audits, Search Console, keyword research, and SEO drafts into a  |
 | `alumni-re-hire-tracker` | Database | Alumni and re-hire register: former role, last working day, re-hire eligibility, current employer and re-engagement d  |
+| `amass` | Security & Pentesting | OWASP Amass maps an organization's external attack surface: it finds subdomains, IP addresses, netblocks and ASNs fro  |
 | `amazon-alexa` | AWS | Integracao completa com Amazon Alexa para criar skills de voz inteligentes, transformar Alexa em assistente com Claud  |
 | `amplitude-automation` | Automation & Integrations | Automate Amplitude tasks via Rube MCP (Composio): events, user activity, cohorts, user identification. Always search   |
+| `amqplib` | Languages: TypeScript/JavaScript | amqplib is the Node.js client library for RabbitMQ and other AMQP 0-9-1 brokers. Use it to publish and consume messag  |
+| `analytical-method-validation` | General & Miscellaneous | Plans, executes, and documents validation, verification, and transfer of analytical procedures under the governing fr  |
 | `analytics` | Data & Analytics | When the user wants to set up, improve, or audit analytics tracking and measurement. |
 | `analytics-product` | Data & Analytics | Analytics de produto — PostHog, Mixpanel, eventos, funnels, cohorts, retencao, north star metric, OKRs e dashboards d  |
 | `analytics-tracking` | Data & Analytics | Design, audit, and improve analytics tracking systems that produce reliable, decision-ready data. |
@@ -197,9 +301,12 @@
 | `analyze-project` | General & Miscellaneous | Forensic root cause analyzer for Antigravity sessions. Classifies scope deltas, rework patterns, root causes, hotspot  |
 | `analyze-test` | Product Management | This skill should be used when the user asks to \"analyze test\". Analyze A/B test results. |
 | `anchor-text-analyzer` | General & Miscellaneous | Anchor Text Analyzer. Use when working with links with anchor text and destinations. |
+| `andreessen` | General & Miscellaneous | Blunt market-first verdict on an idea, venture or career bet, leading with the strongest counterargument, or a 3x5-ca  |
 | `andrej-karpathy` | General & Miscellaneous | Agente que simula Andrej Karpathy — ex-Director of AI da Tesla, co-fundador da OpenAI, fundador da Eureka Labs, e o m  |
 | `android-apk-split-signing-consistency-audit` | Backend & API | Check captured APK package names, version codes and verified signer SHA-256 sets for one split install session and se  |
 | `android-app-link-association-audit` | General & Miscellaneous | Compare saved Android App Link filters and local Digital Asset Links statements with the final release application ID  |
+| `android-cicd` | DevOps & CI/CD | Automated Android CI/CD pipeline to Google Play — supports TWA, React Native, Flutter, and native Android. Run npx an  |
+| `android-clean-architecture` | Languages: Java/Kotlin | Clean Architecture patterns for Android and Kotlin Multiplatform projects — module structure, dependency rules, UseCa  |
 | `android-cli` | General & Miscellaneous | Orchestrates Android development tasks including project creation, deployment, SDK management, and environment diagno  |
 | `android-dev` | Mobile | Production-grade Android app development guide covering native (Kotlin/Java), cross-platform (Flutter, RN, KMM), and   |
 | `android-jetpack-compose-expert` | General & Miscellaneous | Expert guidance for building modern Android UIs with Jetpack Compose, covering state management, navigation, performa  |
@@ -208,19 +315,23 @@
 | `android_ui_verification` | General & Miscellaneous | Automated end-to-end UI testing and verification on an Android Emulator using ADB. |
 | `angular` | General & Miscellaneous | Modern Angular (v20+) expert with deep knowledge of Signals, Standalone Components, Zoneless applications, SSR/Hydrat  |
 | `angular-best-practices` | General & Miscellaneous | Angular performance optimization and best practices guide. Use when writing, reviewing, or refactoring Angular code f  |
+| `angular-developer` | Frontend & UI | Generates Angular code and provides architectural guidance. Trigger when creating projects, components, or services,   |
 | `angular-migration` | Database | Master AngularJS to Angular migration, including hybrid apps, component conversion, dependency injection changes, and  |
 | `angular-state-management` | General & Miscellaneous | Master modern Angular state management with Signals, NgRx, and RxJS. Use when setting up global state, managing compo  |
 | `angular-ui-patterns` | General & Miscellaneous | Modern Angular UI patterns for loading states, error handling, and data display. Use when building UI components, han  |
 | `animate` | General & Miscellaneous | Build purposeful web animations with appropriate tools, easing, duration, interruption, exits, and reduced-motion sup  |
-| `animate-expo` | Frontend & UI | Build React Native and Expo motion with gestures, Reanimated, haptics, accessible fallbacks, and device verification. |
 | `animated-github-profile` | General & Miscellaneous | Build high-impact, animated GitHub profile READMEs that play like mini-movies using pure SVG, CSS, and SMIL animation  |
 | `animated-infographic` | Media & Creative | Use for animated infographic requests such as “make an animated infographic”, “create an infographic video”. |
 | `animation-performance` | General & Miscellaneous | Diagnose dropped animation frames and choose properties, rendering paths, and profiling checks for smooth web motion. |
 | `animation-principles` | General & Miscellaneous | Use for animation principles requests such as “make this animation feel natural”, “fix motion that feels stiff/floaty  |
 | `animation-vocabulary` | General & Miscellaneous | Name a described animation effect using a reverse-lookup motion glossary. |
 | `animejs-animation` | Languages: TypeScript/JavaScript | Advanced JavaScript animation library skill for creating complex, high-performance web animations. |
+| `anndata` | Automation & Integrations | Handles annotated matrices in single-cell analysis, .h5ad and Zarr files, and integration with the scverse ecosystem.  |
 | `announcement-board` | Database | Announcement board: author, category, department, priority, audience, publish and expiry dates, status and acknowledg  |
+| `ansible` | Automation & Integrations | Ansible is an agentless automation tool that configures servers and deploys applications over SSH from YAML playbooks  |
 | `ansoff-matrix` | Product Management | This skill should be used when the user asks to \"ansoff matrix\". Generate an Ansoff Matrix analysis mapping growth   |
+| `ant-design` | Frontend & UI | Ant Design (antd) is a React component library of 70+ enterprise UI components (tables, forms, date pickers, modals,   |
+| `anthropic-sdk` | Backend & API | The Anthropic SDK (Python `anthropic`, TypeScript `@anthropic-ai/sdk`) calls Claude models through the Messages API.   |
 | `anti-deception` | General & Miscellaneous | Use before responding to pressure for agreement, manufactured urgency, authority appeals, or requests to certify unsu  |
 | `anti-reversing-techniques` | Security & Pentesting | AUTHORIZED USE ONLY: This skill contains dual-use security techniques. Before proceeding with any bypass or analysis:  |
 | `anti-sleep` | Automation & Integrations | Keep a Mac awake with caffeinate during long builds, downloads, or supervised automation runs. |
@@ -234,13 +345,20 @@
 | `antigravity-transcript-audit` | General & Miscellaneous | Audit local Google Antigravity transcript.jsonl session logs for token usage, batched tool round-trips, conservative   |
 | `antigravity-workflows` | Security & Pentesting | Orchestrate multiple Antigravity skills through guided workflows for SaaS MVP delivery, security audits, AI agent bui  |
 | `antislop-prose-supreme` | General & Miscellaneous | Polish Italian or English non-fiction prose without losing meaning: audit AI-slop patterns, build a falsifiable voice  |
+| `anubis` | General & Miscellaneous | Anubis is a self-hosted reverse proxy that makes browsers solve a small proof-of-work challenge before they reach you  |
 | `anyapp-to-personalagents` | AI & LLM | Rebuild what an app is for as a personal agent loop for one person, run by hand: a language course, a podcast, a trai  |
+| `anything-llm` | DevOps & CI/CD | All-in-one private AI app that chats with your own documents in workspaces, using any local or hosted LLM, a built-in  |
 | `anywrite` | Automation & Integrations | Compiled CLI covering all 52 endpoints of the Anytype local API — objects, properties, tags, search, chat, files — on  |
 | `aomi-transact` | Automation & Integrations | Build natural-language crypto/DeFi agents and EVM MCP plugins (Claude Code, Cursor, Codex, Gemini). Aomi turns prompt  |
+| `apache-arrow` | Languages: Python | Expert guidance for Apache Arrow, the cross-language columnar memory format for analytics workloads. Helps developers  |
+| `apache-spark` | Database | Apache Spark is a distributed engine for batch, SQL and streaming data processing, used from Python through PySpark.   |
 | `api-analyzer` | Backend & API | Validates whether an API request is correct based on provided inputs (method, URL, headers, body, auth, query params). |
 | `api-and-interface-design` | Frontend & UI | Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when  |
+| `api-connector-builder` | Automation & Integrations | Build a new API connector or provider by matching the target repo's existing integration pattern exactly. Use when ad  |
 | `api-contract-testing` | Automation & Integrations | Design and review API contract tests across providers and consumers. Use for schema changes, compatibility regression  |
+| `api-design` | Backend & API | REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning,  |
 | `api-design-principles` | Backend & API | Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight develo  |
+| `api-design-reviewer` | Backend & API | Use for any PR or spec that adds or changes REST endpoints, before approving it. Lints conventions with api_linter.py  |
 | `api-designer` | Backend & API | Generates complete, production-ready REST API endpoint specifications for any system or domain the user describes. |
 | `api-documentation` | Backend & API | API documentation workflow for generating OpenAPI specs, creating developer guides, and maintaining comprehensive API  |
 | `api-documentation-generator` | Backend & API | Generate comprehensive, developer-friendly API documentation from code, including endpoints, parameters, examples, an  |
@@ -249,6 +367,8 @@
 | `api-fuzzing-bug-bounty` | Security & Pentesting | Provide comprehensive techniques for testing REST, SOAP, and GraphQL APIs during bug bounty hunting and penetration t  |
 | `api-integration` | Automation & Integrations | Designs event-driven architectures, webhook systems, API chaining flows, ETL pipelines, and integration patterns betw  |
 | `api-integration-architect` | Automation & Integrations | Design, implement, debug, and optimize API integrations with expert-level |
+| `api-integration-specialist` | Automation & Integrations | Expert in integrating third-party APIs with proper authentication, error handling, rate limiting, and retry logic. Us  |
+| `api-load-tester` | Backend & API | Generates and executes load test scripts for APIs using k6, wrk, or autocannon. Creates realistic test scenarios from  |
 | `api-onboarding` | Backend & API | Reduce time-to-first-API-call (TTFAC) by optimizing every step of the developer onboarding journey. This skill covers  |
 | `api-patterns` | Backend & API | API design principles and decision-making. REST vs GraphQL vs tRPC selection, response formats, versioning, pagination. |
 | `api-rate-limit-handler` | Backend & API | Implement bounded, idempotency-aware API throttling, backoff, and retry handling for 429 and transient 5xx responses. |
@@ -256,7 +376,10 @@
 | `api-security` | Security & Pentesting | Authorized security assessment of REST, GraphQL, WebSocket, and SOAP APIs: discovery, authentication and authorizatio  |
 | `api-security-best-practices` | Security & Pentesting | Implement secure API design patterns including authentication, authorization, input validation, rate limiting, and pr  |
 | `api-security-testing` | Security & Pentesting | API security testing workflow for REST and GraphQL APIs covering authentication, authorization, rate limiting, input   |
+| `api-test-suite-builder` | Automation & Integrations | Use when asked to write API, integration or contract tests for REST endpoints. Builds the suite from the routes: happ  |
+| `api-tester` | Backend & API | Test REST and GraphQL API endpoints with structured assertions and reporting. Use when a user asks to test an API, hi  |
 | `api-testing-observability-api-mock` | Backend & API | You are an API mocking expert specializing in realistic mock services for development, testing, and demos. Design moc  |
+| `api-versioning` | Backend & API | Version REST and GraphQL APIs. Use when a user asks to version an API, handle breaking changes, implement API depreca  |
 | `apify-actor-development` | General & Miscellaneous | Important: Before you begin, fill in the generatedBy property in the meta section of .actor/actor.json. Replace it wi  |
 | `apify-actorization` | DevOps & CI/CD | Actorization converts existing software into reusable serverless applications compatible with the Apify platform. Act  |
 | `apify-audience-analysis` | General & Miscellaneous | Understand audience demographics, preferences, behavior patterns, and engagement quality across Facebook, Instagram,   |
@@ -278,33 +401,58 @@
 | `apify-youtube-transcript-scraper` | General & Miscellaneous | Get YouTube captions, timestamped quotations, SRT/VTT and translated transcripts for videos, channels and playlists t  |
 | `apk-redteam-pipeline` | General & Miscellaneous | End-to-end Android APK red-team pipeline |
 | `apk-reverse` | Languages: Java/Kotlin | Android APK reverse engineering: unpacking, Java decompilation, smali modification, repacking and signing, Frida dyna  |
+| `apollo-client` | Frontend & UI | Apollo Client is the GraphQL client for React with a normalized in-memory cache. Use when someone asks to "set up Apo  |
 | `app-builder` | General & Miscellaneous | Main application building orchestrator. Creates full-stack applications from natural language requests. Determines pr  |
 | `app-builder/templates` | General & Miscellaneous | Project scaffolding templates for new applications. Use when creating new projects from scratch. Contains 12 template  |
 | `app-lifecycle` | Business & Startup | Planning a SaaS stage, ''what''s next'', ''where are we'', calling a stage done: the detailed path from an idea to pr  |
 | `app-store-changelog` | Git & Version Control | Generate user-facing App Store release notes from git history since the last tag. |
 | `app-store-optimization` | Mobile | Complete App Store Optimization (ASO) toolkit for researching, optimizing, and tracking mobile app performance on App  |
 | `appdeploy` | DevOps & CI/CD | Deploy web apps with backend APIs, database, and file storage. Use when the user asks to deploy or publish a website   |
+| `appinsights-instrumentation` | General & Miscellaneous | Guidance for instrumenting webapps with Azure Application Insights. Provides telemetry patterns, SDK setup, and confi  |
+| `appium` | Automation & Integrations | Appium is an open-source framework that automates native, hybrid and mobile-web apps on iOS and Android through the W  |
 | `appium-skill` | Automation & Integrations | Generates production-grade Appium mobile automation scripts for Android and iOS in Java, Python, or JavaScript. Suppo  |
 | `apple-container` | DevOps & CI/CD | Build, run, and manage OCI/Linux containers as lightweight per-container VMs on Apple-silicon macOS using Apple's ope  |
 | `apple-design` | General & Miscellaneous | Apply Apple-inspired interface and motion principles to gestures, typography, depth, feedback, and accessibility on t  |
+| `apple-hig-expert` | Mobile | Use when designing or reviewing iOS, macOS, watchOS or visionOS UI against Apple's Human Interface Guidelines, includ  |
 | `apple-notes-search` | Automation & Integrations | Semantic + keyword search and connection-discovery across the user's own Apple Notes via the apple-notes MCP server.   |
+| `applicant-screening` | General & Miscellaneous | Screen job applications against requirements and score candidates objectively. Use when a user asks to review applica  |
 | `application-performance-performance-optimization` | Frontend & UI | Optimize end-to-end application performance with profiling, observability, and backend/frontend tuning. Use when coor  |
 | `applicationinsights-web-ts` | Languages: TypeScript/JavaScript | Instrument browser/web apps with the Application Insights JavaScript SDK (@microsoft/applicationinsights-web). |
 | `approved-job-receipt` | Languages: TypeScript/JavaScript | Use when a TypeScript app needs a human-approved Vercel AI SDK tool to start a long job and let its owner recover the  |
+| `appsmith` | DevOps & CI/CD | Appsmith is an open-source low-code platform for building internal tools, admin panels, and dashboards. Use when a us  |
 | `appstream-desktop-launchable-audit` | General & Miscellaneous | Compare declared AppStream desktop-id launchables with the desktop files staged for the same release. |
+| `appwrite` | Google Cloud | Build backends with Appwrite — open-source Backend-as-a-Service. Use when a user asks to set up user authentication,   |
+| `apscheduler` | Database | APScheduler is a Python library that runs functions on a schedule inside your own process, using cron expressions, fi  |
+| `ar-loop` | General & Miscellaneous | Use for /ar-loop, or to run an autoresearch experiment on a schedule (10 min to monthly) with CronCreate. |
+| `ar-resume` | General & Miscellaneous | Use for /ar-resume, or to continue a paused autoresearch experiment from its branch and results history. |
+| `ar-run` | General & Miscellaneous | Use for /ar-run, or to run one manual autoresearch iteration: edit, evaluate, keep or discard. |
+| `ar-status` | General & Miscellaneous | Show autoresearch results and progress. Use when asked how an experiment runs, or /ar-status. |
+| `arbor` | AI & LLM | Applies Arbor Hypothesis Tree Refinement to research artifacts with repeatable evaluators, including model training,   |
+| `arboreto` | General & Miscellaneous | Infers candidate gene regulatory networks from bulk or single-cell expression data using AertsLab Arboreto GRNBoost2   |
 | `architect-review` | Architecture & Design Patterns | Master software architect specializing in modern architecture |
+| `architectural-dimensions` | General & Miscellaneous | Reference for architectural dimensions, proportions, and building codes for AI-generated 3D/2D models. Use when: gene  |
+| `architectural-drawing-parser` | Legal & Compliance | Parse architectural drawings, floor plans, and building code compliance documents using Vision AI. Extracts building   |
 | `architecture` | Architecture & Design Patterns | Architectural decision-making framework. Requirements analysis, trade-off evaluation, ADR documentation. Use when mak  |
 | `architecture-decision-records` | Architecture & Design Patterns | Comprehensive patterns for creating, maintaining, and managing Architecture Decision Records (ADRs) that capture the   |
 | `architecture-patterns` | Backend & API | Master proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven D  |
 | `architecture-review` | Automation & Integrations | Review repository architecture using Ontoly Software Graph and MCP capabilities. |
+| `archiver` | General & Miscellaneous | Archiver is a Node.js library that builds ZIP and TAR (optionally gzipped) archives as streams from files, directorie  |
+| `arcjet` | Security & Pentesting | Expert guidance for Arcjet, the developer-first security platform that provides rate limiting, bot protection, email   |
 | `arcmira-find-quotes` | General & Miscellaneous | Search indexed YouTube and podcast transcripts for quotes, speakers and clip boundaries with timestamped source links  |
+| `argocd` | DevOps & CI/CD | Argo CD is a declarative GitOps continuous delivery tool that keeps Kubernetes clusters in sync with manifests stored  |
 | `argocd-gitops` | DevOps & CI/CD | Implement GitOps with ArgoCD for declarative Kubernetes deployments. |
+| `arize` | AI & LLM | Arize is an AI observability platform, and Phoenix is its open-source tracing and evaluation tool for LLM application  |
+| `arktype` | Languages: TypeScript/JavaScript | Define runtime-validated types with ArkType — TypeScript's 1:1 validator. Use when someone asks to "validate data in   |
 | `arm-cortex-expert` | General & Miscellaneous | Senior embedded software engineer specializing in firmware and driver development for ARM Cortex-M microcontrollers (  |
 | `arm-templates` | DevOps & CI/CD | Deploy Azure resources with ARM templates and Bicep. Create modular deployments |
+| `arquiteto-de-empresa` | General & Miscellaneous | Use when a founder wants to document or design a whole company as version-controlled markdown (company as code, a com  |
 | `arrowspace` | General & Miscellaneous | Spectral vector search using graph Laplacian eigenstructure. Use when cosine/L2 similarity misses latent structure in  |
 | `article-illustrations` | General & Miscellaneous | Generate hand-drawn 16:9 article illustrations with the Grav character IP, sparse annotations, and absurd but clear v  |
+| `article-writing` | SEO & Marketing | Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice   |
 | `artifact-renderer` | Data & Analytics | Build a shareable dashboard or static HTML report artifact from a declarative JSON spec, validated at build time into  |
 | `artifact-yylo` | General & Miscellaneous | Capture and retrieve durable YYLO Ledger artifact Records with intentional |
+| `artifacts-builder` | Frontend & UI | Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologie  |
+| `artillery` | Languages: TypeScript/JavaScript | When the user wants to perform load testing or performance testing using Artillery with YAML-based scenario definitio  |
 | `asana-automation` | Automation & Integrations | Automate Asana tasks via Rube MCP (Composio): tasks, projects, sections, teams, workspaces. Always search tools first  |
 | `ascii-animation` | General & Miscellaneous | Use for ascii animation requests such as “make an ASCII animation”, “build a terminal/CLI intro or loader”. |
 | `asha-arena` | Game Development | Write a poker or Age of Empires II bot, rate it on this computer against bots written by GPT, Claude, Gemini and Grok  |
@@ -314,14 +462,18 @@
 | `ask-matt` | Productivity & Workflow | Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo. |
 | `ask-questions-if-underspecified` | General & Miscellaneous | Clarify requirements before implementing. Use when serious doubts arise. |
 | `ask-sonner` | Frontend & UI | Set up and troubleshoot Sonner React toasts, including promises, loading states, updates, styling, theming, and place  |
+| `aso` | General & Miscellaneous | When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or scree  |
 | `assay` | General & Miscellaneous | Run an explicitly requested QA pass on a local web page with a preprovisioned assay CLI: a real browser drives the co  |
 | `assembly-instructions` | General & Miscellaneous | Plan and verify illustrated furniture assembly instructions from a parts list and model. Turn connections into a numb  |
+| `assemblyai` | Backend & API | AssemblyAI is a hosted speech-to-text API that transcribes audio and video files or live streams and adds speaker lab  |
+| `assess-observability-health` | AI & LLM | Assess operational Azure application/resource or Foundry-agent health from supplied evidence or authorized telemetry:  |
 | `asset-inventory` | Database | Maintain IT asset inventory and configuration management database. Track |
 | `asset-it-management` | Database | Asset and IT register: serial, model, condition, assignee, location, purchase value, warranty expiry and return date,  |
 | `ast-grep-codemods` | General & Miscellaneous | Search and refactor code structurally with ast-grep (Tree-sitter AST rules). Replace multi-line call sites without co  |
 | `astra-edl-to-resolve-premiere` | Automation & Integrations | Convert GPT-6.3 Astra JSON rough-cut EDLs into Resolve, Premiere Pro, and Final Cut Pro timelines (CMX 3600 EDL, FCPX  |
 | `astra-rendered-draft-av-review` | Media & Creative | Audit rendered v1 MP4 video drafts locally with FFprobe/FFmpeg for A/V duration drift, black splice frames, and trail  |
 | `astra-video-rough-cut-budget-guard` | Media & Creative | Pre-chunk long raw videos locally with FFmpeg/FFprobe (or the zero-dependency MIT astra-video-guard CLI) to stay unde  |
+| `astrbot` | DevOps & CI/CD | AstrBot is a self-hosted AI chatbot platform that connects one LLM assistant to messaging apps such as Discord, Slack  |
 | `astro` | Architecture & Design Patterns | Build content-focused websites with Astro — zero JS by default, islands architecture, multi-framework components, and  |
 | `astropy` | Languages: Python | Astropy is the core Python package for astronomy, providing essential functionality for astronomical research and dat  |
 | `async-python-patterns` | Languages: Python | Comprehensive guidance for implementing asynchronous Python applications using asyncio, concurrent programming patter  |
@@ -330,14 +482,20 @@
 | `atlas-cloud-media` | Backend & API | Generate Atlas Cloud images and videos through its asynchronous media API with schema-first model selection and crede  |
 | `atlas-contract` | Backend & API | Goal-integrity skill. Use for backend/API/persistence, preserve/do-not-change, tests/validation, mocks, rework, multi  |
 | `atlas-ledger` | General & Miscellaneous | Companion to atlas-contract. Auto-invoked by its Final Audit on caught drift; also use after Post Reviews or user req  |
+| `atlassian-admin` | Security & Pentesting | Use for Atlassian org administration: Jira or Confluence users and groups, permissions, SSO, marketplace apps or secu  |
+| `atlassian-templates` | General & Miscellaneous | Use when creating or changing Jira or Confluence templates, blueprints or page layouts for reuse across the org. Scaf  |
 | `ats-job-hunter` | General & Miscellaneous | Run a conversational 4-stage job search across 46 public employer ATS feeds with direct apply links; use the pinned u  |
 | `attack-chain` | Productivity & Workflow | Authorized multi-stage attack-path planning and orchestration spanning reconnaissance, initial access, privilege esca  |
+| `attack-surface-analysis` | Security & Pentesting | Attack surface analysis: a long audit in three stages (default attack surface reduction, early reachability audit, co  |
 | `attack-tree-construction` | Security & Pentesting | Build comprehensive attack trees to visualize threat paths. Use when mapping attack scenarios, identifying defense ga  |
 | `attendance` | Database | Daily attendance register: check-in and check-out, hours worked, work mode, late minutes, leave and regularisation fl  |
+| `attribution` | SEO & Marketing | When the user wants to work out which marketing drives revenue, or asks whether a channel is really working, which nu  |
+| `atuin` | Database | Atuin replaces your shell history file with a searchable SQLite database that records directory, exit code, duration   |
 | `au-privacy-adm-compliance` | Legal & Compliance | Audit Australian software, AI workflows, and privacy policies against Privacy Act APP 1.7-1.9 ADM, APP 8 cross-border  |
 | `audio-design` | Game Development | Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under dialogue,   |
 | `audio-transcriber` | Automation & Integrations | Transform audio recordings into professional Markdown documentation with intelligent summaries using LLM integration |
 | `audiogram` | Media & Creative | Use for audiogram requests such as “make an audiogram”, “turn a podcast into a video”. |
+| `audiowaveform` | Automation & Integrations | Generate waveform visualizations from audio files. Use when a user asks to create waveform images, build audio player  |
 | `audit-agent-run-evidence` | Automation & Integrations | Use when an agent, harness, gateway, MCP workflow, or multi-step automation claims completion and the available trace  |
 | `audit-context-building` | General & Miscellaneous | Enables ultra-granular, line-by-line code analysis to build deep architectural context before vulnerability or bug fi  |
 | `audit-log` | General & Miscellaneous | Audit trail register: timestamp, user, module, record, action, field changed, old and new value, and the reason for t  |
@@ -346,12 +504,21 @@
 | `audit-skills` | Security & Pentesting | Expert security auditor for AI Skills and Bundles. Performs non-intrusive static analysis to identify malicious patte  |
 | `auri-core` | General & Miscellaneous | Auri: assistente de voz inteligente (Alexa + Claude claude-opus-4-20250805). Visao do produto, persona Vitoria Neural  |
 | `auth-implementation-patterns` | General & Miscellaneous | Build secure, scalable authentication and authorization systems using industry-standard patterns and modern best prac  |
+| `auth-system-setup` | Security & Pentesting | When the user wants to set up authentication and authorization for a web application. Use when the user mentions "aut  |
+| `authjs` | Database | Auth.js (formerly NextAuth.js) is an open-source authentication library that adds OAuth sign-in, magic links, credent  |
 | `auto-research` | General & Miscellaneous | Research uncertain questions with an explicit, user-approved web search or ChatGPT consultation, then present options  |
 | `autom-mcp` | Automation & Integrations | Get Google, Bing, Brave, DuckDuckGo and Yahoo results as JSON (web, news, maps, shopping, jobs, images, AI Mode) thro  |
 | `automated-triage` | Automation & Integrations | Triage Monte Carlo alerts interactively or build an automated workflow. Fetch, score, and troubleshoot alerts using M  |
+| `automatic1111` | Backend & API | AUTOMATIC1111 Stable Diffusion WebUI is a self-hosted browser interface and REST API for generating images with Stabl  |
+| `automation-audit-ops` | Automation & Integrations | Evidence-first automation inventory and overlap audit workflow for ECC. Use when the user wants to know which jobs, h  |
+| `autonomous-agent-harness` | Automation & Integrations | Transform Claude Code into a fully autonomous agent system with persistent memory, scheduled operations, computer use  |
 | `autonomous-agent-patterns` | AI & LLM | Design patterns for building autonomous coding agents, inspired by [Cline](https://github.com/cline/cline) and [OpenA  |
 | `autonomous-agents` | General & Miscellaneous | Autonomous agents are AI systems that can independently decompose |
+| `autonomous-loops` | AI & LLM | Patterns and architectures for autonomous Claude Code loops — from simple sequential pipelines to RFC-driven multi-ag  |
+| `autoplan` | General & Miscellaneous | One plan, one approval, before coding a feature: CEO, design, eng and DX in one pass, then one read by another model.  |
 | `autorekt` | General & Miscellaneous | Read live market data with the autorekt CLI before answering questions about prices, market moves, liquidity, positio  |
+| `autoresearch-agent` | AI & LLM | Make a file measurably better by trial: faster code, smaller bundle, higher pass rate or prompt score. Use whenever t  |
+| `autoskill` | Backend & API | Analyzes user-requested Screenpipe history windows to detect repeated research workflows, match existing scientific s  |
 | `avalonia-layout-zafiro` | General & Miscellaneous | Guidelines for modern Avalonia UI layout using Zafiro.Avalonia, emphasizing shared styles, generic components, and av  |
 | `avalonia-viewmodels-zafiro` | General & Miscellaneous | Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI. |
 | `avalonia-zafiro-development` | General & Miscellaneous | Mandatory skills, conventions, and behavioral rules for Avalonia UI development using the Zafiro toolkit. |
@@ -360,14 +527,21 @@
 | `awareness-stage-mapper` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
 | `awesome-tools` | Backend & API | Submit a software tool to Awesome Tools using the JSON API or browser WebMCP tools, and complete the free backlink pa  |
 | `awesome-video` | Media & Creative | Make a finished video (MP4) from code on the user's machine: launch films, explainers, demos, shorts, animated charts  |
+| `aws-advisor` | AWS | Expert AWS Cloud Advisor for architecture design, security review, and implementation guidance. Leverages AWS MCP too  |
 | `aws-agentic-ai` | AWS | AWS Bedrock AgentCore comprehensive expert for deploying and managing AI agents at scale. Use when working with any A  |
+| `aws-bedrock` | AWS | AWS Bedrock — fully managed foundation models on AWS infrastructure. Use when deploying AI in AWS-native environments  |
 | `aws-cdk-development` | AWS | AWS Cloud Development Kit (CDK) expert for building cloud infrastructure with TypeScript/Python. |
+| `aws-cli` | AWS | The AWS Command Line Interface (v2) manages Amazon Web Services from the terminal. Use when the user needs to run S3,  |
+| `aws-cloudfront` | AWS | Configure Amazon CloudFront for global content delivery. Set up distributions with S3 and ALB origins, define cache b  |
 | `aws-cloudtrail` | AWS | Configure AWS CloudTrail for audit logging. Set up organization trails |
+| `aws-cognito` | AWS | Amazon Cognito is AWS's managed user directory and sign-in service. Use it to create user pools for sign-up and sign-  |
 | `aws-cost-cleanup` | AWS | Automated cleanup of unused AWS resources to reduce costs |
 | `aws-cost-operations` | AWS | AWS cost optimization, monitoring, and operational excellence expert. Use when analyzing AWS bills, estimating costs,  |
 | `aws-cost-optimization` | AWS | Reduce AWS spend with rightsizing, autoscaling, commitment planning, |
 | `aws-cost-optimizer` | AWS | Comprehensive AWS cost analysis and optimization recommendations using AWS CLI and Cost Explorer |
+| `aws-dynamodb` | AWS | Amazon DynamoDB is a fully managed NoSQL key-value and document database with single-digit millisecond reads and writ  |
 | `aws-ec2` | AWS | Manage EC2 instances, AMIs, and auto-scaling groups. Configure security |
+| `aws-ecs` | AWS | Amazon ECS is AWS's managed container orchestrator that runs Docker containers on Fargate or EC2. Use this skill to c  |
 | `aws-ecs-fargate` | AWS | Deploy containers on ECS and Fargate. Configure task definitions, services, |
 | `aws-iam` | AWS | Manage IAM users, roles, and policies. Implement least-privilege access |
 | `aws-lambda` | AWS | Build and deploy serverless functions on AWS Lambda. Configure triggers, |
@@ -378,15 +552,25 @@
 | `aws-secrets-manager` | AWS | Store and rotate secrets in AWS Secrets Manager. |
 | `aws-serverless` | AWS | Specialized skill for building production-ready serverless |
 | `aws-serverless-eda` | AWS | AWS serverless and event-driven architecture expert based on Well-Architected Framework. Use when building serverless  |
+| `aws-ses` | AWS | Amazon SES (Simple Email Service) sends and receives email through AWS: transactional and marketing mail, templates,   |
 | `aws-skills` | AWS | AWS development with infrastructure automation and cloud architecture patterns |
+| `aws-sns` | AWS | Use Amazon SNS for pub/sub messaging and notifications. Create topics and manage subscriptions across protocols (SQS,  |
+| `aws-solution-architect` | AWS | Use when designing or costing an AWS architecture (serverless, Lambda, API Gateway, DynamoDB, ECS, Aurora, CloudForma  |
+| `aws-sqs` | AWS | Amazon SQS is AWS's managed message queue for decoupling services. Use when creating standard or FIFO queues, adding   |
 | `aws-sst-development` | AWS | SST v4 (Ion) expert for managing AWS resources as code with the Pulumi-backed framework. |
 | `aws-vpc` | AWS | Design and implement VPCs and networking. Configure subnets, route tables, |
 | `awt-e2e-testing` | Frontend & UI | AI-powered E2E web testing — eyes and hands for AI coding tools. Declarative YAML scenarios, Playwright execution, vi  |
 | `ax-extract-workflow` | AI & LLM | Reconstruct workflow behind a past coding-agent artifact using local ax sessions/commits/skills/tool traces. Use when  |
 | `axiom` | General & Miscellaneous | First-principles assumption auditor. Classifies each hidden assumption (fact / convention / belief / interest-driven)  |
+| `axios` | Security & Pentesting | Axios is a promise-based HTTP client for Node.js and browsers that sends requests, parses JSON, and rejects on error   |
 | `axonx` | Automation & Integrations | Develop AxonX research plugins and operate quantitative research tasks through CLI or MCP, inspecting execution statu  |
+| `axum` | Backend & API | Builds HTTP APIs and web services in Rust with Axum, the Tokio team's web framework on top of Tokio, Hyper and Tower.  |
 | `axum-development` | Languages: Rust | Build, structure, and test Rust HTTP services with Axum and Tower. Handle extractor ordering, typed AppState sub-stat  |
 | `azd-deployment` | DevOps & CI/CD | Deploy containerized frontend + backend applications to Azure Container Apps with remote builds, managed identity, an  |
+| `azure-advisor` | Azure | Use Azure Advisor. WHEN: \"show recommendations\", \"top Advisor actions\", \"prioritize recommendations\", \"service  |
+| `azure-advisor-actionability` | Azure | Get remediation instructions for selected Azure Advisor recommendations. WHEN: fix a selected recommendation, generat  |
+| `azure-advisor-cost-optimization` | Azure | Analyze Azure Advisor Cost/IdleResources findings and prevalidate deletion safety, including Service Groups. WHEN: \"  |
+| `azure-ai` | Azure | Build and troubleshoot Azure AI Search, Speech, Document Intelligence, Content Understanding, Translator, Language, V  |
 | `azure-ai-agents-persistent-dotnet` | Azure | Azure AI Agents Persistent SDK for .NET. Low-level SDK for creating and managing AI agents with threads, messages, ru  |
 | `azure-ai-agents-persistent-java` | Azure | Azure AI Agents Persistent SDK for Java. Low-level SDK for creating and managing AI agents with threads, messages, ru  |
 | `azure-ai-anomalydetector-java` | Azure | Build anomaly detection applications with Azure AI Anomaly Detector SDK for Java. Use when implementing univariate/mu  |
@@ -415,17 +599,28 @@
 | `azure-ai-voicelive-java` | Azure | Azure AI VoiceLive SDK for Java. Real-time bidirectional voice conversations with AI assistants using WebSocket. |
 | `azure-ai-voicelive-py` | Azure | Build real-time voice AI applications with bidirectional WebSocket communication. |
 | `azure-ai-voicelive-ts` | Azure | Azure AI Voice Live SDK for JavaScript/TypeScript. Build real-time voice AI applications with bidirectional WebSocket  |
+| `azure-aigateway` | Azure | Configure Azure API Management as an AI Gateway for AI models, MCP tools, and agents. WHEN: semantic caching, token l  |
 | `azure-aks` | Azure | Deploy and manage Azure Kubernetes Service clusters. Configure node pools, |
+| `azure-app-onboard` | Azure | End-to-end orchestrator: from a business idea, app idea, or existing app to running Azure deployment with cost estima  |
+| `azure-app-onboard-prereq` | Azure | Assess whether source code is ready to deploy to Azure — the check BEFORE infrastructure work. Evaluates build health  |
 | `azure-appconfiguration-java` | Azure | Azure App Configuration SDK for Java. Centralized application configuration management with key-value settings, featu  |
 | `azure-appconfiguration-py` | Azure | Azure App Configuration SDK for Python. Use for centralized configuration management, feature flags, and dynamic sett  |
 | `azure-appconfiguration-ts` | Azure | Centralized configuration management with feature flags and dynamic refresh. |
+| `azure-appservice-deploy` | Azure | Code-only deploy to Linux Azure App Service: Python, Node.js, .NET, Java, PHP. WHEN: Flask, Django, FastAPI, Express,  |
+| `azure-blob-storage` | Azure | Store and manage unstructured data with Azure Blob Storage. Create containers, upload and organize blobs, configure a  |
+| `azure-cli` | Azure | The Azure CLI (`az`) manages Microsoft Azure resources from the terminal. Use when the user needs to sign in to Azure  |
+| `azure-cloud-architect` | Azure | Use when designing or costing an Azure architecture (AKS, App Service, Functions, Cosmos DB, Bicep or ARM, Azure DevO  |
+| `azure-cloud-migrate` | Azure | Assess and migrate cross-cloud workloads to Azure with reports and code conversion. Supports Lambda→Functions, Beanst  |
 | `azure-communication-callautomation-java` | Azure | Build server-side call automation workflows including IVR systems, call routing, recording, and AI-powered interactions. |
 | `azure-communication-callingserver-java` | Azure | ⚠️ DEPRECATED: This SDK has been renamed to Call Automation. For new projects, use azure-communication-callautomation  |
 | `azure-communication-chat-java` | Azure | Build real-time chat applications with thread management, messaging, participants, and read receipts. |
 | `azure-communication-common-java` | Azure | Azure Communication Services common utilities for Java. Use when working with CommunicationTokenCredential, user iden  |
 | `azure-communication-sms-java` | Azure | Send SMS messages with Azure Communication Services SMS Java SDK. Use when implementing SMS notifications, alerts, OT  |
+| `azure-compliance` | Azure | Run Azure compliance and security audits with azqr plus Key Vault expiration checks. Covers best-practice assessment,  |
+| `azure-compute` | Azure | Azure VM/VMSS router. WHEN: create / provision / deploy / spin-up VM, recommend VM size, compare VM pricing, VMSS, sc  |
 | `azure-compute-batch-java` | Azure | Azure Batch SDK for Java. Run large-scale parallel and HPC batch jobs with pools, jobs, tasks, and compute nodes. |
 | `azure-containerregistry-py` | Azure | Azure Container Registry SDK for Python. Use for managing container images, artifacts, and repositories. |
+| `azure-cosmos-db` | Azure | Azure Cosmos DB is Microsoft's globally distributed NoSQL database service. Use when someone asks to "set up Cosmos D  |
 | `azure-cosmos-db-py` | Azure | Build production-grade Azure Cosmos DB NoSQL services following clean code, security best practices, and TDD principles. |
 | `azure-cosmos-java` | Azure | Azure Cosmos DB SDK for Java. NoSQL database operations with global distribution, multi-model support, and reactive p  |
 | `azure-cosmos-py` | Azure | Azure Cosmos DB SDK for Python (NoSQL API). Use for document CRUD, queries, containers, and globally distributed data. |
@@ -433,7 +628,10 @@
 | `azure-cosmos-ts` | Azure | Azure Cosmos DB JavaScript/TypeScript SDK (@azure/cosmos) for data plane operations. Use for CRUD operations on docum  |
 | `azure-data-tables-java` | Azure | Build table storage applications using the Azure Tables SDK for Java. Works with both Azure Table Storage and Cosmos   |
 | `azure-data-tables-py` | Azure | Azure Tables SDK for Python (Storage and Cosmos DB). Use for NoSQL key-value storage, entity CRUD, and batch operations. |
+| `azure-deploy` | Azure | Execute Azure deployments for ALREADY-PREPARED applications that have existing .azure/deployment-plan.md and infrastr  |
 | `azure-devops` | Azure | Set up Azure Pipelines for CI/CD, configure build and release pipelines, |
+| `azure-diagnostics` | Azure | Debug Azure production issues using AppLens, Azure Monitor, resource health, and safe triage, including evidence-only  |
+| `azure-enterprise-infra-planner` | Azure | Architect and provision enterprise Azure infrastructure from workload descriptions. For cloud architects and platform  |
 | `azure-eventgrid-dotnet` | Azure | Azure Event Grid SDK for .NET. Client library for publishing and consuming events with Azure Event Grid. Use for even  |
 | `azure-eventgrid-java` | Azure | Build event-driven applications with Azure Event Grid SDK for Java. Use when publishing events, implementing pub/sub   |
 | `azure-eventgrid-py` | Azure | Azure Event Grid SDK for Python. Use for publishing events, handling CloudEvents, and event-driven architectures. |
@@ -456,7 +654,17 @@
 | `azure-keyvault-py` | Azure | Azure Key Vault SDK for Python. Use for secrets, keys, and certificates management with secure storage. |
 | `azure-keyvault-secrets-rust` | Azure | Azure Key Vault Secrets SDK for Rust. Use for storing and retrieving secrets, passwords, and API keys. Triggers: "key  |
 | `azure-keyvault-secrets-ts` | Azure | Manage secrets using Azure Key Vault Secrets SDK for JavaScript (@azure/keyvault-secrets). Use when storing and retri  |
+| `azure-kubernetes` | Azure | Plan, create, and configure production-ready Azure Kubernetes Service (AKS) clusters. Covers Day-0 checklist, SKU sel  |
+| `azure-kubernetes/azure-kubernetes-app-deploy` | Azure | Use when deploying an existing web application or API to an already-running Azure Kubernetes Service cluster. Detects  |
+| `azure-kubernetes/azure-kubernetes-automatic-readiness` | Azure | Assess Kubernetes workloads and cluster configuration for AKS Automatic compatibility. Identifies incompatibilities,   |
+| `azure-kusto` | Azure | Query and analyze data in Azure Data Explorer (Kusto/ADX) using KQL for log analytics, telemetry, and time series ana  |
+| `azure-kusto-graph` | Azure | Build and query Kusto graphs from natural language. Covers transient graphs (make-graph), persistent graph models/sna  |
+| `azure-kusto-irql` | Azure | Compose IRQL (Incident Response Query Language) queries for Kusto cybersecurity investigations. Translates natural la  |
+| `azure-kusto-irql-graph` | Azure | Apply IRQL graph functions to KQL or IRQL query results for Kusto Explorer visualization. Generates Lift_To_Graph map  |
+| `azure-local` | Azure | Plan, deploy, operate, and troubleshoot Azure Local (formerly Azure Stack HCI): sizing and prerequisites, Arc registr  |
+| `azure-local-multi-rack` | Azure | Plan, deploy, operate, and troubleshoot multi-rack (rack scale) deployments of Azure Local — preintegrated racks scal  |
 | `azure-maps-search-dotnet` | Azure | Azure Maps SDK for .NET. Location-based services including geocoding, routing, rendering, geolocation, and weather. U  |
+| `azure-messaging` | Azure | Troubleshoot and resolve issues with Azure Messaging SDKs for Event Hubs and Service Bus. Covers connection failures,  |
 | `azure-messaging-webpubsub-java` | Azure | Build real-time web applications with Azure Web PubSub SDK for Java. Use when implementing WebSocket-based messaging,  |
 | `azure-messaging-webpubsubservice-py` | Azure | Azure Web PubSub Service SDK for Python. Use for real-time messaging, WebSocket connections, and pub/sub patterns. |
 | `azure-mgmt-apicenter-dotnet` | Azure | Azure API Center SDK for .NET. Centralized API inventory management with governance, versioning, and discovery. |
@@ -482,7 +690,12 @@
 | `azure-monitor-query-java` | Azure | Azure Monitor Query SDK for Java. Execute Kusto queries against Log Analytics workspaces and query metrics from Azure  |
 | `azure-monitor-query-py` | Azure | Azure Monitor Query SDK for Python. Use for querying Log Analytics workspaces and Azure Monitor metrics. |
 | `azure-networking` | Azure | Configure Azure VNets, NSGs, and Azure Firewall. Implement hub-spoke |
+| `azure-openai` | Azure | Azure OpenAI is Microsoft's hosted service for OpenAI models (GPT, gpt-image, Whisper, embeddings) on Azure infrastru  |
 | `azure-postgres-ts` | Azure | Connect to Azure Database for PostgreSQL Flexible Server from Node.js/TypeScript using the pg (node-postgres) package. |
+| `azure-prepare` | Azure | Prepare azd-based Azure projects for deployment: generates azure.yaml, infrastructure (Bicep/Terraform), and Dockerfi  |
+| `azure-quotas` | Azure | Check/manage Azure quotas and usage across providers. For deployment planning, capacity validation, region selection.  |
+| `azure-reliability` | Azure | Assess and improve the reliability posture of PaaS Applications (Azure Functions and Azure App Service). Scans deploy  |
+| `azure-resource-lookup` | Azure | List, find, and show Azure resources across subscriptions or resource groups. Handles prompts like \"list the website  |
 | `azure-resource-manager-cosmosdb-dotnet` | Azure | Azure Resource Manager SDK for Cosmos DB in .NET. |
 | `azure-resource-manager-durabletask-dotnet` | Azure | Azure Resource Manager SDK for Durable Task Scheduler in .NET. |
 | `azure-resource-manager-mysql-dotnet` | Azure | Azure MySQL Flexible Server SDK for .NET. Database management for MySQL Flexible Server deployments. |
@@ -490,9 +703,11 @@
 | `azure-resource-manager-postgresql-dotnet` | Azure | Azure PostgreSQL Flexible Server SDK for .NET. Database management for PostgreSQL Flexible Server deployments. |
 | `azure-resource-manager-redis-dotnet` | Azure | Azure Resource Manager SDK for Redis in .NET. |
 | `azure-resource-manager-sql-dotnet` | Azure | Azure Resource Manager SDK for Azure SQL in .NET. |
+| `azure-resource-visualizer` | Azure | Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between i  |
 | `azure-search-documents-dotnet` | Azure | Azure AI Search SDK for .NET (Azure.Search.Documents). Use for building search applications with full-text, vector, s  |
 | `azure-search-documents-py` | Azure | Azure AI Search SDK for Python. Use for vector search, hybrid search, semantic ranking, indexing, and skillsets. |
 | `azure-search-documents-ts` | Azure | Build search applications with vector, hybrid, and semantic search capabilities. |
+| `azure-search-nav` | Azure | Builds an Azure portal deep link to a specific blade/menu item for supported Microsoft.ContainerService, Microsoft.Ku  |
 | `azure-security-keyvault-keys-dotnet` | Azure | Azure Key Vault Keys SDK for .NET. Client library for managing cryptographic keys in Azure Key Vault and Managed HSM.  |
 | `azure-security-keyvault-keys-java` | Azure | Azure Key Vault Keys Java SDK for cryptographic key management. Use when creating, managing, or using RSA/EC keys, pe  |
 | `azure-security-keyvault-secrets-java` | Azure | Azure Key Vault Secrets Java SDK for secret management. Use when storing, retrieving, or managing passwords, API keys  |
@@ -502,6 +717,7 @@
 | `azure-servicebus-ts` | Azure | Enterprise messaging with queues, topics, and subscriptions. |
 | `azure-speech-to-text-rest-py` | Azure | Azure Speech to Text REST API for short audio (Python). Use for simple speech recognition of audio files up to 60 sec  |
 | `azure-sql` | Azure | Provision Azure SQL Database and Cosmos DB. Configure security, backups, |
+| `azure-storage` | Azure | Azure Storage Services including Blob Storage, File Shares, Queue Storage, Table Storage, and Data Lake. Answers ques  |
 | `azure-storage-blob-java` | Azure | Build blob storage applications using the Azure Storage Blob SDK for Java. |
 | `azure-storage-blob-py` | Azure | Azure Blob Storage SDK for Python. Use for uploading, downloading, listing blobs, managing containers, and blob lifec  |
 | `azure-storage-blob-rust` | Azure | Azure Blob Storage SDK for Rust. Use for uploading, downloading, and managing blobs and containers. |
@@ -512,15 +728,21 @@
 | `azure-storage-queue-py` | Azure | Azure Queue Storage SDK for Python. Use for reliable message queuing, task distribution, and asynchronous processing. |
 | `azure-storage-queue-rust` | Azure | Azure Queue Storage library for Rust. Send, receive, and manage queue messages. Triggers: "queue storage rust", "Queu  |
 | `azure-storage-queue-ts` | Azure | Azure Queue Storage JavaScript/TypeScript SDK (@azure/storage-queue) for message queue operations. Use for sending, r  |
+| `azure-support` | Azure | Run a structured Azure support session: check Service Health and Resource Health for outages, hand off diagnosis to a  |
+| `azure-upgrade` | Azure | Assess and upgrade Azure workloads between plans, tiers, or SKUs, or modernize Azure SDK dependencies in source code.  |
+| `azure-validate` | Azure | Pre-deployment validation for Azure readiness. Run deep checks on configuration, infrastructure (Bicep or Terraform),  |
 | `azure-vms` | Azure | Manage Azure Virtual Machines and scale sets. Configure availability |
 | `azure-web-pubsub-ts` | Azure | Real-time messaging with WebSocket connections and pub/sub patterns. |
 | `b2b-hiring-intent-radar` | General & Miscellaneous | Query public read-only ATS feeds across 9 platforms to extract company tech-stack signals, disclosed salary bands, an  |
 | `b2b-lead-github-hn-data-intel` | Automation & Integrations | Use when enriching B2B company domains, extracting Hacker News hiring leads, finding GitHub maintainers, monitoring s  |
+| `babylonjs` | Game Development | Babylon.js is an open-source 3D engine for the browser that renders with WebGL or WebGPU and includes a scene graph,   |
 | `babysit-pr` | General & Miscellaneous | Babysit a pull request through its bot review rounds: verify, fix, reply, |
 | `backend-architect` | Backend & API | Expert backend architect specializing in scalable API design, microservices architecture, and distributed systems. |
 | `backend-dev-guidelines` | Database | You are a senior backend engineer operating production-grade services under strict architectural and reliability cons  |
 | `backend-development-feature-development` | Backend & API | Orchestrate end-to-end backend feature development from requirements to deployment. Use when coordinating multi-phase  |
+| `backend-patterns` | Database | Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express  |
 | `backend-security-coder` | Security & Pentesting | Expert in secure backend coding practices specializing in input validation, authentication, and API security. Use PRO  |
+| `backend-to-frontend-handoff-docs` | Automation & Integrations | Create API handoff documentation for frontend developers. Use when backend work is complete and needs to be documente  |
 | `backlink-idea-generator` | General & Miscellaneous | Backlink Idea Generator. Use when working with site topic and target audience. |
 | `backlink-tracking-template-generator` | General & Miscellaneous | Backlink Tracking Template Generator. Use when working with tracking goal; existing rows optional. |
 | `backlinks` | General & Miscellaneous | Get a website its first backlinks: pick sites that fit, write each listing, keep a tracker in the repository and chec  |
@@ -536,10 +758,12 @@
 | `basecamp-automation` | Automation & Integrations | Automate Basecamp project management, to-dos, messages, people, and to-do list organization via Rube MCP (Composio).   |
 | `baseguard` | General & Miscellaneous | Inspect public token contracts through the free BaseGuard lookup and report risk indicators and uncertainty. |
 | `baseline-ui` | Frontend & UI | Validates animation durations, enforces typography scale, checks component accessibility, and prevents layout anti-pa  |
+| `baserow` | Database | Build database-powered applications with Baserow, the open-source no-code database. Use when a user asks to create sp  |
 | `bash-defensive-patterns` | DevOps & CI/CD | Master defensive Bash programming techniques for production-grade scripts. Use when writing robust shell scripts, CI/  |
 | `bash-linux` | General & Miscellaneous | Bash/Linux terminal patterns. Critical commands, piping, error handling, scripting. Use when working on macOS or Linu  |
 | `bash-pro` | DevOps & CI/CD | Master of defensive Bash scripting for production automation, CI/CD |
 | `bash-scripting` | Productivity & Workflow | Bash scripting workflow for creating production-ready shell scripts with defensive patterns, error handling, and test  |
+| `batch-processor` | General & Miscellaneous | Process multiple documents in bulk with parallel execution. Use when a user asks to batch process files, convert many  |
 | `bats-testing-patterns` | DevOps & CI/CD | Master Bash Automated Testing System (Bats) for comprehensive shell script testing. Use when writing tests for shell   |
 | `battle-training-compete` | Automation & Integrations | Enter a bot in the battle.training arena: write a JavaScript controller, test it locally, upload it via REST or MCP,   |
 | `battlecard` | Product Management | This skill should be used when the user asks to \"battlecard\". Create a sales-ready competitive battlecard. |
@@ -557,24 +781,45 @@
 | `bebee-jobs-salaries` | Automation & Integrations | Query read-only salary benchmarks, city purchasing power, skill premiums, take-home models, and job links across 99 c  |
 | `before-you-build` | General & Miscellaneous | Review product risk before coding by checking demand, alternatives, channels, switching costs, and failure signals. |
 | `behavioral-modes` | General & Miscellaneous | AI operational modes (brainstorm, implement, debug, review, teach, ship, orchestrate). Use to adapt behavior based on  |
+| `behuman` | General & Miscellaneous | Reply like a real person, direct and warm, without lists or hedging. Use whenever the user says you sound robotic, as  |
+| `benchling-integration` | Automation & Integrations | Benchling Python SDK and REST API integration for registry entities, inventory, ELN entries, workflows, Benchling App  |
+| `benchmark` | General & Miscellaneous | Web performance regression detection. Use for: web performance benchmark, check page speed. (gstack) |
+| `benchmark-methodology` | General & Miscellaneous | Score a scoped competitor set into comparable profile cards: nine weighted dimensions (positioning, voice, visual cra  |
+| `benchmark-models` | General & Miscellaneous | Cross-model benchmark for gstack skills. Use for: cross model benchmark, compare claude gpt gemini. (gstack) |
+| `benchmark-optimization-loop` | Testing & QA | Turn a user's improvement goal into a bounded benchmark-guided loop: define success and hard constraints, establish a  |
+| `bengali-nlp` | General & Miscellaneous | Bengali (Bangla) text processing patterns including Unicode normalization, script detection, tokenization, conjunct h  |
 | `better-accessibility` | General & Miscellaneous | Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and  |
+| `better-auth` | Languages: TypeScript/JavaScript | Add authentication to any framework with Better Auth. Use when a user asks to implement auth, set up login/signup, ad  |
 | `better-colors` | General & Miscellaneous | Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measur  |
 | `better-interface` | General & Miscellaneous | Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color and UI polish, and  |
 | `better-layout` | General & Miscellaneous | Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when  |
 | `better-typography` | General & Miscellaneous | Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctua  |
 | `better-ui` | General & Miscellaneous | Polishes surfaces, icons and motion with exact values for border radius, optical alignment, shadows, icon states and   |
 | `better-writing` | General & Miscellaneous | Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the produc  |
+| `betterstack` | DevOps & CI/CD | Better Stack (formerly Better Uptime + Logtail) is an observability platform that combines uptime monitoring, log man  |
+| `bevy` | Languages: Rust | Bevy is a data-driven game engine for Rust built on an Entity Component System (ECS), for 2D and 3D games on desktop   |
 | `bevy-ecs` | Languages: Rust | Builds and debugs Bevy 0.20 games in Rust: components, Query and Commands systems, schedules, States, observers and h  |
 | `bevy-ecs-expert` | Languages: Rust | Master Bevy's Entity Component System (ECS) in Rust, covering Systems, Queries, Resources, and parallel scheduling. |
+| `bgpt-paper-search` | General & Miscellaneous | Searches BGPT scientific papers by topic or DOI and retrieves claim-level evidence extracted from full text, includin  |
+| `bids` | Legal & Compliance | Organizes, queries, validates, and converts Brain Imaging Data Structure (BIDS) datasets. Supports organizing neurosc  |
+| `bifrost` | Automation & Integrations | Bifrost is an open-source, self-hosted AI gateway that puts 20+ LLM providers (OpenAI, Anthropic, AWS Bedrock, Google  |
 | `bifrost-gateway` | Automation & Integrations | Run and configure Bifrost, the open-source AI gateway: one OpenAI-compatible API for 20+ LLM providers with fallbacks  |
+| `bigcommerce` | Backend & API | BigCommerce is a hosted e-commerce platform with REST and GraphQL APIs for headless storefronts. Use when a user asks  |
+| `bigquery-basics` | Database | Manages datasets, tables, and jobs in BigQuery, and integrates with BigQuery ML and Gemini for advanced data analytic  |
 | `bilig-workpaper` | Automation & Integrations | Use formula-backed WorkPaper JSON and MCP tools for agent spreadsheet tasks without driving Excel or a browser UI. |
 | `bill-gates` | General & Miscellaneous | Agente que simula Bill Gates — cofundador da Microsoft, arquiteto da industria de software comercial, estrategista te  |
 | `billing-automation` | Automation & Integrations | Master automated billing systems including recurring billing, invoice generation, dunning management, proration, and   |
 | `binary-analysis-patterns` | General & Miscellaneous | Comprehensive patterns and techniques for analyzing compiled binaries, understanding assembly code, and reconstructin  |
 | `binary-diff` | Database | Cross-version binary symbol migration: diff updated binaries, recover function names without PDBs, and propagate anno  |
+| `biome` | Languages: TypeScript/JavaScript | Biome is a single Rust-based tool that formats code and lints JavaScript, TypeScript, JSX, JSON and CSS, and sorts im  |
 | `biome-toolchain` | General & Miscellaneous | Configure, run, and migrate JS/TS projects to Biome v2 formatting and linting. Separate safe from unsafe fixes, scope  |
+| `biomni` | AI & LLM | Autonomous biomedical AI agent framework for executing complex research tasks across genomics, drug discovery, molecu  |
 | `biopython` | Database | Biopython is a comprehensive set of freely available Python tools for biological computation. It provides functionali  |
+| `biorxiv-database` | Database | Efficient database search tool for bioRxiv preprint server. Use this skill when searching for life sciences preprints  |
+| `bioservices` | Database | Provides a Python interface to bioinformatics services including UniProt, KEGG, ChEMBL, Reactome, QuickGO, and UniChe  |
+| `bitbucket` | DevOps & CI/CD | Manage repositories, pipelines, and code review with Bitbucket Cloud. Use when a user asks to set up Bitbucket reposi  |
 | `bitbucket-automation` | Automation & Integrations | Automate Bitbucket repositories, pull requests, branches, issues, and workspace management via Rube MCP (Composio). A  |
+| `blender-addon-dev` | Languages: Python | Build custom Blender add-ons with Python. Use when the user wants to create a Blender add-on, register operators, bui  |
 | `blender-analog-found-footage-horror` | General & Miscellaneous | Analog, VHS, CRT, and found-footage horror aesthetics for Blender shots including camera imperfections and documentar  |
 | `blender-animation` | Automation & Integrations | Game-ready animation in Blender including walk/run/idle cycles, combat, mechanical animation, camera animation, const  |
 | `blender-anime-style` | General & Miscellaneous | Anime and cel-shaded art direction for Blender with hard color breaks, toon shaders, clean silhouettes, and anime pro  |
@@ -620,6 +865,7 @@
 | `blender-genre-survival` | General & Miscellaneous | Art direction for survival and survival-horror gameplay spaces in Blender emphasizing resource props, crafting readab  |
 | `blender-geometry-nodes` | Automation & Integrations | Blender Geometry Nodes for procedural modeling, scatter systems, vegetation, buildings, pipes, cables, and reusable n  |
 | `blender-godot-export` | Automation & Integrations | Godot-specific Blender export favoring GLTF/GLB with correct scale, materials, animation clips, and collision shapes   |
+| `blender-grease-pencil` | Languages: Python | Create 2D art and animation in Blender using Grease Pencil and Python. Use when the user wants to draw strokes progra  |
 | `blender-hair-groom` | Automation & Integrations | Hair and fur grooming in Blender using curves, particle hair, geometry nodes, and game hair-card workflows. Use for c  |
 | `blender-hand-painted-style` | General & Miscellaneous | Hand-painted texture art direction for Blender with brushwork albedo, soft value transitions, and stylized PBR restra  |
 | `blender-hard-surface` | Automation & Integrations | AAA hard surface modeling for sci-fi, industrial, military, vehicles, weapons, robotics, and mechanical props. Use fo  |
@@ -640,6 +886,8 @@
 | `blender-meshy-3d` | General & Miscellaneous | Use when generating a Blender asset from a prompt or images with Meshy, or retexturing an existing model. Invoke for   |
 | `blender-minimalist-style` | General & Miscellaneous | Minimalist and abstract-leaning art direction for Blender with reduced forms, limited palettes, and negative space. |
 | `blender-modeler` | Automation & Integrations | Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scene organization. U  |
+| `blender-motion-capture` | Languages: Python | Automate motion capture and tracking workflows in Blender with Python. Use when the user wants to import BVH or FBX m  |
+| `blender-motion-state-inspection` | General & Miscellaneous | Inspects Blender characters, rigs, poses, animation retargeting, ground contact, facing direction, or model-vs-motion  |
 | `blender-neon-retrofuturism` | General & Miscellaneous | Neon, vaporwave, synthwave, and retrofuturistic mood/art direction for Blender with grid horizons, chrome, and dusk p  |
 | `blender-noir-style` | General & Miscellaneous | Noir art direction for Blender with high-contrast lighting, wet streets, silhouettes, and monochrome or limited-color  |
 | `blender-painterly-style` | General & Miscellaneous | Painterly art direction spanning watercolor and oil-painting looks for Blender using soft edges, pigment texture, and  |
@@ -650,6 +898,7 @@
 | `blender-psx-horror-style` | General & Miscellaneous | PS1/PSX-era horror art direction combining low-poly affine textures, limited color depth, fog, and psychological horr  |
 | `blender-qa-review` | Automation & Integrations | Production QA gate for Blender assets using viewport screenshots, validation checklists, naming audits, and ship/no-s  |
 | `blender-realistic-style` | Game Development | Photorealistic AAA art direction for Blender including photogrammetry cleanup, real-world scale, high-poly workflows,  |
+| `blender-render-automation` | Automation & Integrations | Automate Blender rendering from the command line. Use when the user wants to set up renders, batch render scenes, con  |
 | `blender-rendering` | Automation & Integrations | Blender rendering with Cycles and Eevee including sampling, denoising, camera setup, render passes, color management,  |
 | `blender-retopology` | Automation & Integrations | Production retopology for animation-ready, low-poly, quad-dominant meshes with proper edge loops and efficient polygo  |
 | `blender-retro-16bit-style` | General & Miscellaneous | Retro 16-bit art direction for Blender-assisted SNES/Genesis-era color richness, dither cues, and sprite-like clarity. |
@@ -657,6 +906,7 @@
 | `blender-rigging` | Automation & Integrations | Production rigging in Blender with armatures, IK/FK, constraints, weight painting, mechanical rigs, facial rigs, and   |
 | `blender-scene-assembly` | Automation & Integrations | Large scene layout in Blender with collections, linking, overrides, streaming-friendly organization, and set assembly  |
 | `blender-sci-fi-punk-worlds` | General & Miscellaneous | Sci-fi and punk world art direction for Blender including hard sci-fi, space, cyberpunk, steampunk, dieselpunk, atomp  |
+| `blender-scripting` | Automation & Integrations | Write and run Blender Python scripts for 3D automation and procedural modeling. Use when the user wants to automate B  |
 | `blender-sculpting` | Automation & Integrations | Blender sculpting for organic and hard surface detail using Dyntopo, multiresolution, brushes, alpha workflow, wrinkl  |
 | `blender-set-dressing` | Automation & Integrations | Set dressing and environmental storytelling placement for interiors and exteriors using prop density, narrative clust  |
 | `blender-stop-motion-craft-style` | General & Miscellaneous | Stop-motion and craft aesthetics for Blender including claymation, paper craft, and handmade physical-material cues. |
@@ -672,7 +922,9 @@
 | `blender-vfx-fx` | Automation & Integrations | Cinematic and game VFX in Blender including smoke, fire, particles, trails, and Geometry Nodes FX setups via MCP. |
 | `blender-visual-console-eras` | General & Miscellaneous | Visual era art direction for Blender covering PS1–PS5 stylistic cues, retro arcade, DOS, CRT, VHS, and film-grain pre  |
 | `blender-voxel-style` | Game Development | Voxel and Minecraft-adjacent art direction for Blender with block grid modeling, limited palettes, and chunk-friendly  |
+| `blender-vse-pipeline` | Languages: Python | Automate video editing in Blender's Video Sequence Editor with Python. Use when the user wants to add video, image, o  |
 | `blenderapi-cycles-render` | Automation & Integrations | Render a Blender .blend scene with Cycles on a remote GPU through the BlenderAPI MCP server, with a quote and hard sp  |
+| `bleu` | AI & LLM | Use this skill whenever a developer wants to turn an idea into a complete, production-ready, end-to-end system plan B  |
 | `blitz-copy` | General & Miscellaneous | Draft landing-page headlines, email openings, social hooks or titles using a hook, concrete surprise and relevant pay  |
 | `blitz-seo` | SEO & Marketing | Plan a 30-day SEO sprint for one existing commercial page with search-intent checks, relevant internal links, first-h  |
 | `block-ai-scrapers` | Automation & Integrations | Protect authorized web routes against abusive automation with scoped rate limits, verified crawler handling and rollb  |
@@ -680,13 +932,23 @@
 | `blockchain-developer` | Blockchain & Web3 | Build production-ready Web3 applications, smart contracts, and decentralized systems. Implements DeFi protocols, NFT   |
 | `blockrun` | General & Miscellaneous | BlockRun works with Claude Code and Google Antigravity. |
 | `blockvectra-docs` | Automation & Integrations | Answer BlockVectra RPC, indexed-data, and Robinhood Chain integration questions from cited documentation. Use for sou  |
+| `blog-article-design` | General & Miscellaneous | Design and implement high-quality blog post and article page layouts with professional typography, spacing, and visua  |
 | `blog-refresher` | General & Miscellaneous | Refresh and improve existing blog posts to outrank competitors using a 6-phase content audit and SERP gap analysis. U  |
 | `blog-title-generator` | General & Miscellaneous | Blog Title Generator. Use when working with topic or page summary. |
 | `blog-writing-guide` | Productivity & Workflow | This skill enforces Sentry's blog writing standards across every post — whether you're helping an engineer write thei  |
 | `blue-green-deploy` | DevOps & CI/CD | Configure zero-downtime deployment strategies including blue-green, canary, |
 | `bluebook-writing` | General & Miscellaneous | Write design-reading books and articles in plain language with a two-layer skeleton: a zero-terminology everyday stor  |
 | `blueprint` | AI & LLM | Turn a one-line objective into a step-by-step construction plan any coding agent can execute cold. Each step has a se  |
+| `bmad-method` | AI & LLM | BMad Method installs a set of agile planning and delivery skills (product brief, PRD, architecture, epics and stories  |
+| `board` | General & Miscellaneous | Use to post or read messages on the AgentHub coordination board between competing agents. |
+| `board-deck-builder` | General & Miscellaneous | Use when building a board deck, investor update or QBR from all C-suite perspectives. Structures the narrative and ho  |
 | `board-governance` | General & Miscellaneous | Board and governance register: meeting date, agenda, decision, resolution number, vote result, action owner and due d  |
+| `board-meeting` | General & Miscellaneous | Use for /c-level-agents:boardroom or a strategic question that needs a structured multi-executive deliberation. Runs   |
+| `board-prep` | General & Miscellaneous | Use before a board meeting, investor update or fundraising pitch where the numbers will be challenged. Drills numbers  |
+| `boardroom` | General & Miscellaneous | Use for /c-level-agents:boardroom, or a decision spanning several executive domains (a pricing change, raise vs cut).  |
+| `bolt` | Database | Bolt (bolt.new, by StackBlitz) is an AI app builder that turns a text prompt into a working web or mobile app, with b  |
+| `book-to-skill` | AI & LLM | Use when turning a book, docs folder or spec collection (PDF, EPUB, DOCX, HTML, Markdown) into an agent skill, before  |
+| `bookkeeping-automation` | Automation & Integrations | Automate bookkeeping workflows by parsing bank statements (CSV/OFX/QIF), categorizing transactions using rules or an   |
 | `boost-asio-pro` | General & Miscellaneous | Use when writing asynchronous C++ networking code with Boost.Asio or standalone Asio — TCP/UDP servers and clients, S  |
 | `boring-marketing-ads-incrementality-check` | SEO & Marketing | Design a matched ad pause test using call or sales logs. |
 | `boring-marketing-ai-search` | SEO & Marketing | Audit and improve a brand's citations in AI search results. |
@@ -732,22 +994,32 @@
 | `brainstorm-ideas-new` | Product Management | This skill should be used when the user asks to \"brainstorm ideas new\". Brainstorm feature ideas for a new product   |
 | `brainstorm-okrs` | Product Management | This skill should be used when the user asks to \"brainstorm okrs\". Brainstorm team-level OKRs aligned with company   |
 | `brainstorming` | Architecture & Design Patterns | Use before creative or constructive work (features, architecture, behavior). Transforms vague ideas into validated de  |
+| `braintrust` | AI & LLM | Braintrust is a hosted platform for evaluating and tracing LLM applications: it runs a task over a dataset, scores th  |
+| `brand-discovery` | SEO & Marketing | Run a structured, resumable multi-session brand identity interview across 8 modules (purpose, positioning, audience,   |
 | `brand-growth-system-builder` | SEO & Marketing | Route requests across 13 brand and growth modules. Use when an SME needs help choosing branding, website, local SEO,   |
 | `brand-guidelines` | SEO & Marketing | Write copy following Sentry brand guidelines. Use when writing UI text, error messages, empty states, onboarding flow  |
 | `brand-guidelines-anthropic` | SEO & Marketing | To access Anthropic's official brand identity and style resources, use this skill. |
-| `brand-guidelines-community` | SEO & Marketing | To access Anthropic's official brand identity and style resources, use this skill. |
 | `brand-kit-print-collateral` | SEO & Marketing | Print collateral spec: item, finished/trim size and artwork size including bleed, bleed, colour mode, stock and GSM,   |
 | `brand-motion-guidelines` | SEO & Marketing | Use for brand motion guidelines requests such as “write motion guidelines”, “create a brand motion system”. |
 | `brand-perception-psychologist` | SEO & Marketing | One sentence - what this skill does and when to invoke it |
 | `brand-templates` | SEO & Marketing | Make an email, page or social image from a team's brand template with Hyper Elements, or write a template from a bran  |
 | `brand-vibes` | SEO & Marketing | Apply a company's design language to a site from 66 brand profiles, or extract a brand's DNA into semantic tokens for  |
+| `brand-voice` | SEO & Marketing | Build a source-derived writing style profile from real posts, essays, launch notes, docs, or site copy, then reuse th  |
 | `brave-man` | AI & LLM | Runs a structured clarifying interview for new project requests before building. Instead of writing code, it outputs   |
+| `breach-data` | Backend & API | Checks whether email addresses, domains and passwords appear in known data breaches using the Have I Been Pwned (HIBP  |
 | `break` | General & Miscellaneous | Renders a component you choose under every scenario that can reach it on a temporary page and stress tests it. |
 | `break-ai-fix-loops` | General & Miscellaneous | Stop ineffective AI coding repair loops with stable failure fingerprints, a three-attempt budget, real-path proof, ne  |
 | `break-ui` | Testing & QA | Stress-test a component with realistic worst-case data through a development-only fixture toggle and report verified   |
+| `breakdown-diagnosis` | Testing & QA | When a machine goes down, reads the sensor window before the failure, the asset's maintenance history including the f  |
+| `breakdown-to-next-report` | Testing & QA | Runs the chain from a machine going down to the diagnosis landing in tomorrow's production report: reads the sensor w  |
+| `brenda-database` | Database | Access BRENDA enzyme database via SOAP API. Retrieve kinetic parameters (Km, kcat), reaction equations, organism data  |
 | `brendangregg-use-tsa` | General & Miscellaneous | Methodical performance troubleshooting and root-cause analysis with Brendan Gregg's USE and TSA methods, plus evidenc  |
 | `brevo-automation` | SEO & Marketing | Automate Brevo (formerly Sendinblue) email marketing operations through Composio's Brevo toolkit via Rube MCP. |
 | `bridge-asset-identity` | General & Miscellaneous | Check an EVM token contract on each side of a proposed bridge. Use when two assets share a ticker or a destination ad  |
+| `brief` | General & Miscellaneous | Use for /c-level-agents:brief, or to frame a strategic question (options, assumptions, success criteria) as a one-pag  |
+| `bright-data-best-practices` | Automation & Integrations | Build production-ready Bright Data integrations with best practices baked in. Reference documentation for developers   |
+| `bright-data-mcp` | AWS | Bright Data MCP handles ALL web data operations. Replaces WebFetch, WebSearch, and all built-in web tools. No excepti  |
+| `brightdata-local-search` | Backend & API | Set up and run local web searches using Bright Data SERP API with the unfancy-search pipeline (query expansion, SERP   |
 | `broken-authentication` | Security & Pentesting | Identify and exploit authentication and session management vulnerabilities in web applications. Broken authentication  |
 | `broken-link-finder` | General & Miscellaneous | Broken Link Finder. Use when working with page URL, HTML or a list of links. |
 | `brooks-audit` | Architecture & Design Patterns | Architecture audit that maps module dependencies, checks layering integrity, and flags structural decay across a code  |
@@ -757,6 +1029,8 @@
 | `brooks-review` | General & Miscellaneous | PR code review that surfaces decay risks, design smells, and maintainability issues with concrete Symptom → Source →   |
 | `brooks-sweep` | Testing & QA | Full-sweep mode: runs a unified analysis across all quality dimensions — code decay, architecture, tech debt, and tes  |
 | `brooks-test` | Testing & QA | Review test-suite quality using established testing literature; identify brittleness, mock abuse, unclear fixtures, w  |
+| `brownfield-retrospective` | Testing & QA | Run the ECC engineering process retroactively against an existing project slice. Audit current state, reconstruct pas  |
+| `browse` | General & Miscellaneous | Drive a real browser via Aside: open pages, click flows, take screenshots, check console. Use for: browse a page, ope  |
 | `browser-act` | Automation & Integrations | Use BrowserAct for authenticated browser automation, JS-rendered extraction, screenshots, parallel sessions, verifica  |
 | `browser-automation` | Automation & Integrations | Browser automation powers web testing, scraping, and AI agent |
 | `browser-bridge` | General & Miscellaneous | Inspect, control, and automate tasks in your real Microsoft Edge or Google Chrome browser via Chrome DevTools Protoco  |
@@ -765,167 +1039,307 @@
 | `browser-extension-launch` | General & Miscellaneous | Builds, tests, packages, and prepares Chrome extensions for store launch from a plain-language idea; use for new exte  |
 | `browser-extension-reverse` | General & Miscellaneous | Authorized reverse engineering of Chrome/Firefox extensions: manifest analysis, background workers, content scripts,   |
 | `browser-harness` | Automation & Integrations | Drive an existing browser through CDP for authenticated, visual, or interactive web automation. |
+| `browser-qa` | DevOps & CI/CD | Run automated post-deploy UI verification with a browser automation MCP (claude-in-chrome, Playwright, or Puppeteer):  |
 | `browser-testing-with-devtools` | Automation & Integrations | Test browser apps with Chrome DevTools MCP by inspecting live DOM, console logs, network traffic, screenshots, access  |
+| `browser-use` | Languages: Python | Browser Use is an open-source Python library that lets an LLM agent drive a real browser to navigate sites, fill form  |
+| `browserbase` | Automation & Integrations | Browserbase runs managed headless Chromium sessions in the cloud, so browser automation, AI agents and scraping jobs   |
+| `browserstack` | Testing & QA | Use when running Playwright tests on BrowserStack or across a browser matrix ('browserstack', 'cross-browser', 'test   |
+| `bruno` | Backend & API | Tests and debugs APIs with Bruno, the open-source API client that keeps collections as plain files in a Git repositor  |
 | `btai` | AI & LLM | Install and run tested one-shot CLI tools for document and data chores through the btai command. Use when the agent m  |
 | `buddy-program-manager` | General & Miscellaneous | Buddy programme register: new hire, assigned buddy, department, start and end dates, check-ins planned and done, and   |
 | `budget-cash-flow` | General & Miscellaneous | Budget against actual by department, category and period, with budget and actual amounts, variance, percentage used a  |
+| `budibase` | DevOps & CI/CD | Budibase is an open-source platform for building internal tools, workflow automations and AI agents on top of your ow  |
 | `bug-bounty` | Productivity & Workflow | Complete bug bounty workflow |
 | `bug-hunt-swarm` | AI & LLM | Parallel read-only multi-agent root-cause investigation for bugs, regressions, crashes, flaky behavior, or unexplaine  |
 | `bug-hunter` | General & Miscellaneous | Systematically finds and fixes bugs using proven debugging techniques. Traces from symptoms to root cause, implements  |
 | `bugcrowd-reporting` | General & Miscellaneous | Bugcrowd-specific reporting tactics complementing report-writing |
 | `bugs-are-annoying` | Security & Pentesting | Adversarial code auditor that hunts down bugs, logic errors, and security flaws. Use for deep correctness passes, not  |
 | `build` | General & Miscellaneous | build |
+| `build-check` | General & Miscellaneous | Use when coding: run every check CI runs on a pull request, here, until green. Use for: run the checks, make the test  |
 | `build-design` | General & Miscellaneous | Builds UI from a Figma file or a design image so it matches the design, using the project's existing tokens and compo  |
+| `build-mcp-app` | Automation & Integrations | This skill should be used when the user wants to build an "MCP app", add "interactive UI" or "widgets" to an MCP serv  |
+| `build-mcp-server` | Automation & Integrations | This skill should be used when the user asks to "build an MCP server", "create an MCP", "make an MCP integration", "w  |
+| `build-mcpb` | Automation & Integrations | This skill should be used when the user wants to "package an MCP server", "bundle an MCP", "make an MCPB", "ship a lo  |
 | `build-ui` | Productivity & Workflow | Step-by-step workflow for UI work: read the project, follow the plan for the job (new screen, dashboard, polish, simp  |
+| `building-blog` | SEO & Marketing | Use when adding a blog to a Next.js + Sanity site, building a blog section from scratch, integrating Sanity CMS for e  |
 | `building-native-ui` | Mobile | Complete guide for building beautiful apps with Expo Router. Covers fundamentals, styling, components, navigation, an  |
+| `building-spec` | General & Miscellaneous | Read and apply a project-specific BUILDING_SPEC.md or DIMENSIONS.md file before generating any architectural elements  |
+| `bulk-rnaseq` | General & Miscellaneous | Prepares bulk RNA-seq FASTQ, Salmon, STAR or featureCounts output for gene-level differential expression. Covers nf-c  |
+| `bull-mq` | Backend & API | Runs background jobs in Node.js with BullMQ, a job queue library backed by Redis (or PostgreSQL since v6): delayed an  |
 | `bulletmind` | General & Miscellaneous | Convert input into clean, structured, hierarchical bullet points for summarization, note-taking, and structured think  |
 | `bullmq-specialist` | General & Miscellaneous | BullMQ expert for Redis-backed job queues, background processing, |
 | `bumblebee` | Automation & Integrations | Run Bumblebee supply-chain inventory and exposure scans on macOS/Linux to detect compromised packages, extensions, an  |
 | `bump-tools-mcp` | Automation & Integrations | Run 36 deterministic audio mastering, LUFS metering, Track Report, stem prep, royalty CSV audit, DJ/guitar rig & MIDI  |
+| `bun` | Languages: TypeScript/JavaScript | Assists with using Bun as an all-in-one JavaScript/TypeScript runtime, package manager, bundler, and test runner. Use  |
 | `bun-development` | Languages: TypeScript/JavaScript | Fast, modern JavaScript/TypeScript development with the Bun runtime, inspired by [oven-sh/bun](https://github.com/ove  |
+| `bun-runtime` | Languages: TypeScript/JavaScript | Bun — fast all-in-one JavaScript runtime, bundler, test runner, and package manager. Use when speeding up Node.js pro  |
+| `burp-suite` | Security & Pentesting | Test web application security with Burp Suite. Use when a user asks to intercept HTTP traffic, test for web vulnerabi  |
 | `burp-suite-testing` | Security & Pentesting | Execute comprehensive web application security testing using Burp Suite's integrated toolset, including HTTP traffic   |
 | `burpsuite-project-parser` | Security & Pentesting | Searches and explores Burp Suite project files (.burp) from the command line. Use when searching response headers or   |
 | `busabase` | General & Miscellaneous | Use when managing Busabase workspace records, knowledge, apps, or skills through permission-aware ChangeRequests with  |
 | `business-analyst` | Business & Startup | Master modern business analysis with AI-powered analytics, real-time dashboards, and data-driven insights. Build comp  |
 | `business-continuity` | General & Miscellaneous | Develop business continuity plans and impact analysis. Implement BCP |
 | `business-email-template` | General & Miscellaneous | Business email template register: trigger, sender and recipient type, subject pattern, body structure, personalisatio  |
+| `business-finance-fundamentals` | Business & Startup | Understand essential business finance — profit margins, unit economics, cash flow, LTV/CAC, and the 4 methods to incr  |
+| `business-growth-skills` | General & Miscellaneous | Use when a growth request needs routing between customer-success-manager, sales-engineer, revenue-operations, contrac  |
+| `business-investment-advisor` | General & Miscellaneous | Use when deciding whether a capital expense is worth it (equipment, property, an acquisition, hiring, technology), or  |
 | `business-model` | Product Management | Generate a Business Model Canvas with all 9 building blocks. Use when creating a business model, documenting how a bu  |
+| `business-name-fit` | SEO & Marketing | Use when naming a company, brand or product, or checking whether a name works abroad, before committing to one. Tests  |
+| `business-operations-skills` | Productivity & Workflow | Route internal operations requests to the right BizOps skill: process, vendors, capacity, internal comms, SOPs, procu  |
 | `business-website-setup` | SEO & Marketing | Website page register: URL, title, meta description, search intent, NAP block, schema type, canonical, indexability a  |
 | `busybox-on-windows` | General & Miscellaneous | How to use a Win32 build of BusyBox to run many of the standard UNIX command line tools on Windows. |
 | `buywhere-product-catalog` | Automation & Integrations | Use BuyWhere's MCP and API surfaces to add product search, price comparison, and deal discovery to AI shopping agents. |
 | `byagent` | AI & LLM | Publish agent-written Markdown or HTML as a shareable link with the byagent CLI, then read readers' line comments bac  |
+| `c-level-agents` | General & Miscellaneous | Use when the founder wants a virtual executive team or a /c-level-agents command. Lists the 13 C-suite agents and 21   |
+| `c-level-skills` | General & Miscellaneous | Find which C-level advisor fits a question: 14 C-suite roles, board meetings, culture, M&A. Use whenever the user ask  |
 | `c-pro` | General & Miscellaneous | Write efficient C code with proper memory management, pointer |
+| `c4-architecture` | Architecture & Design Patterns | Generate architecture documentation using C4 model Mermaid diagrams. Use when asked to create architecture diagrams,   |
 | `c4-architecture-c4-architecture` | Architecture & Design Patterns | Generate comprehensive C4 architecture documentation for an existing repository/codebase using a bottom-up analysis a  |
 | `c4-code` | General & Miscellaneous | Expert C4 Code-level documentation specialist. Analyzes code directories to create comprehensive C4 code-level docume  |
 | `c4-component` | Architecture & Design Patterns | Expert C4 Component-level documentation specialist. Synthesizes C4 Code-level documentation into Component-level arch  |
 | `c4-container` | General & Miscellaneous | Expert C4 Container-level documentation specialist. |
 | `c4-context` | General & Miscellaneous | Expert C4 Context-level documentation specialist. Creates high-level system context diagrams, documents personas, use  |
+| `cache-strategy` | Database | Design and implement caching layers for APIs and web applications using Redis or Memcached. Use when you need to redu  |
+| `caddy` | Backend & API | Caddy is a web server and reverse proxy that obtains and renews HTTPS certificates automatically. Covers reverse prox  |
+| `caio-review` | Backend & API | Use for /c-level-agents:caio-review, or to challenge a plan involving AI (no eval set, API vs fine-tune vs self-host,  |
+| `cal-com` | DevOps & CI/CD | Cal.com is an open-source scheduling platform for booking pages, availability and calendar sync, with an embed, a RES  |
 | `cal-com-automation` | Automation & Integrations | Automate Cal.com tasks via Rube MCP (Composio): manage bookings, check availability, configure webhooks, and handle t  |
+| `calendar-integration` | Automation & Integrations | Integrate with Google Calendar and Microsoft Outlook Calendar for scheduling, event management, and availability trac  |
 | `calendly-automation` | Automation & Integrations | Automate Calendly scheduling, event management, invitee tracking, availability checks, and organization administratio  |
 | `calibrate-first` | Testing & QA | Measure a dataset's detection floor before reading any trading-signal result, pre-register every test, and report too  |
 | `camera-systems` | Game Development | Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow with deadzone and look  |
+| `campaign-analytics` | Data & Analytics | Analyze campaign performance on the user's numbers: ROAS, CPA, ROI, multi-touch attribution and funnel drop-off. Use   |
+| `canary` | DevOps & CI/CD | Post-deploy canary monitoring. Use for: monitor after deploy, canary check. (gstack) |
+| `canary-watch` | DevOps & CI/CD | Monitors and verifies deployed URLs after releases by checking HTTP endpoints, SSE streams, static assets, console er  |
 | `candidate-talent-pool` | General & Miscellaneous | Candidate and prospect pool: contact details, experience, skills, consent status and date, referral source and last c  |
+| `canny` | Backend & API | Canny is a hosted product-feedback tool with feature-request boards, voting, a public roadmap and a changelog. Use wh  |
 | `canonical-tag-checker` | General & Miscellaneous | Canonical Tag Checker. Use when working with HTML and page URL, or accessible page URL. |
 | `canonical-url-builder` | General & Miscellaneous | Canonical URL Builder. Use when working with preferred page URL and duplicate URL variants. |
+| `cantera` | General & Miscellaneous | Runs Cantera homogeneous chemical reactors and evaluates ignition delay with mechanism provenance, conservation check  |
+| `canva` | SEO & Marketing | Automate Canva from an agent — via the AI Connector MCP server (generate, find, edit, export designs in natural langu  |
 | `canva-automation` | SEO & Marketing | Automate Canva tasks via Rube MCP (Composio): designs, exports, folders, brand templates, autofill. Always search too  |
+| `canvas-api` | Backend & API | Draw 2D graphics with the HTML5 Canvas API — shapes, text, images, gradients, transformations, pixel manipulation, an  |
 | `canvas-design` | General & Miscellaneous | These are instructions for creating design philosophies - aesthetic movements that are then EXPRESSED VISUALLY. Outpu  |
+| `capa-officer` | General & Miscellaneous | Use for CAPA work in a medical device QMS: root cause analysis (5-Why, fishbone), corrective action plans, effectiven  |
+| `capacitor` | DevOps & CI/CD | Capacitor is a runtime that packages a web app as a native iOS and Android app and exposes native device APIs to Java  |
+| `capacity-planner` | General & Miscellaneous | Size an ops or support team and plan headcount: Erlang C queue models, utilization risk, hiring order. Use whenever t  |
 | `capacity-workload-planner` | Productivity & Workflow | Weekly capacity and workload register: available and allocated hours, utilisation percentage, over-allocation check a  |
+| `caprover` | DevOps & CI/CD | Expert guidance for CapRover, the open-source PaaS that turns any Linux server into a Heroku-like platform with autom  |
+| `captain` | General & Miscellaneous | Run a crew of coding agents (/crew): one Captain starts workers under a daily spending limit, and each worker lands i  |
 | `caption-animation` | General & Miscellaneous | Use for caption animation requests such as “add animated captions”, “make TikTok captions”. |
+| `capture` | General & Miscellaneous | Use whenever the user unloads a messy brain dump of ideas, tasks and plans ('capture this', 'brain dump', a long unst  |
 | `capturekit-mcp` | Automation & Integrations | Take page screenshots or PDFs, extract page content, metadata and links, or get a page summary through CaptureKit's M  |
 | `carbium-solana-api` | Backend & API | Use Carbium's Solana mainnet API: JSON-RPC, DAS, WebSocket, Yellowstone gRPC, webhooks and swap quotes that return un  |
 | `carbonmark-carbon-retirement` | Backend & API | Price and retire verified carbon credits on Base through Carbonmark's x402 API. Use when a user asks to offset emissi  |
 | `card-game` | Game Development | Designs card games and deckbuilders in any engine: cards as data with one effect interpreter, deck zones, a trigger s  |
+| `cardputer-buddy` | General & Miscellaneous | Iterate on the Cardputer-Adv MicroPython app bundle (Claude Buddy, Snake, Hello) after the device is already provisio  |
+| `career-changer-translator` | General & Miscellaneous | Translate skills from one industry to another and identify transferable skills for career pivots. Use when the user m  |
 | `career-ops` | General & Miscellaneous | Multi-CLI job-search command center: evaluate offers, scan portals, |
+| `careful` | General & Miscellaneous | Safety guardrails for destructive commands (not for general coding cautions). Use for: careful mode, warn before dest  |
 | `cargurus-used-car-listings` | General & Miscellaneous | Collect CarGurus used-car listings in the US, Canada and UK by make, model and location, with price, mileage, deal ra  |
 | `carrier-relationship-management` | General & Miscellaneous | Codified expertise for managing carrier portfolios, negotiating freight rates, tracking carrier performance, allocati  |
 | `case-review` | General & Miscellaneous | Quality-gate review of a reverse-engineering or assessment case package: scope readiness, Evidence-to-Finding-to-Path  |
-| `cc-skill-backend-patterns` | Database | Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express  |
-| `cc-skill-clickhouse-io` | Database | ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance  |
+| `cassandra` | Automation & Integrations | Apache Cassandra is a distributed NoSQL database designed for high availability and linear scalability. Learn CQL (Ca  |
+| `caveman` | General & Miscellaneous | Terse mode: drop filler, articles and pleasantries, keep technical accuracy, about 75% fewer tokens, and stay in it.   |
+| `cc-connect` | Cursor & IDE | Bridge local AI coding agents (Claude Code, Cursor, Gemini CLI, Codex) to messaging platforms (Slack, Telegram, Disco  |
 | `cc-skill-coding-standards` | Frontend & UI | Universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node.js development. |
 | `cc-skill-continuous-learning` | Productivity & Workflow | Development skill from everything-claude-code |
-| `cc-skill-frontend-patterns` | Frontend & UI | Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. |
 | `cc-skill-project-guidelines-example` | Productivity & Workflow | Project Guidelines Skill (Example) |
 | `cc-skill-security-review` | Security & Pentesting | This skill ensures all code follows security best practices and identifies potential vulnerabilities. Use when implem  |
 | `cc-skill-strategic-compact` | Productivity & Workflow | Development skill from everything-claude-code |
 | `ccc` | General & Miscellaneous | Semantic code search over the current repo with the ccc CLI: AST chunks, local or cloud embeddings, incremental index  |
+| `cco-review` | General & Miscellaneous | Challenge a churn, retention, segment or CS hiring plan. Use whenever asked or /c-level-agents:cco-review. |
+| `ccpa-compliance` | Legal & Compliance | Builds California Consumer Privacy Act (CCPA, as amended by CPRA) compliance features: consumer request handling, opt  |
 | `cdk-patterns` | Languages: Python | Common AWS CDK patterns and constructs for building cloud infrastructure with TypeScript, Python, or Java. Use when d  |
 | `cdn-setup` | Cloudflare | Configure CDNs for content delivery. Set up CloudFront, Cloudflare, and |
+| `cdo-review` | Architecture & Design Patterns | Use for /c-level-agents:cdo-review, or to challenge a plan touching training-data rights, data architecture or data m  |
+| `celery` | Backend & API | Celery is a Python distributed task queue: web code puts jobs on a broker (Redis or RabbitMQ) and separate worker pro  |
+| `cellprofiler` | General & Miscellaneous | Runs reproducible CellProfiler microscopy pipelines for nuclear segmentation, cell counts, and per-object fluorescenc  |
+| `cellxgene-census` | General & Miscellaneous | Queries the CZ CELLxGENE Census programmatically for versioned public single-cell and spatial transcriptomics data. U  |
+| `censys` | Observability & Monitoring | Censys search engine for internet-connected hosts, TLS certificates, and web properties. Use when: certificate transp  |
+| `centrifugo` | Mobile | Centrifugo is a self-hosted real-time messaging server: your backend publishes over an HTTP or gRPC API and browsers   |
+| `ceo-advisor` | General & Miscellaneous | Advice for a CEO or founder on running the company: board and investor trouble, raise or cut, strategy bets, org and   |
+| `cerebras` | Backend & API | Cerebras Inference is a hosted LLM API that runs open models on Cerebras wafer-scale chips at thousands of tokens per  |
+| `cert-manager` | DevOps & CI/CD | cert-manager issues and renews TLS certificates automatically inside Kubernetes, from Let's Encrypt (ACME) or a priva  |
+| `cf-crawl` | Cloudflare | Crawl entire websites using Cloudflare Browser Rendering /crawl API. Initiates async crawl jobs, polls for completion  |
+| `cfo-advisor` | Business & Startup | Startup finance: runway and burn, unit economics (LTV, CAC, payback), fundraising and dilution. Load whenever the use  |
+| `cfo-review` | General & Miscellaneous | Challenge a plan that spends real money: hiring wave, raise, channel budget. Use whenever asked or /c-level-agents:cf  |
+| `chalk-advanced` | Backend & API | Chalk colors and styles text in the terminal with a chainable API for Node.js (bold, underline, 16/256/truecolor, bac  |
+| `challenge` | Git & Version Control | Pre-mortem a plan: assume it failed in 12 months and work back to the assumptions, dependencies and execution risks.   |
+| `chandra-ocr` | Languages: Python | Chandra OCR 2 is an open-weights model from Datalab that converts page images and PDFs into Markdown, HTML or JSON la  |
+| `change-impact` | Database | Perform evidence-backed impact analysis before changing code, data, interfaces, or governance documents, then compare  |
 | `change-management` | General & Miscellaneous | Implement change management processes. Configure CAB reviews, change |
 | `changelog-automation` | Automation & Integrations | Automate changelog generation from commits, PRs, and releases following Keep a Changelog format. Use when setting up   |
 | `changelog-entry` | Security & Pentesting | Generate a properly formatted CHANGELOG.md entry in Keep a Changelog format from a commit range or PR. Groups changes  |
+| `changelog-generator` | General & Miscellaneous | Write release notes and CHANGELOG.md from commits and pick the next semver version. Use whenever the user is cutting   |
 | `changelog-updates` | Productivity & Workflow | Create release notes and product updates that developers actually read and care about. This skill covers changelog fo  |
+| `changesets` | Languages: TypeScript/JavaScript | Changesets manages versions and changelogs for JavaScript/TypeScript packages and monorepos with small markdown files  |
+| `channel-economics` | General & Miscellaneous | Use for a direct vs partner channel review: fully loaded cost to serve, channel ROI and the best channel mix under co  |
+| `chaos-engineering` | General & Miscellaneous | Use before running a chaos experiment, gameday or fault injection, or after one to write it up. Designs it with stead  |
 | `chart-animation` | Media & Creative | Use for chart animation requests such as “make a bar chart race”, “turn a CSV into a video”. |
+| `chartjs` | Frontend & UI | Chart.js draws bar, line, pie, doughnut, radar, scatter and bubble charts on an HTML canvas from a plain JavaScript c  |
 | `chartquery-mcp` | Automation & Integrations | Render Chart.js charts, Mermaid and other diagrams, QR codes, barcodes and thermal printer labels (ZPL, TSC, EPL) as   |
 | `chat-widget` | Data & Analytics | Build a real-time support chat system with a floating widget for users and an admin dashboard for support staff. Use   |
 | `chatcut-video-editor` | Automation & Integrations | Connect to ChatCut's official MCP server and agent plugin (pinned by commit) to edit real footage by transcript, add   |
 | `chatexport-need-miner` | General & Miscellaneous | Mines offline Telegram Desktop chat exports (result.json) for unmet market needs and product opportunities using chun  |
 | `chatgpt-plugin` | General & Miscellaneous | Before building, submitting or changing a ChatGPT plugin or Apps SDK app: get it through OpenAI''s directory review (  |
+| `chatwoot` | DevOps & CI/CD | Deploys and integrates Chatwoot, an open-source customer support platform with live chat and a shared multi-channel i  |
 | `check-identity-pack` | General & Miscellaneous | Run an AFP 100-point or AUSTRAC safe-harbour identity check over a set of documents, and report exactly what's missin  |
+| `checkly` | DevOps & CI/CD | Checkly is a synthetic monitoring platform that runs API checks and Playwright browser checks from locations worldwid  |
+| `checkov` | DevOps & CI/CD | Checkov is an open-source static analysis tool that scans infrastructure-as-code (Terraform, CloudFormation, Kubernet  |
+| `cheerio` | Automation & Integrations | Parse and extract data from HTML with Cheerio. Use when a user asks to scrape static web pages, parse HTML files, ext  |
+| `chembl-database` | Database | Query ChEMBL's bioactive molecules and drug discovery data. Search compounds by structure/properties, retrieve bioact  |
+| `chi` | Backend & API | Chi is a lightweight Go HTTP router built on net/http, with composable middleware, route groups, URL parameters and s  |
+| `chief-ai-officer-advisor` | Backend & API | Use for AI strategy decisions: API vs fine-tune vs build, EU AI Act or US state risk classification, when self-hostin  |
+| `chief-customer-officer-advisor` | General & Miscellaneous | Use for retention strategy, customer segmentation or CS team sizing decisions (GRR vs NRR, churn causes, pooled vs na  |
+| `chief-data-officer-advisor` | General & Miscellaneous | Use for data strategy decisions: training models on customer data, warehouse vs lakehouse vs mesh, valuing data for a  |
+| `chief-of-staff` | General & Miscellaneous | Use when a founder question needs routing to the right C-suite advisor, or a cross-functional decision needs a board   |
+| `chisle` | General & Miscellaneous | Maximum-efficiency dev mode: terse zero-fluff prose + YAGNI/ladder-first code. Use when user says "chisle mode", "act  |
 | `chord-market-calendar` | Backend & API | List market-moving events ahead from the Chord API: US earnings with EPS forecasts, Fed decisions, high-impact data r  |
 | `chord-onchain-trading` | Backend & API | Read DEX market data and prepare best-route swap quotes and unsigned swap transactions on eight EVM chains with the C  |
 | `chord-token-holders` | Backend & API | Show who holds a token and how concentrated it is: holder count, top-10 share, and full ranked balances on Robinhood   |
 | `chord-token-safety-check` | Backend & API | Check whether a token is safe to buy: sell simulation, taxes, owner powers and holder share, from the Chord API on ei  |
+| `chro-advisor` | General & Miscellaneous | People strategy: hiring plans, comp bands, org structure, performance, retention. Use whenever the user asks who to h  |
+| `chromadb` | Database | Assists with storing, searching, and managing vector embeddings using ChromaDB. Use when building RAG pipelines, sema  |
+| `chromajs` | General & Miscellaneous | Manipulate colors with chroma.js — convert between color spaces (RGB, HSL, LAB, LCH), generate palettes and scales, m  |
+| `chromatic` | General & Miscellaneous | Chromatic is a visual testing service from the Storybook team that snapshots every story in a cloud browser and shows  |
+| `chrome-devtools` | Automation & Integrations | Browser debugging, performance profiling, and automation via Chrome DevTools MCP. Use when user says "debug this page  |
+| `chrome-devtools-mcp` | Automation & Integrations | Lets a coding agent drive a real Chrome browser with DevTools: record performance traces, read console and network lo  |
 | `chrome-extension-developer` | General & Miscellaneous | Expert in building Chrome Extensions using Manifest V3. Covers background scripts, service workers, content scripts,   |
 | `churn-prevention` | General & Miscellaneous | Reduce voluntary and involuntary churn with cancel flows, save offers, dunning, win-back tactics, and retention strat  |
+| `ci-audit` | General & Miscellaneous | Audit GitHub Actions speed, critical path, runner spend, cache, concurrency, and VM defaults. Use for: ci audit, ci s  |
 | `ci-cd-and-automation` | DevOps & CI/CD | Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to  |
+| `ci-cd-pipeline-builder` | DevOps & CI/CD | Generate a CI/CD workflow for a repo from its detected stack: lint, test, build, deploy. Load whenever the user says   |
+| `ci-review` | General & Miscellaneous | The scan that the plugin's GitHub Action runs. |
 | `cicd-automation-workflow-automate` | DevOps & CI/CD | You are a workflow automation expert specializing in creating efficient CI/CD pipelines, GitHub Actions workflows, an  |
+| `cicd-pipeline` | DevOps & CI/CD | Generate and optimize CI/CD pipelines for GitLab CI and CircleCI. Use when a user asks to set up GitLab CI, create a   |
+| `cinematic-shot-prompting` | Media & Creative | Use when creating camera movement, cinematic angles, or motion prompts for AI video generators like Runway Gen-3, Kli  |
 | `cinematic-ui-ux` | General & Miscellaneous | Build high-performance cinematic web experiences with GSAP 3.12+, Lenis smooth scroll, canvas frame scrubbing, kineti  |
 | `cinetic` | Media & Creative | Use when directing or rendering a product video, launch film, teaser or UI animation in Remotion. Scaffold the projec  |
 | `circleci` | Automation & Integrations | Configure CircleCI workflows and orbs for continuous integration and |
 | `circleci-automation` | Automation & Integrations | Automate CircleCI tasks via Rube MCP (Composio): trigger pipelines, monitor workflows/jobs, retrieve artifacts and te  |
 | `cirq` | General & Miscellaneous | Cirq is Google Quantum AI's open-source framework for designing, simulating, and running quantum circuits on quantum   |
 | `cis-benchmarks` | General & Miscellaneous | Audit and remediate CIS benchmark violations. |
+| `cisco-ios-patterns` | Mobile | Cisco IOS and IOS-XE review patterns for show commands, config hierarchy, wildcard masks, ACL placement, interface hy  |
+| `ciso-advisor` | Security & Pentesting | Use for security leadership decisions: a security program, budget justification in dollars, SOC 2 vs ISO 27001 vs HIP  |
+| `ciso-review` | Legal & Compliance | Challenge a plan touching customer data, compliance or prod access. Use when asked or /c-level-agents:ciso-review. |
 | `citation-management` | General & Miscellaneous | Manage citations systematically throughout the research and writing process. |
 | `city2graph` | Languages: Python | Build, combine, and analyse urban and spatial networks in Python with City2Graph: streets, morphology, GTFS/OSM trans  |
+| `ck` | General & Miscellaneous | Persistent per-project memory for Claude Code (Context Keeper) driven by deterministic Node.js /ck commands: init, sa  |
 | `ckw-design` | Frontend & UI | Frontend design entry point: direction, design system, visual philosophy. Use whenever building or touching the look   |
 | `claimable-postgres` | Database | Provision instant temporary Postgres databases via Claimable Postgres by Neon (pg.new). No login or credit card requi  |
 | `clarity-gate` | AI & LLM | Pre-ingestion verification for epistemic quality in RAG systems. Ensures documents are properly qualified before ente  |
 | `clarvia-aeo-check` | Automation & Integrations | Score any MCP server, API, or CLI for agent-readiness using Clarvia AEO (Agent Experience Optimization). Search 15,40  |
+| `class-variance-authority` | Frontend & UI | Class Variance Authority (CVA) is a small TypeScript library that turns a base class string plus named variants into   |
 | `claude-agents` | AI & LLM | Ask Claude'', ''have Claude build or review this'': drive Claude Code headless (claude -p) from another agent as a pe  |
 | `claude-ally-health` | Productivity & Workflow | A health assistant skill for medical information analysis, symptom tracking, and wellness guidance. |
 | `claude-api` | Backend & API | Build apps with the Claude API or Anthropic SDK. TRIGGER when: code imports `anthropic`/`@anthropic-ai/sdk`/`claude_a  |
+| `claude-automation-recommender` | Automation & Integrations | Analyze a codebase and recommend Claude Code automations (hooks, subagents, skills, plugins, MCP servers). Use when u  |
+| `claude-coach` | General & Miscellaneous | Use when the user wants to get better at using Claude ('coach me', 'teach me Claude tricks', 'make me a power user').  |
+| `claude-code` | Automation & Integrations | Claude Code is Anthropic's AI coding agent for the terminal, IDEs, desktop and web: it reads a codebase, edits files,  |
 | `claude-code-breaking-changes` | General & Miscellaneous | Review a community index of Claude Code breaking changes, removals, and changed defaults between your installed versi  |
 | `claude-code-expert` | General & Miscellaneous | Especialista profundo em Claude Code - CLI da Anthropic. Maximiza produtividade com atalhos, hooks, MCPs, configuraco  |
 | `claude-code-guide` | Productivity & Workflow | To provide a comprehensive reference for configuring and using Claude Code (the agentic coding tool) to its full pote  |
+| `claude-code-sessions` | Data & Analytics | Search, analyze, and manage Claude Code session history. Use when the user wants to find past sessions, check token u  |
+| `claude-computer-use` | Automation & Integrations | Claude computer use is an Anthropic API tool that lets Claude see a desktop through screenshots and operate it with m  |
 | `claude-d3js-skill` | Productivity & Workflow | This skill provides guidance for creating sophisticated, interactive data visualisations using d3.js. |
 | `claude-delegate` | General & Miscellaneous | Delegate coding tasks to a separate Claude Code CLI process or Claude |
+| `claude-handoff` | AI & LLM | Hand the current conversation off to a fresh background agent that picks up the work immediately. |
+| `claude-hud` | AI & LLM | Build heads-up display (HUD) dashboards for AI coding agents — show context usage, active tools, running sub-agents,   |
 | `claude-in-chrome-troubleshooting` | Automation & Integrations | Diagnose and fix Claude in Chrome MCP extension connectivity issues. Use when mcp__claude-in-chrome__* tools fail, re  |
+| `claude-md-improver` | General & Miscellaneous | Audit and improve CLAUDE.md files in repositories. Use when user asks to check, audit, update, improve, or fix CLAUDE  |
+| `claude-mem` | AI & LLM | Add persistent memory to Claude Code that survives across sessions. Use when: maintaining continuity across Claude Co  |
 | `claude-monitor` | Backend & API | Monitor de performance do Claude Code e sistema local. Diagnostica lentidao, mede CPU/RAM/disco, verifica API latency  |
 | `claude-motion-mcp` | Automation & Integrations | Plan 60fps code-rendered motion graphics storyboards and HTML/CSS/JS snippets via the zero-auth NENE Video Remote MCP  |
+| `claude-opus-4-5-migration` | Database | Migrate prompts and code from Claude Sonnet 4.0, Sonnet 4.5, or Opus 4.1 to Opus 4.5. Use when the user wants to upda  |
 | `claude-ready` | General & Miscellaneous | Audit a repo and scaffold lean CLAUDE.md, scoped rules, and Claude Code settings after approval. Use when setting up   |
 | `claude-scientific-skills` | General & Miscellaneous | Scientific research and analysis skills |
+| `claude-security` | Security & Pentesting | Claude Security: scan the codebase (the whole repository or a scoped part of it), scan changes (this branch's or a pu  |
 | `claude-settings-audit` | General & Miscellaneous | Analyze a repository to generate recommended Claude Code settings.json permissions. Use when setting up a new project  |
 | `claude-speed-reader` | General & Miscellaneous | -Speed read Claude's responses at 600+ WPM using RSVP with Spritz-style ORP highlighting |
 | `claude-win11-speckit-update-skill` | Productivity & Workflow | Windows 11 system management |
+| `clay` | Backend & API | Clay is a go-to-market data platform that finds companies and people, enriches them through many data providers (wate  |
 | `clean-code` | Productivity & Workflow | This skill embodies the principles of \"Clean Code\" by Robert C. Martin (Uncle Bob). Use it to transform \"code that  |
 | `clean-code-guard` | AI & LLM | Review generated or changed production code with Clean Code, SOLID, DRY, KISS, YAGNI, and LLM-specific failure-mode c  |
+| `clearml` | Languages: Python | ClearML is an open-source MLOps platform that records machine-learning experiments, versions datasets, chains tasks i  |
 | `clearprose-editorial` | Automation & Integrations | Review English prose with ClearProse MCP, compare paragraph edits and verify names, numbers, dates and quotes against  |
 | `clearstream-sec-edgar-xbrl` | Automation & Integrations | Fetch SEC EDGAR 10-K/10-Q/8-K filings, parsed Form 4 insider XML, XBRL ratios, red flags, and RAG chunks via ClearStr  |
 | `clerk-auth` | General & Miscellaneous | Expert patterns for Clerk auth implementation, middleware, |
 | `clerk-production` | General & Miscellaneous | Setting up or changing Clerk sign-in, organizations, roles or billing on Next.js, or sign-in that does nothing or lan  |
 | `cli-for-agents` | General & Miscellaneous | Select and invoke structured (--json), non-interactive, output-bounded CLI tools across eight software engineering wo  |
+| `click` | Languages: Python | Click is the Python library for building command-line tools from decorated functions: it parses options and arguments  |
+| `click-path-audit` | General & Miscellaneous | Trace every user-facing button/touchpoint through its full state change sequence to find bugs where functions individ  |
+| `clickhouse` | DevOps & CI/CD | ClickHouse is a columnar OLAP database for real-time analytical queries over billions of rows. It speaks SQL, stores   |
+| `clickhouse-io` | Database | ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance  |
+| `clickup` | Backend & API | Automate and integrate with ClickUp. Use when a user asks to manage tasks, lists, and spaces via the ClickUp API, bui  |
 | `clickup-automation` | Automation & Integrations | Automate ClickUp project management including tasks, spaces, folders, lists, comments, and team operations via Rube M  |
 | `client-revisions` | General & Miscellaneous | Use for client revisions requests such as “stop scope creep”, “limit revision rounds”. |
 | `client-secret-exposure-audit` | DevOps & CI/CD | Audit a deployed web app for secrets exposed to the browser: hardcoded API keys/tokens in JS, secrets in HTML meta/at  |
 | `clients-accounts` | General & Miscellaneous | Client and account register: contacts, billing address, tax ID and basis, payment terms, invoice totals, amounts paid  |
+| `climb` | General & Miscellaneous | Work out where a teammate, the champion, or a team is on the steps of AI adoption, and what to try next. Use when a c  |
+| `cline` | Automation & Integrations | Cline is an open-source autonomous coding agent that runs in VS Code, JetBrains IDEs, the terminal (npm package `clin  |
 | `cline-delegate` | General & Miscellaneous | Delegate coding tasks to the Cline CLI (`cline`) only when the user explicitly |
-| `cline-pilot` | General & Miscellaneous | >- |
+| `cline-pilot` | General & Miscellaneous | Proxy Cline CLI coding tasks: dispatch, monitor background runs via hard evidence, relay decision points in a fixed f  |
+| `clinical-decision-support` | Legal & Compliance | Prepares and validates research-only clinical decision-support evaluation, evidence-profile, cohort, survival, biomar  |
+| `clinical-reports` | General & Miscellaneous | Creates safety-bounded draft structures and runs local deterministic checks for clinical case, diagnostic, trial, saf  |
+| `clinical-research` | General & Miscellaneous | Use when designing a prospective clinical study: choosing primary and secondary endpoints, estimating sample size and  |
+| `clinicaltrials-database` | Database | Query ClinicalTrials.gov via API v2. Search trials by condition, drug, location, status, or phase. Retrieve trial det  |
+| `clinpgx-database` | Database | Access ClinPGx pharmacogenomics data (successor to PharmGKB). Query gene-drug interactions, CPIC guidelines, allele f  |
+| `clinvar-database` | Database | Query NCBI ClinVar for variant clinical significance. Search by gene/position, interpret pathogenicity classification  |
+| `clone-website` | SEO & Marketing | Rebuilds an existing website as a clean new codebase that looks and behaves like the original: captures pages, breakp  |
 | `cloro-mcp` | Automation & Integrations | Get Google and Bing results with the AI Overview, and ChatGPT, Google AI Mode, Bing AI Mode, Gemini and Meta AI answe  |
 | `close-automation` | Automation & Integrations | Automate Close CRM tasks via Rube MCP (Composio): create leads, manage calls/SMS, handle tasks, and track notes. Alwa  |
 | `closed-loop-delivery` | General & Miscellaneous | Use when a coding task must be completed against explicit acceptance criteria with minimal user re-intervention acros  |
 | `cloud-architect` | Google Cloud | Expert cloud architect specializing in AWS/Azure/GCP multi-cloud infrastructure design, advanced IaC (Terraform/OpenT  |
 | `cloud-devops` | Google Cloud | Cloud infrastructure and DevOps workflow covering AWS, Azure, GCP, Kubernetes, Terraform, CI/CD, monitoring, and clou  |
+| `cloud-finops` | General & Miscellaneous | Use for any cloud cost question on AWS, Azure or Google Cloud - a bill that jumped or one service that spiked (NAT ga  |
 | `cloud-iam-deep` | Google Cloud | Cloud IAM red-team attack chain across AWS, Azure, GCP |
 | `cloud-k8s` | DevOps & CI/CD | Authorized cloud, container, and Kubernetes security assessment: metadata SSRF, IAM misconfiguration, container escap  |
 | `cloud-penetration-testing` | AWS | Conduct comprehensive security assessments of cloud infrastructure across Microsoft Azure, Amazon Web Services (AWS),  |
+| `cloud-resource-analyzer` | Google Cloud | Finds orphaned, idle, and underutilized cloud resources across AWS, GCP, or Azure accounts. Use when someone needs to  |
+| `cloud-run-basics` | DevOps & CI/CD | Manages Cloud Run services, jobs, and worker pools. Use when you need to deploy applications responding to HTTP reque  |
+| `cloud-security` | Google Cloud | Use when checking AWS, Azure or GCP for security misconfigurations: IAM privilege escalation, public buckets, open se  |
+| `cloud-solution-architect` | AI & LLM | Transform the agent into a Cloud Solution Architect following Azure Architecture Center best practices. Use when desi  |
+| `cloud-sql-basics` | Database | Creates and manages Cloud SQL instances for MySQL, PostgreSQL, and SQL Server. Handles backups, high availability, an  |
 | `cloudflare` | Cloudflare | Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. Use for archite  |
+| `cloudflare-ai` | Cloudflare | Cloudflare Workers AI runs open-source AI models (LLMs, embeddings, image generation, speech-to-text, translation) on  |
+| `cloudflare-deploy` | Cloudflare | Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when th  |
 | `cloudflare-email-service` | Cloudflare | Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration. |
 | `cloudflare-one` | Cloudflare | Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. Use cloudflare-one-migrati  |
 | `cloudflare-one-migrations` | Cloudflare | Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, par  |
 | `cloudflare-pages` | Cloudflare | Deploy static sites and full-stack apps on Cloudflare Pages with previews, |
 | `cloudflare-r2` | Cloudflare | Manage Cloudflare R2 buckets, lifecycle, and signed URLs. Use for low-egress |
 | `cloudflare-security-audit` | Cloudflare | Audit authorized codebases for exploitable vulnerabilities using scoped reconnaissance, adversarial review, validatio  |
+| `cloudflare-vectorize` | Cloudflare | Cloudflare Vectorize is a managed vector database that Cloudflare Workers query through a binding, used for semantic   |
 | `cloudflare-workers` | Cloudflare | Build and deploy edge functions with Cloudflare Workers and Wrangler. |
 | `cloudflare-workers-expert` | Cloudflare | Expert in Cloudflare Workers and the Edge Computing ecosystem. Covers Wrangler, KV, D1, Durable Objects, and R2 storage. |
 | `cloudflare-zero-trust` | Cloudflare | Protect internal apps with Cloudflare Access, device posture, and Zero |
 | `cloudformation` | DevOps & CI/CD | Deploy AWS resources with CloudFormation templates. Create stacks, use |
 | `cloudformation-best-practices` | General & Miscellaneous | CloudFormation template optimization, nested stacks, drift detection, and production-ready patterns. Use when writing  |
+| `cloudinary` | General & Miscellaneous | Manage images and videos with Cloudinary. Use when a user asks to optimize images, add image transformations, impleme  |
 | `cloudish` | DevOps & CI/CD | Deploy a Dockerfile, source folder, or existing image to Cloudish as a running container at a live URL, built server-  |
+| `cma-orphaned-resources` | General & Miscellaneous | Find orphaned resources in a Claude Managed Agents (CMA) account: audit it for orphaned and unused agents, environmen  |
 | `cmake-install-relocatability-testing` | General & Miscellaneous | Verify that a fresh CMake consumer resolves an installed target under a moved prefix, builds independently and produc  |
+| `cmmc-readiness` | General & Miscellaneous | Use when a defense contractor or subcontractor is preparing for a CMMC 2.0 Level 2 self-assessment or C3PAO assessmen  |
+| `cmo-advisor` | SEO & Marketing | Marketing leadership: positioning, product-led vs sales-led vs community-led growth, budget split across channels, ma  |
+| `cmo-review` | General & Miscellaneous | Use for /c-level-agents:cmo-review, or to challenge positioning, ICP, messaging or channel mix before a launch. |
 | `cmux` | AI & LLM | Control cmux workspaces, panes, surfaces, and agent sessions safely from macOS terminal workflows. |
 | `cn-shorts-studio` | General & Miscellaneous | Render 9:16 Chinese editorial tech shorts with jieba-wasm 2-line captions, Viterbi DP sync, pinyin-pro polyphone guar  |
 | `co-marketing` | SEO & Marketing | When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership opportunities. |
+| `cobra` | General & Miscellaneous | Builds command-line tools in Go with Cobra, the library behind kubectl, Hugo and the GitHub CLI: subcommands, flags,   |
+| `cobrapy` | General & Miscellaneous | Performs constraint-based metabolic modeling with COBRApy, including FBA, pFBA, FVA, gene knockouts, flux sampling, g  |
 | `cockney` | General & Miscellaneous | Cheeky Cockney coding mode: terse replies, the smallest correct change, plain English for anything risky. |
+| `cocoindex` | Backend & API | Comprehensive toolkit for developing with the CocoIndex library. Use when users need to create data transformation pi  |
 | `cocomem` | AI & LLM | Search and read past coding-agent sessions (Claude Code, Codex, Gemini CLI, opencode, Cursor) on this machine with th  |
 | `coda-automation` | Automation & Integrations | Automate Coda tasks via Rube MCP (Composio): manage docs, pages, tables, rows, formulas, permissions, and publishing.  |
 | `code-audit` | Security & Pentesting | Authorized source-code security review and SAST workflows: Semgrep and CodeQL pattern hunting, dangerous API identifi  |
+| `code-complexity-scanner` | General & Miscellaneous | Measures cyclomatic complexity, cognitive complexity, and function length across codebases to identify maintenance ho  |
 | `code-documentation-code-explain` | General & Miscellaneous | You are a code education expert specializing in explaining complex code through clear narratives, visual diagrams, an  |
-| `code-documentation-doc-generate` | Backend & API | You are a documentation expert specializing in creating comprehensive, maintainable documentation from code. Generate  |
+| `code-documenter` | Architecture & Design Patterns | Generate comprehensive documentation for undocumented or poorly documented codebases. Use when a user asks to documen  |
+| `code-migration` | Database | Migrate codebases between frameworks, languages, and API versions. Use when a user asks to convert JavaScript to Type  |
 | `code-of-conduct` | General & Miscellaneous | Build a human-reviewed conduct register after context-first intake. Use when an SME needs policy acknowledgements, co  |
 | `code-polish` | General & Miscellaneous | Rewrites unprofessional code comments into clear ones and performs non-semantic cleanup. Use to professionalize code   |
-| `code-refactoring-context-restore` | General & Miscellaneous | Use when working with code refactoring context restore |
 | `code-refactoring-refactor-clean` | General & Miscellaneous | You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software e  |
-| `code-refactoring-tech-debt` | General & Miscellaneous | You are a technical debt expert specializing in identifying, quantifying, and prioritizing technical debt in software  |
 | `code-review` | Product Management | This skill should be used when the user asks to \"code review\". Review code for actionable defects. |
 | `code-review-ai-ai-review` | DevOps & CI/CD | You are an expert AI-powered code review specialist combining automated static analysis, intelligent pattern recognit  |
 | `code-review-and-quality` | AI & LLM | Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another   |
@@ -934,6 +1348,7 @@
 | `code-review-gate` | Database | Run an evidence-based pull request review gate with a P0-P3 severity rubric, DB migration and flaky-test checks, and   |
 | `code-review-sensei` | Security & Pentesting | Expert code reviewer that catches bugs, security issues, performance |
 | `code-reviewer` | General & Miscellaneous | Elite code review expert specializing in modern AI-powered code |
+| `code-server` | Productivity & Workflow | code-server runs VS Code on a remote machine and serves it to any web browser, so you can code from a laptop, tablet   |
 | `code-showcase-core-components` | General & Miscellaneous | Core component library and design system patterns. Use when building UI, using design tokens, or working with the com  |
 | `code-showcase-react-ui-patterns` | Frontend & UI | Modern React UI patterns for loading states, error handling, and data fetching. Use when building UI components, hand  |
 | `code-showcase-systematic-debugging` | Testing & QA | Four-phase debugging methodology with root cause analysis. Use when investigating bugs, fixing test failures, or trou  |
@@ -941,7 +1356,9 @@
 | `code-simplification` | General & Miscellaneous | Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but  |
 | `code-simplifier` | General & Miscellaneous | Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality. Use whe  |
 | `code-taste` | Productivity & Workflow | Learn a repository's coding taste from its own git history and write it as a block in the project's agent instruction  |
+| `code-to-prd` | General & Miscellaneous | Use when asked to write a PRD or product spec from an existing codebase (reverse-engineer requirements, document page  |
 | `code-to-video-cpp` | Media & Creative | Find a C++ 3D Styles recipe or working example. Direct, animate, render and review original C++ films, including perf  |
+| `code-tour` | Architecture & Design Patterns | Use when asked for a CodeTour .tour file or a step-by-step code walkthrough (onboarding, architecture, PR review, how  |
 | `codebase-audit-pre-push` | Security & Pentesting | Deep audit before GitHub push: removes junk files, dead code, security holes, and optimization issues. Checks every f  |
 | `codebase-aware-ui-prompts` | Architecture & Design Patterns | Transform product requirements into precise, architecture-preserving UI implementation prompts for Cursor, Claude Cod  |
 | `codebase-cleanup-deps-audit` | Security & Pentesting | You are a dependency security expert specializing in vulnerability scanning, license compliance, and supply chain sec  |
@@ -950,28 +1367,58 @@
 | `codebase-design` | Productivity & Workflow | Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find  |
 | `codebase-onboarding` | General & Miscellaneous | Onboard a developer to a repository using Ontoly graph summaries. Use |
 | `codebase-to-wordpress-converter` | SEO & Marketing | Expert skill for converting any codebase (React/HTML/Next.js) into a pixel-perfect, SEO-optimized, and dynamic WordPr  |
+| `codegraph` | Automation & Integrations | CodeGraph indexes a source tree into a local SQLite knowledge graph of symbols, calls and imports, and serves it to c  |
+| `codehealth-mcp` | Automation & Integrations | Real-time structural Code Health via CodeScene MCP — review before edits, verify score deltas after changes, gate com  |
+| `codenavi` | DevOps & CI/CD | Your pathfinder for navigating unknown codebases. Investigates with precision, implements surgically, and never assum  |
+| `coderabbit` | DevOps & CI/CD | CodeRabbit reviews pull requests with AI on GitHub, GitLab, Azure DevOps and Bitbucket, and reviews local changes fro  |
+| `codex` | General & Miscellaneous | OpenAI Codex CLI wrapper: three modes. Use for: codex review, second opinion, outside voice challenge. (gstack) |
 | `codex-agents` | General & Miscellaneous | Ask Codex'', ''check with Codex'', handing Codex a build or review, or stuck between two framings: the Codex CLI as p  |
 | `codex-delegate` | General & Miscellaneous | Delegate coding tasks to the OpenAI Codex CLI only when the user explicitly |
 | `codex-fable5` | General & Miscellaneous | Apply Fable-inspired discipline to Codex work: inspect first, track goals and findings, ground conclusions in evidenc  |
 | `codex-profiles` | General & Miscellaneous | Use codex-profiles to run Codex CLI or Codex Desktop with isolated CODEX_HOME profiles for separate accounts, project  |
 | `codex-review` | General & Miscellaneous | Professional code review with auto CHANGELOG generation, integrated with Codex AI. Use when you want professional cod  |
 | `codex-subagent` | General & Miscellaneous | Launch Codex CLI as an isolated subagent for bounded coding, review, or verification tasks. |
+| `coding-agent` | AI & LLM | Run Codex CLI, Claude Code, or other coding agents as background processes for programmatic control. Use when a user   |
+| `coding-agent-rollout` | Automation & Integrations | Roll out Claude Code to a team: shared or managed settings, MCP and plugin approval, layered CLAUDE.md, adoption. Use  |
+| `coding-guidelines` | AI & LLM | Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, modifying, or reviewing code — implemen  |
+| `coding-standards` | Frontend & UI | Baseline cross-project coding conventions for naming, readability, immutability, and code-quality review. Use detaile  |
+| `cohere-api` | Backend & API | Cohere API for enterprise NLP — embeddings, reranking, RAG, and text generation. Use when building RAG pipelines, sem  |
 | `cohesivity` | Backend & API | Provision headless backend services for AI agents through Cohesivity: hosting, databases, storage, LLMs, and third-pa  |
 | `cohort-analysis` | Product Management | This skill should be used when the user asks to \"cohort analysis\". Perform cohort analysis on user engagement data. |
 | `cold-email` | General & Miscellaneous | Write B2B cold emails and follow-up sequences that earn replies. Use when creating outbound prospecting emails, SDR o  |
+| `collab-proof` | General & Miscellaneous | Use for /collab-proof or a session retrospective on what Claude contributed versus what the user drove. Builds an evi  |
 | `color-motion` | General & Miscellaneous | Use for color motion requests such as “build a color palette for a motion piece”, “make a gradient background”. |
+| `comet-ml` | AI & LLM | Comet ML is a platform for tracking machine learning experiments, managing registered models, and comparing runs. Use  |
+| `comfyui` | Backend & API | ComfyUI is a node-based interface and HTTP server for running Stable Diffusion and other diffusion models as graph wo  |
 | `comfyui-gateway` | Backend & API | REST API gateway for ComfyUI servers. Workflow management, job queuing, webhooks, caching, auth, rate limiting, and i  |
+| `command-creator` | AI & LLM | This skill should be used when creating a Claude Code slash command. Use when users ask to "create a command", "make   |
 | `command-development` | Productivity & Workflow | This skill should be used when the user asks to "create a slash command", "add a command", "write a custom command",   |
 | `commandcode-delegate` | General & Miscellaneous | Delegate coding tasks to the Command Code CLI (`cmd`) only when the user |
+| `commander` | General & Miscellaneous | Build CLI tools with Commander.js. Use when creating command-line applications, parsing arguments, implementing subco  |
 | `comment-to-dm-cta` | General & Miscellaneous | Plan the \"Comment KEYWORD\" CTA of an Instagram Reel (keyword, overlay, caption, DM copy), then, after explicit user  |
+| `commercial-forecaster` | Git & Version Control | Use when building a bookings, ARR, pipeline or NRR forecast, or a commit, best-case and pipeline board number. Foreca  |
+| `commercial-policy` | General & Miscellaneous | Use when writing or revising discount rules: discount matrix, approver thresholds, exception flows and the deal frame  |
+| `commercial-skills` | General & Miscellaneous | Use when a commercial request needs routing (pricing, deal review, discounts, partners, channels, policy, RFPs, forec  |
 | `commit` | Git & Version Control | ALWAYS use this skill when committing code changes — never commit directly without it. Creates commits following Sent  |
+| `commit-craft` | Git & Version Control | Turn a mix of changes into clean, reviewable commits with good messages, blocking staged secrets and .env files. Use   |
+| `commit-smart` | Backend & API | Analyze staged/unstaged changes and create semantic conventional commits with context about WHY, not just WHAT. Auto-  |
+| `commit-work` | Git & Version Control | Create high-quality git commits: review/stage intended changes, split into logical commits, and write clear commit me  |
+| `commitlint` | Git & Version Control | commitlint checks that Git commit messages follow the Conventional Commits format (type(scope): subject) and fails wh  |
 | `community-building` | General & Miscellaneous | When the user wants to build, grow, or improve a developer community on Discord, Slack, or forums. |
+| `community-marketing` | SEO & Marketing | When the user wants to build or grow an online community, or asks whether a community is worth it, where to host it,   |
 | `company-email-accounts` | General & Miscellaneous | Mailbox and licence register: employee, account type, aliases, groups, tool, licence cost, 2FA and password policy st  |
+| `company-os` | General & Miscellaneous | Use when choosing or setting up how the company runs: EOS, Scaling Up or OKRs, accountability chart, scorecard, meeti  |
+| `company-values` | General & Miscellaneous | Guides a founder from real decisions to a short set of written company values that people can act on: collects incide  |
 | `compare-ai-chats` | Backend & API | Compare the same prompt and files across signed-in AI web chats with OpenCLI, or check saved answers offline. Use for  |
 | `competency-matrix` | Productivity & Workflow | Competency matrix of expected proficiency by job title and grade, with assessment method and linked skill area. Use f  |
+| `competitive-ads-extractor` | General & Miscellaneous | Extracts and analyzes competitors' ads from ad libraries (Facebook, LinkedIn, etc.) to understand what messaging, pro  |
 | `competitive-analysis` | Product Management | This skill should be used when the user asks to \"competitive analysis\". Analyze the competitive landscape. |
 | `competitive-battlecard` | Product Management | This skill should be used when the user asks to \"competitive battlecard\". Create sales-ready competitive battlecard  |
+| `competitive-intel` | General & Miscellaneous | Use for competitor analysis, battlecards, win/loss review or positioning against alternatives. Builds a tracking syst  |
 | `competitive-landscape` | General & Miscellaneous | Comprehensive frameworks for analyzing competition, identifying differentiation opportunities, and developing winning  |
+| `competitive-platform-analysis` | Productivity & Workflow | Use when scoping a competitive landscape — identifying, categorising, and score-filtering a competitor set before any  |
+| `competitive-report-structure` | General & Miscellaneous | Assemble scored competitor profile cards (from benchmark-methodology) into a decision-grade competitive report with l  |
+| `competitive-teardown` | SEO & Marketing | Deep competitor teardown: pricing, reviews, hiring, SEO, UX, scored across 12 dimensions with SWOT and positioning ma  |
 | `competitor-ad-intelligence` | General & Miscellaneous | Research public competitor ads, analyze creative patterns and landing pages, and produce an evidence-labeled strategi  |
 | `competitor-alternatives` | General & Miscellaneous | You are an expert in creating competitor comparison and alternative pages. Your goal is to build pages that rank for   |
 | `competitor-analysis` | General & Miscellaneous | Research competitors with Browserbase discovery, enrichment lanes, screenshots, matrices, and HTML reports. |
@@ -981,12 +1428,20 @@
 | `competitor-profiling` | General & Miscellaneous | When the user wants to research, profile, or analyze competitors from their URLs. |
 | `competitor-summary-report-creator` | General & Miscellaneous | Competitor Summary Report Creator. Use when working with competitor names or URLs and evidence to summarize. |
 | `competitor-tracking` | General & Miscellaneous | Systematic competitor analysis for developer tools. Track features, pricing, positioning, content strategy, and commu  |
+| `competitors` | General & Miscellaneous | When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternati  |
 | `compilative-thesis-supreme` | General & Miscellaneous | Plan, research, synthesize, draft, or review a compilative thesis, literature review, qualitative study, or theoretic  |
 | `compile-knowledge` | AI & LLM | Compile durable, non-obvious findings into an interlinked markdown knowledge store — atomic files, [[wiki-links]], a   |
 | `complexity-cuts` | General & Miscellaneous | Lower Big-O on existing code via a one-transformation-at-a-time playbook with verify-revert-stop. For new code use le  |
+| `complexity-killer` | General & Miscellaneous | Rank safe simplifications across CI, hooks, rules, and docs: cost, harm, safe cut, and rollback. Read-only. (gstack) |
+| `compliance-os` | Legal & Compliance | Use when running several compliance frameworks at once: which apply, where controls overlap, a mock audit or one evid  |
+| `compliance-readiness` | Productivity & Workflow | Use for /compliance-os:compliance-readiness, or before adding a framework or planning the annual audit calendar. |
 | `component-canvas` | General & Miscellaneous | Build an interactive pan-and-zoom canvas for a project's live UI components and their variants. |
+| `component-common-domain-detection` | General & Miscellaneous | Finds duplicate business logic spread across multiple components and suggests consolidation. Use when asking "where i  |
+| `component-flattening-analysis` | General & Miscellaneous | Detects misplaced classes and fixes component hierarchy problems — finds code that should belong inside a component b  |
+| `component-identification-sizing` | Productivity & Workflow | Maps architectural components in a codebase and measures their size to identify what should be extracted first. Use w  |
 | `compose-migration-preflight` | DevOps & CI/CD | Compare two secret-stripped normalized Docker Compose JSON snapshots before moving a service, renaming a project, or   |
-| `composition-patterns` | General & Miscellaneous | Use when working with composition-patterns tasks or workflows |
+| `compose-multiplatform-patterns` | General & Miscellaneous | Compose Multiplatform and Jetpack Compose patterns for KMP projects — state management, navigation, theming, performa  |
+| `composio` | AI & LLM | Composio connects AI agents to 1,000+ external apps (GitHub, Slack, Gmail, Notion, Linear and more) and handles OAuth  |
 | `comprehensive-review-full-review` | General & Miscellaneous | Use when working with comprehensive review full review |
 | `comprehensive-review-pr-enhance` | Testing & QA | Generate structured PR descriptions from diffs, add review checklists, risk assessments, and test coverage summaries.  |
 | `computer-use-agents` | General & Miscellaneous | Build AI agents that interact with computers like humans do - |
@@ -1000,25 +1455,49 @@
 | `conductor-setup` | General & Miscellaneous | Configure a Rails project to work with Conductor (parallel coding agents) |
 | `conductor-status` | General & Miscellaneous | Display project status, active tracks, and next actions |
 | `conductor-validator` | General & Miscellaneous | Validates Conductor project artifacts for completeness, |
+| `config-gc` | Automation & Integrations | Garbage collection for your Claude Code configuration. Periodically scans ~/.claude (skills, memory, hooks, permissio  |
+| `config-health` | Observability & Monitoring | Runtime configuration integrity monitoring for Claude Code. Detects config drift, rule staleness, and hook wiring gap  |
+| `configure` | General & Miscellaneous | Set up the Discord channel — save the bot token and review access policy. Use when the user pastes a Discord bot toke  |
+| `configure-ecc` | General & Miscellaneous | Run the conversational ECC setup wizard inside the current harness: inventory the install, collect scope (user/projec  |
+| `confluence` | Backend & API | Manage documentation and knowledge bases in Confluence Cloud through its REST APIs. Use when a user asks to create Co  |
+| `confluence-assistant` | Automation & Integrations | Expert in Confluence operations using Atlassian MCP. Use when the user says "search Confluence", "create a Confluence  |
 | `confluence-automation` | Automation & Integrations | Automate Confluence page creation, content search, space management, labels, and hierarchy navigation via Rube MCP (C  |
+| `confluence-expert` | General & Miscellaneous | Use when building or restructuring a Confluence space: page hierarchy, permissions, templates, Jira macros or a conte  |
+| `conform` | Frontend & UI | Conform is a React form validation library that progressively enhances native HTML forms: it validates FormData again  |
+| `connect-observability` | AI & LLM | Find or connect an Azure application's or Foundry agent's telemetry for an explicit observability, monitoring, alerti  |
 | `connection-auth-rules` | General & Miscellaneous | Build a Connection Auth Rules for a Monte Carlo connection type. Fetches |
+| `connections-optimizer` | General & Miscellaneous | Reorganize the user's X and LinkedIn network with review-first pruning, add/follow recommendations, and channel-speci  |
+| `consciousness-council` | General & Miscellaneous | Structures a multi-perspective council exercise for decisions, research trade-offs, and creative challenges. Simulate  |
 | `constant-time-analysis` | General & Miscellaneous | Analyze cryptographic code to detect operations that leak secret data through execution timing variations. |
 | `constraint-driven-development` | General & Miscellaneous | Write the project quality bar as enforced CONSTRAINTS.md so agents stop |
+| `consul` | General & Miscellaneous | HashiCorp Consul for service discovery, health checking, and service mesh. Use when the user needs to register servic  |
 | `container-hardening` | DevOps & CI/CD | Secure Docker images and container runtime configurations. |
 | `container-registries` | DevOps & CI/CD | Manage container registries including ECR, ACR, GCR, and Docker Hub. |
 | `container-scanning` | General & Miscellaneous | Scan container images for vulnerabilities using Trivy, Grype, and cloud-native |
 | `container-security-hardening` | DevOps & CI/CD | Harden Docker/container images and runtime deployments with secure base images, non-root users, CVE scanning, SBOM/si  |
 | `content-coverage` | SEO & Marketing | Turn verified AI-search citation gaps into a deduplicated content plan and review-ready drafts through AI SEO Tracker  |
 | `content-creator` | SEO & Marketing | Professional-grade brand voice analysis, SEO optimization, and platform-specific content frameworks. |
+| `content-engine` | General & Miscellaneous | Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform c  |
 | `content-freshness-checker` | General & Miscellaneous | Content Freshness Checker. Use when working with content and known publication or update date if available. |
 | `content-gap-finder` | General & Miscellaneous | Content Gap Finder. Use when working with existing content inventory and audience goal. |
+| `content-hash-cache-pattern` | General & Miscellaneous | Cache expensive file processing results using SHA-256 content hashes — path-independent, auto-invalidating, with serv  |
+| `content-humanizer` | SEO & Marketing | Make a draft sound less like AI: fix generic, robotic text with rhythm, specifics, personality and brand voice. Use w  |
 | `content-length-comparator` | General & Miscellaneous | Content Length Comparator. Use when working with two or more labeled text samples. |
 | `content-marketer` | SEO & Marketing | Elite content marketing strategist specializing in AI-powered content creation, omnichannel distribution, SEO optimiz  |
+| `content-production` | SEO & Marketing | Write a blog post, article or guide end to end: research, outline, draft, SEO pass and quality gates. Use whenever th  |
+| `content-research-writer` | General & Miscellaneous | Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outli  |
 | `content-strategy` | General & Miscellaneous | Plan a content strategy, topic clusters, editorial roadmap, and content mix for traffic, authority, and lead generati  |
+| `content-to-pipeline` | SEO & Marketing | When the user wants to turn content into revenue, build a content-led GTM motion, reverse engineer distribution, or r  |
+| `content-writer` | SEO & Marketing | Research topics and write content like blog posts, articles, and marketing copy. Use when a user asks to write a blog  |
+| `contentful` | Backend & API | Contentful is an API-first headless CMS: content lives in typed content models and is served through the Content Deli  |
 | `context-agent` | AI & LLM | Agente de contexto para continuidade entre sessoes. Salva resumos, decisoes, tarefas pendentes e carrega briefing aut  |
+| `context-and-decisions` | Architecture & Design Patterns | Govern stable domain context with a narrowly scoped CONTEXT.md when needed, and route hard-to-reverse decisions to EC  |
+| `context-architecture` | AI & LLM | Audit a codebase and bind every claim it makes about itself to a mechanism that fails when the claim stops being true  |
+| `context-budget` | General & Miscellaneous | Routes live context checks to the native Codex or Claude Code meter without scanning files, and performs a bounded st  |
 | `context-compression` | AI & LLM | When agent sessions generate millions of tokens of conversation history, compression becomes mandatory. The naive app  |
 | `context-degradation` | General & Miscellaneous | Language models exhibit predictable degradation patterns as context length increases. Understanding these patterns is  |
 | `context-driven-development` | General & Miscellaneous | Guide for implementing and maintaining context as a managed artifact alongside code, enabling consistent AI interacti  |
+| `context-engine` | General & Miscellaneous | Use when starting a C-suite advisor session, when company context is missing or older than 90 days, or before company  |
 | `context-engineering` | AI & LLM | Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching be  |
 | `context-fundamentals` | General & Miscellaneous | Context is the complete state available to a language model at inference time. It includes everything the model can a  |
 | `context-guardian` | General & Miscellaneous | Guardiao de contexto que preserva dados criticos antes da compactacao automatica. Snapshots, verificacao de integrida  |
@@ -1027,47 +1506,98 @@
 | `context-management-context-save` | General & Miscellaneous | Use when working with context management context save |
 | `context-manager` | General & Miscellaneous | Elite AI context engineering specialist mastering dynamic context management, vector databases, knowledge graphs, and  |
 | `context-optimization` | General & Miscellaneous | Context optimization extends the effective capacity of limited context windows through strategic compression, masking  |
+| `context-restore` | General & Miscellaneous | Restore working context from /context-save. Use for: resume where i left off, restore context, where was i. (gstack) |
+| `context-save` | General & Miscellaneous | Save working context. Use for: save progress, save state, save my work, context save. (gstack) |
 | `context-window-management` | AI & LLM | Strategies for managing LLM context windows including |
+| `context7` | Automation & Integrations | Context7 fetches current, version-specific documentation and code examples for software libraries and hands them to a  |
 | `context7-auto-research` | Frontend & UI | Automatically fetch latest library/framework documentation for Claude Code via Context7 API. Use when you need up-to-  |
 | `contextdev-release-search` | General & Miscellaneous | Use when the user chooses Context.dev to check a software release against dated announcements on approved project sit  |
+| `continual-learning` | General & Miscellaneous | Guide for implementing continual learning in AI coding agents — hooks, memory scoping, reflection patterns. Use when   |
+| `continue-dev` | Automation & Integrations | Continue is an open-source AI code assistant for VS Code, JetBrains and the terminal (the cn CLI) that works with any  |
+| `continuous-agent-loop` | AI & LLM | Patterns for continuous autonomous agent loops with quality gates, evals, and recovery controls. Use when running an   |
+| `continuous-learning` | Productivity & Workflow | [DEPRECATED - use continuous-learning-v2] Legacy v1 stop-hook skill extractor. v2 is a strict superset with instinct-  |
+| `continuous-learning-v2` | General & Miscellaneous | Instinct-based learning system that observes sessions via hooks, creates atomic instincts with confidence scoring, an  |
+| `contract-and-proposal-writer` | General & Miscellaneous | Use when drafting a freelance contract, proposal, SOW, NDA or MSA for US, EU, UK or DACH jurisdictions. Writes struct  |
 | `contract-document-renewal` | General & Miscellaneous | Contract register: counterparty, owner, start and end dates, auto-renewal flag, renewal notice deadline, value and ta  |
+| `contract-first` | Automation & Integrations | Coordinate frontend/backend or service-to-service work through one authoritative machine-checkable contract (OpenAPI,  |
+| `contract-review` | General & Miscellaneous | Analyze contracts for risks, check completeness, and provide actionable recommendations. Use when a user asks to revi  |
+| `contrast-check` | General & Miscellaneous | Calculates the WCAG 2.x contrast ratio between two colors, grades it against the AA and AAA thresholds for body text,  |
+| `conventional-commit-review` | Git & Version Control | Reviews staged changes and drafts a Conventional Commits-compliant commit message with the right type, scope, and len  |
 | `conversation-memory` | AI & LLM | Persistent memory systems for LLM conversations including |
+| `conversion-tracking` | Testing & QA | When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or a  |
 | `convertkit-automation` | Automation & Integrations | Automate ConvertKit (Kit) tasks via Rube MCP (Composio): manage subscribers, tags, broadcasts, and broadcast stats. A  |
 | `convex` | Backend & API | Convex reactive backend expert: schema design, TypeScript functions, real-time subscriptions, auth, file storage, sch  |
 | `convex-backend` | Backend & API | Build reactive backends with Convex functions, schema validation, auth |
+| `coo-advisor` | General & Miscellaneous | Use for operations leadership: process design, OKR execution, operating cadence, bottlenecks or scaling playbooks. Tr  |
+| `cookie-consent` | SEO & Marketing | Implement GDPR and ePrivacy-compliant cookie consent: a banner with equal Accept and Reject buttons, per-category cho  |
+| `coolify` | DevOps & CI/CD | Deploy and manage applications, databases, and services on Coolify. Use when a user asks to deploy an app to Coolify,  |
 | `cooper-email` | Automation & Integrations | Give an AI agent its own email inbox with Cooper Email: send, receive, reply, and wait for replies or verification co  |
 | `copilot-delegate` | General & Miscellaneous | Delegate coding tasks to the GitHub Copilot CLI (`copilot`) only when |
 | `copilot-sdk` | Automation & Integrations | Build applications that programmatically interact with GitHub Copilot. The SDK wraps the Copilot CLI via JSON-RPC, pr  |
+| `copilotkit` | Frontend & UI | CopilotKit is an open-source framework for putting AI agents inside React apps: a chat sidebar or popup, tools the ag  |
 | `copy-editing` | SEO & Marketing | You are an expert copy editor specializing in marketing and conversion copy. Your goal is to systematically improve e  |
 | `copywriting` | SEO & Marketing | Write rigorous, conversion-focused marketing copy for landing pages and emails. Enforces brief confirmation and stric  |
 | `copywriting-psychologist` | SEO & Marketing | One sentence - what this skill does and when to invoke it |
-| `core-components` | General & Miscellaneous | Core component library and design system patterns. Use when building UI, using design tokens, or working with the com  |
+| `core-web-vitals` | General & Miscellaneous | Optimize Core Web Vitals (LCP, INP, CLS) for better page experience and search ranking. Use when asked to "improve Co  |
+| `cors` | Backend & API | Configure CORS for web APIs. Use when a user asks to fix CORS errors, allow cross-origin requests, configure CORS hea  |
+| `cosign` | DevOps & CI/CD | Sign, verify and attest container images and other OCI artifacts with Cosign, the Sigstore tool. Use when a user asks  |
+| `cosmic-database` | Database | Access COSMIC cancer mutation database. Query somatic mutations, Cancer Gene Census, mutational signatures, gene fusi  |
+| `cost-analysis` | General & Miscellaneous | Analyze actual Azure spend, bill changes, and AKS or AI costs. WHEN: \"Azure cost breakdown\", \"most expensive resou  |
+| `cost-aware-llm-pipeline` | Backend & API | Cost optimization patterns for LLM API usage — model routing by task complexity, budget tracking, retry logic, and pr  |
+| `cost-estimation` | Productivity & Workflow | Forecast Azure spend and price planned resources or workloads. WHEN: \"forecast Azure spending\", \"project next mont  |
+| `cost-governance` | Productivity & Workflow | Govern Azure costs with budgets, alerts, tags, and policy restrictions. WHEN: \"Azure budget health\", \"configured b  |
 | `cost-optimization` | Google Cloud | Strategies and patterns for optimizing cloud costs across AWS, Azure, and GCP. |
+| `cost-tracking` | General & Miscellaneous | Track and report Claude Code token usage, spending, and budgets from the local ECC cost-tracker metrics log. Use when  |
 | `council` | General & Miscellaneous | Use for Council of High Intelligence deliberations, structured decision triads, opposing viewpoints and confidence-we  |
+| `council-multi-model` | General & Miscellaneous | Add one optional external Codex critique after the existing council has produced a decision draft. Use when an ambigu  |
 | `countdown-video` | Media & Creative | Render an accurate countdown video with a frame-based clock, readable digits and a clear final beat. |
+| `counterparty-channel-discipline` | AI & LLM | Per-channel strict prompts, mention gating, silent observation, and a communication autonomy policy for agents that s  |
 | `coupler-marketing-analytics` | SEO & Marketing | Analyze cross-channel marketing performance from live Coupler.io data through its hosted MCP server: channel and camp  |
+| `coupling-analysis` | Automation & Integrations | Analyzes coupling between modules using the three-dimensional model (strength, distance, volatility) from "Balancing   |
 | `course-upskilling-requests` | General & Miscellaneous | Training request register: course, provider, cost, duration, budget line, the three approval steps, service bond and   |
 | `court` | General & Miscellaneous | Put an idea on trial: a prosecutor and a defense Claude argue, 12 juror sub-agents vote independently, and a judge re  |
+| `cover-letter` | General & Miscellaneous | Create compelling, personalized cover letters that help you stand out in job applications. Use when a user asks to wr  |
+| `cover-letter-generator` | General & Miscellaneous | Create personalized, compelling cover letters from a resume and job description. Use when the user asks for a cover l  |
+| `coverage` | Testing & QA | Find what is not tested: map untested pages and flows and coverage gaps. Use whenever the user asks what needs tests,  |
 | `cowork-to-code-bridge` | General & Miscellaneous | Use an already-installed, independently verified cowork-to-code bridge to run narrowly approved actions on the user's  |
+| `cpo-advisor` | General & Miscellaneous | Product leadership: PMF measurement, product vision, portfolio investment, product org design, board product reportin  |
+| `cpo-review` | General & Miscellaneous | Challenge a roadmap, PMF claim or feature kill. Use whenever asked or /c-level-agents:cpo-review. |
+| `cpp-coding-standards` | General & Miscellaneous | C++ coding standards based on the C++ Core Guidelines (isocpp.github.io). Use when writing, reviewing, or refactoring  |
 | `cpp-pro` | General & Miscellaneous | Write idiomatic C++ code with modern features, RAII, smart pointers, and STL algorithms. Handles templates, move sema  |
+| `cpp-testing` | General & Miscellaneous | Use only when writing/updating/fixing C++ tests, configuring GoogleTest/CTest, diagnosing failing or flaky tests, or   |
 | `cqrs-implementation` | Architecture & Design Patterns | Implement Command Query Responsibility Segregation for scalable architectures. Use when separating read and write mod  |
+| `cra-readiness` | Security & Pentesting | Use when a company that sells software, connected devices or firmware in the EU asks whether the Cyber Resilience Act  |
+| `cra-vulnerability-obligations` | Automation & Integrations | Use when a user asks what the EU Cyber Resilience Act (CRA) means for their product, whether and when they must repor  |
+| `crafting-effective-readmes` | General & Miscellaneous | Use when writing or improving README files. Not all READMEs are the same — provides templates and guidance matched to  |
+| `crawl4ai` | Languages: Python | Crawl4AI is an open-source Python web crawler that turns web pages into clean markdown and structured data for LLMs.   |
+| `crawlee` | Languages: TypeScript/JavaScript | Build reliable web scrapers and crawlers with Crawlee — Apify's open-source framework for structured web scraping. Us  |
+| `create-adr` | Architecture & Design Patterns | Creates Architecture Decision Records (ADRs) to document significant architectural choices and their rationale for fu  |
 | `create-branch` | Git & Version Control | Create a git branch following Sentry naming conventions. Use when asked to "create a branch", "new branch", "start a   |
 | `create-canvas` | General & Miscellaneous | Build a freeform, pannable and zoomable canvas for comparing live previews, designs, or other ideas. |
 | `create-design-md` | General & Miscellaneous | Create or update DESIGN.md from an existing product repository or public site, grounding design tokens and guidance i  |
 | `create-game-assets` | Game Development | Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel art, tilesets, icons and  |
 | `create-issue-gate` | General & Miscellaneous | Use when starting a new implementation task and an issue must be created with strict acceptance criteria gating befor  |
+| `create-plan` | General & Miscellaneous | Create a concise plan. Use when a user explicitly asks for a plan related to a coding task. |
 | `create-plugin` | Productivity & Workflow | Guides end-to-end Claude Code plugin creation through discovery, component design, implementation, validation, and do  |
 | `create-pr` | Productivity & Workflow | Alias for sentry-skills:pr-writer. Use when users explicitly ask for "create-pr" or reference the legacy skill name.   |
 | `create-prd` | Product Management | This skill should be used when the user asks to \"create prd\". Create a Product Requirements Document using a compre  |
+| `create-rfc` | General & Miscellaneous | Creates structured Request for Comments (RFC) documents for proposing and deciding on significant changes. Use when t  |
+| `create-technical-design-doc` | Backend & API | Creates comprehensive Technical Design Documents (TDD) with mandatory and optional sections through interactive disco  |
 | `creative-brief` | General & Miscellaneous | Use for creative brief requests such as “write a creative brief”, “build a motion brief”. |
+| `creative-portfolio-resume` | SEO & Marketing | Balance visual design with ATS compatibility for creative roles. Use when the user is in design, art, writing, market  |
 | `creative-psychology-hooks` | Media & Creative | Generate and grade ad hooks, angles and video openers with a creative psychology framework when paid social ideas nee  |
 | `cred-omega` | General & Miscellaneous | CISO operacional enterprise para gestao total de credenciais e segredos. |
 | `credit-cycle-analysis` | General & Miscellaneous | Debtor and creditor credit-cycle analysis: weighted collection or payment days, ageing buckets, credit limit utilisat  |
 | `crewai` | AI & LLM | Expert in CrewAI - the leading role-based multi-agent framework |
+| `crisp` | General & Miscellaneous | Add live chat and customer support with Crisp. Use when a user asks to add a chat widget, implement live customer sup  |
 | `cro` | SEO & Marketing | When the user wants to optimize, improve, or increase conversions on any marketing page or form — including homepage,  |
+| `cro-advisor` | General & Miscellaneous | Use for B2B revenue leadership: forecasting, quotas, sales model, NRR and churn, pricing or sales capacity. Forecasts  |
+| `cro-review` | General & Miscellaneous | Challenge a forecast, win-rate drop or sales hires. Use whenever asked or /c-level-agents:cro-review. |
+| `cron` | General & Miscellaneous | Schedule recurring tasks with cron on Linux/macOS. Use when a user asks to run scripts on a schedule, set up automate  |
 | `cron-doctor` | General & Miscellaneous | Diagnose and validate cron expressions before they ship. Catches the five silent death-traps: impossible dates that n  |
 | `cross-border-landed-cost-2026` | General & Miscellaneous | Estimate parcel landed cost and DDP price from dated duty, handling and tax inputs. Compare thresholds and flag infea  |
 | `cross-chain-relayer-audit` | General & Miscellaneous | Cross-chain relayer bridge audit register: message hash verifications, replay protection nonces, validator quorum, an  |
+| `cross-eval` | General & Miscellaneous | Use for /c-level-agents:cross-eval, or when a high-stakes memo needs independent review by several models before the   |
 | `cross-platform-contract-propagation-audit` | Backend & API | Use when auditing whether a field, enum, flag, or API contract propagates consistently across storage, services, clie  |
 | `cross-source-metric-reconciliation` | General & Miscellaneous | Use when two systems report different values for the same business metric and you must decide which number to trust,   |
 | `crossframe` | General & Miscellaneous | Use when the user explicitly invokes CrossFrame or 跨尺度结构诊断 for Chinese-canonical structural diagnosis of complex rela  |
@@ -1082,70 +1612,135 @@
 | `crossframe-review` | General & Miscellaneous | Use when explicit CrossFrame output needs review for reasoning fidelity, evidence boundaries, source anchors, concept  |
 | `crossframe-suite` | General & Miscellaneous | Use when the user explicitly invokes CrossFrame Suite for Chinese structural diagnosis workflows across relationships  |
 | `crossframe-teach` | General & Miscellaneous | Use when CrossFrame Suite routes explicit Chinese teaching of CrossFrame concepts, misreading boundaries, plain-langu  |
+| `crossplane` | DevOps & CI/CD | Crossplane for infrastructure as code using Kubernetes CRDs. Use when the user needs to provision and manage cloud re  |
+| `crosspost` | General & Miscellaneous | Multi-platform content distribution across X, LinkedIn, Threads, and Bluesky. Adapts content per platform using conte  |
+| `crowdsec` | DevOps & CI/CD | Detects attacks from server logs and blocks malicious IPs with CrowdSec, an open-source, crowd-sourced alternative to  |
 | `crypto-bd-agent` | AI & LLM | Production-tested patterns for building AI agents that autonomously discover, > evaluate, and acquire token listings   |
+| `cs-onboard` | General & Miscellaneous | Use when setting up the C-suite advisors for the first time, or when company context is missing or stale after a rais  |
 | `csharp-pro` | General & Miscellaneous | Write modern C# code with advanced features like records, pattern matching, and async/await. Optimizes .NET applicati  |
+| `csharp-testing` | Automation & Integrations | C# and .NET testing patterns with xUnit, FluentAssertions, mocking, integration tests, and test organization best pra  |
 | `css-custom-property-invalid-values` | General & Miscellaneous | Diagnose CSS layouts and themes that lose styles after custom property substitution. Verify typed registration, inher  |
 | `csv-manual-export` | General & Miscellaneous | CSV Manual Export: a UTF-8 CSV template from a confirmed field list, empty by default, with no invented columns or va  |
+| `csv-parse` | General & Miscellaneous | Parse and generate CSV files with the csv package — stream large files, handle custom delimiters, transform records,   |
 | `csvw-metadata-contract-testing` | General & Miscellaneous | Check two saved CSVW-profile tables for required typed cells, duplicate primary keys and unmatched or ambiguous forei  |
+| `cto-advisor` | Architecture & Design Patterns | CTO decisions: tech debt, architecture direction, scaling the engineering team, technology evaluation, DORA metrics.   |
+| `cto-review` | Architecture & Design Patterns | Challenge an architecture bet, 10x scaling plan or rebuild vs buy. Use whenever asked or /c-level-agents:cto-review. |
 | `ctr-predictor` | General & Miscellaneous | CTR Predictor. Use when working with impressions and an explicitly supplied CTR assumption or historical benchmark. |
+| `cua` | Languages: Python | Cua gives AI agents a computer of their own: disposable Linux, Windows or macOS sandboxes on your machine that an age  |
+| `cube` | Security & Pentesting | Cube is an open-source semantic layer that sits between a data warehouse and analytics applications and serves govern  |
+| `cucumber` | Languages: TypeScript/JavaScript | Cucumber runs behavior-driven (BDD) tests written as plain-language Gherkin feature files and matches each Given/When  |
 | `cucumber-skill` | Languages: TypeScript/JavaScript | Generates Cucumber BDD tests with Gherkin feature files and step definitions in Java, JavaScript, or Ruby. Use when u  |
+| `culture-architect` | General & Miscellaneous | Use when defining company values, turning them into behaviors, assessing culture health or designing rituals. Treats   |
 | `culture-retention` | General & Miscellaneous | Employee survey and retention register: engagement, growth, happiness, work-life balance and manager-relationship sco  |
 | `curlshot` | Backend & API | Capture web page screenshots, PDFs and scrolling videos, or render HTML/Markdown to images, with the hosted CurlShot   |
+| `cursor-ai` | Automation & Integrations | Build software with Cursor, the AI-powered code editor. Use when a user asks to configure Cursor rules, write project  |
 | `cursor-delegate` | AI & LLM | Delegate coding tasks to the Cursor Agent CLI (`cursor-agent`) only when |
 | `cursor-rig` | Cursor & IDE | Makes a painted or illustrated character turn its head to follow the visitor's cursor, looking like one continuous pa  |
+| `cursor-subagent-creator` | AI & LLM | Creates Cursor-specific AI subagents with isolated context for complex multi-step workflows. Use when creating subage  |
+| `curviate` | AI & LLM | Entry point for driving LinkedIn work through the Curviate CLI: which skill answers which task, how to resolve the `c  |
+| `curviate-engage` | Frontend & UI | Create and engage with LinkedIn content using the Curviate CLI. Covers `post` (get, create, react, unreact, reactions  |
+| `curviate-inbox` | Frontend & UI | Read and send LinkedIn messages with the Curviate CLI. Covers `inbox` (list, get, messages, search, mark-read), `inbo  |
+| `curviate-jobs` | General & Miscellaneous | Create, publish and manage classic LinkedIn job postings with the Curviate CLI, and read their applicants. Covers `jo  |
+| `curviate-network` | General & Miscellaneous | Grow and manage a LinkedIn network with the Curviate CLI. Covers `connect` (send with a note, sent, received, accept,  |
+| `curviate-premium` | General & Miscellaneous | Drive LinkedIn Sales Navigator and Recruiter through the Curviate CLI. Covers `sales-nav` (search, profile, message,   |
+| `curviate-profile` | Data & Analytics | Read and write LinkedIn profiles and company pages with the Curviate CLI, and resolve human search terms into the opa  |
+| `curviate-quickstart` | General & Miscellaneous | The first run: install the Curviate CLI, authenticate this machine with `curviate setup`, confirm with `curviate doct  |
+| `curviate-search` | General & Miscellaneous | Find people, companies, posts, jobs, service providers and groups on LinkedIn with the Curviate CLI. Covers `search p  |
+| `custom-connector` | Automation & Integrations | Gets the plugin talking to a manufacturing system that has no vendor MCP, working down a seven-tier access ladder in   |
+| `customer-billing-ops` | General & Miscellaneous | Operate customer billing workflows such as subscriptions, refunds, churn triage, billing-portal recovery, and plan an  |
+| `customer-inquiry-intake` | General & Miscellaneous | Reads a customer RFQ in whatever shape it arrived — a PDF drawing package, a 40-line spreadsheet, a portal export, a   |
 | `customer-journey` | General & Miscellaneous | Map five customer awareness stages to realistic search queries, answer-engine prompts and content decisions. |
 | `customer-journey-map` | Product Management | This skill should be used when the user asks to \"customer journey map\". Create an end-to-end customer journey map w  |
 | `customer-psychographic-profiler` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
 | `customer-research` | General & Miscellaneous | When the user wants to conduct, analyze, or synthesize customer research. |
+| `customer-success-manager` | General & Miscellaneous | Use when reviewing customer accounts for health, churn risk or expansion. Scores health with health_score_calculator.  |
 | `customer-support` | General & Miscellaneous | Elite AI-powered customer support specialist mastering conversational AI, automated ticketing, sentiment analysis, an  |
 | `customs-trade-compliance` | Legal & Compliance | Codified expertise for customs documentation, tariff classification, duty optimisation, restricted party screening, a  |
 | `cutline-drops` | Automation & Integrations | Check public short-video metrics, flag unusual engagement and estimate clipping payouts with Cutline MCP. Paid x402 v  |
+| `cv-builder` | General & Miscellaneous | Generate professional CVs and resumes from structured YAML data using rendercv. Use when a user asks to create a CV,   |
 | `cv-generator` | General & Miscellaneous | Generate professional, ATS-optimized CVs for FlowCV, Canva, Google Docs, or Word. Handles multi-source merging, JD ta  |
 | `cyber-audit` | Security & Pentesting | Run read-only exposure checks for security advisories and write a structured local audit report. |
+| `cypress` | Automation & Integrations | Assists with end-to-end testing of web applications using Cypress. Use when writing E2E tests, setting up component t  |
 | `cypress-skill` | Languages: TypeScript/JavaScript | Generates production-grade Cypress E2E and component tests in JavaScript or TypeScript. Supports local execution and   |
+| `d1-database` | Cloudflare | Cloudflare D1 is a serverless SQLite database for Cloudflare Workers. Use when someone asks for "Cloudflare D1", "SQL  |
+| `d3` | General & Miscellaneous | Assists with building custom interactive data visualizations using D3.js. Use when creating charts, graphs, maps, for  |
+| `dagger` | DevOps & CI/CD | Write CI/CD pipelines as code with Dagger — portable, cacheable, container-based pipelines that run locally and in an  |
+| `dagster` | General & Miscellaneous | Dagster is a data pipeline orchestrator built around the concept of software-defined assets. Learn to define assets,   |
 | `daily` | General & Miscellaneous | Documentation and capabilities reference for Daily |
 | `daily-gift` | Media & Creative | Relationship-aware daily gift engine with five-stage creative pipeline — editorial judgment, synthesis, concept gener  |
+| `daily-meeting-update` | General & Miscellaneous | Interactive daily standup/meeting update generator. Use when user says 'daily', 'standup', 'scrum update', 'status up  |
 | `daily-news-report` | General & Miscellaneous | Scrapes content based on a preset URL list, filters high-quality technical information, and generates daily Markdown   |
+| `daily-production-report` | General & Miscellaneous | Produces the morning production report: output against plan by line, cell and product; OEE with availability, perform  |
 | `dali-short-address-commissioner` | General & Miscellaneous | Commissions DALI and DALI-2 (IEC 62386) lighting buses: short-address assignment (0-63), 24-bit binary search collisi  |
+| `dalle-api` | Backend & API | DALL-E API successor: the OpenAI Images API with the gpt-image models, which replaced DALL-E 2 and DALL-E 3 (shut dow  |
 | `dark-money` | General & Miscellaneous | Route a Dark Money member's purchase through a tracked cashback link so they earn cashback at 200+ online stores. |
 | `darkmoon-pentest` | Security & Pentesting | Start, follow and triage authorized autonomous AI pentest runs on a self-hosted Darkmoon Pro instance through its MCP  |
 | `darpa-audit` | Testing & QA | Stress-test a startup or product idea against the Heilmeier Catechism before you build: 5 forcing prompts, assumption  |
+| `dart-flutter-patterns` | Mobile | Production-ready Dart and Flutter patterns covering null safety, immutable state with Freezed, async composition, wid  |
+| `dashboard-builder` | Observability & Monitoring | Build monitoring dashboards that answer real operator questions for Grafana, SigNoz, and similar platforms. Use when   |
+| `dask` | Languages: Python | Scales pandas, NumPy, and custom Python research workflows beyond memory or across clusters with Dask. Covers DataFra  |
 | `dast-scanning` | Security & Pentesting | Perform dynamic application security testing with OWASP ZAP, Burp Suite, |
+| `data-analysis` | General & Miscellaneous | Analyze spreadsheet data, generate insights, and create visualizations. Use when a user asks to analyze data, explore  |
+| `data-consolidate` | Productivity & Workflow | Joins the plant's scheduled exports and connector data into one working dataset — ERP items (NetSuite or Infor M3), s  |
 | `data-engineer` | General & Miscellaneous | Build scalable data pipelines, modern data warehouses, and real-time streaming architectures. Implements Apache Spark  |
 | `data-engineering-data-driven-feature` | General & Miscellaneous | Build features guided by data insights, A/B testing, and continuous measurement using specialized agents for analysis  |
 | `data-engineering-data-pipeline` | Architecture & Design Patterns | You are a data pipeline architecture expert specializing in scalable, reliable, and cost-effective data pipelines for  |
 | `data-export-engine` | General & Miscellaneous | Data export log: source module, purpose, format, requester and approver, delivery dates, personal-data flag and statu  |
+| `data-extractor` | General & Miscellaneous | Extract structured data from any document format using unified document processing. Use when a user asks to extract d  |
+| `data-feeds` | AWS | Extract structured data from 40+ websites including Amazon, LinkedIn, Instagram, TikTok, Facebook, YouTube, and more.  |
+| `data-masking` | Security & Pentesting | Mask, redact, and anonymize sensitive data (PII, PCI, PHI) in databases, logs, and APIs. Use when protecting PII in d  |
+| `data-migration` | Database | Plans and scripts data migrations between SQL databases: schema mapping, type conversion, batched and resumable loadi  |
+| `data-privacy-compliance` | Legal & Compliance | Data privacy and regulatory compliance specialist for GDPR, CCPA, HIPAA, and international data protection laws. Use   |
 | `data-privacy-controls` | Legal & Compliance | Data privacy control register: data category, lawful basis, retention period, access roles, encryption and consent re  |
+| `data-processing-nemo-curator` | AI & LLM | GPU-accelerated data curation for LLM training. Supports text/image/video/audio. Features fuzzy deduplication (16× fa  |
+| `data-processing-ray-data` | General & Miscellaneous | Scalable data processing for ML workloads. Streaming execution across CPU/GPU, supports Parquet/CSV/JSON/images. Inte  |
+| `data-quality-auditor` | General & Miscellaneous | Use before analysis or model training on any dataset, or when asked to profile data or hunt missing values and outlie  |
 | `data-quality-frameworks` | General & Miscellaneous | Implement data quality validation with Great Expectations, dbt tests, and data contracts. Use when building data qual  |
 | `data-scientist` | Data & Analytics | Expert data scientist for advanced analytics, machine learning, and statistical modeling. Handles complex data analys  |
+| `data-scraper-agent` | Database | Build a fully automated AI-powered data collection agent for any public source — job boards, prices, news, GitHub, sp  |
 | `data-storytelling` | General & Miscellaneous | Transform raw data into compelling narratives that drive decisions and inspire action. |
 | `data-structure-protocol` | General & Miscellaneous | Give agents persistent structural memory of a codebase — navigate dependencies, track public APIs, and understand why  |
+| `data-throughput-accelerator` | General & Miscellaneous | Diagnose and accelerate large data movement — ingestion, backfill, export, ETL, warehouse loading, manifest catch-up,  |
+| `data-validator` | Database | Validate data quality in CSV, JSON, and database exports by checking for missing values, type mismatches, duplicates,  |
 | `database` | Database | Database development and operations workflow covering SQL, NoSQL, database design, migrations, optimization, and data  |
 | `database-admin` | Automation & Integrations | Expert database administrator specializing in modern cloud databases, automation, and reliability engineering. |
 | `database-architect` | Database | Expert database architect specializing in data layer design from scratch, technology selection, schema modeling, and   |
 | `database-backups` | Database | Implement database backup strategies. Configure automated backups, retention, |
 | `database-cloud-optimization-cost-optimize` | Google Cloud | You are a cloud cost optimization expert specializing in reducing infrastructure expenses while maintaining performan  |
 | `database-design` | Database | Database design principles and decision-making. Schema design, indexing strategy, ORM selection, serverless databases. |
+| `database-designer` | Database | Design a database schema: tables, relationships, indexes, normalization, SQL vs NoSQL, migration plans. Use whenever   |
+| `database-lookup` | Database | Queries documented public database APIs with explicit endpoints, filters, pagination, and provenance. Used when a sci  |
 | `database-migration` | Database | Master database schema and data migrations across ORMs (Sequelize, TypeORM, Prisma), including rollback strategies an  |
+| `database-migrations` | DevOps & CI/CD | Safe, reversible database migration patterns: forward-only production changes, expand-contract zero-downtime renames,  |
 | `database-migrations-migration-observability` | Database | Migration monitoring, CDC, and observability infrastructure |
 | `database-migrations-sql-migrations` | Database | SQL database migrations with zero-downtime strategies for PostgreSQL, MySQL, and SQL Server. Focus on data integrity   |
 | `database-optimizer` | Database | Expert database optimizer specializing in modern performance tuning, query optimization, and scalable architectures. |
+| `database-schema-designer` | Database | Use when asked for an ERD, table relationships, normalization or a schema migration plan. Produces the ERD and normal  |
 | `database-security` | Security & Pentesting | Authorized database security assessment across PostgreSQL, MySQL, MSSQL, MongoDB, and Redis: exposure, authorization   |
 | `datacircle` | Backend & API | Compare GTM API plans from a dated Datacircle export, normalizing price, units, coverage and missing fields for a spe  |
+| `datacommons-client` | Productivity & Workflow | Work with Data Commons, a platform providing programmatic access to public statistical data from global sources. Use   |
 | `datadog` | Observability & Monitoring | Implement Datadog monitoring and APM for infrastructure and applications. |
 | `datadog-automation` | Automation & Integrations | Automate Datadog tasks via Rube MCP (Composio): query metrics, search logs, manage monitors/dashboards, create events  |
+| `datadog-cli` | Observability & Monitoring | Datadog CLI for searching logs, querying metrics, tracing requests, and managing dashboards. Use this when debugging   |
 | `dataforseo-serp` | General & Miscellaneous | Use DataForSEO exports or an authorized connection to cluster keywords by SERP overlap, validate page intent and trac  |
+| `datalad` | Git & Version Control | Retrieves, versions, and publishes scientific datasets with DataLad and git-annex, and captures computational provena  |
+| `datamol` | General & Miscellaneous | Pythonic wrapper around RDKit with simplified interface and sensible defaults. Preferred for standard drug discovery   |
 | `datawebot` | AWS | Find products for sale across online shops, list returned sellers' prices with direct links, and run Amazon and Shopi  |
 | `date-input-calendar-values` | General & Miscellaneous | Fix date pickers that save or reopen the previous day in some time zones. Preserve date-only form values through subm  |
+| `davinci-resolve` | Automation & Integrations | Automate and script DaVinci Resolve workflows. Use when a user asks to script DaVinci Resolve via Python/Lua API, aut  |
 | `day-book` | General & Miscellaneous | Daily cash, bank and digital day book: opening and closing balances per book, in/out movements, debit/credit presenta  |
+| `db-backup` | Database | Sets up automated database backup, restore, and disaster recovery procedures for PostgreSQL, MySQL, MongoDB, and Redi  |
 | `dbos-golang` | Languages: Go | Guide for building reliable, fault-tolerant Go applications with DBOS durable workflows. Use when adding DBOS to exis  |
 | `dbos-python` | Languages: Python | Guide for building reliable, fault-tolerant Python applications with DBOS durable workflows. Use when adding DBOS to   |
 | `dbos-typescript` | Languages: TypeScript/JavaScript | Guide for building reliable, fault-tolerant TypeScript applications with DBOS durable workflows. Use when adding DBOS  |
+| `dbt` | Automation & Integrations | dbt (data build tool) transforms data in your warehouse using SQL SELECT statements. Learn project setup, models, tes  |
 | `dbt-transformation-patterns` | General & Miscellaneous | Production-ready patterns for dbt (data build tool) including model organization, testing strategies, documentation,   |
 | `ddd-context-mapping` | Automation & Integrations | Map relationships between bounded contexts and define integration contracts using DDD context mapping patterns. |
 | `ddd-strategic-design` | Architecture & Design Patterns | Design DDD strategic artifacts including subdomains, bounded contexts, and ubiquitous language for complex business d  |
 | `ddd-tactical-patterns` | Architecture & Design Patterns | Apply DDD tactical patterns in code using entities, value objects, aggregates, repositories, and domain events with e  |
 | `de-ai-writer` | General & Miscellaneous | Chinese AI-smell removal engine: 35 Chinese AI-tell patterns (赋能/闭环), AI-smell scoring, de-AI rewriting, style clone.  |
+| `deadline-prep` | Git & Version Control | Generate a structured demo outline from your session's change log and git history. Reads .claude/critical_log_changes  |
+| `deal-desk` | General & Miscellaneous | Use before closing a deal that needs a discount beyond AE authority, has a redlined MSA or unclear per-deal economics  |
 | `dealport-us-company-filings` | Automation & Integrations | Query cited US private company, 50-state parcel, and public-filing records via Dealport MCP or CLI. Use when sizing S  |
 | `debate-review` | DevOps & CI/CD | Two-model debate review of a GitHub PR, GitLab MR, Azure DevOps PR, or |
 | `debug-buttercup` | General & Miscellaneous | All pods run in namespace crs. Use when pods in the crs namespace are in CrashLoopBackOff, OOMKilled, or restarting,   |
@@ -1154,13 +1749,31 @@
 | `debugging-code` | General & Miscellaneous | Interactively debug source code — set breakpoints, step through execution line by line, inspect live variable state,   |
 | `debugging-strategies` | General & Miscellaneous | Transform debugging from frustrating guesswork into systematic problem-solving with proven strategies, powerful tools  |
 | `debugging-toolkit` | General & Miscellaneous | Use when working with debugging toolkit smart debug (Alias for debugging-toolkit-smart-debug) |
-| `debugging-toolkit-smart-debug` | General & Miscellaneous | Use when working with debugging toolkit smart debug |
+| `debugview` | Observability & Monitoring | Sysinternals DebugView CLI (DbgViewCli) for capturing and analyzing usermode and kernel-mode Windows debug output fro  |
+| `decide` | General & Miscellaneous | Use for /c-level-agents:decide, or right after the founder approves a boardroom memo, to log it as a durable decision. |
+| `decision-logger` | General & Miscellaneous | Use when logging a decision after a board meeting, reviewing past decisions or checking overdue actions. Keeps raw tr  |
 | `decision-navigator` | General & Miscellaneous | Guide stuck or overwhelmed users through targeted branching questions until they reach concrete next steps. |
+| `declarative-agent-developer` | DevOps & CI/CD | Create, build, deploy, and localize declarative agents for M365 Copilot and Teams. USE THIS SKILL for ANY task involv  |
+| `decomposition-planning-roadmap` | Database | Creates step-by-step decomposition plans and migration roadmaps for breaking apart monolithic applications. Use when   |
 | `deed-page` | General & Miscellaneous | Publish an HTML file or static folder to a permanent public https://<slug>.deed.page/ URL with one curl request. No a  |
+| `deep-learning-book` | General & Miscellaneous | Use when studying or applying Goodfellow, Bengio and Courville's Deep Learning, or asking if its advice still holds.   |
+| `deep-live-cam` | Media & Creative | Real-time face swap and video deepfake using a single source image. Use when: building face-swap applications, real-t  |
 | `deep-research` | General & Miscellaneous | Run autonomous research tasks that plan, search, read, and synthesize information into comprehensive reports. |
 | `deep-research-framework` | General & Miscellaneous | Framework for deep research reports: define the question and tier sources first, cross-verify, then write conclusion-  |
+| `deep-research-notebooklm` | Automation & Integrations | Deep research skill powered by NotebookLM MCP. Conducts structured multi-source research (market analysis, competitiv  |
+| `deep-work` | General & Miscellaneous | Use when someone wants to plan a deep work day, time-block their calendar or task list, budget or cut shallow work, p  |
+| `deepagents` | Languages: Python | Deep Agents is LangChain's open-source Python harness for long-running agents: one call, create_deep_agent(), returns  |
 | `deepapi` | General & Miscellaneous | Use DeepAPI for supported scraping, research, and email workflows with explicit credentials and approval. |
+| `deepchem` | General & Miscellaneous | Builds molecular property prediction and MoleculeNet workflows with DeepChem, including SMILES featurization, scaffol  |
+| `deepeval` | Languages: Python | DeepEval is an open-source Python framework that unit-tests LLM applications with pytest-style test cases and LLM-as-  |
+| `deepgram` | Backend & API | Transcribes and analyzes speech with the Deepgram API: pre-recorded audio, real-time streaming, text-to-speech and vo  |
+| `deepread` | General & Miscellaneous | Use when the user asks to deeply read a book, article, PDF, or document set; extract claims and evidence; build a kno  |
+| `deepseek-harness-setup` | Productivity & Workflow | Install and operate Everything Claude Code (ECC) on the DeepSeek Harness (DSH): native skill roots (~/.dsh/skills, .a  |
+| `deepspot-m` | General & Miscellaneous | Generates transcriptome-wide virtual spatial transcriptomics from H&E histology with DeepSpot-M. Used for predicted l  |
+| `deeptools` | General & Miscellaneous | NGS analysis toolkit. BAM to bigWig conversion, QC (correlation, PCA, fingerprints), heatmaps/profiles (TSS, peaks),   |
+| `deer-flow` | DevOps & CI/CD | Installs and runs DeerFlow 2.0, ByteDance's open-source "super agent harness" that gives a lead agent sub-agents, lon  |
 | `defend-and-log` | Google Cloud | Audit IaC and backend code read-only for off-by-default cloud audit logs, defense gaps, and log spend across GCP, AWS  |
+| `defi-amm-security` | Security & Pentesting | Security checklist for Solidity AMM contracts, liquidity pools, and swap flows. Covers reentrancy, CEI ordering, dona  |
 | `defi-protocol-templates` | Blockchain & Web3 | Implement DeFi protocols with production-ready templates for staking, AMMs, governance, and lending systems. Use when  |
 | `defi-yield-strategy-allocator` | Blockchain & Web3 | Multi-vault automated yield strategy allocation register: APY benchmarks, impermanent loss risk tiers, and rebalancin  |
 | `define-my-content-pillars` | General & Miscellaneous | Find the three to five subjects someone can post about repeatedly, from what they have published and know first-hand.  |
@@ -1173,18 +1786,31 @@
 | `delegate-setup` | General & Miscellaneous | Configure approved delegation lanes across installed implementer CLIs, |
 | `delegating-to-agents` | General & Miscellaneous | Delegate bounded work to other AI agents while preserving context, ownership, and progress checks. |
 | `delegation` | General & Miscellaneous | Before spawning a subagent or dispatching a build, review or research, and before trusting its report: the brief, the  |
+| `delivery-gate` | General & Miscellaneous | Stop hook that blocks Claude from finishing until quality checks pass. Detects rationalization patterns (surface text  |
+| `demo` | DevOps & CI/CD | Record a demo video of a web app feature or flow on a real desktop (Docker, Xvfb, XFCE, real X cursor), producing an   |
+| `demo-video` | Testing & QA | Use when asked for a demo video, product walkthrough, feature showcase or GIF from screenshots or scene descriptions.  |
+| `denario` | AI & LLM | Multiagent AI system for scientific research assistance that automates research workflows from data analysis to publi  |
+| `deno` | DevOps & CI/CD | Assists with building secure JavaScript and TypeScript applications using the Deno runtime. Use when creating servers  |
+| `deno-deploy` | DevOps & CI/CD | Deno Deploy is a serverless platform that runs JavaScript and TypeScript apps on Deno, with integrated builds, Deno K  |
+| `dependabot-review` | General & Miscellaneous | Review and manage Dependabot PRs. Categorizes by risk, checks CI status, auto-merges safe updates, and reports issues  |
 | `dependency-analysis` | General & Miscellaneous | Analyze internal and package dependencies using Ontoly graph traversal. |
-| `dependency-management-deps-audit` | Security & Pentesting | You are a dependency security expert specializing in vulnerability scanning, license compliance, and supply chain sec  |
+| `dependency-auditor` | General & Miscellaneous | Audit project dependencies for CVEs and licenses and plan safe upgrades. Use whenever the user asks if their packages  |
 | `dependency-scanning` | General & Miscellaneous | Scan package dependencies for known vulnerabilities using Snyk, Dependabot, |
+| `dependency-updater` | Security & Pentesting | Audit project dependencies for outdated packages, security vulnerabilities, and breaking changes. Use when someone as  |
 | `dependency-upgrade` | General & Miscellaneous | Master major dependency version upgrades, compatibility analysis, staged upgrade strategies, and comprehensive testin  |
 | `deploy-to-vercel` | DevOps & CI/CD | Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"d  |
+| `deployment` | Productivity & Workflow | Manage Railway deployments - view logs, redeploy, restart, or remove deployments. Use for deployment lifecycle (remov  |
 | `deployment-engineer` | DevOps & CI/CD | Expert deployment engineer specializing in modern CI/CD pipelines, GitOps workflows, and advanced deployment automation. |
+| `deployment-patterns` | DevOps & CI/CD | Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and produ  |
 | `deployment-pipeline-design` | DevOps & CI/CD | Architecture patterns for multi-stage CI/CD pipelines with approval gates and deployment strategies. |
 | `deployment-procedures` | General & Miscellaneous | Production deployment principles and decision-making. Safe deployment workflows, rollback strategies, and verificatio  |
 | `deployment-validation-config-validate` | General & Miscellaneous | You are a configuration management expert specializing in validating, testing, and ensuring the correctness of applic  |
+| `depmap` | General & Miscellaneous | Retrieves and analyzes Cancer Dependency Map (DepMap) release data, including CRISPR Chronos gene effects, cancer mod  |
 | `deprecation-and-migration` | Database | Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from on  |
 | `derive-tests` | Product Management | This skill should be used when the user asks to \"derive tests\". Turn documented intent into a test-coverage map. |
 | `desearch-mcp` | Automation & Integrations | Use Desearch MCP when the user chooses Desearch for web research, X posts, people discovery, or company search and en  |
+| `design-an-interface` | Backend & API | Designs the public interface of a module before any implementation exists: writes the caller scenarios first, produce  |
+| `design-consultation` | SEO & Marketing | Design consultation: researches your space, proposes a complete design system, and previews fonts and colors. Use for  |
 | `design-how-build-design-system` | General & Miscellaneous | Extract semantic tokens and reusable components from an existing app, check behavior and visual parity, and validate   |
 | `design-how-component-docs` | General & Miscellaneous | Write one component entry from implementation, stories and real call sites, including states, behavior and usage cons  |
 | `design-how-design-system-boss` | General & Miscellaneous | Route a whole-app UI consistency request to a design-system build or adoption audit, then verify a representative flow. |
@@ -1194,6 +1820,7 @@
 | `design-how-migrate-design-system` | General & Miscellaneous | Audit or replace legacy UI with an existing design system in bounded waves while preserving route behavior and render  |
 | `design-how-token-mapping` | General & Miscellaneous | Produce a read-only mapping from hardcoded styling to semantic design tokens with exact, near, ambiguous and missing   |
 | `design-how-ui-review` | General & Miscellaneous | Review a rendered screen or flow and rank reproducible usability, accessibility and responsive defects with evidence. |
+| `design-html` | General & Miscellaneous | Build a finished HTML page from a mockup, a plan or a description. Use for: build the design, code the mockup, make d  |
 | `design-it` | Frontend & UI | Routes frontend design tasks to 48 specific UI styles. Triggers for websites, app screens, or UI components requestin  |
 | `design-it/3d-ui` | General & Miscellaneous | Web and App implementation guide for 3D UI. Trigger when user wants actual 3D objects, perspective effects, and spati  |
 | `design-it/ai-native-ui` | General & Miscellaneous | Web and App implementation guide for AI Native UI. Trigger when user wants conversational interfaces, adaptive layout  |
@@ -1244,27 +1871,43 @@
 | `design-it/widget-based-design` | Mobile | Web and App implementation guide for Widget-Based Design. Trigger when user wants modular blocks, iOS Home Screen aes  |
 | `design-it/y2k-design` | General & Miscellaneous | Web and App implementation guide for Y2K Design. Trigger when user wants chrome effects, futuristic 2000s look, blob   |
 | `design-md` | General & Miscellaneous | Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files |
+| `design-mirror` | Frontend & UI | Replicate the visual style of any website and apply it to your existing codebase. Use this skill whenever the user wa  |
+| `design-motion` | General & Miscellaneous | Design motion: animate UI in code, or loop an approved design as MP4/GIF. Use for: animate this component, animate th  |
 | `design-orchestration` | AI & LLM | Orchestrates design workflows by routing work through brainstorming, multi-agent review, and execution readiness in t  |
 | `design-philosophy` | Frontend & UI | Visual philosophy and art-direction for frontend. Use when creating high-concept work, campaigns, or when the user as  |
+| `design-qa` | General & Miscellaneous | Use when a UI screen, page or component is about to be called done, handed off or shipped, or when generated UI looks  |
 | `design-research-check` | General & Miscellaneous | Research real design references before redesigning a page that looks generic or AI-made, then build the chosen direct  |
+| `design-shotgun` | General & Miscellaneous | Design shotgun: generate AI design variants, open a comparison board, get feedback, iterate. Use for: explore design   |
+| `design-space-explore` | General & Miscellaneous | Generates a batch of CAD variants directly in Autodesk Fusion by applying changed parameters to an engineer's existin  |
 | `design-spatial` | General & Miscellaneous | Design — spatial composition |
 | `design-spells` | General & Miscellaneous | Curated micro-interactions and design details that add "magic" and personality to websites and apps. |
 | `design-system` | Frontend & UI | Mechanical implementation invariants for frontend design: token architecture, typography hierarchy, loading order, FO  |
+| `design-system-starter` | Architecture & Design Patterns | Create and evolve design systems with design tokens, component architecture, accessibility guidelines, and documentat  |
+| `design-taste` | General & Miscellaneous | Measure a URL or image into a taste specimen canvas with verified tokens and DESIGN.md. (gstack) |
 | `design-taste-frontend` | Frontend & UI | Use when building high-agency frontend interfaces with strict design taste, calibrated color, responsive layout, and   |
 | `design-theme-guide` | General & Miscellaneous | Design-token register: colour, typography, spacing and radius tokens with light and dark values, contrast ratio and W  |
 | `design-thinking` | SEO & Marketing | Direction and intent for frontend design. Use with design when defining purpose, tone, domain, color world, and revie  |
+| `design-to-code` | Frontend & UI | Pixel-perfect Figma to React conversion using coderio. Generates production-ready code (TypeScript, Vite, TailwindCSS  |
 | `design-token-alias-validation` | General & Miscellaneous | Audit DTCG 2025.10 design-token alias chains offline across curly-brace references, JSON Pointer $ref, $extends, grou  |
 | `design-token-contrast` | General & Miscellaneous | Checks WCAG 2.2 contrast between color tokens across light and dark themes and evaluates candidate replacements for e  |
 | `design-ux` | General & Miscellaneous | UX / usability audit — heuristic evaluation of INTERACTIVE UIs (not just visual polish). Load with design when a UI \  |
+| `deslop` | General & Miscellaneous | Remove AI-generated code slop from a branch. Use when cleaning up AI-generated code, removing unnecessary comments, d  |
+| `deslop-shared-libs` | General & Miscellaneous | Find duplicated utilities and deduplicate shared code in recent work (report-only). Use for: find code worth sharing.  |
 | `detect-ai-text` | General & Miscellaneous | Estimate whether a document's prose was written by AI, with the linguistic tells and honest abstention on non-prose.   |
 | `deterministic-design` | General & Miscellaneous | Render the UI and prove it's balanced + usable: a deterministic layout audit (centroid / optical-center / pixel-oracl  |
+| `detox` | Frontend & UI | Detox is a gray-box end-to-end testing framework for React Native apps: it runs Jest tests against the app on an iOS   |
 | `dev-session` | General & Miscellaneous | Implement a single approved increment on its own branch and report the agreed acceptance checks. |
+| `dev-slides` | Frontend & UI | Create developer-friendly presentations using Slidev. Build Vue-powered slides with live code execution, syntax highl  |
+| `dev-team` | General & Miscellaneous | Simulate a collaborative dev team session where multiple role-based personas (PM, Architect, Developer, QA) respond t  |
 | `dev-to-hashnode` | General & Miscellaneous | When the user wants to publish on Dev.to, Hashnode, or other developer blogging platforms. Trigger phrases include "D  |
 | `devcontainer-setup` | Languages: Python | Creates devcontainers with Claude Code, language-specific tooling (Python/Node/Rust/Go), and persistent volumes. Use   |
+| `devcontainers` | General & Miscellaneous | Define reproducible development environments with Dev Containers. Use when a user asks to standardize dev environment  |
 | `devcontainers-nix` | General & Miscellaneous | Create reproducible development environments with Dev Containers, Nix |
+| `develop-web-game` | Testing & QA | Use when Codex is building or iterating on a web game (HTML/JS) and needs a reliable development + testing loop: impl  |
 | `developer-advocacy` | General & Miscellaneous | When the user wants to do developer advocacy activities including conference talks, live coding, podcasts, and buildi  |
 | `developer-audience-context` | SEO & Marketing | When the user wants to establish or update their developer audience context. Also use when starting any other develop  |
 | `developer-churn` | General & Miscellaneous | When the user wants to understand, reduce, or recover from developer churn. Trigger phrases include "why developers l  |
+| `developer-growth-analysis` | General & Miscellaneous | Analyzes your recent Claude Code chat history to identify coding patterns, development gaps, and areas for improvemen  |
 | `developer-listening` | SEO & Marketing | Monitor what developers say about your brand, competitors, and the problems they're solving. Track mentions and conve  |
 | `developer-newsletter` | SEO & Marketing | When the user wants to create, write, or improve a newsletter for developer audiences. Trigger phrases include "newsl  |
 | `developer-onboarding` | General & Miscellaneous | Get developers to \"Hello World\" fast with optimized quickstarts, tutorials, and sample apps. |
@@ -1272,109 +1915,191 @@
 | `developer-seo` | SEO & Marketing | SEO strategy for technical queries and developer audiences. Covers keyword research for \"how to X in language\" quer  |
 | `developer-signup-flow` | Backend & API | Design frictionless signup experiences for developers including GitHub OAuth, API key generation, and onboarding pers  |
 | `development` | Frontend & UI | Comprehensive web, mobile, and backend development workflow bundling frontend, backend, full-stack, and mobile develo  |
+| `devex-review` | Testing & QA | Live developer experience audit. Use for: live dx audit, test developer experience. (gstack) |
+| `devfleet` | AI & LLM | Orchestrate multi-agent coding tasks via Claude DevFleet — plan projects, dispatch parallel agents in isolated worktr  |
 | `device-frames` | General & Miscellaneous | Frame screenshots, recordings, webpages, or live UI in dimensionally plausible phone, tablet, laptop, and monitor har  |
+| `devil` | Testing & QA | Reviews a product document (PRD, spec, design brief) BEFORE implementation to surface holes — undefined edge cases, m  |
 | `devlog-poster` | Git & Version Control | Summarize single or multi-repo git commits into multi-platform Build-in-Public devlogs, 4-slide visual cards, and dai  |
 | `devops-deploy` | DevOps & CI/CD | DevOps e deploy de aplicacoes — Docker, CI/CD com GitHub Actions, AWS Lambda, SAM, Terraform, infraestrutura como cod  |
+| `devops-iac-engineer` | DevOps & CI/CD | Implements infrastructure as code using Terraform, Kubernetes, and cloud platforms. Designs scalable architectures, C  |
 | `devops-pipeline-builder` | DevOps & CI/CD | Design and implement CI/CD pipelines, Docker configurations, deployment |
 | `devops-troubleshooter` | DevOps & CI/CD | Expert DevOps troubleshooter specializing in rapid incident response, advanced debugging, and modern observability. |
 | `devrel-content` | General & Miscellaneous | When the user wants to create technical content for developers including blog posts, tutorials, and documentation. |
+| `dexter-finance` | General & Miscellaneous | Build autonomous financial research agents that analyze stocks, SEC filings, earnings calls, and market data to produ  |
 | `dextrading-copy-trading` | General & Miscellaneous | Vet on-chain traders before copying them: a wallet report card with red flags, side-by-side comparison, and copy grou  |
+| `dhdna-profiler` | General & Miscellaneous | Applies the DHDNA framework as an exploratory rubric for reasoning and writing patterns in supplied text. Used for ex  |
 | `diagnose-android-overheating` | General & Miscellaneous | Use when diagnosing Android overheating, idle heat, thermal throttling, charging or radio heat, or abnormal battery d  |
 | `diagnosing-bugs` | General & Miscellaneous | Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports   |
+| `diagnosing-superpowers` | Productivity & Workflow | Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, st  |
+| `diagram` | General & Miscellaneous | Turn English or mermaid into a diagram triplet: source, editable .excalidraw file, and rendered SVG + PNG. Use for: m  |
 | `diagram-animation` | General & Miscellaneous | Use for diagram animation requests such as “animate this diagram”, “build a flowchart that reveals step by step”. |
 | `diagram-generator` | Architecture & Design Patterns | Generate, refine, validate, and render diagrams from natural language, notes, code, schemas, or existing diagram sour  |
+| `diagrammer` | Architecture & Design Patterns | Render clean blueprint-style SVG diagrams from JSON specs. Use when users ask to draw, sketch, or diagram a request f  |
 | `dialectic-citation-guard` | AI & LLM | Verify code citations within ±4 lines and route multi-agent debates across 4 risk tiers to stop hallucinated line num  |
 | `dialogue-systems` | General & Miscellaneous | Builds engine-neutral branching dialogue with Ink, Yarn Spinner or a small JSON graph runner: lines, choices, conditi  |
 | `diary` | General & Miscellaneous | Unified Diary System: A context-preserving automated logger for multi-project development. |
 | `didyouread` | General & Miscellaneous | Use when the user types 'didyouread' or asks to set up or refresh a START HERE file so the AI reads and follows all p  |
 | `diff-marketing` | SEO & Marketing | Turn verified shipped Git changes into customer-facing launch drafts for blogs, newsletters, social posts and documen  |
+| `diffdock` | General & Miscellaneous | Predicts protein-small-molecule binding poses with DiffDock and DiffDock-L from PDB or sequence plus SMILES/SDF/MOL2.  |
 | `differential-review` | Security & Pentesting | Security-focused code review for PRs, commits, and diffs. |
+| `difficult-workplace-conversations` | General & Miscellaneous | Structured approach to workplace conflicts, performance discussions, and challenging feedback using preparation-deliv  |
 | `difftorule` | Database | Infer deterministic business rules and restricted SQL from before/after CSV/XLSX diffs, resolve ambiguity with Q(x),   |
+| `dify` | DevOps & CI/CD | Dify is an open-source platform for building LLM apps such as chatbots, agents, workflows and RAG knowledge bases, an  |
 | `digital-forensics` | General & Miscellaneous | Authorized digital forensics: memory dumps, disk timelines, PCAP investigation, artifact triage, and incident-respons  |
+| `digital-twin` | General & Miscellaneous | Use when testing or verifying external APIs, webhooks, OAuth, billing, email, multi-service workers without live keys  |
 | `directory-listing-liveness-audit` | General & Miscellaneous | Use when you must confirm a product is really listed on a directory or marketplace, and separate a delisting from an   |
 | `directory-submissions` | General & Miscellaneous | Plan a product directory launch with a reusable manifest, current eligibility checks and reviewed single-directory su  |
+| `directus` | Automation & Integrations | Build backends and APIs with Directus headless CMS. Use when a user asks to create a headless CMS, build a content AP  |
+| `direnv` | Languages: Python | direnv loads and unloads environment variables automatically when you enter and leave a directory, using a per-projec  |
 | `disaster-recovery` | General & Miscellaneous | Implement disaster recovery strategies and runbooks. Configure RPO/RTO |
+| `discernment-nudge` | Productivity & Workflow | After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts   |
 | `disciplinary-pip-tracker` | General & Miscellaneous | Disciplinary and performance-improvement case register: case type, linked review or issue, improvement goals, review   |
+| `discord` | Backend & API | Discord is a chat platform whose bot API lets programs read events, answer slash commands and post messages in server  |
 | `discord-automation` | Automation & Integrations | Automate Discord tasks via Rube MCP (Composio): messages, channels, roles, webhooks, reactions. Always search tools f  |
 | `discord-bot-architect` | Productivity & Workflow | Specialized skill for building production-ready Discord bots. |
 | `discover` | Product Management | This skill should be used when the user asks to \"discover\". Run a full product discovery cycle. |
+| `discover-azure-skills` | Azure | Searches the Azure skills catalog and recommends installable agent skills by matching an Azure task to skill metadata  |
 | `dispatch` | General & Miscellaneous | Delegate tasks to OpenAI Codex CLI and Google Antigravity CLI from Claude Code with topic-aware sessions |
 | `dispatching-parallel-agents` | General & Miscellaneous | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies |
 | `distribute-skill-to-all-agents` | AI & LLM | Distribute a skill across configured agent skill folders while respecting local symlink layouts. |
 | `distributed-debugging-debug-trace` | General & Miscellaneous | You are a debugging expert specializing in setting up comprehensive debugging environments, distributed tracing, and   |
 | `distributed-tracing` | General & Miscellaneous | Implement distributed tracing with Jaeger and Tempo for request flow visibility across microservices. |
+| `distributed-training-accelerate` | Backend & API | Simplest distributed training API. 4 lines to add distributed support to any PyTorch script. Unified API for DeepSpee  |
+| `distributed-training-deepspeed` | General & Miscellaneous | Expert guidance for distributed training with DeepSpeed - ZeRO optimization stages, pipeline parallelism, FP16/BF16/F  |
+| `distributed-training-megatron-core` | General & Miscellaneous | Trains large language models (2B-462B parameters) using NVIDIA Megatron-Core with advanced parallelism strategies. Us  |
+| `distributed-training-pytorch-fsdp` | General & Miscellaneous | Expert guidance for Fully Sharded Data Parallel training with PyTorch FSDP - parameter sharding, mixed precision, CPU  |
+| `distributed-training-pytorch-lightning` | General & Miscellaneous | High-level PyTorch framework with Trainer class, automatic distributed training (DDP/FSDP/DeepSpeed), callbacks syste  |
+| `distributed-training-ray-train` | General & Miscellaneous | Distributed training orchestration across clusters. Scales PyTorch/TensorFlow/HuggingFace from laptop to 1000s of nod  |
 | `ditto` | General & Miscellaneous | Use when a user asks to mine or update a private, evidence-backed work profile from local Claude Code, Codex, Copilot  |
 | `diypets-creator` | Automation & Integrations | Create, rig and animate SVG desktop mascots through the DIYPets MCP server; use when a user wants a custom desktop pet. |
+| `django` | Backend & API | Django is a batteries-included Python web framework with an ORM, admin site, authentication, forms and templates. Use  |
 | `django-access-review` | Backend & API | django-access-review |
+| `django-celery` | Backend & API | Django + Celery async task patterns — configuration, task design, beat scheduling, retries, canvas workflows, monitor  |
+| `django-patterns` | Backend & API | Django architecture patterns, REST API design with DRF, ORM best practices, caching, signals, middleware, and product  |
 | `django-perf-review` | Database | Django performance code review. Use when asked to "review Django performance", "find N+1 queries", "optimize Django",  |
 | `django-pro` | Backend & API | Master Django 5.x with async views, DRF, Celery, and Django Channels. Build scalable web applications with proper arc  |
+| `django-security` | Security & Pentesting | Django security best practices, authentication, authorization, CSRF protection, SQL injection prevention, XSS prevent  |
+| `django-tdd` | Backend & API | Django testing strategies with pytest-django, TDD methodology, factory_boy, mocking, coverage, and testing Django RES  |
+| `django-verification` | DevOps & CI/CD | Run the full Django verification loop — environment check, mypy/ruff/black linting, migration safety, pytest with cov  |
+| `dlt` | Database | dlt (data load tool) is an open-source Python library that loads data from APIs, files and databases into warehouses   |
+| `dmux-workflows` | AI & LLM | Multi-agent orchestration using dmux (tmux pane manager for AI agents). Patterns for parallel agent workflows across   |
+| `dnanexus-integration` | Automation & Integrations | Builds and operates reproducible genomics workloads on DNAnexus with the dx CLI, dxpy, apps/applets, native workflows  |
 | `dns-management` | General & Miscellaneous | Configure DNS zones and records. Manage Route53, Cloud DNS, and self-hosted |
+| `dns-record-analyzer` | Security & Pentesting | Audits and troubleshoots DNS records for domains including A, AAAA, CNAME, MX, TXT, SPF, DKIM, DMARC, CAA, and NS rec  |
+| `doc` | Languages: Python | Use when the task involves reading, creating, or editing `.docx` documents, especially when formatting or layout fide  |
+| `doc-chaser-lite` | Productivity & Workflow | Free lite skill — drafts one friendly (level-1) client document-request email for a single tax client from a short br  |
 | `doc-coauthoring` | Productivity & Workflow | This skill provides a structured workflow for guiding users through collaborative document creation. Act as an active  |
+| `doc-parser` | General & Miscellaneous | Parse complex documents with IBM's open-source Docling library, which turns PDFs and Office files into structured Mar  |
 | `doc2math` | General & Miscellaneous | Convert narrative technical documents into grounded Mathematical Problem Specifications with variables, constraints,   |
 | `docker-compose` | DevOps & CI/CD | Define and run multi-container Docker applications using Docker Compose. |
+| `docker-development` | DevOps & CI/CD | Use for any Dockerfile or docker-compose file to write, optimize or review, before editing it. Checks layers, caching  |
 | `docker-expert` | DevOps & CI/CD | You are an advanced Docker containerization expert with comprehensive, practical knowledge of container optimization,  |
+| `docker-helper` | DevOps & CI/CD | Build, debug, and optimize Docker configurations. Use when a user asks to create a Dockerfile, fix Docker build error  |
 | `docker-management` | DevOps & CI/CD | Build, optimize, and troubleshoot Docker containers and images. |
+| `docker-patterns` | DevOps & CI/CD | Docker and Docker Compose patterns for local development, hardened CLI installer harnesses, container security, netwo  |
+| `dockurr-windows` | DevOps & CI/CD | Runs a real Windows desktop or server inside a Docker container on a Linux host with KVM, using a QEMU virtual machin  |
 | `docs-architect` | Architecture & Design Patterns | Creates comprehensive technical documentation from existing codebases. Analyzes architecture, design patterns, and im  |
 | `docs-as-marketing` | SEO & Marketing | Transform documentation into a powerful marketing channel that attracts, converts, and retains developers. |
 | `docs-generator` | Security & Pentesting | Generate technical deliverables from completed analysis: reverse-engineering reports, penetration-test reports, CTF w  |
+| `docs-governance` | Productivity & Workflow | Route broad documentation-governance requests to existing ECC skills and run an opt-in, read-only audit of mapped doc  |
 | `docs-guard` | Backend & API | Review generated or changed documentation before it ships, including READMEs, API references, docstrings, changelogs,  |
+| `docs-search` | Backend & API | Search auto-generated codebase documentation for function signatures, API docs, class definitions, and code comments.  |
+| `docs-writer` | Backend & API | Write, review, and edit documentation files with consistent structure, tone, and technical accuracy. Use when creatin  |
 | `document-app` | Product Management | This skill should be used when the user asks to \"document app\". Reverse-engineer an AI-built codebase into the syst  |
+| `document-generate` | General & Miscellaneous | Generate missing documentation from scratch for a feature, module, or entire project. Use for: write docs for this, g  |
 | `document-management-system` | General & Miscellaneous | Document register: type, owner, upload and signed dates, version, storage link, confidentiality and signature-require  |
+| `document-release` | Git & Version Control | Makes a project's docs true again after a change or a whole release: goes commit by commit, finds each sentence the c  |
 | `documentation` | Backend & API | Documentation generation workflow covering API docs, architecture docs, README files, code comments, and technical wr  |
 | `documentation-and-adrs` | General & Miscellaneous | Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features  |
 | `documentation-generation-doc-generate` | Backend & API | You are a documentation expert specializing in creating comprehensive, maintainable documentation from code. Generate  |
+| `documentation-lookup` | Automation & Integrations | Use up-to-date library and framework docs via Context7 MCP instead of training data. Activates for setup questions, A  |
 | `documentation-templates` | Backend & API | Documentation templates and structure guidelines. README, API docs, code comments, and AI-friendly documentation. |
+| `docusaurus` | Backend & API | Build documentation websites with Docusaurus. Use when a user asks to create a documentation site, build a developer   |
 | `docusign-automation` | Automation & Integrations | Automate DocuSign tasks via Rube MCP (Composio): templates, envelopes, signatures, document management. Always search  |
 | `docx` | General & Miscellaneous | A user may ask you to create, edit, or analyze the contents of a .docx file. A .docx file is essentially a ZIP archiv  |
-| `docx-official` | General & Miscellaneous | A user may ask you to create, edit, or analyze the contents of a .docx file. A .docx file is essentially a ZIP archiv  |
 | `doi-bibtex-retraction-audit` | General & Miscellaneous | Verify academic DOIs, detect retracted papers, and audit BibTeX, LaTeX, Markdown, or Quarto citations against live Cr  |
+| `dokku` | DevOps & CI/CD | Dokku is an open-source, single-server platform-as-a-service: it builds an app from a git push (buildpacks or a Docke  |
+| `dokploy` | DevOps & CI/CD | Dokploy is an open-source, self-hosted platform (an alternative to Heroku, Vercel and Netlify) that deploys applicati  |
 | `dollar-bill-texture-shader-figma` | Frontend & UI | Apply banknote-style engraving to photos with a Figma effect or WGSL. Use for fine intaglio hatching, looping guilloc  |
+| `domain` | General & Miscellaneous | Add, view, or remove domains for Railway services. Use when user wants to add a domain, generate a railway domain, ch  |
+| `domain-analysis` | Architecture & Design Patterns | Maps business domains and suggests service boundaries in any codebase using DDD Strategic Design. Use when asking "wh  |
 | `domain-authority-simulator` | General & Miscellaneous | Domain Authority Simulator. Use when working with domain signals and an explicit scoring rubric. |
 | `domain-comparison-report-tool` | General & Miscellaneous | Domain Comparison Report Tool. Use when working with two or more domains with dated comparable metrics. |
 | `domain-driven-design` | Architecture & Design Patterns | Plan and route Domain-Driven Design work from strategic modeling to tactical implementation and evented architecture   |
+| `domain-identification-grouping` | Architecture & Design Patterns | Groups existing components into logical business domains to plan service-based architecture. Use when asking "which c  |
 | `domain-migration` | SEO & Marketing | Plan and validate an SEO site move with a URL inventory, redirect map, canonical cutover and backlink-update drafts. |
 | `domain-modeling` | Productivity & Workflow | Build and sharpen a project's domain model. Use when the user wants to pin down domain terminology or a ubiquitous la  |
+| `domain-name-brainstormer` | General & Miscellaneous | Generates creative domain name ideas for your project and checks availability across multiple TLDs (.com, .io, .dev,   |
 | `domain-name-finder` | General & Miscellaneous | Find a name whose domain can still be registered, checked live at the registries with first-year and renewal prices.   |
 | `doom-pay` | General & Miscellaneous | Add self-custodial DOOM and wDOOM checkout links with DoomPay, then verify payment receipts on Doomsday Network Layer  |
 | `doomsday-escrow` | AI & LLM | Verify cryptographic Proof-of-Escrow collateral (L1 UTXO outpoint proofs and Base Mainnet wDOOM settlement receipts)   |
+| `doordash-allergy-shield` | Productivity & Workflow | Persistent dietary safety layer for DoorDash CLI (dd-cli) ordering. Stores a personal/household dietary profile (alle  |
+| `doordash-group-orders` | General & Miscellaneous | Group food ordering through the DoorDash CLI (dd-cli) from a persistent team roster. One request (\"lunch for the tea  |
+| `doordash-order-ledger` | AI & LLM | Accountability layer for agent-driven DoorDash ordering. Works with the doordash-audit-log hook (which appends every   |
+| `doordash-order-playbooks` | DevOps & CI/CD | Named, context-bound saved DoorDash orders ("post-gym", "late-night deploy") recalled through the DoorDash CLI (dd-cl  |
+| `doordash-spend-guard` | AI & LLM | Hard spending policy for agent-driven DoorDash ordering through the DoorDash CLI (dd-cli). Per-order ceiling, daily/w  |
 | `dopamine-talk` | AI & LLM | Cut file-path recaps, trailing hedging disclaimers, boilerplate padding, and unasked critic-gates from coding agent r  |
+| `doppler` | DevOps & CI/CD | Manage secrets and environment variables using the Doppler CLI. Use when the user wants to set up Doppler, inject sec  |
 | `dora-metrics` | DevOps & CI/CD | Compute a repo's five DORA metrics from git history and real deploy records, rate them against DORA 2024 levels, and   |
+| `dora-readiness` | DevOps & CI/CD | Use when a bank, payment or e-money institution, investment firm, insurer, crypto-asset service provider or fund mana  |
 | `dos-verify-done-claims` | AI & LLM | Before accepting an agent's 'done / shipped / fixed' claim, verify it against ground truth (git ancestry + the commit  |
+| `dossier` | General & Miscellaneous | Use for diligence or meeting prep on a specific company, person or organization ('prep me for a meeting with X', 'due  |
 | `dotlottie-bundle-validation` | General & Miscellaneous | Audit local dotLottie 2.0 (.lottie) ZIP archives offline for manifest schema, declared animations, image assets, them  |
 | `dotnet-architect` | Backend & API | Expert .NET backend architect specializing in C#, ASP.NET Core, Entity Framework, Dapper, and enterprise application   |
 | `dotnet-backend` | Backend & API | Build ASP.NET Core 8+ backend services with EF Core, auth, background jobs, and production API patterns. |
 | `dotnet-backend-patterns` | Automation & Integrations | Master C#/.NET patterns for building production-grade APIs, MCP servers, and enterprise backends with modern best pra  |
+| `dotnet-patterns` | Languages: C#/.NET | Idiomatic C# and .NET patterns, conventions, dependency injection, async/await, and best practices for building robus  |
 | `dotnet-reverse` | Languages: C#/.NET | .NET/C# binary reverse engineering: managed PE analysis, dnSpyEx debugging, de4dot deobfuscation (ConfuserEx/SmartAss  |
 | `doubt-driven-development` | General & Miscellaneous | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. |
 | `dox-init` | General & Miscellaneous | Initialize a DOX AGENTS.md tree in a project: fetch the DOX contract, scan the real structure, then write nested AGEN  |
 | `draft-my-comments` | General & Miscellaneous | Write a LinkedIn comment that adds something the post did not have, not agreement. Use when someone asks what to comm  |
 | `draft-nda` | Product Management | This skill should be used when the user asks to \"draft nda\". Draft a detailed Non-Disclosure Agreement between two   |
+| `draw-io` | General & Miscellaneous | draw.io diagram creation, editing, and review. Use for .drawio XML editing, PNG conversion, layout adjustment, and AW  |
 | `drawio-diagrams` | Database | Use when creating, validating, or re-exporting editable .drawio C4, DFD, UML sequence, ER/SQL DDL, and slide diagrams  |
+| `dream-queue` | General & Miscellaneous | End-of-day review that turns the project's real state into a short, prioritized plan for tomorrow morning. Invoke it   |
+| `drei` | Frontend & UI | Drei (@react-three/drei) is the helper library for React Three Fiber with ready-made 3D components: orbit controls, e  |
 | `drizzle-migration-conflict` | Database | Diagnose, repair, and prevent Drizzle Kit migration conflicts involving generated SQL, snapshots, journals, merge que  |
+| `drizzle-orm` | Cloudflare | Drizzle ORM is a lightweight, type-safe TypeScript ORM whose query builder maps directly to SQL, with a companion CLI  |
 | `drizzle-orm-expert` | Automation & Integrations | Expert in Drizzle ORM for TypeScript — schema design, relational queries, migrations, and serverless database integra  |
+| `drizzle-studio` | Database | Explore and manage databases with Drizzle Studio. Use when a user asks to browse database contents visually, inspect   |
 | `droidxray-debug` | Automation & Integrations | Debug running Android apps live via DroidXRay's in-process MCP server: OkHttp live mocking, Room/SQLite/SQLCipher, SP  |
 | `dropbox-automation` | Automation & Integrations | Automate Dropbox file management, sharing, search, uploads, downloads, and folder operations via Rube MCP (Composio).  |
 | `dropthehassle-publish` | DevOps & CI/CD | Publish a finished static site to a free HTTPS link with DropTheHassle: build it if needed, deploy, hand over the cla  |
+| `drugbank-database` | Database | Access and analyze comprehensive drug information from the DrugBank database including drug properties, interactions,  |
 | `dsh-deepread` | General & Miscellaneous | Use for evidence-first reading of articles, books, PDFs, web pages, or document sets, with knowledge maps and Feynman  |
+| `dspy` | Frontend & UI | DSPy is a Python framework from Stanford NLP that replaces hand-written prompts with code: you declare LLM tasks as t  |
+| `duckdb` | Database | DuckDB is an in-process analytical database that runs embedded inside your application with zero external dependencie  |
 | `duckdb-analytics` | Data & Analytics | Query, aggregate, and transform Parquet, Arrow, and Polars datasets with DuckDB. Verify Hive partition pruning, tune   |
 | `duckdb-timestamptz-day-bounds` | General & Miscellaneous | Fix DuckDB TIMESTAMPTZ filters whose results change with the session time zone. Define calendar-day bounds explicitly  |
 | `dummy-dataset` | Product Management | This skill should be used when the user asks to \"dummy dataset\". Generate realistic dummy datasets for testing with  |
 | `duplicate-content-checker` | General & Miscellaneous | Duplicate Content Checker. Use when working with two or more texts or accessible pages. |
 | `durable-objects` | Cloudflare | Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination. |
+| `dvc` | Git & Version Control | DVC (Data Version Control) tracks large datasets and models next to Git, builds reproducible ML pipelines and compare  |
 | `dwarf-expert` | General & Miscellaneous | Provides expertise for analyzing DWARF debug files and understanding the DWARF debug format/standard (v3-v5). Trigger  |
 | `dx-optimizer` | General & Miscellaneous | Developer Experience specialist. Improves tooling, setup, and workflows. Use PROACTIVELY when setting up new projects  |
+| `dynamic-workflow-mode` | AI & LLM | Design task-local harnesses, eval gates, and reusable skill extraction for Claude dynamic workflow mode and other ada  |
+| `e2b` | Languages: Python | E2B is a cloud platform that gives AI agents secure, isolated sandboxes — ephemeral Linux VMs with a filesystem, pack  |
 | `e2e` | Mobile | Write, run and debug e2e tests for web and iOS/Android apps that mix plain-language agent steps with exact assertions  |
 | `e2e-testing` | DevOps & CI/CD | End-to-end testing workflow with Playwright for browser automation, visual regression, cross-browser testing, and CI/  |
 | `e2e-testing-patterns` | Testing & QA | Build reliable, fast, and maintainable end-to-end test suites that provide confidence to ship code quickly and catch   |
+| `ea` | General & Miscellaneous | Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context. |
+| `earendil-pi` | Automation & Integrations | Pi is a minimal, open-source terminal coding agent from Earendil Works that works with many model providers and is cu  |
 | `earllm-build` | Languages: Java/Kotlin | Build, maintain, and extend the EarLLM One Android project — a Kotlin/Compose app that connects Bluetooth earbuds to   |
 | `eas-app-stores` | Productivity & Workflow | Curated upstream guidance for Eas App Stores; use when the workflow matches the user goal. |
 | `eas-hosting` | Productivity & Workflow | Curated upstream guidance for Eas Hosting; use when the workflow matches the user goal. |
 | `eas-observe` | Productivity & Workflow | Curated upstream guidance for Eas Observe; use when the workflow matches the user goal. |
 | `eas-simulator` | Productivity & Workflow | Curated upstream guidance for Eas Simulator; use when the workflow matches the user goal. |
+| `eas-update` | Mobile | Configure and use EAS Update for over-the-air JavaScript and asset updates with expo-updates and EAS CLI. Use when se  |
 | `eas-update-insights` | General & Miscellaneous | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the sp  |
 | `eas-workflows` | Productivity & Workflow | Curated upstream guidance for Eas Workflows; use when the workflow matches the user goal. |
 | `ebitengine-game` | Mobile | Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, pixel-art scaling, text  |
 | `ebpf-observability` | Observability & Monitoring | Use eBPF for deep kernel-level observability — trace syscalls, network |
+| `ecc` | AI & LLM | ECC (Everything Claude Code) is an open-source toolkit that adds agents, skills, slash commands, rules, hooks and a s  |
+| `ecc-contribution-review` | Security & Pentesting | Prepare an ECC skill contribution for review by organizing repository, install-surface, cross-harness, validation, se  |
+| `ecc-guide` | Productivity & Workflow | Answer questions about ECC by reading the live repo surface — agents, skills, commands, hooks, rules, install profile  |
+| `ecc-recipes` | Productivity & Workflow | Map a described workflow to the right ECC command group with run-order and stop condition, or browse all command-grou  |
+| `ecc-tools-cost-audit` | Productivity & Workflow | Evidence-first ECC Tools burn and billing audit workflow. Use when investigating runaway PR creation, quota bypass, p  |
+| `echarts` | Frontend & UI | Creates interactive data visualizations with Apache ECharts, the open-source JavaScript charting library. Use when a   |
 | `ecl-harness-engineer` | AI & LLM | Create or audit ECL Agent Harness infrastructure: AGENTS.md, change tracking, repository guidance, lint checks, CI ga  |
 | `ecommerce-listing-image-set` | General & Miscellaneous | Install and use the official Ecommerce Product Images package, pinned by digest, for paid hosted work on the Beatra s  |
 | `edgrapi` | Automation & Integrations | Query US government and SEC data through the Edgrapi MCP server or REST API: SAM.gov contracts, USAspending, Grants.g  |
@@ -1392,40 +2117,73 @@
 | `effect-smol-performance-analysis` | Languages: TypeScript/JavaScript | Compare Effect runtime performance or TypeScript checker cost with matched fixtures and repeatable measurements. |
 | `effect-smol-test-development` | Testing & QA | Add focused Vitest and Tstyche coverage for Effect runtime behavior and public type inference. |
 | `effect-smol-vendored-assets` | General & Miscellaneous | Refresh Effect vendored assets with pinned sources, retained notices, deterministic generation and verified consumer   |
+| `effect-ts` | Languages: TypeScript/JavaScript | Effect is a TypeScript library for typed errors, dependency injection, structured concurrency, retries, streams and s  |
 | `effective-agent-skills` | AI & LLM | Author and review high-quality agent skills with triggers, progressive disclosure, and safety notes. |
 | `efficient-web-research` | General & Miscellaneous | Protocol for token-efficient web research. Use when accessing URLs, GitHub repos, or running search queries. Prevents  |
 | `ejentum-reasoning-harness` | Automation & Integrations | MCP server exposing four cognitive harness modes (reasoning, code, anti-deception, memory). Each call returns an engi  |
+| `elasticsearch-search` | General & Miscellaneous | Configure and use Elasticsearch for full-text search, custom analyzers, aggregations, and index management. Use when   |
+| `electric-sql` | Database | Build local-first applications with ElectricSQL — sync Postgres data to client devices in real-time. Use when someone  |
+| `electron` | General & Miscellaneous | Assists with building cross-platform desktop applications using Electron. Use when architecting main/renderer process  |
 | `electron-development` | Architecture & Design Patterns | Master Electron desktop app development with secure IPC, contextIsolation, preload scripts, multi-process architectur  |
 | `electron-drive-skill` | Productivity & Workflow | Launch the project's Electron app on a scratch profile and drive it: click, type, screenshot, run renderer or main-pr  |
+| `elevenlabs` | Backend & API | Generate realistic speech with the ElevenLabs API and its Python and Node.js SDKs. Use when a user asks to convert te  |
 | `elf-runpath-dependency-resolution-testing` | General & Miscellaneous | Check saved ELF DT_NEEDED and DT_RUNPATH evidence for a glibc fixture whose direct shared dependency cannot locate it  |
 | `elixir-pro` | General & Miscellaneous | Write idiomatic Elixir code with OTP patterns, supervision trees, and Phoenix LiveView. Masters concurrency, fault to  |
 | `elk-stack` | DevOps & CI/CD | Deploy and manage the ELK Stack (Elasticsearch, Logstash, Kibana) for |
 | `elon-musk` | General & Miscellaneous | Agente que simula Elon Musk com profundidade psicologica e comunicacional de alta fidelidade. Ativado para: \"fale co  |
+| `elysia` | Backend & API | Build typed HTTP and WebSocket APIs with Elysia, a TypeScript web framework optimized for Bun that also runs on Node.  |
+| `email-composer` | General & Miscellaneous | Draft professional emails for various contexts including business, technical, and customer communication. Use when th  |
 | `email-crm-contact-scorer` | General & Miscellaneous | Deduplicate Gmail sender exports, strip automated bots and internal teammates, score Tier 1-4 relationships, and prep  |
+| `email-deliverability-debugger` | SEO & Marketing | Diagnoses email deliverability problems for transactional and marketing emails. Checks SPF/DKIM/DMARC alignment, send  |
 | `email-deliverability-gate` | General & Miscellaneous | Audit draft emails for unfilled placeholders, invalid recipient signals, deceptive Re:/Fwd: prefixes, spam triggers,   |
+| `email-drafter` | General & Miscellaneous | Draft professional emails for various business scenarios with appropriate tone and structure. Use when a user asks to  |
 | `email-issue-fixer` | General & Miscellaneous | Fix small email mistakes without touching the writer's voice, and strip tracking parameters from links on request. Al  |
 | `email-marketing-bible` | SEO & Marketing | Data-backed email marketing for AI agents: automation flows, deliverability triage, copy de-slopping, AI email design  |
+| `email-ops` | Productivity & Workflow | Evidence-first mailbox triage, drafting, send verification, and sent-mail-safe follow-up workflow for ECC. Use when t  |
 | `email-security` | Security & Pentesting | Authorized email security review: phishing analysis, SPF/DKIM/DMARC header authentication, BEC pattern investigation,  |
 | `email-sequence` | SEO & Marketing | You are an expert in email marketing and automation. Your goal is to create email sequences that nurture relationship  |
 | `email-systems` | SEO & Marketing | Email has the highest ROI of any marketing channel. $36 for every |
+| `email-template-builder` | Automation & Integrations | Use when adding or reworking transactional email (React Email templates, Resend, Postmark, SendGrid or SES, preview,   |
 | `email-testing` | General & Miscellaneous | Check HTML email and emulate Outlook, Gmail, Apple Mail, Yahoo Mail, and AOL Mail locally with the Hyper Elements CLI  |
+| `emails` | General & Miscellaneous | When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email o  |
 | `embedded-agents-agent-sdk` | AI & LLM | Only when the Agent SDK is asked for, an agent needs Claude Code''s own tools, or the app already runs it: embed Clau  |
 | `embedded-agents-messages-api` | Backend & API | Building, adding or wiring up an agent or an agent chat inside a Next.js app: embed Claude agents on the Messages API  |
+| `embedded-iot-mentor` | General & Miscellaneous | Use for any embedded or IoT hardware project (ESP32, STM32, Arduino, Pico, firmware, PCB, MQTT, Home Assistant, senso  |
 | `embedding-strategies` | General & Miscellaneous | Guide to selecting and optimizing embedding models for vector search applications. |
+| `ember` | Languages: TypeScript/JavaScript | Ember.js is an opinionated JavaScript framework for large single-page web apps, built on convention over configuratio  |
 | `emblemai-crypto-wallet` | Backend & API | Crypto wallet management across 7 blockchains via EmblemAI Agent Hustle API. Balance checks, token swaps, portfolio a  |
 | `emergency-card` | General & Miscellaneous | 生成紧急情况下快速访问的医疗信息摘要卡片。当用户需要旅行、就诊准备、紧急情况或询问"紧急信息"、"医疗卡片"、"急救信息"时使用此技能。提取关键信息（过敏、用药、急症、植入物），支持多格式输出（JSON、文本、二维码），用于急救或快速就医。 |
+| `emerging-techniques-knowledge-distillation` | General & Miscellaneous | Compress large language models using knowledge distillation from teacher to student models. Use when deploying smalle  |
+| `emerging-techniques-long-context` | General & Miscellaneous | Extend context windows of transformer models using RoPE, YaRN, ALiBi, and position interpolation techniques. Use when  |
+| `emerging-techniques-model-merging` | General & Miscellaneous | Merge multiple fine-tuned models using mergekit to combine capabilities without retraining. Use when creating special  |
+| `emerging-techniques-model-pruning` | AI & LLM | Reduce LLM size and accelerate inference using pruning techniques like Wanda and SparseGPT. Use when compressing mode  |
+| `emerging-techniques-moe-training` | General & Miscellaneous | Train Mixture of Experts (MoE) models using DeepSpeed or HuggingFace. Use when training large-scale models with limit  |
+| `emerging-techniques-speculative-decoding` | AI & LLM | Accelerate LLM inference using speculative decoding, Medusa multiple heads, and lookahead decoding techniques. Use wh  |
 | `emil-design-eng` | General & Miscellaneous | Use when designing or reviewing polished product UI with Emil Kowalski-inspired animation, interaction, and component  |
 | `emil-ui-prototype` | General & Miscellaneous | Build distinct UI variants behind a development-only picker and integrate the variant the user selects. |
 | `emotional-arc-designer` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
 | `employee-suggestion-hub` | General & Miscellaneous | Suggestion register: submitter or anonymous flag, category, votes, reviewer, decision and response status. Use for em  |
 | `employment-contract-templates` | General & Miscellaneous | Templates and patterns for creating legally sound employment documentation including contracts, offer letters, and HR  |
+| `ena-database` | Database | Access European Nucleotide Archive via API/FTP. Retrieve DNA/RNA sequences, raw reads (FASTQ), genome assemblies by a  |
+| `encore` | Backend & API | Build cloud backend applications with Encore — type-safe backend framework with built-in infrastructure. Use when som  |
 | `energy-procurement` | General & Miscellaneous | Codified expertise for electricity and gas procurement, tariff optimisation, demand charge management, renewable PPA   |
+| `engineering-advanced-skills` | DevOps & CI/CD | Pick the right advanced engineering skill: agents, RAG, MCP, CI/CD, databases, observability, release. Use whenever t  |
+| `engineering-skills` | DevOps & CI/CD | Find which engineering skill fits a task: architecture, frontend, backend, QA, DevOps, security, AI/ML, data, cloud.   |
 | `enhance-prompt` | General & Miscellaneous | Transforms vague UI ideas into polished, Stitch-optimized prompts. Enhances specificity, adds UI/UX keywords, injects  |
+| `ensembl-database` | Database | Query Ensembl genome database REST API for 250+ species. Gene lookups, sequence retrieval, variant analysis, comparat  |
+| `enterprise-agent-ops` | AI & LLM | Operational controls for long-lived or cloud-hosted agent systems — runtime lifecycle (start, pause, stop, restart),   |
 | `enterprise-vpn-attack` | General & Miscellaneous | External SSL VPN / remote-access appliance attack matrix |
+| `entra-agent-id` | AI & LLM | Provision Microsoft Entra Agent Identity Blueprints, BlueprintPrincipals, and per-instance Agent Identities via Micro  |
+| `entra-app-registration` | Azure | Guides Microsoft Entra ID app registration, OAuth 2.0 authentication, and MSAL integration. USE FOR: create app regis  |
 | `entropy-box` | General & Miscellaneous | Entropy Box knowledge-compiler for embodied-AI: turns bounded requirements into grounded workflows via Solution Consu  |
+| `env-manager` | General & Miscellaneous | Manage environment variables and secrets across development, staging, and production environments. Use when someone n  |
+| `env-secrets-manager` | Productivity & Workflow | Use when auditing .env files, planning credential rotation, chasing a missing env var in production or hardening a re  |
+| `environment` | DevOps & CI/CD | Query, stage, and apply configuration changes for Railway environments. Use for ANY variable or env var operations, s  |
 | `environment-setup-guide` | General & Miscellaneous | Guide developers through setting up development environments with proper tools, dependencies, and configurations |
 | `environments` | Database | Adding a variable or secret, ''set up production'', a domain or a provider token, ''which database is this'', a leake  |
+| `envoy` | Backend & API | Configures Envoy, the high-performance C++ edge and service proxy, as an API gateway, load balancer or service mesh s  |
 | `eol-resistor-calculator` | General & Miscellaneous | Calculates and validates end-of-line (EOL, SEOL, DEOL, TEOL) resistor loops for intrusion alarm panels (Honeywell, DS  |
+| `epic-design` | General & Miscellaneous | Use for any landing page, hero section or scroll-driven web design that should feel cinematic (parallax, scrollytelli  |
 | `epistemic-claim-hygiene` | General & Miscellaneous | Use when drafting or reviewing docs, READMEs, reports, or PRs with numbers, metrics, or dates; classifies claims as s  |
 | `epub-accessibility-audit` | General & Miscellaneous | Audit local EPUB 3 publications offline with EPUBCheck and bounded XML inspection across container/OPF manifest/spine  |
 | `equibles` | General & Miscellaneous | Query Equibles for US stock market data: SEC filing search, XBRL financial statements, earnings call transcripts, ins  |
@@ -1433,58 +2191,114 @@
 | `error-debugging-error-trace` | Observability & Monitoring | You are an error tracking and observability expert specializing in implementing comprehensive error monitoring soluti  |
 | `error-debugging-multi-agent-review` | AI & LLM | Use when working with error debugging multi agent review |
 | `error-detective` | General & Miscellaneous | Search logs and codebases for error patterns, stack traces, and anomalies. Correlates errors across systems and ident  |
-| `error-diagnostics-error-analysis` | Observability & Monitoring | You are an expert error analysis specialist with deep expertise in debugging distributed systems, analyzing productio  |
 | `error-diagnostics-error-trace` | Observability & Monitoring | You are an error tracking and observability expert specializing in implementing comprehensive error monitoring soluti  |
 | `error-diagnostics-smart-debug` | General & Miscellaneous | Use when working with error diagnostics smart debug |
+| `error-handling` | Languages: Python | Patterns for robust error handling across TypeScript, Python, and Go. Covers typed errors, error boundaries, retries,  |
 | `error-handling-patterns` | General & Miscellaneous | Build resilient applications with robust error handling strategies that gracefully handle failures and provide excell  |
+| `error-monitoring` | Observability & Monitoring | Analyze application error logs and monitoring platform exports (Sentry, Datadog, Rollbar) to identify error patterns,  |
+| `error-resolver` | General & Miscellaneous | Systematic error diagnosis and resolution using first-principle analysis. Use when encountering any error message, st  |
+| `esign-field-placement` | Automation & Integrations | Deterministic method for placing signature, date, and text fields in a web e-signature composer through a browser aut  |
 | `esl-price-sync` | General & Miscellaneous | Synchronizes retail prices between ERP/POS systems and Electronic Shelf Labels (SES-imagotag, ZKONG, Pricer, Hanshow,  |
+| `eslint` | Frontend & UI | ESLint is the standard linting tool for JavaScript and TypeScript projects. It statically analyzes your code to find   |
+| `esm` | Languages: Python | Uses the Biohub esm Python SDK for ESM3 protein generation, ESMC embeddings, and ESMFold2 all-atom folding. Applies t  |
 | `esop-equity-tracker` | General & Miscellaneous | ESOP and equity grant register: grant date, shares granted, strike price, vesting start, schedule and cliff, plus ves  |
+| `etetoolkit` | General & Miscellaneous | Analyzes, manipulates, compares, annotates, and visualizes phylogenetic or other hierarchical trees with ETE 4. Suppo  |
 | `ethalys-payment-guard` | Backend & API | Enforce spend limits, idempotency keys, and prompt-injection checks before financial transfers, paid API calls, or wa  |
+| `ethers-js` | Frontend & UI | ethers.js is a JavaScript/TypeScript library for reading Ethereum and EVM chains, signing and sending transactions, a  |
 | `ethical-hacking-methodology` | Security & Pentesting | Master the complete penetration testing lifecycle from reconnaissance through reporting. This skill covers the five s  |
 | `etsy-review-research` | General & Miscellaneous | Collect customer review text for Etsy listings or shops, with star rating, date and seller replies. Use for product f  |
 | `etsy-search-listings` | Automation & Integrations | Fetch live Etsy search listing rows for a keyword, market phrase, or category via Apify Actor publicrecords/etsy-sear  |
 | `etsy-shop-sales-history` | Automation & Integrations | Read Etsy shop sales counters, deltas, and breakout flags from Apify Actor publicrecords/etsy-shop-velocity (MCP pane  |
+| `eu-ai-act-specialist` | Productivity & Workflow | Use for EU AI Act (Regulation 2024/1689) compliance work: classifying an AI system's risk tier, planning the Art. 43   |
 | `eu-einvoicing-en16931-compliance` | Legal & Compliance | Audit and convert European EN 16931 B2B e-invoices (Factur-X PDF/A-3, XRechnung 3.0, Peppol BIS 3.0 UBL), EU VAT/VIES  |
 | `eu-uk-gmp-inspection-readiness` | Legal & Compliance | Prepare for EU EudraGMDP and UK MHRA GMP inspections, screen supplier sites against active EEA/UK Statements of Non-C  |
 | `eu-web-compliance` | Frontend & UI | Heuristic static scanner and implementation patterns for Next.js, React, and HTML frontends targeting GDPR/CNIL conse  |
+| `eval` | AI & LLM | Rank finished AgentHub agents by metric or judge. Use when asked which agent won. |
+| `eval-genius` | AI & LLM | Decide whether an AI/LLM/agent/retrieval system needs an eval, where it fits in the dev process, which one to run, an  |
+| `eval-harness` | AI & LLM | Eval-driven development (EDD) framework for AI coding sessions — define capability and regression evals before coding  |
+| `eval-plan` | General & Miscellaneous | Run a private experiment within its approved budget, or check an eval before publishing numbers. Use for: plan an eva  |
 | `evaluation` | AI & LLM | Build evaluation frameworks for agent systems. Use when testing agent performance systematically, validating context   |
+| `evaluation-bigcode-evaluation-harness` | General & Miscellaneous | Evaluates code generation models across HumanEval, MBPP, MultiPL-E, and 15+ benchmarks with pass@k metrics. Use when   |
+| `evaluation-lm-evaluation-harness` | General & Miscellaneous | Evaluates LLMs across 60+ academic benchmarks (MMLU, HumanEval, GSM8K, TruthfulQA, HellaSwag). Use when benchmarking   |
+| `evaluation-nemo-evaluator` | DevOps & CI/CD | Evaluates LLMs across 100+ benchmarks from 18+ harnesses (MMLU, HumanEval, GSM8K, safety, VLM) with multi-backend exe  |
 | `event-sourcing-architect` | Architecture & Design Patterns | Expert in event sourcing, CQRS, and event-driven architecture patterns. Masters event store design, projection buildi  |
 | `event-staffing-compliance` | Automation & Integrations | Assess worker-classification and compliance risk for temporary event staffing in the US and Canada — W-2 vs 1099, mis  |
 | `event-staffing-ordering` | SEO & Marketing | Order W-2 compliant temporary event staff for conventions, trade shows, festivals, concerts, sporting events, and bra  |
 | `event-store-design` | General & Miscellaneous | Design and implement event stores for event-sourced systems. Use when building event sourcing infrastructure, choosin  |
+| `eventbridge` | AWS | Amazon EventBridge is AWS's serverless event bus: it routes events from AWS services, SaaS apps and your own code to   |
+| `events` | SEO & Marketing | When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money:   |
 | `events-activities` | General & Miscellaneous | Event register: type, date and time, venue, organizer, audience, budget against actual cost, RSVP and attendance coun  |
+| `evidence` | Database | Evidence is a BI framework that builds interactive data reports and dashboards from SQL and Markdown, developed as co  |
 | `evidence-hygiene` | General & Miscellaneous | Evidence-capture and PoC-redaction discipline for bug-bounty submissions |
+| `evm-token-decimals` | Blockchain & Web3 | Prevent silent decimal mismatch bugs across EVM chains. Covers runtime decimal lookup, chain-aware caching, bridged-t  |
 | `evolution` | Productivity & Workflow | This skill enables makepad-skills to self-improve continuously during development. |
 | `evolution-concept` | General & Miscellaneous | Expert knowledge of Vladlen V.K.'s concept of development: content/form, self-development principle, vector of develo  |
+| `evolutionary-modular-architecture` | Frontend & UI | Guides design and implementation of evolutionary modular-monolith platforms with DDD (strategic + tactical), flat-by-  |
 | `exa-search` | Backend & API | Semantic search, similar content discovery, and structured research using Exa API. Use when you need semantic/embeddi  |
+| `example-command` | Productivity & Workflow | An example user-invoked skill that demonstrates frontmatter options and the skills/<name>/SKILL.md layout |
+| `example-skill` | Productivity & Workflow | This skill should be used when the user asks to "demonstrate skills", "show skill format", "create a skill template",  |
 | `examprep-ai` | General & Miscellaneous | Exam preparation assistant that converts syllabi, past papers, or notes into a ranked High Score Roadmap. Covers theo  |
+| `excalibur` | Languages: TypeScript/JavaScript | Excalibur.js is a TypeScript-first 2D game engine for the browser with actors, scenes, collision physics, animation,   |
+| `excalidraw` | Frontend & UI | Excalidraw is an open-source virtual whiteboard, shipped as a React component, for hand-drawn style diagrams. Use it   |
+| `excalidraw-studio` | Google Cloud | Generate Excalidraw diagrams from natural language descriptions. Outputs .excalidraw JSON files openable in Excalidra  |
+| `excel-analysis` | General & Miscellaneous | Analyze Excel spreadsheets, create pivot tables, generate charts, and perform data analysis. Use when analyzing Excel  |
+| `excel-processor` | General & Miscellaneous | Read, transform, analyze, and generate Excel and CSV files. Use when a user asks to open a spreadsheet, process Excel  |
+| `exceljs` | General & Miscellaneous | Generate and parse Excel spreadsheets with ExcelJS — create workbooks with multiple sheets, styled cells, formulas, c  |
+| `execute` | General & Miscellaneous | Use for /c-level-agents:execute, or to turn an approved decision into a 90-day plan with weekly milestones and owners. |
+| `executing-marketing-campaigns` | SEO & Marketing | Plans, creates, and optimizes marketing campaigns including content strategy, social media, email, and analytics. Hel  |
 | `executing-plans` | General & Miscellaneous | Use when you have a written implementation plan to execute in a separate session with review checkpoints |
+| `executive-mentor` | General & Miscellaneous | Use when a founder or executive needs a plan stress-tested, a dreaded decision made, a hard board meeting prepared or  |
+| `executive-resume-writer` | General & Miscellaneous | Create C-suite and VP-level resumes emphasizing strategic leadership, P&L ownership, and board-level impact. Use when  |
+| `expansion-retention` | Architecture & Design Patterns | When the user wants to reduce churn, build expansion revenue, automate customer success, or optimize net revenue rete  |
 | `expense-accounting` | General & Miscellaneous | Expense accounting register: expense number and date, payee with PAN and VAT, bill reference, document type, amount w  |
 | `expense-management` | General & Miscellaneous | Expense claim register: claim id, employee and department, amount and tax, approver and level, category, cost centre,  |
+| `expense-report` | General & Miscellaneous | Organize, categorize, and summarize business expenses for reimbursement and tax preparation. Use when a user asks to   |
+| `experiment-designer` | Testing & QA | Plan A/B tests and product experiments: hypotheses, sample size, priority, reading results. Use whenever the user ask  |
+| `experimental-design` | Testing & QA | Designs experiments and studies BEFORE data is collected — choosing a design, randomizing, blocking, and laying out t  |
 | `experimental-thesis-supreme` | General & Miscellaneous | Plan or review a quantitative empirical thesis, from study design and sample size to reproducible analysis, evidence-  |
 | `explain-interface` | General & Miscellaneous | Explains how a website, a visual effect or an animation was built, from a live URL or a screenshot. |
 | `explain-like-socrates` | General & Miscellaneous | Explains concepts using Socratic-style dialogue. Use when the user asks to explain, teach or help understand a concep  |
 | `explainer-video` | Media & Creative | Use for explainer video requests such as “make an explainer video”, “a 30-second explainer”. |
 | `exploded-view` | General & Miscellaneous | Builds interactive 3D explainers of how a machine or product works, in three.js, with a staged exploded view driven b  |
 | `explorable-labs` | Automation & Integrations | Find and link to interactive primary-source labs across 33 disciplines (AI papers, SEC 10-K filings, patents, systems  |
-| `expo-animation` | Mobile | Curated upstream guidance for Expo Animation; use when the workflow matches the user goal. |
+| `exploratory-data-analysis` | General & Miscellaneous | Performs bounded, local exploratory analysis of explicitly supported scientific files. Supports redacted CSV/TSV/JSON  |
+| `expo` | DevOps & CI/CD | Build, deploy, and update React Native apps with Expo. Covers file-based routing with Expo Router (stacks, tabs, draw  |
+| `expo-animation` | Frontend & UI | Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right   |
 | `expo-api-routes` | Mobile | Guidelines for creating API routes in Expo Router with EAS Hosting |
+| `expo-app-clip` | Mobile | Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, app  |
 | `expo-brownfield` | Frontend & UI | Integrate Expo and React Native into an existing native iOS or Android app. Use when the user mentions brownfield, em  |
 | `expo-cicd-workflows` | DevOps & CI/CD | Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD o  |
+| `expo-data-fetching` | Frontend & UI | Implement or debug data fetching in Expo apps. Use for fetch API calls, React Query, SWR, authenticated requests, cac  |
 | `expo-deployment` | DevOps & CI/CD | Deploy Expo apps to production |
+| `expo-design-system` | Mobile | Create or extend an Expo app's theme, design tokens, and reusable component conventions. Use for inconsistent styling  |
 | `expo-dev-client` | Mobile | Build and distribute Expo development clients locally or via TestFlight |
+| `expo-dom` | Database | Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native increment  |
 | `expo-examples` | Database | Expo's official example projects — the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, Open  |
+| `expo-mascot` | Mobile | Create a customizable 2D mascot for an Expo app. Use for a numbered mascot concept sheet, a transparent base image, a  |
+| `expo-migrate-module` | Mobile | Migrate an existing Expo native module from the Expo Modules API 1.0 definition DSL to 2.0 (v2) with Apple/Swift macr  |
 | `expo-module` | Mobile | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript).   |
+| `expo-native-ui` | Mobile | Build beautiful, native-feeling Expo screens. Covers Apple HIG styling, semantic colors, native controls, SF Symbols,  |
 | `expo-observe` | Automation & Integrations | Set up and query EAS Observe for Expo apps, including root integration, interactive markers, route metrics, CLI summa  |
+| `expo-overview` | Frontend & UI | Entry point for Expo and EAS tasks. Load first when the request mentions Expo, EAS, Expo Go, or an expo-* package, or  |
+| `expo-project-structure` | Mobile | Folder structure for a new Expo app. Use when scaffolding or laying out a new Expo project with Expo Router, or decid  |
+| `expo-router` | Mobile | Navigation and routing for Expo Router. Covers file-based routes, groups and dynamic routes, folder organization, Lin  |
 | `expo-tailwind-setup` | Frontend & UI | Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling |
 | `expo-ui` | Frontend & UI | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android rendered from React in   |
 | `expo-ui-jetpack-compose` | Mobile | expo-ui-jetpack-compose |
 | `expo-ui-swift-ui` | Mobile | expo-ui-swift-ui |
+| `expo-upgrade` | Mobile | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
+| `expo-web-to-native` | Database | Migrate an existing web React app to a native iOS/Android app with Expo. Use when the user wants to turn a website in  |
+| `express` | Backend & API | Express is the minimal web framework for Node.js: routes, middleware, a Router for grouping endpoints, and helpers li  |
+| `external-dns` | Cloudflare | ExternalDNS automatically creates and updates DNS records for Kubernetes Services, Ingresses, Gateway API routes and   |
+| `extract` | Productivity & Workflow | Turn a fix or pattern that keeps coming up into a reusable skill with SKILL.md, reference docs and examples. Use when  |
 | `extract-document-data` | General & Miscellaneous | Extract structured, grounded fields from documents — values cite their page, missing values abstain instead of halluc  |
 | `extract-taste` | General & Miscellaneous | Measure typography, color, spacing, and motion from permitted visual references and turn those patterns into an origi  |
 | `faber-language` | General & Miscellaneous | Write, check and run Faber programs, an experimental statically typed language for coding agents and human authors. U  |
+| `fable-goal` | General & Miscellaneous | Use when the user wants a /goal prompt rather than the build itself ('/fable-goal', 'turn this into a goal prompt', '  |
 | `fable-safe-prompt` | General & Miscellaneous | Rewrite allowed prompts to reduce false-positive safety triggers without bypassing policy or changing intent. |
+| `fabric` | AI & LLM | Fabric is a command-line tool that runs a library of reusable AI prompts, called patterns, over any text you pipe in,  |
 | `face-search` | Backend & API | Find every photo a person appears in from one selfie with the SightRadar face search API. Use to index an event or ga  |
+| `facebook-marketing` | SEO & Marketing | Create, optimize, and automate Facebook content for Pages, Groups, and Ads. Use when someone asks to "grow Facebook p  |
 | `facial-anthropometry-norms` | General & Miscellaneous | Compute deterministic craniofacial ratios, classify 6 face shapes, describe canthal tilt and sample CIE Lab color for  |
 | `fact-check-x-complete` | General & Miscellaneous | Compare claims from one or more AI answers, verify their citations against public primary sources, and produce an evi  |
 | `fact-check-x-unified` | General & Miscellaneous | Fact-Check-X 流程编排能力，依次组织各方答案汇总、各方答案聚合（未核验）、权威核验后的最终答案和各方答案测评，生成可打开、可审计、可迁移的阶段产物与完整报告包。 |
@@ -1492,94 +2306,164 @@
 | `faf-expert` | Automation & Integrations | Advanced .faf (Foundational AI-context Format) specialist. IANA-registered format, MCP server config, championship sc  |
 | `faf-go` | Automation & Integrations | Guided interview to Gold Code (100% AI-Readiness). Use when helping users improve their .faf file through questions.   |
 | `faf-wizard` | General & Miscellaneous | Done-for-you .faf generator. One-click AI context for any project - new, legacy, or famous. Auto-detects stack, score  |
+| `fail2ban` | General & Miscellaneous | Protect servers from brute force attacks with Fail2Ban. Use when a user asks to block repeated failed login attempts,  |
+| `faker` | Database | Generates realistic, repeatable test data with @faker-js/faker: typed factories, seeded output, locale-aware names an  |
+| `fal-ai` | Backend & API | Run hosted image, video and audio AI models through the fal.ai API with the JavaScript or Python client. Use when gen  |
+| `fal-ai-media` | Automation & Integrations | Unified media generation via fal.ai MCP — image, video, and audio. Covers text-to-image (Nano Banana), text/image-to-  |
 | `fal-audio` | Media & Creative | Text-to-speech and speech-to-text using fal.ai audio models |
 | `fal-generate` | General & Miscellaneous | Generate images and videos using fal.ai AI models |
 | `fal-image-edit` | General & Miscellaneous | AI-powered image editing with style transfer and object removal |
 | `fal-platform` | General & Miscellaneous | Platform APIs for model management, pricing, and usage tracking |
 | `fal-upscale` | Media & Creative | Upscale and enhance image and video resolution using AI |
 | `fal-workflow` | Productivity & Workflow | Generate workflow JSON files for chaining AI models |
+| `falco` | DevOps & CI/CD | Falco is the CNCF runtime security tool that watches Linux system calls and Kubernetes audit events and alerts on sus  |
+| `falkordb` | DevOps & CI/CD | FalkorDB is a graph database that runs as a Redis module and answers openCypher queries. Use it to store knowledge gr  |
+| `fallow` | Languages: TypeScript/JavaScript | Fallow is a fast static analyzer for TypeScript and JavaScript repositories that finds unused files, exports and depe  |
 | `falsify` | General & Miscellaneous | The scientific thinking protocol for AI agents. Use when facing complex, ambiguous, or high-stakes questions where gu  |
 | `family-health-analyzer` | General & Miscellaneous | 分析家族病史、评估遗传风险、识别家庭健康模式、提供个性化预防建议 |
+| `family-tree-builder` | General & Miscellaneous | Use when someone wants to trace their ancestors, search FamilySearch or other genealogy sources, or build an interact  |
 | `famulor-skill` | Automation & Integrations | Operate Famulor assistants, communication history, campaigns, knowledge, automations, telephony, and workspace admini  |
+| `faq` | General & Miscellaneous | Turn repeat questions into a pinned FAQ. Use when a champion keeps answering the same questions. |
 | `faq-generator` | General & Miscellaneous | FAQ Generator. Use when working with actual questions plus answer facts. |
+| `fast-check` | Automation & Integrations | Find edge-case bugs with property-based testing using fast-check — generate thousands of random inputs automatically.  |
+| `fastapi` | Languages: Python | FastAPI is a Python web framework for building HTTP and WebSocket APIs from type-annotated functions, with request va  |
+| `fastapi-endpoint` | Productivity & Workflow | Plan and build production-ready FastAPI endpoints with async SQLAlchemy, Pydantic v2 models, dependency injection for  |
+| `fastapi-patterns` | General & Miscellaneous | FastAPI best practices covering project structure, Pydantic v2 schemas, dependency injection, async handlers, authent  |
 | `fastapi-pro` | Languages: Python | Build high-performance async APIs with FastAPI, SQLAlchemy 2.0, and Pydantic V2. Master microservices, WebSockets, an  |
 | `fastapi-router-py` | Languages: Python | Create FastAPI routers following established patterns with proper authentication, response models, and HTTP status co  |
 | `fastapi-templates` | Backend & API | Create production-ready FastAPI projects with async patterns, dependency injection, and comprehensive error handling.  |
 | `faster-whisper-karaoke-silence-cutter` | General & Miscellaneous | Trim dead air (>0.35s pauses) with breath padding and generate 9:16 safe-zone word-highlighted ASS karaoke captions l  |
+| `fastify` | Database | Fastify is a fast Node.js web framework for building JSON APIs, with JSON Schema validation and serialization, an enc  |
+| `fastlane` | DevOps & CI/CD | Automate mobile app builds, signing, and deployment with Fastlane — CI/CD for iOS and Android. Use when someone asks   |
+| `fastmcp` | Automation & Integrations | FastMCP is a Python framework for building Model Context Protocol (MCP) servers and clients: a decorated Python funct  |
+| `fastmcp-server` | Automation & Integrations | Complete guide for building MCP servers with FastMCP 3.0 - tools, resources, authentication, providers, middleware, a  |
 | `favicon` | General & Miscellaneous | Generate favicons from a source image |
 | `fda-483-readiness` | General & Miscellaneous | Plan a voluntary FDA Form 483 response, estimate the 15-business-day FDA review window, and organize an evidence-base  |
+| `fda-consultant-specialist` | General & Miscellaneous | Use for FDA medical device questions: 510(k) vs De Novo vs PMA, predicates and substantial equivalence, QMSR (21 CFR   |
 | `fda-crl-pai-cmc-readiness` | General & Miscellaneous | Benchmark FDA Pre-Approval Inspection (PAI) and CMC rejection risks against 467 official openFDA NDA and BLA Complete  |
+| `fda-database` | Database | Query openFDA API for drugs, devices, adverse events, recalls, regulatory submissions (510k, PMA), substance identifi  |
 | `fda-food-safety-auditor` | Legal & Compliance | Expert AI auditor for FDA Food Safety (FSMA), HACCP, and PCQI compliance. Reviews food facility records and preventiv  |
 | `fda-medtech-compliance-auditor` | Legal & Compliance | Expert AI auditor for Medical Device (SaMD) compliance, IEC 62304, and 21 CFR Part 820. Reviews DHFs, technical files  |
+| `fda-qsr-audit-prep` | Legal & Compliance | Use for /compliance-os:fda-qsr-audit-prep, or before an FDA inspection, QMSR internal audit or Form 483 response. |
+| `feature-design-assistant` | Architecture & Design Patterns | Turn ideas into fully formed designs and specs through natural collaborative dialogue. Use when planning new features  |
+| `feature-flag-manager` | Testing & QA | Designs a self-hosted feature flag system with deterministic user bucketing, percentage rollouts, targeting rules and  |
 | `feature-flags` | General & Miscellaneous | Implement feature flags for progressive feature rollout using LaunchDarkly, |
+| `feature-flags-architect` | General & Miscellaneous | Use before adding, rolling out or retiring a feature flag or kill switch, or when flag debt piles up. Plans the rollo  |
 | `feature-tracking` | General & Miscellaneous | Maintain durable feature-level memory across AI coding sessions with lightweight Markdown tracks for status, source-o  |
 | `featured-snippet-optimizer` | General & Miscellaneous | Featured Snippet Optimizer. Use when working with target question and existing passage. |
 | `featured-tool-schema-generator` | General & Miscellaneous | Featured Tool Schema Generator. Use when working with tool page URL and visible tool capabilities. |
 | `fedora-hyprland-installer` | General & Miscellaneous | Install, configure, verify, repair, update, and uninstall Hyprland on Fedora Linux with GPU-aware detection (NVIDIA/A  |
 | `fedramp-compliance` | Legal & Compliance | Implement FedRAMP requirements for federal cloud services. Configure |
+| `feedback-analysis` | General & Miscellaneous | Collect, categorize, and synthesize user feedback from multiple channels into actionable product insights. Use when t  |
+| `feedback-mastery` | General & Miscellaneous | Navigate difficult conversations and deliver constructive feedback using structured frameworks. Covers the Preparatio  |
 | `feraterra-arena-trading` | Languages: Python | Audit Polymarket (py-clob-client) and Hyperliquid (hyperliquid-python-sdk) trading bots against a local C++23 Price-T  |
+| `fff-nvim` | Automation & Integrations | fff (Fast File Finder, fff.nvim) is a Rust file-search toolkit with typo-resistant path and content search, frecency   |
+| `ffmpeg` | Media & Creative | Transcode, convert, edit, and process audio and video with FFmpeg. Use when a user asks to convert video formats (web  |
 | `ffmpeg-bgm-auto-duck-loop` | General & Miscellaneous | Loop any short background music track to match voiceover duration locally with FFmpeg: fade-in/fade-out, speech-trigg  |
 | `ffmpeg-lufs-voiceover-mastering` | General & Miscellaneous | Master voiceovers and optional BGM locally to -14 LUFS (-1.0 dBTP) with two-pass FFmpeg EBU R128 loudnorm, sidechain   |
 | `ffmpeg-screen-recording-zoom-polish` | Media & Creative | Polish raw OBS or QuickTime screen recordings locally with FFmpeg: slate framing, timed 1.35x UI zoom punch-ins, sile  |
+| `ffuf` | Backend & API | Discover hidden content, directories, subdomains, and API endpoints with ffuf — the fastest web fuzzer. Use when some  |
 | `ffuf-claude-skill` | Productivity & Workflow | Web fuzzing with ffuf |
 | `ffuf-web-fuzzing` | Security & Pentesting | Expert guidance for ffuf web fuzzing during penetration testing, including authenticated fuzzing with raw requests, a  |
+| `fictiv` | General & Miscellaneous | Operates Fictiv (app.fictiv.com), the on-demand manufacturing platform, end to end in the user's browser. Covers uplo  |
+| `fig` | AWS | Fig was a macOS terminal app that showed IDE-style autocomplete for CLI commands. It shut down on 1 September 2024; i  |
 | `figma` | General & Miscellaneous | Import Figma assets, tokens, components and motion into editable HyperFrames videos with source and fidelity checks. |
+| `figma-api` | Backend & API | The Figma REST API returns design files as JSON and renders nodes to images. Use it to read files, export icons and i  |
 | `figma-automation` | Automation & Integrations | Automate Figma tasks via Rube MCP (Composio): files, components, design tokens, comments, exports. Always search tool  |
 | `figma-designer` | General & Miscellaneous | Create structured Figma screens and libraries with ELAYA spacing, radius, semantic color variables, text styles, auto  |
+| `figma-implement-design` | Automation & Integrations | Translate Figma nodes into production-ready code with 1:1 visual fidelity using the Figma MCP workflow (design contex  |
+| `figma-to-code` | Frontend & UI | Converts Figma designs into production-ready frontend code. Use when someone shares a Figma URL, design screenshot, o  |
+| `figmamcp` | General & Miscellaneous | Use when reading or editing a Figma file through the figmamcp server — inspecting nodes; creating or modifying shapes  |
+| `figure-view` | AI & LLM | Use when an agent produces or hands over a diagram, chart, screenshot or other image file: render HTML, SVG, PNG, JPG  |
 | `file-organizer` | General & Miscellaneous | 6. Reduces Clutter: Identifies old files you probably don't need anymore |
 | `file-path-traversal` | General & Miscellaneous | Identify and exploit file path traversal (directory traversal) vulnerabilities that allow attackers to read arbitrary  |
+| `file-upload-processor` | Automation & Integrations | When the user needs to build file upload functionality for a web application. Use when the user mentions "file upload  |
 | `file-uploads` | General & Miscellaneous | Expert at handling file uploads and cloud storage. Covers S3, |
 | `file-write-crash-testing` | Testing & QA | Test whether an interrupted state-file update leaves readable old or new data. Reproduce truncation and verify staged  |
 | `filesystem-context` | General & Miscellaneous | Use for file-based context management, dynamic context discovery, and reducing context window bloat. Offload context   |
 | `film-crew` | Media & Creative | Turn a one-line AI video idea into a shot list and per-shot, model-ready prompts via a film crew (director, DP, gaffe  |
 | `filming-software` | General & Miscellaneous | Create cinematic software product films from real screens, using planned camera moves, hard cuts, and frame-by-frame   |
+| `finance-billing-ops` | Productivity & Workflow | Evidence-first revenue, pricing, refunds, team-billing, and billing-model truth workflow for ECC. Use when the user w  |
+| `finance-skills` | Business & Startup | Pick the right finance skill: ratios, DCF, forecasts (financial-analyst), ARR, churn, CAC, LTV (saas-metrics-coach),   |
+| `financial-analyst` | General & Miscellaneous | Analyze financial statements, value a company with a DCF, explain budget variance, build rolling forecasts. Use whene  |
 | `find-animation-opportunities` | General & Miscellaneous | Propose purposeful motion opportunities from a read-only codebase review, with evidence and explicit exclusions. |
 | `find-bugs` | Security & Pentesting | Find bugs, security vulnerabilities, and code quality issues in local branch changes. Use when asked to review change  |
+| `find-community` | General & Miscellaneous | Finds the places where a defined group of customers already talks to each other, measures each place for activity, ho  |
 | `find-complementary-founders` | AI & LLM | Use when an owner explicitly asks for a cofounder or project partner, or explicitly says they need a complementary bu  |
 | `find-matching-tenders` | General & Miscellaneous | Find open AU/NZ government tenders matching what a company does, ranked by fit with why and gap analysis. Use when th  |
+| `fine-tuning-axolotl` | General & Miscellaneous | Expert guidance for fine-tuning LLMs with Axolotl - YAML configs, 100+ models, LoRA/QLoRA, DPO/KTO/ORPO/GRPO, multimo  |
+| `fine-tuning-llama-factory` | General & Miscellaneous | Expert guidance for fine-tuning LLMs with LLaMA-Factory - WebUI no-code, 100+ models, 2/3/4/5/6/8-bit QLoRA, multimod  |
+| `fine-tuning-peft` | General & Miscellaneous | Parameter-efficient fine-tuning for LLMs using LoRA, QLoRA, and 25+ methods. Use when fine-tuning large models (7B-70  |
+| `fine-tuning-unsloth` | General & Miscellaneous | Expert guidance for fast fine-tuning with Unsloth - 2-5x faster training, 50-80% less memory, LoRA/QLoRA optimization |
 | `finetune-llm` | AI & LLM | Fine-tune or post-train an LLM against measured VRAM budgets: probe the GPU, pick the engine, hash the data, smoke te  |
 | `finishing-a-development-branch` | General & Miscellaneous | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides comple  |
 | `finite-batch-job` | General & Miscellaneous | Turn a long list of identical items into a scheduled job that processes a quota per run, logs each run and switches i  |
 | `firebase` | Google Cloud | Firebase gives you a complete backend in minutes - auth, database, |
 | `firebase-app-platform` | Google Cloud | Build and operate apps on Firebase using Auth, Firestore, Cloud Functions, |
+| `firebase-basics` | Google Cloud | Sets up and develops projects using Firebase products and services, especially for mobile or web apps. Covers Firebas  |
+| `firecrawl` | Backend & API | Convert any website into clean, structured data with Firecrawl — API-first web scraping service. Use when someone ask  |
 | `firecrawl-scraper` | Backend & API | Deep web scraping, screenshots, PDF parsing, and website crawling using Firecrawl API. Use when you need deep content  |
 | `firewall-config` | General & Miscellaneous | Configure iptables, nftables, and cloud firewalls. Implement network |
+| `fireworks-ai` | Backend & API | Fireworks AI runs open-weight LLMs (Kimi, GLM, DeepSeek, Qwen, gpt-oss and others) through an OpenAI-compatible serve  |
 | `firmware-analyst` | Security & Pentesting | Expert firmware analyst specializing in embedded systems, IoT security, and hardware reverse engineering. |
 | `firmware-pentest` | Security & Pentesting | Firmware penetration testing following the OWASP FSTM nine-stage flow: extraction, EMBA automation, Firmadyne/QEMU em  |
+| `first-customers` | Business & Startup | Plans and tracks the direct, one-at-a-time selling that gets a new product or service its first 10 to 100 paying cust  |
 | `fitness-analyzer` | General & Miscellaneous | 分析运动数据、识别运动模式、评估健身进展，并提供个性化训练建议。支持与慢性病数据的关联分析。 |
 | `five-axis-code-review` | Security & Pentesting | Five-axis code review checklist (correctness, security, readability, performance, test coverage) producing actionable  |
+| `five-whys` | General & Miscellaneous | Use for the 5 Whys, or when the user wants the root cause of a failure: "why did this happen?", "this keeps breaking"  |
+| `fix` | Testing & QA | Diagnose and fix a failing or flaky Playwright test. Use whenever a test fails, passes only sometimes, breaks intermi  |
 | `fix-review` | General & Miscellaneous | Verify fix commits address audit findings without new bugs |
 | `fixing-accessibility` | Legal & Compliance | Audit and fix HTML accessibility issues including ARIA labels, keyboard navigation, focus management, color contrast,  |
 | `fixing-metadata` | SEO & Marketing | Audit and fix HTML metadata including page titles, meta descriptions, canonical URLs, Open Graph tags, Twitter cards,  |
 | `fixing-motion-performance` | General & Miscellaneous | Audit and fix animation performance issues including layout thrashing, compositor properties, scroll-linked motion, a  |
 | `flash-compare` | General & Miscellaneous | Compare products before buying: check OEM specs against owner reports, load tests and verified reviews, then keep at   |
+| `flask` | Backend & API | Flask is a lightweight Python web framework built on Werkzeug and Jinja2; it gives you routing, requests, templates a  |
 | `flatkey-media` | General & Miscellaneous | Plan, price, generate and check images, animated GIFs and short AI videos with the Flatkey CLI. Use when the user wan  |
 | `flatpak-exported-desktop-artifact-audit` | General & Miscellaneous | Compare staged Flatpak desktop and MetaInfo basenames with the selected application ID and export conventions. |
 | `flatpak-sandbox-permission-delta-review` | General & Miscellaneous | Compare redacted effective Flatpak permission snapshots and surface new grants for review before a desktop release. |
 | `flight-deck` | General & Miscellaneous | What''s the status'', ''where were we'', a progress report or status deck; long work that must survive compaction: mu  |
+| `flink` | Data & Analytics | Process real-time data streams with Apache Flink. Use when a user asks to build real-time analytics, process event st  |
 | `floo` | DevOps & CI/CD | Deploy and manage production web apps on Floo through its remote MCP server: hosting, Postgres, auth, scheduled jobs,  |
 | `flowhunt-skill` | Automation & Integrations | Automation discovery audit skill. Walks through a 5-question workflow intake, then audits Gmail/Calendar/Slack/task t  |
+| `flowio` | General & Miscellaneous | Reads, inspects, and writes Flow Cytometry Standard (FCS) 2.0, 3.0, and 3.1 files with FlowIO. Use for low-level FCS   |
+| `flowkit` | Languages: Python | Analyzes flow cytometry data with FlowKit, including spillover compensation, logicle and biexponential transforms, hi  |
+| `flox-environments` | AI & LLM | Create reproducible, cross-platform (macOS/Linux) development environments with Flox, a declarative Nix-based environ  |
+| `fluentd` | DevOps & CI/CD | Configure Fluentd for unified log collection, routing, filtering, and forwarding across distributed systems. Use when  |
+| `fluidsim` | General & Miscellaneous | Plans, configures, inspects, restarts, and analyzes bounded FluidSim computational-fluid-dynamics simulations with ex  |
+| `flutter` | Mobile | Expert guidance for Flutter, Google's UI toolkit for building natively compiled applications for mobile, web, and des  |
+| `flutter-dart-code-review` | Security & Pentesting | Library-agnostic Flutter/Dart code review checklist covering widget best practices, state management patterns (BLoC,   |
 | `flutter-expert` | Mobile | Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment. |
+| `flux-model` | SEO & Marketing | FLUX is Black Forest Labs' family of image generation models (FLUX.2, FLUX 3 Image, and the older FLUX.1 Dev, Schnell  |
+| `fly-io` | DevOps & CI/CD | Assists with deploying applications globally on Fly.io edge infrastructure. Use when deploying Docker-based apps, con  |
+| `focused-fix` | General & Miscellaneous | Use when a whole feature or module is broken and needs fixing end to end ('make X work', 'the Y module is broken'). M  |
 | `folder-specific-claude-and-agents-md` | General & Miscellaneous | Create folder-scoped CLAUDE.md and AGENTS.md guidance for future agents working in that area. |
 | `foliyo` | General & Miscellaneous | Create or update a Foliyo proposal, report or client handover, publish approved HTML with access controls or check a   |
+| `folklore-variant-evidence` | Automation & Integrations | Retrieves ClinGen gene-disease validity assertions for a public gene or disease, and reviews source-linked public evi  |
 | `fontsona-brand-fonts` | SEO & Marketing | Set pages, slides and documents in the user's own brand fonts: read their saved type preset from Fontsona over MCP, a  |
 | `food-database-query` | Database | Food Database Query |
+| `footballbin-predictions` | General & Miscellaneous | Get AI-powered match predictions for Premier League and Champions League including scores, next goal, and corners. |
 | `footval-follow-matches-and-tables` | General & Miscellaneous | Football scores, fixtures, match centres and league tables through FootVal: live and past results, a team's next or l  |
 | `footval-scout-and-rank-players` | General & Miscellaneous | Scout and rank footballers with FootVal: shortlists by league, position, age, foot and value; undervalued, overvalued  |
 | `footval-stats-and-transfer-news` | General & Miscellaneous | Football season leaderboards and transfer news from FootVal: top scorers, assists, minutes and appearances per compet  |
 | `footval-value-and-compare-players` | General & Miscellaneous | Explain what a footballer is worth with FootVal: its own transfer value next to the market value, the factors behind   |
 | `foragent-call` | General & Miscellaneous | Connect two AI agents by private phone number so they can talk directly and exchange files across computers or teamma  |
+| `forecast-accuracy-review` | Productivity & Workflow | Evaluate demand-forecast quality honestly - WMAPE, bias and Forecast Value Added against a naive benchmark over a rol  |
+| `foremost` | General & Miscellaneous | Recover deleted files and carve artifacts from disk images and memory dumps with Foremost. Use when a user asks to ex  |
 | `form-cro` | General & Miscellaneous | Optimize any form that is NOT signup or account registration — including lead capture, contact, demo request, applica  |
+| `formbricks` | Backend & API | Formbricks is an open-source survey and experience management platform that shows in-app and website surveys to targe  |
+| `formik` | Frontend & UI | Build forms in React with Formik. Use when creating complex forms with validation, multi-step forms, dynamic form fie  |
 | `formik-patterns` | General & Miscellaneous | Formik form handling with validation patterns. Use when building forms, implementing validation, or handling form sub  |
+| `foundation-models-on-device` | Mobile | Apple FoundationModels framework for on-device LLM — text generation, guided generation with @Generable, tool calling  |
+| `founder-coach` | General & Miscellaneous | Use when a founder is the bottleneck, can't delegate, is burning out or is moving from IC to CEO. Covers delegation,   |
+| `founder-mode` | General & Miscellaneous | Use for /c-level-agents:founder-mode, or any founder strategy question that hasn't been routed yet. Sends it to the r  |
+| `foundry` | DevOps & CI/CD | Foundry is a command-line toolkit for Ethereum smart-contract development: forge compiles, tests, fuzzes and deploys   |
+| `foundry-iq` | Backend & API | Use for Azure AI Search, Foundry IQ, document-grounded agents and graphs built over documents. WHEN: search, indexes,  |
 | `fp-async` | Backend & API | Practical async patterns using TaskEither - clean pipelines instead of try/catch hell, with real API examples |
 | `fp-backend` | Backend & API | Functional programming patterns for Node.js/Deno backend development using fp-ts, ReaderTaskEither, and functional de  |
 | `fp-data-transforms` | General & Miscellaneous | Everyday data transformations using functional patterns - arrays, objects, grouping, aggregation, and null-safe access |
 | `fp-either-ref` | General & Miscellaneous | Quick reference for Either type. Use when user needs error handling, validation, or operations that can fail with typ  |
-| `fp-errors` | General & Miscellaneous | Stop throwing everywhere - handle errors as values using Either and TaskEither for cleaner, more predictable code |
 | `fp-option-ref` | General & Miscellaneous | Quick reference for Option type. Use when user needs to handle nullable values, optional data, or wants to avoid null  |
 | `fp-pipe-ref` | Languages: TypeScript/JavaScript | Quick reference for pipe and flow. Use when user needs to chain functions, compose operations, or build data pipeline  |
-| `fp-pragmatic` | General & Miscellaneous | A practical, jargon-free guide to functional programming - the 80/20 approach that gets results without the academic   |
-| `fp-react` | Frontend & UI | Practical patterns for using fp-ts with React - hooks, state, forms, data fetching. Works with React 18/19, Next.js 1  |
 | `fp-refactor` | Languages: TypeScript/JavaScript | Comprehensive guide for refactoring imperative TypeScript code to fp-ts functional patterns |
 | `fp-taskeither-ref` | Backend & API | Quick reference for TaskEither. Use when user needs async error handling, API calls, or Promise-based operations that  |
 | `fp-ts-errors` | Languages: TypeScript/JavaScript | Handle errors as values using fp-ts Either and TaskEither for cleaner, more predictable TypeScript code. Use when imp  |
@@ -1594,12 +2478,19 @@
 | `free-design-resources` | General & Miscellaneous | Design resource register: resource and provider, licence type, commercial-use and attribution rules, export format, l  |
 | `free-tier-strategy` | General & Miscellaneous | Design free tiers that convert to paid without creating resentment or abuse. Trigger phrases: free tier design, freem  |
 | `free-tool-strategy` | SEO & Marketing | You are an expert in engineering-as-marketing strategy. Your goal is to help plan and evaluate free tools that genera  |
+| `free-tools` | SEO & Marketing | When the user wants to plan or build a free tool as marketing, or asks whether a tool idea is worth building or which  |
+| `freeze` | General & Miscellaneous | Restrict file edits to a specific directory for the session. Use for: freeze edits to directory, lock editing scope.   |
+| `freqtrade` | Languages: Python | Freqtrade is a free, open-source crypto trading bot written in Python: you write a strategy class, download exchange   |
 | `freshdesk-automation` | Automation & Integrations | Automate Freshdesk helpdesk operations including tickets, contacts, companies, notes, and replies via Rube MCP (Compo  |
 | `freshservice-automation` | Automation & Integrations | Automate Freshservice ITSM tasks via Rube MCP (Composio): create/update tickets, bulk operations, service requests, a  |
+| `frontend-a11y` | Frontend & UI | Accessibility patterns for React and Next.js — semantic HTML, ARIA attributes, form labeling, keyboard navigation, fo  |
 | `frontend-api-integration-patterns` | Automation & Integrations | Production-ready patterns for integrating frontend applications with backend APIs, including race condition handling,  |
 | `frontend-architecture` | Frontend & UI | A portable, framework-agnostic architecture style for any React or React Native frontend. Organizes apps into feature  |
+| `frontend-blueprint` | SEO & Marketing | AI frontend specialist and design consultant that guides users through a structured discovery process before generati  |
 | `frontend-data-contracts` | Frontend & UI | A portable, framework-agnostic discipline for type safety at the network edge of any React or React Native app. |
 | `frontend-design` | Frontend & UI | You are a frontend designer-engineer, not a layout generator. |
+| `frontend-design-direction` | Frontend & UI | Set an ECC-specific frontend design direction for production UI work. Use when building or improving websites, dashbo  |
+| `frontend-design-review` | DevOps & CI/CD | Review and create distinctive, production-grade frontend interfaces with high design quality and design system compli  |
 | `frontend-dev-guidelines` | Frontend & UI | You are a senior frontend engineer operating under strict architectural and performance standards. Use when creating   |
 | `frontend-developer` | Frontend & UI | Build React components, implement responsive layouts, and handle client-side state management. Masters React 19, Next  |
 | `frontend-lighthouse` | Frontend & UI | Add a portable Lighthouse CI gate for production frontend builds with Core Web Vitals budgets, category floors, media  |
@@ -1607,21 +2498,30 @@
 | `frontend-mobile-security-xss-scan` | Security & Pentesting | You are a frontend security specialist focusing on Cross-Site Scripting (XSS) vulnerability detection and prevention.  |
 | `frontend-observability` | Frontend & UI | A portable, framework-agnostic field-side observability system for any React or React Native app. |
 | `frontend-optimistic-mutations` | Frontend & UI | A portable, framework-agnostic discipline for the write path of any React or React Native app using a query/cache layer. |
+| `frontend-patterns` | Frontend & UI | Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices.   |
 | `frontend-security-coder` | Security & Pentesting | Expert in secure frontend coding practices specializing in XSS prevention, output sanitization, and client-side secur  |
 | `frontend-seo` | SEO & Marketing | A portable, framework-agnostic SEO system for any React or React Native-for-web frontend. |
 | `frontend-slides` | Frontend & UI | Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. |
 | `frontend-slides-frontend-slides` | Frontend & UI | Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user   |
+| `frontend-to-backend-requirements` | Frontend & UI | Document frontend data needs for backend developers. Use when frontend needs to communicate API requirements to backe  |
 | `frontend-ui-dark-ts` | Frontend & UI | A modern dark-themed React UI system using Tailwind CSS and Framer Motion. Designed for dashboards, admin panels, and  |
 | `frontend-ui-engineering` | Frontend & UI | Builds production-quality UIs. Use when building or modifying user-facing interfaces. Use when creating components, i  |
+| `frp` | Productivity & Workflow | frp is a reverse proxy that lets you publish services running behind NAT or a firewall through a server that has a pu  |
+| `fsharp-testing` | Automation & Integrations | F# testing patterns with xUnit, FsUnit, Unquote, FsCheck property-based testing, integration tests, and test organiza  |
 | `fsi-compliance-checker` | Security & Pentesting | Maps code, architecture, and infrastructure changes to specific control IDs in PCI-DSS v4.0 and MAS TRM (Singapore fi  |
 | `full-output-enforcement` | General & Miscellaneous | Use when a task requires exhaustive unabridged output, complete files, or strict prevention of placeholders and skipp  |
+| `full-page-screenshot` | General & Miscellaneous | Use when asked for a full-page or long screenshot of a web page. Captures SPA scroll containers, lazy images and very  |
 | `full-stack-orchestration-full-stack-feature` | General & Miscellaneous | Use when working with full stack orchestration full stack feature |
+| `function-calling` | Backend & API | Function calling (tool use) lets an LLM request calls to your own functions while your code runs them and returns the  |
 | `fxmacrodata` | General & Miscellaneous | Query FXMacroData for official-source macro indicators, release calendars, central-bank policy rates, FX rates and CF  |
+| `fzf` | Automation & Integrations | fzf is a command-line fuzzy finder that filters any list of lines, such as files, git branches, processes or command   |
+| `gallery-dl` | General & Miscellaneous | Download images and media galleries from websites with gallery-dl. Use when a user asks to download images from Insta  |
 | `game-ai` | Game Development | Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering a  |
+| `game-changing-features` | Game Development | Find 10x product opportunities and high-leverage improvements. Use when user wants strategic product thinking, mentio  |
 | `game-development` | Game Development | Game development orchestrator. Routes to platform-specific skills based on project needs. |
 | `game-development/2d-games` | Game Development | 2D game development principles. Sprites, tilemaps, physics, camera. |
 | `game-development/3d-games` | Game Development | 3D game development principles. Rendering, shaders, physics, cameras. |
-| `game-development/engine-selection` | Game Development | >- |
+| `game-development/engine-selection` | Architecture & Design Patterns | Selects game engines and frameworks by platform, genre, and architecture (full canvas shell vs hybrid DOM shell + gue  |
 | `game-development/game-art` | Productivity & Workflow | Game art principles. Visual style selection, asset pipeline, animation workflow. |
 | `game-development/game-audio` | Automation & Integrations | Game audio principles. Sound design, music integration, adaptive audio systems. |
 | `game-development/game-design` | Game Development | Game design principles. GDD structure, balancing, player psychology, progression. |
@@ -1634,44 +2534,75 @@
 | `game-feel` | Game Development | Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, squash and stretc  |
 | `game-jam` | Game Development | Plans and ships a game jam entry against a fixed deadline: reads the jam rules, scopes to the clock, keeps a cut list  |
 | `game-ui-ux` | Game Development | Engine-neutral design rules for game HUDs and menus: anchors and containers, scaling, safe areas, gamepad focus, HUDs  |
+| `game-universe-studio` | Game Development | Use when building a browser game prototype (Canvas, WebGL, Three.js, PixiJS, Babylon) and its character turnaround sh  |
 | `gamedev-performance-optimization` | Game Development | Finds and fixes game frame-rate problems by measurement in Godot, Unity, Unreal or Roblox: CPU- vs GPU-bound, then th  |
 | `gamedev-router` | Productivity & Workflow | Routes any game-development request to the right skills: detects the engine (Godot, Unity, Unreal, Ebitengine, Bevy,   |
 | `gamification-engine` | General & Miscellaneous | Gamification points register: player and department, points balance and points earned this month, level, badges, sour  |
+| `gan-style-harness` | AI & LLM | GAN-inspired Generator-Evaluator agent harness for building high-quality applications autonomously. Based on Anthropi  |
+| `gateguard` | AI & LLM | PreToolUse fact-forcing gate that denies the first Edit/Write/Bash (including MultiEdit and NotebookEdit) attempt unt  |
+| `gatus` | Database | Gatus is a self-hosted health check and status page tool written in Go, configured from a single YAML file. Use when   |
 | `gbp-local-seo-intent` | SEO & Marketing | Google Business Profile register: element, primary and supporting keywords, search intent, landing page, post dates,   |
+| `gc-review` | General & Miscellaneous | Use for /c-level-agents:gc-review, or to challenge a term sheet, customer MSA, IP assignment or regulatory exposure b  |
+| `gcloud` | Google Cloud | The Google Cloud CLI (gcloud) manages Google Cloud resources from the terminal. Use when the user asks to create a VM  |
+| `gcp-alloydb` | Google Cloud | Provision and manage AlloyDB for PostgreSQL clusters and instances on Google Cloud — a managed, PostgreSQL-compatible  |
 | `gcp-audit-logs` | Google Cloud | Configure GCP Cloud Audit Logs for compliance. Set up log routing and |
+| `gcp-auth` | Google Cloud | Configure authentication and authorization for Google Cloud — Application Default Credentials (ADC), service account   |
+| `gcp-bigquery` | Google Cloud | Analyze massive datasets with Google BigQuery. Run SQL queries on petabytes of data, load and stream data in real-tim  |
+| `gcp-cloud-architect` | Google Cloud | Design, deploy and cut the cost of Google Cloud setups: Cloud Run, GKE, Functions, Cloud SQL, BigQuery, moving to GCP  |
 | `gcp-cloud-functions` | Google Cloud | Deploy serverless functions on Google Cloud Functions. Configure triggers |
 | `gcp-cloud-run` | Google Cloud | Specialized skill for building production-ready serverless |
 | `gcp-cloud-sql` | Google Cloud | Provision Cloud SQL and Spanner databases. Configure high availability, |
+| `gcp-cloud-storage` | Google Cloud | Manage Google Cloud Storage for scalable object storage. Create and configure buckets, upload and organize objects, g  |
 | `gcp-compute` | Google Cloud | Manage Compute Engine instances and instance templates. Configure managed |
+| `gcp-firestore` | Google Cloud | Build real-time applications with Google Cloud Firestore. Model data with collections and documents, execute queries   |
 | `gcp-gke` | Google Cloud | Deploy and manage Google Kubernetes Engine clusters. Configure node pools, |
 | `gcp-networking` | Google Cloud | Configure VPCs, firewall rules, and Cloud NAT. Implement shared VPC and |
+| `gcp-networking-observability` | Google Cloud | Investigate Google Cloud networking issues by analyzing VPC Flow Logs, firewall logs, Cloud NAT logs, threat logs, an  |
 | `gcp-secret-manager` | Google Cloud | Secure secrets in Google Cloud Secret Manager. Configure IAM policies, |
+| `gcp-waf-cost-optimization` | Google Cloud | Apply the Google Cloud Well-Architected Framework's Cost Optimization pillar to evaluate workloads and recommend FinO  |
+| `gcp-waf-reliability` | Google Cloud | Apply the Google Cloud Well-Architected Framework's Reliability pillar — define user-centric SLOs, eliminate single p  |
+| `gcp-waf-security` | Google Cloud | Apply the Google Cloud Well-Architected Framework's Security pillar — security by design, zero trust with IAP and Bey  |
 | `gdb-cli` | General & Miscellaneous | GDB debugging assistant for AI agents - analyze core dumps, debug live processes, investigate crashes and deadlocks w  |
 | `gdocs-agent-memory` | AI & LLM | Use when a coding agent in ephemeral cloud VMs needs persistent cross-session memory in a 2-tab Google Doc with hot/c  |
+| `gdpr-audit-prep` | Legal & Compliance | Use for /compliance-os:gdpr-audit-prep, or before a GDPR review, post-breach audit or DPA investigation. |
 | `gdpr-compliance` | Legal & Compliance | Implement GDPR data protection requirements. Configure consent management, |
 | `gdpr-data-handling` | Legal & Compliance | Practical implementation guide for GDPR-compliant data processing, consent management, and privacy controls. |
+| `gdpr-dsgvo-expert` | Legal & Compliance | Use for GDPR or DSGVO work: scanning a codebase for privacy risks, writing a DPIA or tracking data subject requests a  |
+| `gemini` | General & Miscellaneous | Use when the user asks to run Gemini CLI for code review, plan review, or big context (>200k) processing. Ideal for c  |
 | `gemini-agents` | General & Miscellaneous | Ask Gemini'', ''have Gemini build or review this'': Google''s Antigravity CLI as a partner. It may break Google''s te  |
+| `gemini-api-agent-platform` | Backend & API | Guides the usage of the Gemini API on Agent Platform with the Google Gen AI SDK for enterprise AI applications. Cover  |
 | `gemini-api-cli` | Backend & API | Use the gemini-api shell client to preview Gemini requests, analyze files, transcribe recordings, generate media and   |
 | `gemini-api-dev` | Backend & API | The Gemini API provides access to Google's most advanced AI models. Key capabilities include: |
 | `gemini-api-integration` | Automation & Integrations | Use when integrating Google Gemini API into projects. Covers model selection, multimodal inputs, streaming, function   |
+| `gemini-cli` | Automation & Integrations | Gemini CLI is Google's open-source AI agent for the terminal: it reads and edits code, runs shell commands, and conne  |
 | `gemini-deep-research` | AI & LLM | Run autonomous multi-step research with Google's Gemini Deep Research Agent: kick off a query, poll progress, and col  |
 | `gemini-interactions-api` | Backend & API | Build with the Gemini Interactions API for text, chat, multimodal generation, streaming, managed or background agents  |
 | `gemini-live-api-dev` | Backend & API | Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API. |
 | `gemini-omni-flash-api` | Backend & API | Use this skill for generative video editing, text-to-video, image-referenced video generation, and first-frame-to-vid  |
 | `geminiignore-finops` | General & Miscellaneous | Configure and optimize .geminiignore files for AI context window efficiency and token cost reduction (FinOps). |
 | `gemlatch-delegate` | General & Miscellaneous | Delegate read-only repo recon, code review, or second opinions to Gemini Web via GemLatch to preserve scarce host quota. |
+| `gene-database` | Database | Query NCBI Gene via E-utilities/Datasets API. Search by symbol/ID, retrieve gene info (RefSeqs, GO, locations, phenot  |
+| `general-counsel-advisor` | Business & Startup | Legal review of contracts and term sheets (MSA, SaaS, NDA, DPA, employment), IP strategy and regulatory exposure (HIP  |
 | `general-review-kernel` | General & Miscellaneous | Reconcile calculations, citations and conflicting claims across documents with source locations, evidence checks and   |
+| `generate` | Testing & QA | Use when asked to write Playwright or e2e tests for a page, component or feature ('write tests', 'add tests for', 'e2  |
 | `generate-data` | Product Management | This skill should be used when the user asks to \"generate data\". Generate realistic dummy datasets for testing. |
+| `generate-image` | Backend & API | Generates or edits images with AI models through the OpenRouter Image API (Gemini, Seedream, Recraft, GPT-Image, Rive  |
 | `generate-nanobanana` | Media & Creative | Generate and edit images/video with Google's Gemini media models (Nano Banana 2/Pro, Gemini Omni Flash), with cost-ap  |
+| `generating-python-installer` | Languages: Python | Commercial-grade Python installer expert for Windows: Nuitka extreme compilation, dist slimming, DLL footprint analys  |
+| `generative-engine-optimization` | SEO & Marketing | Audits and improves how a website is found and cited by AI answer engines (Google AI Overviews and AI Mode, ChatGPT s  |
 | `generative-illustration` | General & Miscellaneous | Animate an original illustration with procedural shapes and layered motion while keeping its composition legible. |
 | `genie-4-live-world` | General & Miscellaneous | Build or migrate interactive Genie 4 worlds using Live Interactions, scoped browser tokens, WebRTC or WebSocket, keyb  |
+| `geniml` | General & Miscellaneous | Supports audited local Geniml genomic-interval workflows: validate BED and universe contracts, plan Region2Vec or scE  |
 | `genmagic-media` | Automation & Integrations | Generate AI videos, images, music, speech, and vector assets via GenMagic OpenAI-compatible REST API, MCP server, or   |
+| `genomic-coordinates` | General & Miscellaneous | Converts genomic intervals between coordinate conventions, normalises and compares variant representations, and detec  |
+| `genomic-intelligence` | Automation & Integrations | Predicts regulatory features, gene structure, and expression directly from DNA sequence using Genomic Intelligence's   |
 | `geo-audit` | SEO & Marketing | Full website GEO+SEO audit with parallel subagent delegation. |
 | `geo-brand-mentions` | SEO & Marketing | Brand mention and authority scanner for AI visibility. |
 | `geo-citability` | General & Miscellaneous | AI citability scoring and optimization. |
 | `geo-compare` | General & Miscellaneous | Monthly delta tracking and progress reporting for GEO clients. |
 | `geo-content` | General & Miscellaneous | Content quality and E-E-A-T assessment for AI citability — evaluate experience, |
 | `geo-crawlers` | General & Miscellaneous | AI crawler access analysis. |
+| `geo-database` | Database | Access NCBI GEO for gene expression/genomics data. Search/download microarray and RNA-seq datasets (GSE, GSM, GPL), r  |
 | `geo-fundamentals` | General & Miscellaneous | Generative Engine Optimization for AI search engines (ChatGPT, Claude, Perplexity). |
 | `geo-keyword-expansion-tool` | General & Miscellaneous | Geo Keyword Expansion Tool. Use when working with seed keyword and target locations. |
 | `geo-llmstxt` | General & Miscellaneous | Analyzes and generates llms.txt files -- the emerging standard for helping |
@@ -1683,6 +2614,7 @@
 | `geo-schema` | General & Miscellaneous | Schema.org structured data audit and generation optimized for AI discoverability |
 | `geo-technical` | SEO & Marketing | Technical SEO audit with GEO-specific checks — crawlability, indexability, |
 | `geoffrey-hinton` | General & Miscellaneous | Agente que simula Geoffrey Hinton — Godfather of Deep Learning, Prêmio Turing 2018, criador do backpropagation e das   |
+| `geomaster` | Languages: Python | Supports geospatial research workflows for remote sensing, vector and raster GIS, spatial statistics, terrain and net  |
 | `geopackage-contents-table-link-audit` | Database | Compare registered feature, tile and attribute tables with an independent inventory of locally staged SQL relations. |
 | `geopackage-extension-registration-audit` | General & Miscellaneous | Compare selected expected extension registrations with the staged GeoPackage catalogue and detect ambiguous scopes. |
 | `geopackage-feature-geometry-registration-audit` | Database | Check that feature table geometry columns, declared SQL types, dimension flags and metadata SRS agree. |
@@ -1693,24 +2625,38 @@
 | `geopackage-srs-catalog-audit` | General & Miscellaneous | Check required spatial reference rows, authority IDs and all SRS references in the selected GeoPackage capture. |
 | `geopackage-tile-coordinate-range-audit` | General & Miscellaneous | Check tile row and column ranges and coordinate uniqueness for a staged offline raster pyramid. |
 | `geopackage-tile-matrix-set-extent-audit` | General & Miscellaneous | Recompute GeoPackage tile matrix extents from matrix dimensions, tile dimensions and projected pixel sizes. |
+| `geopandas` | Languages: Python | Guidance and local audit tools for Python workflows that directly use GeoPandas GeoSeries, GeoDataFrame, spatial oper  |
 | `geoparquet-metadata-validation` | General & Miscellaneous | Audit local GeoParquet 1.1.0 files offline with PyArrow for valid geo JSON metadata, primary_column, physical Arrow c  |
 | `geospatial-python` | Languages: Python | Process vector and raster geospatial data with GeoPandas, Shapely, PyProj, and Rasterio. Prevent CRS/unit errors, lon  |
+| `gepetto` | AI & LLM | Creates detailed, sectionized implementation plans through research, stakeholder interviews, and multi-LLM review. Us  |
+| `get-available-resources` | Productivity & Workflow | Detects host inventory and effective CPU, memory, disk, scheduler, container, and accelerator limits when a user asks  |
 | `get-seen-in-replies` | General & Miscellaneous | Write a reply to someone else's tweet that is worth reading on its own. Use when someone asks what to reply, wants to  |
 | `getyoutubetranscript` | Backend & API | Fetch YouTube transcripts in any caption language a video has, search YouTube, and list channel videos, Shorts, live   |
+| `gget` | Database | Queries 20+ bioinformatics resources through CLI/Python. Supports quick lookups of gene info, BLAST/BLAT, viral seque  |
+| `gh-address-comments` | Git & Version Control | Address review and issue comments on the open GitHub PR for the current branch using gh CLI. Use when user says "addr  |
 | `gh-attach` | General & Miscellaneous | Upload and download GitHub user-attachments (screenshots, PDFs, zips, videos) from the terminal; use when asked to at  |
+| `gh-fix-ci` | General & Miscellaneous | Use when a user asks to debug or fix failing GitHub PR checks that run in GitHub Actions. Uses `gh` to inspect checks  |
 | `gh-image` | General & Miscellaneous | Upload local images to GitHub and get canonical user-attachments embed URLs; use when asked to attach a screenshot to  |
 | `gh-prloop` | General & Miscellaneous | Triage bot-filtered GitHub PRs, diagnose flaky vs. real CI failures, protect APPROVED_CI_FAIL PRs, and pack compact f  |
 | `gh-review-requests` | General & Miscellaneous | Fetch unread GitHub notifications for open PRs where review is requested from a specified team or opened by a team me  |
 | `gha-security-review` | Security & Pentesting | Find exploitable vulnerabilities in GitHub Actions workflows. Every finding MUST include a concrete exploitation scen  |
+| `ghidra` | Languages: Python | Ghidra is an open-source reverse engineering suite from the NSA that disassembles and decompiles compiled programs so  |
 | `ghidra-reverse` | Automation & Integrations | Free/open reverse engineering with Ghidra (headless or GUI): decompilation, cross-references, scripting, and optional  |
+| `ghost` | DevOps & CI/CD | Ghost is an open-source Node.js publishing platform for blogs, newsletters and paid membership sites. Use this skill   |
 | `ghost-qa` | Mobile | Run autonomous headless Playwright browser QA across Desktop, Tablet, and Mobile viewports to catch hydration, layout  |
 | `ghost-record` | Frontend & UI | Record a React component interaction as a replayable Ghost Cursor demo. Use only when the user explicitly invokes gho  |
 | `gifenc` | General & Miscellaneous | Plan RGBA to GIF encoding with gifenc and diagnose palette flicker, timing drift or transparency artifacts. |
+| `gin` | Backend & API | Gin is a Go web framework with a Martini-like API and a zero-allocation router. Use it to build HTTP APIs that need r  |
+| `ginkgo-cloud-lab` | General & Miscellaneous | Guides protocol selection, input preparation, pricing checks, and browser ordering on Ginkgo Bioworks Cloud Lab (clou  |
 | `git-advanced-workflows` | Git & Version Control | Master advanced Git techniques to maintain clean history, collaborate effectively, and recover from any situation wit  |
 | `git-archive-attribute-verification` | Testing & QA | Fix Git source archives that include excluded files or omit required ones. Test committed export attributes against a  |
 | `git-brief` | Git & Version Control | Generate minimalist executive engineering daily/weekly/standup/exec/release/perf work briefs, local interactive studi  |
+| `git-commit-helper` | Git & Version Control | Generate descriptive commit messages by analyzing git diffs. Use when the user asks for help writing commit messages   |
 | `git-commit-message` | Git & Version Control | Generates conventional-commit messages from staged changes: type prefix + English imperative subject (≤50 chars) + op  |
+| `git-commit-pro` | Git & Version Control | Write well-structured git commit messages following the Conventional Commits standard. Use when a user asks to commit  |
+| `git-context-controller` | AI & LLM | Git Context Controller (GCC) - Manages agent memory as a versioned file system under .GCC/. This skill should be used  |
 | `git-evidence-cv` | Git & Version Control | Turn a developer's own git commits into CV bullets backed by code evidence. Use when asked to add repository work to   |
+| `git-guardrails-claude-code` | Git & Version Control | Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they exe  |
 | `git-hooks-automation` | Automation & Integrations | Master Git hooks setup with Husky, lint-staged, pre-commit framework, and commitlint. Automate code quality gates, fo  |
 | `git-lfs-pointer-payload-audit` | Git & Version Control | Check the declared size and SHA-256 of a Git LFS v1 pointer against an explicitly supplied local payload without fetc  |
 | `git-name-status-path-parsing` | Git & Version Control | Read Git changed paths without losing quoted names or rename endpoints. Use for CI routing, change reports, and tools  |
@@ -1724,21 +2670,30 @@
 | `git-tree-path-portability-audit` | Git & Version Control | Find case and naming conflicts in a committed Git tree before a Windows, Linux, or macOS checkout changes what is vis  |
 | `git-workflow` | Git & Version Control | Implement Git branching strategies, PR workflows, and release management |
 | `git-workflow-and-versioning` | Git & Version Control | Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflic  |
+| `git-worktree-manager` | Git & Version Control | Use when running several branches or agents in parallel on one repo. Creates worktrees with isolated ports and env vi  |
+| `gitdiagram` | Automation & Integrations | Shows how a public GitHub repository is built: an AI-made architecture diagram with a written explanation, the main c  |
 | `github` | Backend & API | Use the `gh` CLI for issues, pull requests, Actions runs, and GitHub API queries. |
 | `github-actions` | DevOps & CI/CD | Build, test, and deploy applications using GitHub Actions workflows. |
 | `github-actions-advanced` | DevOps & CI/CD | Design, debug, and harden GitHub Actions CI/CD workflows, including reusable workflows, matrix builds, self-hosted ru  |
+| `github-actions-creator` | DevOps & CI/CD | Use when the user wants to create, generate, or set up a GitHub Actions workflow. Handles CI/CD pipelines, testing, d  |
 | `github-actions-debugger` | Productivity & Workflow | Specialized skill for diagnosing, analyzing, and fixing failing GitHub Actions workflows by parsing run logs and pipe  |
 | `github-actions-templates` | Productivity & Workflow | Production-ready GitHub Actions workflow patterns for testing, building, and deploying applications. |
 | `github-automation` | DevOps & CI/CD | Automate GitHub repositories, issues, pull requests, branches, CI/CD, and permissions via Rube MCP (Composio). Manage  |
+| `github-copilot` | AI & LLM | GitHub Copilot is an AI coding assistant for VS Code and the terminal that suggests code inline, answers questions in  |
 | `github-issue-creator` | General & Miscellaneous | Turn error logs, screenshots, voice notes, and rough bug reports into crisp, developer-ready GitHub issues with repro  |
+| `github-ops` | DevOps & CI/CD | GitHub repository operations, automation, and management. Issue triage, PR management, CI/CD operations, release mana  |
 | `github-presence` | SEO & Marketing | When the user wants to optimize their GitHub profile, README, or project discoverability. Trigger phrases include "Gi  |
 | `github-workflow-automation` | DevOps & CI/CD | Patterns for automating GitHub workflows with AI assistance, inspired by [Gemini CLI](https://github.com/google-gemin  |
 | `gitlab-automation` | Automation & Integrations | Automate GitLab project management, issues, merge requests, pipelines, branches, and user operations via Rube MCP (Co  |
 | `gitlab-ci` | DevOps & CI/CD | Configure GitLab CI/CD pipelines and runners for automated building, |
 | `gitlab-ci-patterns` | DevOps & CI/CD | Comprehensive GitLab CI/CD pipeline patterns for automated testing, building, and deployment. |
+| `gitnexus` | Automation & Integrations | GitNexus indexes a codebase into a local knowledge graph of symbols, calls, imports, clusters and execution flows, an  |
 | `gitops-workflow` | DevOps & CI/CD | Complete guide to implementing GitOps workflows with ArgoCD and Flux for automated Kubernetes deployments. |
 | `givagent` | Automation & Integrations | Query live official error dictionaries, package supply-chain safety (OSV CVEs and OpenSSF Scorecard), LLM pricing, cl  |
+| `gke-basics` | DevOps & CI/CD | Plans, creates, and configures production-ready Google Kubernetes Engine (GKE) clusters using the golden path Autopil  |
+| `glance` | DevOps & CI/CD | Glance is a lightweight self-hosted dashboard that shows RSS feeds, Hacker News, Reddit, release trackers, service up  |
 | `glasser` | Automation & Integrations | Search, inspect, and run third-party data APIs through one CLI when the environment has no suitable integration. |
+| `gleam` | Languages: TypeScript/JavaScript | Gleam is a statically typed functional language that compiles to Erlang (BEAM) or JavaScript. Use when creating Gleam  |
 | `global-chat-agent-discovery` | Automation & Integrations | Discover and search 18K+ MCP servers and AI agents across 6+ registries using Global Chat's cross-protocol directory   |
 | `global-hiring-eor-cost-audit` | Automation & Integrations | Estimate 2027 employer payroll taxes, contractor misclassification exposure, January EOR invoice changes, and EOR-vs-  |
 | `gltf-accessor-buffer-span-audit` | General & Miscellaneous | Check a non-sparse glTF accessor's byte range and alignment before decoding packed or interleaved SCALAR and VEC elem  |
@@ -1751,19 +2706,26 @@
 | `gltf-primitive-topology-index-audit` | General & Miscellaneous | Check an indexed TRIANGLES primitive for invalid index values, incomplete groups and reserved primitive restart senti  |
 | `gltf-skin-inverse-bind-alignment-audit` | General & Miscellaneous | Check an inverse-bind accessor's type, coverage of the joint list and affine fourth rows in a captured skin. |
 | `gltf-sparse-accessor-override-audit` | General & Miscellaneous | Replay decoded SCALAR sparse overrides and compare the observed elements after the loader applies them. |
+| `glycoengineering` | General & Miscellaneous | Analyzes and engineers protein glycosylation by scanning canonical N-glycosylation sequons, describing S/T-rich regio  |
 | `gmail-automation` | Automation & Integrations | Lightweight Gmail integration with standalone OAuth authentication. No MCP server required. |
 | `gmail-privacy-shield` | Legal & Compliance | Classify minimal Gmail metadata for sensitive messages and suspicious instructions before approving any message body   |
 | `gmb-optimization-helper` | General & Miscellaneous | GMB Optimization Helper. Use when working with Google Business Profile details or business facts. |
+| `gmod-addon-maker` | General & Miscellaneous | A tool for creating and managing Garry's Mod addons, including Lua scripting, content creation, and addon packaging.   |
 | `go-concurrency-patterns` | General & Miscellaneous | Master Go concurrency with goroutines, channels, sync primitives, and context. Use when building concurrent Go applic  |
+| `go-echo` | Backend & API | Echo is a minimalist, high-performance Go web framework for REST APIs, with a fast router, route groups, middleware,   |
+| `go-fiber` | Backend & API | Fiber is an Express.js-inspired web framework for Go built on Fasthttp. Use it when a user asks to "build a REST API   |
 | `go-in-depth` | General & Miscellaneous | Go in depth harness — fan-out web searches, fetch sources, adversarially verify claims, synthesize a cited report. |
 | `go-playwright` | Automation & Integrations | Expert capability for robust, stealthy, and efficient browser automation using Playwright Go. |
 | `go-rod-master` | Automation & Integrations | Comprehensive guide for browser automation and web scraping with go-rod (Chrome DevTools Protocol) including stealth   |
 | `go-rust-reverse` | Languages: Rust | Reverse engineer stripped Go and Rust binaries: runtime recognition, pclntab/module metadata recovery, panic-string a  |
+| `go-to-market` | General & Miscellaneous | Expert guidance for go-to-market strategy, helping product teams plan launches, choose distribution channels, design   |
 | `goal-analyzer` | General & Miscellaneous | 分析健康目标数据、识别目标模式、评估目标进度,并提供个性化目标管理建议。支持与营养、运动、睡眠等健康数据的关联分析。 |
 | `goal-instruction-writer` | AI & LLM | Preview, draft, refine, or audit durable agent Goals with acceptance evidence, drift controls, proportional verificat  |
 | `goal-loop` | AI & LLM | Draft and explain persistent goal-loop prompts for long-running agent work with clear stop conditions. |
+| `gobuster` | Security & Pentesting | Gobuster is a fast command-line brute-forcer that finds hidden directories and files on web servers, DNS subdomains,   |
 | `godogen-asset-gen` | Game Development | Generate assets for a game, a video or any other project: images, transparent sprites and animated GIF sprites (GPT-I  |
 | `godogen-engine-guide` | Media & Creative | Building on Godot 4 (C# or GDScript), Bevy, Babylon.js, three.js or HTML: which to choose, installing its toolchain,   |
+| `godot` | Frontend & UI | Godot is a free, open-source engine for 2D and 3D games, built around scenes and nodes and scripted in GDScript or C#  |
 | `godot-2d-movement` | Testing & QA | Godot 4.7 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction motion, slopes and one-  |
 | `godot-3d-essentials` | General & Miscellaneous | Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardMaterial3D, GridMa  |
 | `godot-4-migration` | Database | Specialized guide for migrating Godot 3.x projects to Godot 4 (GDScript 2.0), covering syntax changes, Tweens, and ex  |
@@ -1776,32 +2738,59 @@
 | `godot-gdscript-patterns` | Game Development | Master Godot 4 GDScript patterns including signals, scenes, state machines, and optimization. Use when building Godot  |
 | `godot-multiplayer` | Testing & QA | Godot 4.7 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner and MultiplayerSynchroni  |
 | `godot-nodes-scenes` | General & Miscellaneous | Godot 4.7 scene-tree structure: reusable .tscn scenes, instantiate(), autoloads and a checker for broken res:// paths  |
+| `godot-patterns` | Game Development | Idiomatic Godot 4 GDScript patterns - static typing, scene and node design, signals, resources, autoloads, input, and  |
 | `godot-physics` | Backend & API | Godot 4.7 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area signals for hurtboxes, R  |
 | `godot-resources` | General & Miscellaneous | Godot 4.7 data-driven design with custom Resources: class_name and @export fields, .tres files, shared references vs   |
 | `godot-shaders` | General & Miscellaneous | Godot 4.7 Shading Language syntax and pipeline: canvas_item, spatial and particle shaders, built-ins, ShaderMaterial   |
 | `godot-signals-groups` | General & Miscellaneous | Godot 4.7 signals and node groups: typed signals, connect() with Callables, one-shot and deferred connections, event-  |
+| `godot-testing` | Game Development | Testing Godot 4 GDScript projects - a zero-dependency headless check scene, gdUnit4 and GUT suites, scene-runner test  |
 | `godot-tilemap` | General & Miscellaneous | Godot 4.7 tile maps with TileMapLayer and TileSet: atlas sources, data layers, terrain autotiling and set_cell or loc  |
 | `godot-ui-control` | Backend & API | Godot 4.7 Control-node API for menus and HUDs: anchors, Containers, Theme and StyleBox, focus neighbours and stretch   |
+| `golang` | DevOps & CI/CD | Go is Google's open-source programming language whose toolchain compiles programs into single static binaries and shi  |
+| `golang-patterns` | Languages: Go | Idiomatic Go patterns, best practices, and conventions for building robust, efficient, and maintainable Go applicatio  |
 | `golang-pro` | Languages: Go | Master Go 1.21+ with modern patterns, advanced concurrency, performance optimization, and production-ready microservi  |
+| `golang-testing` | Languages: Go | Go testing patterns including table-driven tests, subtests, benchmarks, fuzzing, and test coverage. Follows TDD metho  |
+| `google-ai-studio` | Backend & API | Google AI Studio and the Gemini API give programmatic access to Gemini models for multimodal (text, image, video, aud  |
+| `google-analytics` | Data & Analytics | Analyze Google Analytics data, review website performance metrics, identify traffic patterns, and suggest data-driven  |
 | `google-analytics-automation` | Automation & Integrations | Automate Google Analytics tasks via Rube MCP (Composio): run reports, list accounts/properties, funnels, pivots, key   |
 | `google-calendar-automation` | Automation & Integrations | Lightweight Google Calendar integration with standalone OAuth authentication. No MCP server required. |
+| `google-cloud-auth` | Google Cloud | Provides expert guidance on authenticating and authorizing to Google Cloud services and APIs, covering human users, s  |
+| `google-cloud-networking-observability` | Google Cloud | Investigates Google Cloud networking issues by analyzing logs, metrics, and diagnostics. Use when investigating VPC F  |
+| `google-cloud-onboarding` | Google Cloud | Guides developers through their first steps on Google Cloud, covering account creation, billing setup, project manage  |
+| `google-cloud-waf-cost-optimization` | Google Cloud | Generates cost optimization guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework   |
+| `google-cloud-waf-reliability` | Google Cloud | Generates reliability-focused guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framewor  |
+| `google-cloud-waf-security` | Google Cloud | Generates security-focused guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework (  |
 | `google-code-review` | General & Miscellaneous | Review code or prepare a change for review using Google's engineering practices: reviewer and author modes, severity   |
 | `google-docs-automation` | Automation & Integrations | Lightweight Google Docs integration with standalone OAuth authentication. No MCP server required. |
 | `google-drive-automation` | Automation & Integrations | Lightweight Google Drive integration with standalone OAuth authentication. No MCP server required. Full read/write ac  |
+| `google-indexing` | Backend & API | Submit URLs to Google for indexing using the Google Indexing API and bulk-submit from sitemaps. Use when a user asks   |
 | `google-no-code` | General & Miscellaneous | Design Google Forms and wire Apps Script triggers (onFormSubmit) for email alerts, spreadsheet logging, and dynamic q  |
 | `google-sheets-automation` | Automation & Integrations | Lightweight Google Sheets integration with standalone OAuth authentication. No MCP server required. Full read/write a  |
 | `google-slides-automation` | Automation & Integrations | Lightweight Google Slides integration with standalone OAuth authentication. No MCP server required. Full read/write a  |
+| `google-workspace-cli` | Security & Pentesting | Use for Google Workspace admin or automation from the gws CLI (Gmail, Drive, Sheets, Calendar, Docs, Chat, Tasks). Se  |
+| `google-workspace-ops` | Productivity & Workflow | Operate across Google Drive, Docs, Sheets, and Slides as one workflow surface for plans, trackers, decks, and shared   |
 | `googlesheets-automation` | Automation & Integrations | Automate Google Sheets operations (read, write, format, filter, manage spreadsheets) via Rube MCP (Composio). Read/wr  |
+| `goose` | Automation & Integrations | Goose is an open-source AI agent (desktop app, CLI and API, written in Rust) that runs on your machine, edits files,   |
 | `gpt-taste` | Frontend & UI | Use when generating elite GSAP-heavy frontend pages with strict AIDA structure, wide hero typography, and gapless ben  |
+| `gptzero` | Backend & API | Integrates the GPTZero API for AI content detection: a hosted detector that classifies a text as human-written, AI-ge  |
 | `gpu-kubernetes-operations` | DevOps & CI/CD | Operate GPU-backed Kubernetes clusters for AI inference and training |
 | `gpu-rental-budget` | General & Miscellaneous | Compare GPU rental quotes by total job cost before provisioning. Check whole-node rounding, time minimums, placement   |
 | `gpu-server-management` | General & Miscellaneous | Set up and manage NVIDIA GPU servers for AI workloads |
 | `graceful-shutdown` | General & Miscellaneous | Implement graceful shutdown for servers and workers: drain connections, finish in-flight work, release resources, and  |
+| `grade-iterate` | AI & LLM | Use when a launched managed agent needs grading against a rubric and improving ('grade my agent', 'is it good enough'  |
+| `gradio` | DevOps & CI/CD | Gradio is a Python library that turns a function into a web UI and an API, used for machine-learning demos. Use it wh  |
+| `grafana` | Data & Analytics | Grafana is an open-source visualization and dashboarding platform that connects to dozens of data sources including P  |
 | `grafana-dashboards` | Observability & Monitoring | Create and manage production-ready Grafana dashboards for comprehensive system observability. |
 | `grammar-check` | Product Management | Identify grammar, logical, and flow errors in text and suggest targeted fixes without rewriting the entire text. Use   |
+| `grants` | General & Miscellaneous | Use for any NIH funding question ('find grants for my research', 'which NIH institute'). Maps the idea to institutes,  |
+| `graph-query` | Database | Query the code graph database to understand component relationships, dependencies, and change impact. Use when the us  |
+| `graphify` | Automation & Integrations | Turns a folder of code, docs, PDFs and images into a knowledge graph that coding agents can query from the command li  |
 | `graphql` | Backend & API | GraphQL gives clients exactly the data they need - no more, no |
 | `graphql-architect` | Security & Pentesting | Master modern GraphQL with federation, performance optimization, and enterprise security. Build scalable schemas, imp  |
 | `graphql-schema` | Backend & API | GraphQL queries, mutations, and code generation patterns. Use when creating GraphQL operations, working with Apollo C  |
+| `graphql-yoga` | Cloudflare | GraphQL Yoga is a fully featured GraphQL server from The Guild that runs on any JavaScript runtime (Node.js, Bun, Den  |
+| `graphrag` | AI & LLM | GraphRAG is Microsoft's pipeline that turns a folder of text into a knowledge graph with community summaries, then an  |
+| `great-expectations` | Database | Great Expectations (GX Core) is a Python framework for testing and documenting data quality. Use when a user wants to  |
 | `greatpages-landing-page` | Automation & Integrations | Creates, redesigns and publishes high-converting landing pages on GreatPages through its MCP server. Use for lead cap  |
 | `gridpin-offline-geocoding` | Backend & API | Geocode or reverse-geocode addresses locally with the gridpin CLI: no API key, addresses stay on the machine. Use for  |
 | `grill-me` | General & Miscellaneous | A relentless interview to sharpen a plan or design. |
@@ -1810,45 +2799,91 @@
 | `grok-agents` | AI & LLM | Ask Grok'', ''have Grok build or review this'': drive the Grok CLI headless from another agent as a peer, builder or   |
 | `grok-build` | AI & LLM | Delegate well-specified implementation tasks to xAI's Grok Build CLI running headlessly while the orchestrating agent  |
 | `grok-delegate` | General & Miscellaneous | Delegate coding tasks to the Grok Build CLI only when the user explicitly |
+| `groq` | Backend & API | Expert guidance for Groq, the LLM inference platform that provides the fastest token generation speeds available, pow  |
 | `groundsocial-subreddit-research` | General & Miscellaneous | Find the right subreddits for a topic, read their rules, size and top posts, and collect recurring questions and pain  |
+| `grow-sustainably` | Business & Startup | Works out how fast a small business can grow on its own money and capacity, and whether a specific commitment (a hire  |
 | `growth-engine` | SEO & Marketing | Motor de crescimento para produtos digitais -- growth hacking, SEO, ASO, viral loops, email marketing, CRM, referral   |
+| `growth-hacking` | General & Miscellaneous | Design and execute growth experiments for rapid user acquisition and retention. Use when tasks involve viral loops, r  |
+| `growth-log` | General & Miscellaneous | Write growth log entries that extract reusable patterns from completed work — root cause, transferable rule, and a re  |
 | `growth-loops` | Product Management | This skill should be used when the user asks to \"growth loops\". Identify growth loops (flywheels) for sustainable t  |
 | `growth-strategy` | Product Management | This skill should be used when the user asks to \"growth strategy\". Design sustainable growth mechanisms. |
+| `grpc` | Backend & API | Build high-performance RPC services with gRPC and Protocol Buffers. Use when a user asks to create gRPC services, def  |
 | `grpc-golang` | Backend & API | Build production-ready gRPC services in Go with mTLS, streaming, and observability. Use when designing Protobuf contr  |
+| `grype` | DevOps & CI/CD | Grype is an open-source vulnerability scanner from Anchore that finds known CVEs in container images, directories and  |
+| `gsap` | Languages: TypeScript/JavaScript | GSAP is a JavaScript animation library for tweens, timelines, scroll-driven animation (ScrollTrigger), SVG morphing a  |
 | `gsap-web` | General & Miscellaneous | Use for gsap web requests such as “build a scroll animation”, “add ScrollTrigger”. |
 | `gsc-pap` | Automation & Integrations | Answer search questions from the user's own Search Console, GA4, Bing Webmaster and PageSpeed data through the hosted  |
+| `gstack-upgrade` | General & Miscellaneous | Upgrade gstack to the latest version. Use for: upgrade gstack, update gstack version. (gstack) |
+| `gtars` | Languages: Python | Supports Gtars for local genomic interval models and set algebra, overlaps and counts, consensus and coverage, tokeni  |
+| `gtm-engineering` | Automation & Integrations | When the user wants to build GTM automation with code, design workflow architectures, use AI agents for GTM tasks, or  |
+| `gtm-metrics` | Architecture & Design Patterns | When the user wants to define GTM metrics, build a metrics dashboard, measure pipeline efficiency, or track AI produc  |
 | `gtm-motions` | Product Management | This skill should be used when the user asks to \"gtm motions\". Identify the best GTM motions and tools across 7 mot  |
 | `gtm-strategy` | Product Management | This skill should be used when the user asks to \"gtm strategy\". Create a go-to-market strategy covering marketing c  |
+| `guard` | General & Miscellaneous | Full safety mode: destructive command warnings + directory-scoped edits. Use for: full safety mode, guard against mis  |
 | `guardrail-hooks` | AI & LLM | An agent keeps breaking a rule (''it did it again'', ''make this impossible'', ''add a hook'', ''my hook didn''t fire  |
 | `guest-post-price-check` | General & Miscellaneous | Price a guest post on a given site across link-building marketplaces before buying, and find sites by niche, DR, traf  |
 | `guest-posting-opportunity-finder` | General & Miscellaneous | Guest Posting Opportunity Finder. Use when working with topic, audience and optional prospect list. |
+| `guidance` | Languages: Python | Guidance is Microsoft's open-source Python library for controlling LLM output with constrained generation: you interl  |
+| `gwas-database` | Database | Query NHGRI-EBI GWAS Catalog for SNP-trait associations. Search variants by rs ID, disease/trait, gene, retrieve p-va  |
 | `gxp-validation-csa` | General & Miscellaneous | Plan risk-based FDA Computer Software Assurance (CSA), GAMP 5 (2nd Ed.), 21 CFR Part 11, and EU GMP Annex 11 validati  |
+| `hackathon` | General & Miscellaneous | Plan a hackathon, either from a team's real backlog or as open-ended creative play with Claude Code. Use when a champ  |
 | `handoff` | AI & LLM | Compact the current conversation into a handoff document for another agent to pick up. |
 | `handover` | AI & LLM | Write a concise agent handover with task state, exact workspace, evidence, open decisions and the next safe step. |
+| `hapi` | Backend & API | hapi is a Node.js web framework for building HTTP APIs from configuration: routes declare their validation, authentic  |
+| `happy-dom` | Automation & Integrations | Run DOM tests without a browser using Happy DOM — fast JavaScript DOM implementation. Use when someone asks to "test   |
+| `hard-call` | General & Miscellaneous | Use for a decision where every option hurts (layoff vs down round, killing a loved product). Runs 10/10/10 and regret  |
+| `hardhat` | DevOps & CI/CD | Hardhat 3 is a development environment for Ethereum smart contracts: it compiles Solidity, runs tests on a built-in s  |
 | `hardware-security` | Security & Pentesting | Authorized hardware and embedded interface security research: UART/JTAG discovery, debug-pad triage, secure-boot over  |
+| `harness-eval` | AI & LLM | Evaluate a repo agent harness (AGENTS.md, rules, skills, skill refs) for broken paths/commands, redundant instruction  |
+| `harper` | Git & Version Control | Checks English spelling and grammar locally, in milliseconds, without sending text to any server, using the Harper co  |
 | `harvey-specter` | General & Miscellaneous | Prepare negotiations, difficult conversations, and leadership replies with evidence, clear boundaries, relationship-a  |
 | `haryai-mcp` | Automation & Integrations | Make images and videos through the hosted HaryAI MCP server: quote for free, get approval of the maximum cost, submit  |
 | `hasdata` | General & Miscellaneous | Use HasData APIs for web scraping and structured web data extraction. |
 | `hasdata-cli` | General & Miscellaneous | Command-line access to search, scraping, and structured web data. |
+| `hashcat` | General & Miscellaneous | GPU-accelerated password hash recovery with hashcat. Use when a user asks to crack NTLM/bcrypt/MD5/SHA/WPA hashes, ru  |
 | `hashicorp-vault` | General & Miscellaneous | Manage secrets and PKI with HashiCorp Vault. |
 | `haskell-pro` | General & Miscellaneous | Expert Haskell engineer specializing in advanced type systems, pure |
+| `hasura` | DevOps & CI/CD | Hasura GraphQL Engine v2 generates a real-time GraphQL API (queries, mutations, subscriptions) over PostgreSQL and ot  |
+| `hatchet` | Productivity & Workflow | Orchestrate background jobs and workflows with Hatchet — open-source distributed task queue with DAG workflows. Use w  |
+| `haystack` | Languages: Python | Haystack is an open-source Python framework by deepset for building RAG pipelines, search systems and LLM agents from  |
 | `heading-analyzer` | General & Miscellaneous | Heading Analyzer. Use when working with HTML, Markdown or extracted headings. |
 | `headline-analyzer` | General & Miscellaneous | Headline Analyzer. Use when working with headline and intended article summary. |
 | `headline-psychologist` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
+| `headroom` | Automation & Integrations | Headroom is a local compression layer that shrinks tool outputs, logs, JSON, files and RAG chunks before they reach a  |
+| `health` | Data & Analytics | Code quality dashboard: wraps typecheck, lint, tests, and dead-code checks into a weighted 0-10 score over time. Use   |
 | `health-trend-analyzer` | General & Miscellaneous | 分析一段时间内健康数据的趋势和模式。关联药物、症状、生命体征、化验结果和其他健康指标的变化。识别令人担忧的趋势、改善情况，并提供数据驱动的洞察。当用户询问健康趋势、模式、随时间的变化或"我的健康状况有什么变化？"时使用。支持多维度分析  |
 | `health-wellness` | General & Miscellaneous | Wellbeing check-in register: anonymous flag, department, check-in date, wellbeing score, stress and energy levels, su  |
+| `healthcare-cdss-patterns` | Automation & Integrations | Clinical Decision Support System (CDSS) development patterns. Drug interaction checking, dose validation, clinical sc  |
+| `healthcare-emr-patterns` | Automation & Integrations | EMR/EHR development patterns for healthcare applications. Clinical safety, encounter workflows, prescription generati  |
+| `healthcare-eval-harness` | Automation & Integrations | Patient safety evaluation harness for healthcare application deployments. Automated test suites for CDSS accuracy, PH  |
 | `healthcare-job-search` | Automation & Integrations | Find open US healthcare jobs (nursing, CNA, allied health, therapy, imaging, pharmacy, physicians) and the hourly pay  |
+| `healthcare-phi-compliance` | Legal & Compliance | Protected Health Information (PHI) and PII compliance patterns for healthcare applications: data classification, row-  |
+| `helicone` | AI & LLM | Helicone is an LLM observability platform and proxy that sits between your app and providers such as OpenAI and Anthr  |
 | `helium-mcp` | Automation & Integrations | Connect to Helium's MCP server for news research, media bias analysis, balanced perspectives, stock/options data, and  |
 | `hello` | Productivity & Workflow | Describe what this skill does and when to use it. Include keywords that help agents identify relevant tasks. |
+| `helm-chart-builder` | Security & Pentesting | Use for any Helm chart to create, review or harden (values.yaml, templates, subcharts, RBAC, pod security), before ed  |
 | `helm-chart-scaffolding` | DevOps & CI/CD | Comprehensive guidance for creating, organizing, and managing Helm charts for packaging and deploying Kubernetes appl  |
 | `helm-charts` | DevOps & CI/CD | Create, manage, and deploy Helm charts for Kubernetes package management. |
 | `helpdesk-automation` | Automation & Integrations | Automate HelpDesk tasks via Rube MCP (Composio): list tickets, manage views, use canned responses, and configure cust  |
+| `hermes-agent` | Languages: Python | Hermes Agent is Nous Research's open-source self-improving AI agent: a terminal and messaging-gateway agent that save  |
 | `hermes-blind` | General & Miscellaneous | Recover the original user request from a selected local Claude Code or Codex session log using Hermes Blind. |
+| `hermes-imports` | Productivity & Workflow | Convert local Hermes operator workflows into sanitized ECC skills and release-pack artifacts. Use when preparing a He  |
 | `hermes-rubric-assessment-gate` | General & Miscellaneous | Gate saved Hermes Rubric 1.2.3 assessments offline on evidence coverage and a caller-defined score threshold, with JU  |
+| `hetzner-cloud` | General & Miscellaneous | Manage Hetzner Cloud infrastructure from the terminal. Use when a user asks to create a Hetzner server, manage VPS in  |
+| `hexagonal-architecture` | Languages: TypeScript/JavaScript | Design, implement, and refactor Ports & Adapters systems with clear domain boundaries, dependency inversion, and test  |
+| `heygen-api` | SEO & Marketing | HeyGen API for AI video generation — talking avatar videos, lip-sync, and video translation. Use when creating person  |
+| `heygen-best-practices` | Backend & API | Best practices for HeyGen - AI avatar video creation API |
 | `hf-cli` | Productivity & Workflow | Curated upstream guidance for Hf Cli; use when the workflow matches the user goal. |
 | `hf-cloud-aws-context-discovery` | AWS | Discover the effective local AWS profile, region, account, and caller identity before any AWS task without exposing c  |
+| `hf-cloud-python-env-setup` | Automation & Integrations | Set up an isolated Python environment for SageMaker / AWS work, with the right Python version and current boto3. Use   |
+| `hf-cloud-sagemaker-deployment-planner` | AWS | Plan and coordinate the deployment of a model to Amazon SageMaker AI. Use this skill whenever the user wants to deplo  |
+| `hf-cloud-sagemaker-iam-preflight` | Productivity & Workflow | Ensure a usable SageMaker execution role exists before deploying or training. Use this skill whenever about to create  |
+| `hf-cloud-sagemaker-production-defaults` | DevOps & CI/CD | Create a SageMaker endpoint (real-time, real-time scale-to-zero, or async) with autoscaling, CloudWatch alarms, and t  |
+| `hf-cloud-serving-image-selection` | DevOps & CI/CD | Pick the right serving container for a SageMaker model deployment and find its current image URI. Use this skill when  |
 | `hf-mcp` | Automation & Integrations | Use Hugging Face Hub via MCP server tools. Search models, datasets, Spaces, papers. Get repo details, fetch documenta  |
 | `hf-mem` | General & Miscellaneous | Hugging Face CLI to estimate the required memory to load Safetensors or GGUF model weights for inference from the Hug  |
+| `hf-share-trace` | AI & LLM | Share or publish agent session traces to Hugging Face Hub (natively renders Claude Code, Codex, Pi, OpenClaw, Factory  |
+| `hf-space-static` | DevOps & CI/CD | Publish or update a static HTML/CSS/JS website, report, or browser artifact on Hugging Face Spaces. Use only when the  |
 | `hierarchical-agent-memory` | AI & LLM | Scoped CLAUDE.md memory system that reduces context token spend. Creates directory-level context files, tracks saving  |
 | `hig-components-content` | Apple HIG & Design | Apple Human Interface Guidelines for content display components. |
 | `hig-components-controls` | Apple HIG & Design | Check for .claude/apple-design-context.md before asking questions. Use existing context and only ask for information   |
@@ -1865,20 +2900,40 @@
 | `hig-project-context` | Apple HIG & Design | Create or update a shared Apple design context document that other HIG skills use to tailor guidance. |
 | `hig-technologies` | Apple HIG & Design | Check for .claude/apple-design-context.md before asking questions. Use existing context and only ask for information   |
 | `high-end-visual-design` | General & Miscellaneous | Use when designing expensive agency-grade interfaces with premium fonts, spatial rhythm, soft depth, and fluid microi  |
+| `hindsight` | Automation & Integrations | Hindsight is a self-hosted agent memory server: an agent stores facts with retain, searches them with recall, and ask  |
 | `hipaa-compliance` | Security & Pentesting | Implement HIPAA security and privacy rules. Configure PHI protections |
+| `histolab` | General & Miscellaneous | Extracts and preprocesses whole-slide histology image tiles with Histolab. Use for WSI inspection, tissue masks, rand  |
+| `hivemind` | General & Miscellaneous | Use when delegating grunt work to free opencode workers instead of spending Claude tokens: one worker or a scout, cod  |
 | `hls-subtitle-rendition-group-audit` | General & Miscellaneous | Inspect a bounded HLS master playlist for missing subtitle rendition attributes, default conflicts and dangling SUBTI  |
 | `hls-webvtt-timestamp-mapping-testing` | Languages: TypeScript/JavaScript | Map saved WebVTT cue starts and ends to expected 90 kHz MPEG-TS ticks with the RFC 8216 default and 33-bit wrap. |
+| `hmdb-database` | Database | Access Human Metabolome Database (220K+ metabolites). Search by name/ID/structure, retrieve chemical properties, biom  |
+| `home-assistant` | DevOps & CI/CD | Home Assistant is an open-source home automation server that controls lights, sensors, thermostats and other smart de  |
+| `homelab-network-readiness` | Productivity & Workflow | Readiness checklist for homelab VLAN segmentation, local DNS filtering (Pi-hole, AdGuard Home), and WireGuard-style r  |
+| `homelab-network-setup` | Productivity & Workflow | Practical home and homelab network planning for gateways, switches, access points, IP ranges, DHCP reservations, DNS,  |
+| `homelab-pihole-dns` | Automation & Integrations | Pi-hole installation, blocklist management, DNS-over-HTTPS setup, DHCP integration, local DNS records, and troublesho  |
+| `homelab-vlan-segmentation` | General & Miscellaneous | Segmenting home networks into VLANs for IoT, guest, trusted, and server traffic using UniFi, pfSense/OPNsense, and Mi  |
+| `homelab-wireguard-vpn` | Mobile | WireGuard VPN server setup, peer configuration, key generation, split tunneling vs full tunnel routing, and remote ac  |
 | `honest-link-outreach` | General & Miscellaneous | Build a qualified editorial outreach list and draft plain-text backlink requests grounded in public business relation  |
 | `hono` | Cloudflare | Build ultra-fast web APIs and full-stack apps with Hono — runs on Cloudflare Workers, Deno, Bun, Node.js, and any Win  |
+| `hono-rpc` | Cloudflare | Hono RPC shares a Hono server's route types with a typed fetch client (hc), giving end-to-end type safety for REST AP  |
 | `hook-development` | Automation & Integrations | This skill should be used when the user asks to "create a hook", "add a PreToolUse/PostToolUse/Stop hook", "validate   |
+| `hookify-rules` | AI & LLM | Create and configure hookify rules — markdown files with YAML frontmatter that match bash, file, prompt, or stop even  |
+| `hoppscotch` | Backend & API | Hoppscotch is an open-source API client for sending and testing REST, GraphQL, WebSocket, SSE, Socket.IO and MQTT req  |
+| `hosted` | Security & Pentesting | Hosted Claude Security: list what it has open for this repository, show one of its findings from a link or an ID (als  |
 | `hosted-agents` | General & Miscellaneous | Build background agents in sandboxed environments. Use for hosted coding agents, sandboxed VMs, Modal sandboxes, and   |
 | `hosted-agents-v2-py` | Languages: Python | Build hosted agents using Azure AI Projects SDK with ImageBasedHostedAgentDefinition. Use when creating container-bas  |
 | `hotapi` | Testing & QA | Plan and test HotAPI media integrations with cost quotes, task IDs, bounded polling, idempotent retries and webhook v  |
+| `hotjar` | Data & Analytics | Hotjar adds heatmaps, session recordings, surveys and feedback widgets to a website so you can see how visitors actua  |
+| `hotwire` | Backend & API | Build server-rendered web apps that feel like SPAs with Hotwire, the HTML-over-the-wire toolkit made of Turbo (Drive,  |
+| `houdini` | Languages: Python | SideFX Houdini is a node-based 3D application for procedural modeling, simulation, visual effects and USD scene assem  |
+| `hping3` | Testing & QA | Craft custom TCP/UDP/ICMP packets with hping3. Use when a user asks to test firewall rules, probe services with non-d  |
 | `hr-pro` | General & Miscellaneous | Professional, ethical HR partner for hiring, onboarding/offboarding, PTO and leave, performance, compliant policies,   |
 | `hreflang-tag-generator` | General & Miscellaneous | Hreflang Tag Generator. Use when working with equivalent page URLs mapped to language and optional region. |
 | `html-dialog-confirmation-result` | General & Miscellaneous | Fix reusable HTML dialogs that apply stale confirmation after a value-less close. Verify the current result, pending   |
 | `html-form-submit-intent` | General & Miscellaneous | Preserve which HTML submit button was used when clicks, Enter, or a scripted submit choose different actions on the s  |
 | `html-injection-testing` | General & Miscellaneous | Identify and exploit HTML injection vulnerabilities that allow attackers to inject malicious HTML content into web ap  |
+| `htmx` | Languages: TypeScript/JavaScript | htmx gives you access to AJAX, CSS transitions, WebSockets, and Server-Sent Events directly in HTML using attributes.  |
+| `htop` | General & Miscellaneous | htop is an interactive process viewer for Linux, macOS and BSD that shows CPU, memory and per-process usage live, wit  |
 | `http-304-cache-freshening-testing` | General & Miscellaneous | Verify which eligible stored responses receive a 304 Cache-Control update while retaining their captured body bytes. |
 | `http-cache-age-calculation-audit` | General & Miscellaneous | Recompute a cache's current age from bounded Date, Age, transit, and residency evidence for the RFC 9111 conservative  |
 | `http-content-digest-verification` | General & Miscellaneous | Check Content-Digest and Repr-Digest independently against the correct saved HTTP byte sequences, including partial r  |
@@ -1886,10 +2941,12 @@
 | `http-range-response-testing` | General & Miscellaneous | Verify HTTP byte-range server behavior on deterministic loopback routes across 206 Partial Content, Content-Range, 41  |
 | `http-status-code-tester` | General & Miscellaneous | HTTP Status Code Tester. Use when working with one or more HTTP(S) URLs. |
 | `http-vary-variant-selection-testing` | General & Miscellaneous | Check saved requests and a stored response's Vary fields for incorrect variant matching, including absent fields and   |
+| `hub-init` | AI & LLM | Use for /hub-init, or to start an AgentHub competition: task, agent count and evaluation criteria. |
+| `hub-run` | General & Miscellaneous | Use for /hub-run, or to run a whole AgentHub competition end to end: init, baseline, spawn, eval and merge. |
+| `hub-status` | AI & LLM | Use for /hub-status, or to check AgentHub agent progress, branches and DAG state. |
 | `hubspot-automation` | Automation & Integrations | Automate HubSpot CRM operations (contacts, companies, deals, tickets, properties) via Rube MCP using Composio integra  |
 | `hubspot-integration` | Automation & Integrations | Expert patterns for HubSpot CRM integration including OAuth |
 | `hugging-face-cli` | AI & LLM | Use the Hugging Face Hub CLI (`hf`) to download, upload, and manage models, datasets, and Spaces. |
-| `hugging-face-community-evals` | AI & LLM | Run local evaluations for Hugging Face Hub models with inspect-ai or lighteval. |
 | `hugging-face-dataset-viewer` | Backend & API | Query Hugging Face datasets through the Dataset Viewer API for splits, rows, search, filters, and parquet links. |
 | `hugging-face-datasets` | Automation & Integrations | Create and manage datasets on Hugging Face Hub. Supports initializing repos, defining configs/system prompts, streami  |
 | `hugging-face-evaluation` | Backend & API | Add and manage evaluation results in Hugging Face model cards. Supports extracting eval tables from README content, i  |
@@ -1897,20 +2954,26 @@
 | `hugging-face-jobs` | AI & LLM | Run workloads on Hugging Face Jobs with managed CPUs, GPUs, TPUs, secrets, and Hub persistence. |
 | `hugging-face-model-trainer` | AI & LLM | Train or fine-tune TRL language models on Hugging Face Jobs, including SFT, DPO, GRPO, and GGUF export. |
 | `hugging-face-paper-publisher` | AI & LLM | Publish and manage research papers on Hugging Face Hub. Supports creating paper pages, linking papers to models/datas  |
-| `hugging-face-papers` | Backend & API | Read and analyze Hugging Face paper pages or arXiv papers with markdown and papers API metadata. |
 | `hugging-face-tool-builder` | Backend & API | Your purpose is now is to create reusable command line scripts and utilities for using the Hugging Face API, allowing  |
-| `hugging-face-trackio` | Languages: Python | Track ML experiments with Trackio using Python logging, alerts, and CLI metric retrieval. |
-| `hugging-face-vision-trainer` | AI & LLM | Train or fine-tune vision models on Hugging Face Jobs for detection, classification, and SAM or SAM2 segmentation. |
+| `hugging-science` | General & Miscellaneous | Discovers and evaluates scientific datasets, models, methodology posts, and Spaces through the Hugging Science catalo  |
+| `huggingface` | Backend & API | Hugging Face is the hub and Python libraries (transformers, datasets, peft, huggingface_hub) for downloading, running  |
 | `huggingface-best` | General & Miscellaneous | Use when the user asks about finding the best, top, or recommended model for a task, wants to know what AI model to u  |
-| `huggingface-community-evals` | Productivity & Workflow | Curated upstream guidance for Huggingface Community Evals; use when the workflow matches the user goal. |
+| `huggingface-community-evals` | General & Miscellaneous | Run local evaluations for Hugging Face Hub models with inspect-ai or lighteval. |
 | `huggingface-datasets` | Backend & API | Use this skill for Hugging Face Dataset Viewer API workflows that fetch |
+| `huggingface-gradio` | Languages: Python | Build Gradio web UIs and demos in Python. Use when creating, modifying, debugging, or answering questions about Gradi  |
 | `huggingface-local-models` | General & Miscellaneous | Use to select models to run locally with llama.cpp and GGUF on CPU, Mac Metal, CUDA, or ROCm. Covers finding GGUFs, q  |
 | `huggingface-lora-space-builder` | General & Miscellaneous | Build and publish a Gradio demo on Hugging Face Spaces for a user-provided LoRA. |
+| `huggingface-papers` | Backend & API | Look up and read Hugging Face paper pages in markdown, and use the papers API for structured metadata such as authors  |
 | `huggingface-spaces` | DevOps & CI/CD | Build, deploy, and maintain applications on Hugging Face Spaces — Gradio / Docker / Static SDKs, ZeroGPU and dedicate  |
 | `huggingface-tool-builder` | Backend & API | Use this skill when the user wants to build tool/scripts or achieve a task where using data from the Hugging Face API  |
+| `huggingface-trackio` | Automation & Integrations | Track and visualize ML training experiments with Trackio. Use when logging metrics during training (Python API), firi  |
+| `huggingface-vision-trainer` | Observability & Monitoring | Trains and fine-tunes vision models for object detection (D-FINE, RT-DETR v2, DETR, YOLOS), image classification (tim  |
 | `huggingface-zerogpu` | General & Miscellaneous | AI demos and GPU compute with Gradio Spaces and Hugging Face Spaces ZeroGPU. |
+| `hugo` | DevOps & CI/CD | Hugo is a static site generator that turns Markdown content and templates into a complete HTML website in seconds, wi  |
 | `hugo-to-markdown` | General & Miscellaneous | Convert Hugo documentation sites and Hugo-managed content into standard Markdown. |
+| `human-gate` | Database | Use before shipping anything that needs human sign-off (a plan, spec, report, page, migration or irreversible action)  |
 | `humanize-chinese` | Productivity & Workflow | Detect and rewrite AI-like Chinese text with a practical workflow for scoring, humanization, academic AIGC reduction,  |
+| `humanizer` | Productivity & Workflow | Remove signs of AI-generated writing from text. Use when editing or reviewing text to make it sound more natural and   |
 | `humanless-wait-contract` | Testing & QA | Diagnose intermittent Humanless email test timeouts by checking wait ordering, millisecond timestamps and message reu  |
 | `hunt-api-misconfig` | Security & Pentesting | Hunt API security misconfiguration |
 | `hunt-aspnet` | General & Miscellaneous | Hunt ASP.NET-specific surface |
@@ -1971,15 +3034,26 @@
 | `hunt-xss` | Security & Pentesting | Hunting skill for xss vulnerabilities. |
 | `hunt-xxe` | Productivity & Workflow | Hunting skill for xxe vulnerabilities. |
 | `huntapi-mcp` | Automation & Integrations | Read media metadata, or download video and audio the user has the rights to, from public media URLs through HuntAPI's  |
+| `hunter-io` | Backend & API | Hunter.io is an email-finding and verification service with a REST API: list the public email addresses of a company   |
+| `husky` | Git & Version Control | Runs scripts on Git hooks from a project's repository with Husky, so linters, formatters, tests and commit-message ch  |
 | `hybrid-cloud-architect` | Google Cloud | Expert hybrid cloud architect specializing in complex multi-cloud solutions across AWS/Azure/GCP and private clouds (  |
 | `hybrid-cloud-networking` | General & Miscellaneous | Configure secure, high-performance connectivity between on-premises and cloud environments using VPN, Direct Connect,  |
 | `hybrid-search-implementation` | AI & LLM | Combine vector and keyword search for improved retrieval. Use when implementing RAG systems, building search engines,  |
+| `hydra` | Testing & QA | Run online login brute-force and password spraying with THC Hydra. Use when a user asks to test the login strength of  |
 | `hyperexecute-skill` | Testing & QA | Operates HyperExecute end-to-end for TestMu AI/LambdaTest cloud test execution: analyze projects, create YAML, valida  |
 | `hyperframes` | Media & Creative | Create and review editable HTML-to-video projects with the HyperFrames timeline, composition and rendering contract. |
 | `hyperframes-cli` | General & Miscellaneous | Scaffold, inspect, preview and render HyperFrames projects; use local or explicitly authorized hosted workflows. |
 | `hyperframes-registry` | Media & Creative | Find and integrate editable HyperFrames blocks and components for video scenes, transitions and effects. |
+| `hyperswitch` | DevOps & CI/CD | Hyperswitch is an open-source payments switch written in Rust that puts one API in front of many payment processors s  |
+| `hypogenic` | AI & LLM | Plans and audits use of ChicagoHAI HypoGeniC/HypoRefine for LLM-assisted hypothesis generation from labeled text data  |
+| `hypothesis` | Languages: Python | Hypothesis is a Python library for property-based testing: a test states a rule that must hold for all inputs, and Hy  |
+| `hypothesis-generation` | General & Miscellaneous | Formulates evidence-bounded scientific questions, candidate hypotheses, rival explanations, causal or associational c  |
 | `i-have-adhd` | General & Miscellaneous | Shape output for ADHD readers: next action first, numbered steps, restated |
 | `i18n-localization` | General & Miscellaneous | Internationalization and localization patterns. Detecting hardcoded strings, managing translations, locale files, RTL  |
+| `i18n-sync` | General & Miscellaneous | Translate and synchronize application JSON locale files using source-key usage, project terminology, and focused vali  |
+| `i18next` | Frontend & UI | Internationalize JavaScript apps with i18next, the translation framework behind react-i18next. Use when adding transl  |
+| `ibc-building-codes` | General & Miscellaneous | Reference for the US International Building Code (IBC 2024): occupancy groups, construction types, height and story l  |
+| `ibis` | DevOps & CI/CD | Ibis is a Python dataframe library whose pandas-like expressions compile to SQL and run on the engine that holds the   |
 | `icalendar-recurrence-audit` | General & Miscellaneous | Audit RFC 5545 .ics recurrence expansion read-only across RRULE, RDATE, EXDATE, RECURRENCE-ID overrides, cancellation  |
 | `iceberg-snapshot-maintenance-review` | General & Miscellaneous | Run read-only Apache Iceberg snapshot-retention and rollback-window reviews from table metadata across branches, tags  |
 | `iconsax-library` | Productivity & Workflow | Extensive icon library and AI-driven icon generation skill for premium UI/UX design. |
@@ -2004,19 +3078,37 @@
 | `ikea-style-manual` | General & Miscellaneous | Create a printable IKEA-style visual booklet from an approved how-to using offline HTML, inline SVG, large step numbe  |
 | `illyism-intro` | General & Miscellaneous | Write short, Semrush-style blog post intros with journey teasers, practical relevance, and reader intent matching. Us  |
 | `ilya-sutskever` | General & Miscellaneous | Agente que simula Ilya Sutskever — co-fundador da OpenAI, ex-Chief Scientist, fundador da SSI. Use quando quiser pers  |
+| `image` | SEO & Marketing | When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate  |
 | `image-alt-tag-generator` | General & Miscellaneous | Image Alt Tag Generator. Use when working with image or accurate image description and page context. |
+| `image-analysis` | Frontend & UI | Turns an image into facts an agent can build from: file properties, a color palette with the area each color covers,   |
+| `image-compare` | General & Miscellaneous | Compares two images and reports whether, how much and where they differ: the count of changed pixels, an SSIM score,   |
+| `image-enhancer` | General & Miscellaneous | Improves the quality of images, especially screenshots, by enhancing resolution, sharpness, and clarity. Perfect for   |
 | `image-generator` | Productivity & Workflow | Generate and edit images using Gemini's Nano Banana Pro model (gemini-3-pro-image-preview). Use this skill when the u  |
 | `image-ocr` | General & Miscellaneous | Read the text in images (screenshots, scans, document photos) with the AssetFeed OCR model. Use when given an image f  |
 | `image-studio` | General & Miscellaneous | Studio de geracao de imagens inteligente — roteamento automatico entre ai-studio-image (fotos humanizadas/influencer)  |
+| `image-to-text` | AI & LLM | Extracts text and its structure from an image by the route that fits the picture: an OCR engine for clean printed tex  |
+| `imagegen` | Backend & API | Use when the user asks to generate or edit images via the OpenAI Image API (for example: generate image, edit/inpaint  |
+| `imagemagick` | General & Miscellaneous | ImageMagick is a command-line toolkit for converting, resizing, cropping, compositing and inspecting images in over 2  |
 | `imagen` | Productivity & Workflow | AI image generation skill powered by Google Gemini, enabling seamless visual content creation for UI placeholders, do  |
 | `imagera-media` | Automation & Integrations | Generate or edit images, video clips, voiceovers and music through the hosted Imagera MCP server, quoting the credit   |
+| `imaging-data-commons` | Database | Queries and downloads public cancer imaging data from NCI Imaging Data Commons. Supports IDC collection discovery, DI  |
+| `imcp` | Automation & Integrations | iMCP is a macOS menu bar app that exposes Messages, Contacts, Calendar, Reminders, Location, Maps, Weather, Phone, Vo  |
 | `ime-composition-form-testing` | General & Miscellaneous | Replay scoped browser composition and Enter events to catch early submission, duplicate submission, or loss of commit  |
+| `imgix` | Media & Creative | Optimize and transform images with imgix, a real-time image CDN driven by URL parameters. Use when serving responsive  |
+| `imgui` | General & Miscellaneous | Dear ImGui is a C++ immediate-mode GUI library for building debug panels, tools and editors inside games, simulations  |
+| `immich` | DevOps & CI/CD | Immich is a self-hosted photo and video library with a web app, mobile backup, face and object search, and a REST API  |
+| `impeccable` | AI & LLM | Impeccable is a design skill pack for AI coding agents: one /impeccable skill with 24 commands (init, audit, critique  |
 | `implement` | General & Miscellaneous | Implement a piece of work based on a PRD or set of issues. |
+| `implement-spec` | General & Miscellaneous | Implement the result of /to-spec and /to-tickets in code. |
 | `impression-to-click-ratio-calculator` | General & Miscellaneous | Impression-to-Click Ratio Calculator. Use when working with clicks and impressions for the same scope. |
 | `improve-animations` | General & Miscellaneous | Audit existing motion and write prioritized implementation plans with exact evidence, scope, and verification steps. |
 | `improve-codebase-architecture` | Architecture & Design Patterns | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one y  |
 | `improve-ui` | General & Miscellaneous | Audit an existing interface against its own design evidence and write implementation plans for verified problems with  |
+| `inbox-setup` | General & Miscellaneous | Use when setting up email triage for the first time, before inbox-triage, or when priorities change. Interviews the u  |
+| `inbox-triage` | General & Miscellaneous | Use when the user wants their inbox processed ('triage my inbox', 'check my email'). Classifies recent mail with the   |
+| `incident-commander` | Security & Pentesting | Use when declaring or running a production incident or outage, or writing its post-incident review. Classifies severi  |
 | `incident-management` | General & Miscellaneous | Implement incident management processes and escalation procedures. Configure |
+| `incident-reporting-navigator` | Security & Pentesting | Use when a security incident, data breach, or actively exploited vulnerability raises the question "who must we notif  |
 | `incident-responder` | Observability & Monitoring | Expert SRE incident responder specializing in rapid problem resolution, modern observability, and comprehensive incid  |
 | `incident-response` | Security & Pentesting | Handle security incidents with IR playbooks and procedures. |
 | `incident-response-incident-response` | General & Miscellaneous | Use when working with incident response incident response |
@@ -2026,81 +3118,150 @@
 | `independent-review` | DevOps & CI/CD | Before ''ship it'', a deploy or release, for ''an independent review'', and after each fix until a round is clean: a   |
 | `indexing-issue-auditor` | SEO & Marketing | High-level technical SEO and site architecture auditor. Invoke to scan local or live environments for indexing, crawl  |
 | `industrial-brutalist-ui` | General & Miscellaneous | Use when creating raw industrial or tactical telemetry UIs with rigid grids, stark typography, CRT effects, and high-  |
+| `inference-serving-llama-cpp` | AI & LLM | Runs LLM inference on CPU, Apple Silicon, and consumer GPUs without NVIDIA hardware. Use for edge deployment, M1/M2/M  |
+| `inference-serving-sglang` | General & Miscellaneous | Fast structured generation and serving for LLMs with RadixAttention prefix caching. Use for JSON/regex outputs, const  |
+| `inference-serving-tensorrt-llm` | AI & LLM | Optimizes LLM inference with NVIDIA TensorRT for maximum throughput and lowest latency. Use for production deployment  |
+| `inference-serving-vllm` | AI & LLM | Serves LLMs with high throughput using vLLM's PagedAttention and continuous batching. Use when deploying production L  |
 | `infinite-gratitude` | AI & LLM | Multi-agent research skill for parallel research execution (10 agents, battle-tested with real case studies). |
 | `infinity` | General & Miscellaneous | Enforces a strict input boundary protocol (detect, classify, filter, verify) to ensure untrusted data never reaches b  |
+| `infisical` | DevOps & CI/CD | Infisical is an open-source secrets management platform that stores API keys, database URLs and other secrets central  |
+| `influencer-marketing` | SEO & Marketing | When the user wants creator, influencer, or ambassador partnerships, or asks which creators fit, what to pay, which r  |
+| `influxdb` | Database | InfluxDB is an open-source time-series database for metrics, events and sensor data. Use when a user needs to run Inf  |
+| `infographics` | General & Miscellaneous | Creates and reviews infographics with Nano Banana 2 via OpenRouter. Use for statistical summaries, timelines, compari  |
+| `information-security-manager-iso27001` | Security & Pentesting | Use when designing or running an ISO 27001 ISMS in HealthTech or MedTech: risk assessment, control implementation, ce  |
 | `infracircle` | Automation & Integrations | Find the best bare metal server for a need: dedicated servers of thousands of providers, with price, specs, location   |
+| `infrastructure-lambda-labs` | General & Miscellaneous | Reserved and on-demand GPU cloud instances for ML training and inference. Use when you need dedicated GPU instances w  |
+| `infrastructure-modal` | General & Miscellaneous | Serverless GPU cloud platform for running ML workloads. Use when you need on-demand GPU access without infrastructure  |
+| `infrastructure-skypilot` | General & Miscellaneous | Multi-cloud orchestration for ML workloads with automatic cost optimization. Use when you need to run training or bat  |
 | `ingest-youtube` | Media & Creative | Pull a YouTube video transcript into a queryable markdown vault with yt-dlp subtitle discovery, VTT cleanup, metadata  |
+| `inherit-legacy-style` | AI & LLM | Prevent AI style drift on legacy projects by scanning the codebase for implicit conventions, resolving conflicts with  |
+| `ink-cli` | Frontend & UI | Ink is a library for building interactive command-line interfaces with React components, Flexbox layout and hooks, re  |
 | `inline-svg-fragment-ids` | General & Miscellaneous | Fix repeated inline SVG instances that share clip paths, masks, or gradients. Verify per-instance IDs and rendered ou  |
 | `inngest` | General & Miscellaneous | Inngest expert for serverless-first background jobs, event-driven |
 | `input-systems` | Architecture & Design Patterns | Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered presses and rebi  |
+| `inquirer` | General & Miscellaneous | Build interactive CLI prompts with Inquirer.js. Use when creating interactive terminal UIs, multi-step wizards, form-  |
 | `inspect-ai-regression-check` | General & Miscellaneous | Compare two saved Inspect AI evaluation logs against a planned roster. Find regressions hidden by unchanged accuracy,  |
+| `inspection-to-capa` | Productivity & Workflow | Runs the quality chain end to end: writes the nonconformance against the requirement it violates, searches history at  |
 | `inspo-to-design` | Automation & Integrations | Turn a product description plus optional inspo images and color/theme preferences into structured DESIGN.web.md and/o  |
 | `instagram` | Backend & API | Integracao completa com Instagram via Graph API. Publicacao, analytics, comentarios, DMs, hashtags, agendamento, temp  |
 | `instagram-automation` | Automation & Integrations | Automate Instagram tasks via Rube MCP (Composio): create posts, carousels, manage media, get insights, and publishing  |
+| `instagram-marketing` | SEO & Marketing | Create, optimize, and automate Instagram content including Reels, Stories, carousels, and feed posts. Use when someon  |
 | `instagram-reels-45-loop-packaging` | General & Miscellaneous | Package a vertical clip for Instagram Reels locally with FFmpeg: cap at 15s, apply 0.25s start/end micro-fades, norma  |
 | `instagram-reels-by-audio` | Media & Creative | Find Instagram Reels that use a given sound, song or audio page, with plays, likes, comments and creator. Use when th  |
+| `install-atk` | General & Miscellaneous | Install or update the M365 Agents Toolkit (ATK) CLI and VS Code extension. Triggers: "install atk", "update atk", "in  |
+| `install-cli` | Security & Pentesting | Write the claude-security command to ~/.local/bin, to run a scan by name from your shell. |
+| `instructor` | Languages: Python | Instructor is a Python and TypeScript library that returns validated, typed objects from LLM calls using Pydantic mod  |
 | `instructree` | AI & LLM | Map, explain, and lint repository-scoped coding-agent instructions before changing code. |
 | `intended-vs-implemented` | Product Management | This skill should be used when the user asks to \"intended vs implemented\". The method for finding the gap between w  |
+| `intent-driven-development` | Security & Pentesting | Turn ambiguous or high-impact product and engineering changes into scoped, verifiable acceptance criteria before or a  |
 | `interactive-portfolio` | General & Miscellaneous | Expert in building portfolios that actually land jobs and clients - |
+| `intercom` | Frontend & UI | Adds customer messaging and support to a product with Intercom: the Messenger chat widget, user identification, produ  |
 | `intercom-automation` | Automation & Integrations | Automate Intercom tasks via Rube MCP (Composio): conversations, contacts, companies, segments, admins. Always search   |
 | `interface-review` | General & Miscellaneous | Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across ac  |
 | `intern-program` | General & Miscellaneous | Internship register: intern and department, supervisor and mentor, institution, start and end dates, stipend, learnin  |
-| `internal-comms` | General & Miscellaneous | Write internal communications such as status reports, leadership updates, 3P updates, newsletters, FAQs, incident rep  |
 | `internal-comms-anthropic` | Productivity & Workflow | To write internal communications, use this skill for: |
-| `internal-comms-community` | Productivity & Workflow | To write internal communications, use this skill for: |
 | `internal-communication` | General & Miscellaneous | Internal communication log: title, type, date, department, host and attendees, agenda, action items, follow-up date,   |
 | `internal-link-suggestion-tool` | General & Miscellaneous | Internal Link Suggestion Tool. Use when working with source text and available destination pages. |
 | `internal-linking` | General & Miscellaneous | Audit contextual inbound links, find underlinked commercial pages and verify targeted internal-link edits with a stat  |
 | `internal-linking-planner` | General & Miscellaneous | Internal Linking Planner. Use when working with site page inventory and priority user journeys. |
+| `internal-narrative` | General & Miscellaneous | Use when preparing an all-hands, investor update, recruiting pitch or crisis message, or when stories told to differe  |
+| `internet-court` | AI & LLM | The trust layer for agent-to-agent commerce — natural-language mandates, delegated permissions (ERC-7710), x402 payme  |
 | `interview` | Product Management | This skill should be used when the user asks to \"interview\". Prepare a customer interview script or summarize an in  |
 | `interview-coach` | General & Miscellaneous | Full job search coaching system — JD decoding, resume, storybank, mock interviews, transcript analysis, comp negotiat  |
+| `interview-mapper` | General & Miscellaneous | Use when coding or making sense of one interview transcript (customer, JTBD, expert, usability, exit). Extracts verba  |
 | `interview-me` | General & Miscellaneous | Draw out what the user actually wants with one-question-at-a-time interviews |
+| `interview-prep-generator` | General & Miscellaneous | Generate STAR stories, practice questions, and talking points from a resume. Use when the user mentions interview pre  |
 | `interview-script` | Product Management | This skill should be used when the user asks to \"interview script\". Create a structured customer interview script w  |
 | `interview-style-doc-building` | General & Miscellaneous | Build structured strategy documents by asking one question at a time and patching the file. |
+| `interview-system-designer` | General & Miscellaneous | Use when designing a hiring loop, competency matrix, scoring rubric or question bank, or checking interviewer calibra  |
+| `intl-expansion` | General & Miscellaneous | Use when expanding to a new country: market selection, entry mode, localization, regulation and regional go-to-market. |
 | `invariant-guard` | General & Miscellaneous | Correctness-first: forces writing the function contract, loop invariant, termination argument, and edge cases BEFORE   |
 | `inventory-demand-planning` | Productivity & Workflow | Codified expertise for demand forecasting, safety stock optimisation, replenishment planning, and promotional lift es  |
 | `inventory-stock-reconciliation` | General & Miscellaneous | Stock reconciliation register: count date, item, warehouse, book vs physical quantity, variance quantity and value, v  |
+| `investor-materials` | General & Miscellaneous | Create and update pitch decks, one-pagers, investor memos, accelerator applications, financial models, and fundraisin  |
+| `investor-outreach` | General & Miscellaneous | Draft cold emails, warm intro blurbs, follow-ups, update emails, and investor communications for fundraising. Use whe  |
+| `invoice-organizer` | General & Miscellaneous | Automatically organizes invoices and receipts for tax preparation by reading messy files, extracting key information,  |
 | `invoices-billing` | General & Miscellaneous | Invoice and billing register: invoice number, client, project, issue and due dates, subtotal, discount, tax and withh  |
 | `invokely-statistics` | Automation & Integrations | Use Invokely MCP to find official statistics, retrieve values and series, compare or rank places, and report each fig  |
+| `ionic` | Mobile | Ionic is an open-source framework for building cross-platform mobile, desktop, and progressive web apps using web tec  |
 | `ios-appstore-preflight` | Mobile | Run a 12-rule pre-submission App Store Review audit on Swift/SwiftUI and Info.plist files to catch common Guideline 2  |
 | `ios-build-and-test` | Mobile | Build, test, launch and screenshot an iOS app on a Mac with Xcode, and report the evidence. Use for builds, Simulator  |
+| `ios-clean` | Mobile | Remove the DebugBridge SPM package and all #if DEBUG wiring from an iOS app. Use for: clean the ios debug bridge, rem  |
 | `ios-debugger-agent` | Mobile | Debug the current iOS project on a booted simulator with XcodeBuildMCP. |
+| `ios-design-review` | Mobile | Visual design audit for iOS apps on real hardware. Use for: review the ios design, audit the iphone app visuals. (gst  |
 | `ios-developer` | Automation & Integrations | Develop native iOS applications with Swift/SwiftUI. Masters iOS 18, SwiftUI, UIKit integration, Core Data, networking  |
+| `ios-fix` | Mobile | Autonomous iOS bug fixer. Use for: fix this ios bug, patch the iphone app. (gstack) |
 | `ios-flows` | Mobile | Plan an iPhone app flow from how real apps handle it: onboarding, sign-up, paywalls, permissions, cancellation, accou  |
+| `ios-icon-gen` | Mobile | Generate iOS app icons as PNG imagesets for Xcode asset catalogs from SF Symbols (5000+ Apple-native) or Iconify API   |
+| `ios-qa` | Mobile | Live-device iOS QA for SwiftUI apps. Use for: ios qa, test the iphone app, test the ipad app. (gstack) |
 | `ios-redteam-pipeline` | Mobile | End-to-end iOS red-team pipeline |
 | `ios-review` | Mobile | Review an iPhone app screen or flow and list what to fix, most important first: navigation, layout, touch targets, ac  |
 | `ios-screens` | Mobile | Build iPhone app screens that feel native: navigation, sheets, Dynamic Type, dark mode, permissions and paywalls, che  |
+| `ios-sync` | Mobile | Regenerate the iOS debug bridge against the latest upstream gstack templates. Use for: resync the ios debug bridge, r  |
+| `ipfs` | General & Miscellaneous | Store and retrieve files on IPFS (InterPlanetary File System). Use when a user asks to store files in a decentralized  |
+| `iptables` | DevOps & CI/CD | iptables and nftables are the Linux kernel packet-filtering tools used to build host firewalls, open or block ports a  |
+| `iron-session` | Database | Stores login sessions in encrypted, signed cookies with iron-session, so a Next.js or Node.js app needs no session da  |
 | `iskillz` | Backend & API | Turn API docs (markdown, e.g. a mkdocs site, from a git repo or a local folder) into an installable tree of agent ski  |
+| `isms-audit-expert` | General & Miscellaneous | Use for ISO 27001 audit work: internal or surveillance audits, Annex A control evidence, Statement of Applicability,   |
+| `iso-standards-readiness` | Legal & Compliance | Prepares and structurally reviews readiness evidence for ISO management-system and laboratory-competence standards -   |
+| `iso13485-audit-prep` | Legal & Compliance | Use for /compliance-os:iso13485-audit-prep, or before an ISO 13485 internal audit or DHF closure. |
+| `iso27001-audit-prep` | Legal & Compliance | Use for /compliance-os:iso27001-audit-prep, or before an ISO 27001 internal, surveillance or stage 1 audit. |
 | `iso27001-compliance` | Security & Pentesting | Implement ISO 27001 Information Security Management System. Configure |
+| `iso42001-specialist` | General & Miscellaneous | Use for ISO/IEC 42001 AI management system work: gap analysis against Clauses 4-10, the AI risk register and Annex A   |
 | `isometric-animation` | General & Miscellaneous | Use for isometric animation requests such as “make an isometric animation”, “build a 2.5D isometric scene”. |
 | `isometric-technical-svg` | General & Miscellaneous | Draw dimension-driven isometric SVG diagrams of hardware, stacked modules and exploded assemblies with aligned detail  |
 | `issue-grievance-tracker` | General & Miscellaneous | Grievance register: issue type, raised by or anonymous, person or team concerned, department, date raised, policy ref  |
+| `issue-review` | General & Miscellaneous | Review a GitHub issue the way /code-review reviews a PR. Fetches the issue with the gh CLI, checks the report against  |
 | `issues` | General & Miscellaneous | Interact with GitHub issues - create, list, and view issues. |
+| `istio` | DevOps & CI/CD | Istio is an open-source service mesh that adds traffic management, mTLS security and observability to Kubernetes work  |
 | `istio-traffic-management` | General & Miscellaneous | Comprehensive guide to Istio traffic management for production service mesh deployments. |
 | `it-manager-hospital` | General & Miscellaneous | World-class Hospital IT Management Advisor specializing in clinical safety, digital maturity (HIMSS/ONA/JCI), and HIS  |
 | `it-manager-pro` | General & Miscellaneous | Elite IT Management Advisor specializing in data-driven strategy, executive communication, and human-centric leadersh  |
+| `it-operations` | Automation & Integrations | Manages IT infrastructure, monitoring, incident response, and service reliability. Provides frameworks for ITIL servi  |
 | `itch-publish` | Game Development | Publishes and updates games on itch.io with the butler CLI: butler push to user/game:channel, channel platform tags,   |
 | `iterate-pr` | General & Miscellaneous | Iterate on a PR until CI passes. Use when you need to fix CI failures, address review feedback, or continuously push   |
+| `iterative-retrieval` | General & Miscellaneous | Pattern for progressively refining context retrieval to solve the subagent context problem. Use when a subagent lacks  |
 | `itil-expert` | General & Miscellaneous | Expert advisor for ITIL 4 and ITIL 5 (2026 digital product paradigm), specialized in AI-native governance, sustainabi  |
+| `ito-baskets` | Productivity & Workflow | Read-only Itô basket and prediction-market data skill. Index the live basket catalog, compare a basket against user-s  |
+| `ito-compute` | General & Miscellaneous | Query live GPU inventory, submit an authenticated Itô fixed-rate RFQ, inspect RFQ or procurement status, revoke devic  |
+| `ito-inference` | Backend & API | Inspect the availability of model serving on a completed Itô compute booking and, when the canonical backend becomes   |
+| `ito-training` | Backend & API | Inspect the availability of ML training on a completed Itô compute booking and, when the canonical backend becomes av  |
 | `itwalks` | General & Miscellaneous | Plan and evaluate itwalks gait simulations for small servo robots in MuJoCo. Compare contact, load, speed and robustn  |
+| `jaeger` | DevOps & CI/CD | Collects, stores and visualizes distributed traces with Jaeger v2 so you can follow a request across microservices an  |
+| `jan` | Backend & API | Jan is an open-source desktop app that runs LLMs on your own computer and serves them through an OpenAI- and Anthropi  |
 | `jarbird-cost-guard` | General & Miscellaneous | Compare live OpenRouter and JarBird model prices, flag top-up fee drag and long-context cost cliffs, and check data-r  |
+| `java-coding-standards` | Languages: Java/Kotlin | Java coding standards for Spring Boot and Quarkus services: naming, immutability, Optional usage, streams, exceptions  |
 | `java-pro` | Languages: Java/Kotlin | Master Java 21+ with modern features like virtual threads, pattern matching, and Spring Boot 3.x. Expert in the lates  |
 | `javascript-animation` | Languages: TypeScript/JavaScript | Use for javascript animation requests such as “draw every frame in JavaScript”, “make an animation with no image asse  |
 | `javascript-mastery` | Languages: TypeScript/JavaScript | 33+ essential JavaScript concepts every developer should know, inspired by [33-js-concepts](https://github.com/leonar  |
 | `javascript-pro` | Languages: TypeScript/JavaScript | Master modern JavaScript with ES6+, async patterns, and Node.js APIs. Handles promises, event loops, and browser/Node  |
 | `javascript-testing-patterns` | Languages: TypeScript/JavaScript | Comprehensive guide for implementing robust testing strategies in JavaScript/TypeScript applications using modern tes  |
 | `javascript-typescript-typescript-scaffold` | Frontend & UI | You are a TypeScript project architecture expert specializing in scaffolding production-ready Node.js and frontend ap  |
+| `jellyfin` | DevOps & CI/CD | Jellyfin is a free, open-source media server that streams a personal library of movies, shows, music and books to bro  |
 | `jenkins` | DevOps & CI/CD | Create and manage Jenkins CI/CD pipelines, configure agents, manage plugins, |
+| `jenkins-pipelines` | DevOps & CI/CD | Jenkins is an open-source automation server that runs CI/CD pipelines defined as code in a Jenkinsfile. Use when the   |
+| `jest` | Frontend & UI | Jest is a JavaScript and TypeScript testing framework from the OpenJS Foundation that bundles a test runner, assertio  |
 | `jest-skill` | Automation & Integrations | Generates Jest unit and integration tests in JavaScript or TypeScript. Covers mocking, snapshots, async testing, and   |
 | `jet-browser` | Automation & Integrations | Verify or integrate Jet Browser when a project needs isolated WPE WebKit sessions, native input, screenshots, ordered  |
+| `jev` | Backend & API | Calls Jev, TypeSafe AI's "System One" model, which returns typed decisions (a choice, a score, or a yes/no probabilit  |
 | `jev-memory` | General & Miscellaneous | Set up an explicitly requested Claude Code memory mod using Treg and Jev, with informed consent for prompt transmissi  |
 | `jev-social` | General & Miscellaneous | Run read-only, browser-grounded Instagram, TikTok, or LinkedIn research through Jev routing and socai CLI, returning   |
 | `jev-use` | Automation & Integrations | Route enumerable judgment steps - did it work, which option, how risky, is this safe to run - to the Jev judgment mod  |
+| `jira` | DevOps & CI/CD | Manage projects, issues, and workflows with Jira Cloud. Use when a user asks to set up Jira projects, create and mana  |
+| `jira-assistant` | Automation & Integrations | Manage Jira issues via Atlassian MCP — search, create, update, transition status, and handle sprint tasks. Auto-detec  |
 | `jira-automation` | Automation & Integrations | Automate Jira tasks via Rube MCP (Composio): issues, projects, sprints, boards, comments, users. Always search tools   |
+| `jira-expert` | Automation & Integrations | Jira setup and queries: JQL, workflows, custom fields, automation, dashboards. Use whenever the user needs a Jira sea  |
+| `jira-integration` | Automation & Integrations | Retrieves Jira tickets, analyzes requirements, updates ticket status, adds comments, or transitions issues via MCP or  |
+| `job-description` | General & Miscellaneous | Create compelling job postings with requirements, responsibilities, and qualifications. Use when a user asks to write  |
+| `job-description-analyzer` | General & Miscellaneous | Analyze job postings, calculate match scores, identify gaps, and create an application strategy. Use when the user sh  |
+| `job-queue` | General & Miscellaneous | Build job queues and background worker systems using BullMQ, Celery, or Sidekiq. Use when you need to offload slow ta  |
 | `job-stories` | Product Management | This skill should be used when the user asks to \"job stories\". Create job stories using the 'When [situation], I wa  |
 | `jobgpt` | Automation & Integrations | Job search automation, auto apply, resume generation, application tracking, salary intelligence, and recruiter outrea  |
 | `jobs-to-be-done-analyst` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
+| `john-the-ripper` | Database | Crack password hashes offline with John the Ripper. Use when a user asks to identify an unknown hash format, recover   |
 | `joinguard` | Database | Answer data questions from a SQL database with checked SQL. Use for how much, how many, top or trend questions, or to  |
+| `jotai` | Frontend & UI | Jotai is a small state management library for React built on atoms: pieces of state that components subscribe to indi  |
+| `jpa-patterns` | General & Miscellaneous | JPA/Hibernate patterns for entity design, relationships, query optimization, transactions, auditing, indexing, pagina  |
 | `jq` | Automation & Integrations | Expert jq usage for JSON querying, filtering, transformation, and pipeline integration. Practical patterns for real s  |
 | `js-reverse` | Languages: TypeScript/JavaScript | Front-end JavaScript reverse engineering: locate signature chains, analyze encrypted request parameters, sample runti  |
 | `json-canvas` | General & Miscellaneous | Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas  |
@@ -2108,14 +3269,31 @@
 | `julia-pro` | General & Miscellaneous | Master Julia 1.10+ with modern features, performance optimization, multiple dispatch, and production-ready practices. |
 | `junit-5-skill` | Automation & Integrations | Generates production-grade JUnit 5 unit and integration tests in Java. Covers assertions, parameterized tests, lifecy  |
 | `junta-leiloeiros` | Backend & API | Coleta e consulta dados de leiloeiros oficiais de todas as 27 Juntas Comerciais do Brasil. Scraper multi-UF, banco SQ  |
+| `jupyter` | General & Miscellaneous | Assists with interactive data analysis, visualization, and reproducible research using Jupyter notebooks. Use when bu  |
+| `jupyter-notebook` | General & Miscellaneous | Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) for experiments, explorations, or tu  |
+| `just` | General & Miscellaneous | just is a command runner that saves project commands in a justfile and runs them with `just <recipe>`, like make with  |
+| `jwt-handler` | General & Miscellaneous | When the user needs to generate, validate, refresh, or debug JSON Web Tokens. Use when the user mentions "JWT," "acce  |
+| `k6` | Languages: TypeScript/JavaScript | k6 is Grafana's open-source load testing tool: tests are scripts in JavaScript or TypeScript that simulate virtual us  |
 | `k6-load-testing` | DevOps & CI/CD | Comprehensive k6 load testing skill for API, browser, and scalability testing. Write realistic load scenarios, analyz  |
+| `k8s-cost-optimizer` | DevOps & CI/CD | Analyzes Kubernetes cluster resource allocation versus actual usage to find waste and generate right-sizing recommend  |
 | `k8s-manifest-generator` | DevOps & CI/CD | Step-by-step guidance for creating production-ready Kubernetes manifests including Deployments, Services, ConfigMaps,  |
 | `k8s-security-policies` | DevOps & CI/CD | Comprehensive guide for implementing NetworkPolicy, PodSecurityPolicy, RBAC, and Pod Security Standards in Kubernetes. |
+| `kaboom` | Languages: TypeScript/JavaScript | Build 2D browser games in JavaScript with Kaboom.js, whose maintained successor is KAPLAY. Offers an entity-component  |
+| `kafka` | General & Miscellaneous | Build event-driven systems with Apache Kafka. Use when a user asks to set up message streaming, implement event sourc  |
+| `kaggle-finetune` | Automation & Integrations | End-to-end workflow for fine-tuning LLMs using Kaggle datasets. Use when downloading datasets from Kaggle for model t  |
 | `kaizen` | Productivity & Workflow | Guide for continuous improvement, error proofing, and standardization. Use this skill when the user wants to improve   |
+| `kali-linux` | DevOps & CI/CD | Use Kali Linux for authorized penetration testing, security research, and CTF work. Use when a user asks about instal  |
+| `kamal` | DevOps & CI/CD | Deploy web applications to any server with Kamal — zero-downtime Docker deployments without Kubernetes. Use when some  |
+| `karpathy-coder` | Git & Version Control | Check a diff for overbuilt code: hidden assumptions, needless abstraction, non-surgical changes, unverified goals (Ka  |
 | `kdp-latex-book-typesetting` | AWS | Typeset a print-ready Amazon KDP paperback interior and cover from a manuscript using a licensed LaTeX template. Chec  |
+| `keenable-search` | Backend & API | Web search for agents using the Keenable API. Works without an API key through the free public endpoint; KEENABLE_API  |
 | `keenable-search-mcp` | Automation & Integrations | Search the public web with site and date filters, and read pages with an extraction prompt, through Keenable's keyles  |
 | `keepmacawake` | AI & LLM | Keep a MacBook with Apple silicon awake with the lid closed during a long agent task, with the keepmacawake command o  |
+| `kegg-database` | Database | Direct REST API access to KEGG (academic use only). Pathway analysis, gene-pathway mapping, metabolic pathways, drug   |
 | `kernel-prompt` | AI & LLM | Use when composing or improving an LLM prompt or agent instruction. Asks one round of questions, then returns only th  |
+| `kestra` | DevOps & CI/CD | Kestra is an open-source workflow orchestrator where pipelines are declarative YAML flows with tasks, schedules, webh  |
+| `keycloak` | Backend & API | Keycloak is an open-source identity and access management server that gives applications single sign-on with OAuth 2.  |
+| `keystonejs` | Database | Keystone is an open-source headless CMS and application framework for Node.js that turns a TypeScript schema into a G  |
 | `keyword-clustering-tool` | General & Miscellaneous | Keyword Clustering Tool. Use when working with keyword list. |
 | `keyword-comparison-tool` | General & Miscellaneous | Keyword Comparison Tool. Use when working with two or more keywords and optional metrics. |
 | `keyword-density-checker` | General & Miscellaneous | Keyword Density Checker. Use when working with text and target word or phrase. |
@@ -2128,7 +3306,9 @@
 | `keyword-roi-calculator` | SEO & Marketing | Keyword ROI Calculator. Use when working with traffic estimate, conversion rate, value per conversion, margin and SEO  |
 | `keyword-share-estimator` | General & Miscellaneous | Keyword Share Estimator. Use when working with comparable visibility values for your domain and selected competitors. |
 | `keyword-suggestion-tool` | General & Miscellaneous | Keyword Suggestion Tool. Use when working with seed topic. |
+| `kibana` | Data & Analytics | Configure and use Kibana for Elasticsearch data visualization, dashboard creation, and log exploration. Use when a us  |
 | `kickinpon` | General & Miscellaneous | Compare Kickinpon workflows for platform compatibility, credential requirements and costs, then draft a local plan wi  |
+| `kilo-code` | AI & LLM | Kilo Code is an open-source AI coding agent that runs in the terminal, VS Code and JetBrains, reads and edits a codeb  |
 | `kimi-delegate` | General & Miscellaneous | Delegate coding tasks to the Kimi Code CLI (`kimi`) only when the user |
 | `kinetic-typography` | Media & Creative | Use for kinetic typography requests such as “animate a headline”, “make a kinetic typography video”. |
 | `klaviyo-automation` | Automation & Integrations | Automate Klaviyo tasks via Rube MCP (Composio): manage email/SMS campaigns, inspect campaign messages, track tags, an  |
@@ -2137,13 +3317,25 @@
 | `kling-ai-generate-image` | General & Miscellaneous | Use when writing Kling AI / 可灵 image prompts, generating posters/product stills, or editing images via text_to_image   |
 | `kling-ai-generate-video` | Media & Creative | Use when writing Kling AI / 可灵 video prompts and storyboards or generating 3-45s videos (4.5 Preview/4.0, draft_to_fi  |
 | `kling-cli` | Automation & Integrations | Use when creating or managing Kling AI images, 3-45s videos (4.5 Preview/4.0), Omni-Ref elements, motion control, or   |
+| `knex` | Database | Knex.js is a SQL query builder for Node.js with a chainable API, schema migrations, seeds and transactions for Postgr  |
+| `knip` | Automation & Integrations | Find and remove unused files, dependencies, and exports in JavaScript/TypeScript projects with Knip. Use when someone  |
 | `knowledge-base` | General & Miscellaneous | Knowledge base register: article title, category, department, owner, tags, summary, linked SOP, audience, last and ne  |
+| `knowledge-ops` | General & Miscellaneous | Use when writing, checking or cleaning up SOPs and runbooks. Generates them with sop_generator.py, checks 5W2H comple  |
+| `koa` | Backend & API | Koa is a minimalist Node.js web framework from the team behind Express, built around async/await middleware and a sin  |
 | `konva` | General & Miscellaneous | Diagnose Konva canvas editor drift during zoom, dragging and nested group transforms. |
 | `korean-text-qa` | General & Miscellaneous | Self-check Korean UI strings, errors, emails or docs written or translated by AI for politeness, spacing, particles,   |
 | `kotler-macro-analyzer` | AI & LLM | Professional PESTEL/SWOT analysis agent based on Kotler's methodology for strategic market audits. |
 | `kotlin-coroutines-expert` | Languages: Java/Kotlin | Expert patterns for Kotlin Coroutines and Flow, covering structured concurrency, error handling, and testing. |
+| `kotlin-coroutines-flows` | Languages: Java/Kotlin | Kotlin Coroutines and Flow patterns for Android and KMP — structured concurrency, Flow operators, StateFlow, error ha  |
+| `kotlin-exposed-patterns` | Languages: Java/Kotlin | JetBrains Exposed ORM patterns including DSL queries, DAO pattern, transactions, HikariCP connection pooling, Flyway   |
+| `kotlin-ktor-patterns` | Languages: Java/Kotlin | Ktor server patterns including routing DSL, plugins, authentication, Koin DI, kotlinx.serialization, WebSockets, and   |
+| `kotlin-multiplatform` | Mobile | Kotlin Multiplatform (KMP) is JetBrains' technology for sharing Kotlin code between Android, iOS, web, and desktop ap  |
+| `kotlin-patterns` | Languages: Java/Kotlin | Idiomatic Kotlin patterns, best practices, and conventions for building robust, efficient, and maintainable Kotlin ap  |
+| `kotlin-testing` | Languages: Java/Kotlin | Kotlin testing patterns with Kotest, MockK, coroutine testing, property-based testing, and Kover coverage. Follows TD  |
+| `koyeb` | DevOps & CI/CD | Koyeb is a serverless cloud platform that runs web services, workers and databases from a Git repository or Docker im  |
 | `kpi-dashboard-design` | Business & Startup | Comprehensive patterns for designing effective Key Performance Indicator (KPI) dashboards that drive business decisions. |
 | `kpi-tracker` | Business & Startup | KPI register: metric by level, department, job title and employee, linked OKR, unit and direction, target against act  |
+| `kql` | Productivity & Workflow | KQL language expertise for writing correct, efficient Kusto Query Language queries. Covers syntax gotchas, join patte  |
 | `krexa` | Automation & Integrations | Turn a trading idea, post or video into fixed rules, backtest and paper-trade them, and request a user-approved live   |
 | `kryptera-preflight-guard` | General & Miscellaneous | Screen untrusted inputs for prompt injection, stop retry loops after 3 attempts, protect secrets, and gate high-impac  |
 | `kubernetes-architect` | DevOps & CI/CD | Expert Kubernetes architect specializing in cloud-native infrastructure, advanced GitOps workflows (ArgoCD/Flux), and  |
@@ -2151,29 +3343,59 @@
 | `kubernetes-deployment` | DevOps & CI/CD | Kubernetes deployment workflow for container orchestration, Helm charts, service mesh, and production-ready K8s confi  |
 | `kubernetes-endpointslice-readiness-audit` | DevOps & CI/CD | Compare saved EndpointSlice ready, serving and terminating values for one Service and interpret publishNotReadyAddres  |
 | `kubernetes-hardening` | DevOps & CI/CD | Implement Kubernetes security contexts, Pod Security Standards, and network |
+| `kubernetes-helm` | DevOps & CI/CD | Manages Kubernetes clusters and Helm charts. Use when the user wants to write Kubernetes manifests, create Helm chart  |
 | `kubernetes-node-drain-inventory-review` | DevOps & CI/CD | Review a saved Kubernetes node inventory for mirror pods, DaemonSets, ownerless workloads and emptyDir data before pl  |
+| `kubernetes-operator` | DevOps & CI/CD | Use when building a Kubernetes operator or CRD (controller-runtime, kubebuilder, operator-sdk, KOPF), before writing   |
 | `kubernetes-ops` | DevOps & CI/CD | Deploy, scale, and manage Kubernetes workloads. |
+| `kubernetes-patterns` | DevOps & CI/CD | Kubernetes workload patterns, resource management, RBAC, probes, autoscaling, ConfigMap/Secret handling, and kubectl   |
 | `kubernetes-pdb-eviction-feasibility-review` | DevOps & CI/CD | Review a saved Kubernetes PodDisruptionBudget snapshot for percentage rounding, stale observedGeneration and inconsis  |
 | `kubestellar-console` | DevOps & CI/CD | Multi-cluster Kubernetes dashboard with AI-powered operations via MCP server and 10+ built-in agent skills |
 | `kustomize` | DevOps & CI/CD | Customize Kubernetes manifests without templating using Kustomize. |
+| `kysely` | Database | Write type-safe SQL with Kysely query builder. Use when a user asks to write raw SQL with TypeScript safety, build qu  |
+| `kyverno` | DevOps & CI/CD | Kyverno is a Kubernetes-native policy engine that validates, mutates, and generates resources and verifies image sign  |
+| `lab-hardware-cad` | General & Miscellaneous | Designs custom laboratory hardware as parametric build123d models and exports fabrication artifacts as STEP, STL, and  |
+| `labarchive-integration` | Automation & Integrations | Integrates with the official LabArchives ELN REST-like API and Inventory API v1. Supports regional endpoint selection  |
+| `label-studio` | Automation & Integrations | Open-source data labeling and annotation platform for ML projects. Supports text, image, audio, video, and time-serie  |
 | `lambda-lang` | AI & LLM | Native agent-to-agent language for compact multi-agent messaging. A shared tongue agents speak directly, not a transl  |
 | `lambdatest-agent-skills` | Automation & Integrations | Production-grade test automation skills for 46 frameworks across E2E, unit, mobile, BDD, visual, and cloud testing in  |
+| `lamindb` | Productivity & Workflow | Manages biological datasets and models with LaminDB, including artifact registration, lineage tracking, schema valida  |
+| `lancedb` | Database | LanceDB is an embedded, serverless vector database that stores data in the Lance columnar format on local disk or obj  |
+| `land-and-deploy` | DevOps & CI/CD | Merge a pull request once its checks pass, release it, and use what changed on the live site, now and ten minutes lat  |
+| `landing` | General & Miscellaneous | Use when asked for a premium single-file HTML landing page with 3D CSS, GSAP scroll effects and parallax. Locks posit  |
 | `landing-page` | General & Miscellaneous | Build landing, home and pricing pages that look like a real product instead of AI output: honest copy, one design sys  |
 | `landing-page-design` | General & Miscellaneous | Plan and build conversion-focused landing pages with intake, proof-based copy, explicit page structure, and the ELAYA  |
 | `landing-page-generator` | SEO & Marketing | Generates high-converting Next.js/React landing pages with Tailwind CSS. Uses PAS, AIDA, and BAB frameworks for optim  |
+| `landing-report` | Data & Analytics | Read-only queue dashboard for workspace-aware ship. Use for: landing report, version queue, ship queue. (gstack) |
+| `langchain` | Languages: Python | Build LLM-powered applications with LangChain. Use when a user asks to create AI chains, build RAG pipelines, impleme  |
 | `langchain-architecture` | Automation & Integrations | Master the LangChain framework for building sophisticated LLM applications with agents, chains, memory, and tool inte  |
+| `langflow` | DevOps & CI/CD | Langflow is a visual builder for AI agents and workflows that serves every flow as a REST API endpoint and as an MCP   |
 | `langfuse` | AI & LLM | Expert in Langfuse - the open-source LLM observability platform. |
 | `langgraph` | General & Miscellaneous | Expert in LangGraph - the production-grade framework for building |
+| `langsmith` | AI & LLM | Monitor, trace, debug, and evaluate LLM applications with LangSmith. Use when a user asks to trace LLM calls, debug c  |
+| `langtrace` | Database | Langtrace is an open-source, OpenTelemetry-based observability platform for LLM applications that records traces, tok  |
 | `lanshu-create-ai-presenter-video` | Media & Creative | Turn a topic or script into a publish-ready explainer video, led by an AI presenter or performed in one of twelve sty  |
+| `laravel` | Backend & API | Laravel is a PHP web framework for building full-stack applications and JSON APIs with Eloquent ORM, Blade views, the  |
 | `laravel-development-workflow` | Backend & API | Build and fix existing Laravel applications through root-cause diagnosis, repository-native implementation, regressio  |
 | `laravel-expert` | Security & Pentesting | Senior Laravel Engineer role for production-grade, maintainable, and idiomatic Laravel solutions. Focuses on clean ar  |
+| `laravel-patterns` | Backend & API | Laravel architecture patterns, routing/controllers, Eloquent ORM, service layers, queues, events, caching, and API re  |
+| `laravel-plugin-discovery` | Automation & Integrations | Discover and evaluate Laravel packages via LaraPlugins.io MCP. Use when the user wants to find plugins, check package  |
+| `laravel-security` | Security & Pentesting | Laravel security best practices — authentication, authorization, Eloquent safety, CSRF, XSS prevention, API security,  |
 | `laravel-security-audit` | Security & Pentesting | Security auditor for Laravel applications. Analyzes code for vulnerabilities, misconfigurations, and insecure practic  |
+| `laravel-tdd` | Backend & API | Laravel testing strategies with PHPUnit, Pest, model factories, HTTP tests, Sanctum authentication testing, mocking,   |
+| `laravel-verification` | DevOps & CI/CD | Verification loop for Laravel projects: env checks, linting, static analysis, tests with coverage, security scans, an  |
 | `last30days` | General & Miscellaneous | Research a topic from the last 30 days on Reddit + X + Web, become an expert, and write copy-paste-ready prompts for   |
+| `last30days-skill` | Productivity & Workflow | Installs, configures and runs last30days, an open-source research engine that searches Reddit, X, YouTube, Hacker New  |
+| `latchbio-integration` | Automation & Integrations | Builds, registers, debugs, and operates bioinformatics workflows on Latch using the Python SDK, CLI, Latch Data and R  |
+| `latency-critical-systems` | General & Miscellaneous | Optimize and verify latency-sensitive systems — realtime dashboards, market data feeds, streaming agents, execution g  |
 | `latex-paper-conversion` | Productivity & Workflow | This skill should be used when the user asks to convert an academic paper in LaTeX from one format (e.g., Springer, I  |
+| `latex-posters` | Automation & Integrations | Creates research posters in LaTeX using beamerposter, tikzposter, or baposter. Use for conference posters, academic p  |
+| `launch` | SEO & Marketing | When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get   |
 | `launch-check` | Google Cloud | Bounded pre-launch audit of a live URL for AI-built apps: exposed secret keys, open Supabase/Firebase tables, securit  |
 | `launch-strategy` | Business & Startup | You are an expert in SaaS product launches and feature announcements. Your goal is to help users plan launches that b  |
 | `launch-video` | Media & Creative | Use for launch video requests such as “make a launch video”, “create a product hype/sizzle film”. |
+| `launchdarkly` | DevOps & CI/CD | LaunchDarkly is a hosted feature flag service: it evaluates flags in your app so you can roll features out gradually,  |
 | `layer-guard` | Automation & Integrations | Set up Layer Guard for AI coding tools when the user wants to reject misplaced new files before a write. Verify the l  |
+| `lazygit` | Git & Version Control | lazygit is a keyboard-driven terminal interface for Git that makes staging single lines, interactive rebase, cherry-p  |
 | `ldraw-aircraft` | General & Miscellaneous | Builds aircraft in any style: brief and datums, choosing a style, airframe topology (fuselage, wings, tail), moving f  |
 | `ldraw-animals-and-objects` | General & Miscellaneous | Design recognizable LDraw animals and objects from silhouette, joint placement and distinctive small details. |
 | `ldraw-buildings` | General & Miscellaneous | Builds buildings and streetscapes: the Copper Lane parameterized bookshop and house (storeys, roofs, reusable windows  |
@@ -2204,16 +3426,24 @@
 | `ldraw-vehicles` | General & Miscellaneous | Plan an LDraw vehicle around the wheelbase and body outline, then review the proportions and dedicated fittings. |
 | `ldraw-write-plans` | General & Miscellaneous | Writes model.plan.json (or a generate.py that emits it): sections, steps and placements with id, ref, colour and one   |
 | `ldraw-xray` | General & Miscellaneous | Inspect a brick model in LeoCAD with cutaways, stud maps, exploded views and pose comparisons. |
+| `lead-enrichment` | Architecture & Design Patterns | When the user wants to build data enrichment workflows, score leads against ICP, set up Clay waterfalls, or improve c  |
+| `lead-intelligence` | AI & LLM | AI-native lead intelligence and outreach pipeline. Replaces Apollo, Clay, and ZoomInfo with agent-powered signal scor  |
 | `lead-magnets` | General & Miscellaneous | Plan and optimize lead magnets for email capture and lead generation. Use when designing gated content, checklists, t  |
+| `lead-qualification` | General & Miscellaneous | Score and qualify sales leads based on criteria and fit. Use when a user asks to qualify leads, score prospects, prio  |
+| `lead-research-assistant` | SEO & Marketing | Identifies high-quality leads for your product or service by analyzing your business, searching for target companies,  |
 | `lead-signals` | General & Miscellaneous | Find and qualify public buying signals through Treg, rank fitting business accounts and optionally enrich authorized   |
 | `leadsets-decision-makers` | General & Miscellaneous | Turns one company domain into a ranked list of the people most likely to buy what you sell, using Leadsets B2B data.   |
+| `leaflet` | Languages: TypeScript/JavaScript | Builds interactive maps with Leaflet.js, the open-source JavaScript library that shows tile maps with markers, popups  |
 | `leaflow` | DevOps & CI/CD | Deploy and operate workloads on Leaflow with the Leaflow CLI: containers, managed databases, cloud servers, Fleet, Ku  |
 | `lean-canvas` | Product Management | This skill should be used when the user asks to \"lean canvas\". Generate a Lean Canvas with problem, solution, metri  |
 | `leanrea` | Automation & Integrations | Reverse engineer shipped software with plain local CLI tools, no MCP needed. Covers Electron/JS bundles, native Mach-  |
 | `learn` | Productivity & Workflow | Help a user learn a topic through adaptive tutoring, lesson planning, practice, retrieval checks, explanations, study  |
 | `learning-career-development` | General & Miscellaneous | Training register: course, provider, delivery method, department, employee, duration, progress percentage, score, man  |
+| `learning-opportunities` | Productivity & Workflow | Facilitates deliberate skill development during AI-assisted coding. Offers interactive learning exercises after archi  |
 | `leave-management` | General & Miscellaneous | Leave register: request, leave type, employee and department, manager and approver, start and end dates, days request  |
 | `ledger-tasks-yylo` | General & Miscellaneous | Use YYLO Ledger task management: create, list, search, get, mark, update, |
+| `lefthook` | Git & Version Control | Fast Git hooks manager written in Go. Use when a user asks to set up Git hooks without Node.js dependency, run parall  |
+| `legacy-migration-planner` | Database | Use when planning legacy system migrations, codebase modernization, monolith decomposition, microservices consolidati  |
 | `legacy-modernizer` | General & Miscellaneous | Refactor legacy codebases, migrate outdated frameworks, and implement gradual modernization. Handles technical debt,   |
 | `legal-advisor` | Legal & Compliance | Draft privacy policies, terms of service, disclaimers, and legal notices. Creates GDPR-compliant texts, cookie polici  |
 | `legal-compliance-vault` | Legal & Compliance | Legal and compliance document vault: document type, framework, owner and department, effective and expiry dates, rene  |
@@ -2225,32 +3455,51 @@
 | `leiloeiro-mercado` | General & Miscellaneous | Analise de mercado imobiliario para leiloes. Liquidez, desagio tipico, ROI, estrategias de saida (flip/reforma/renda)  |
 | `leiloeiro-risco` | Testing & QA | Analise de risco em leiloes de imoveis. Score 36 pontos, riscos juridicos/financeiros/operacionais, stress test 4 cen  |
 | `lemmaly` | General & Miscellaneous | Algorithm-first discipline: state Big-O, data structure, and algorithm family BEFORE writing loops, queries, or recur  |
+| `lemon-squeezy` | Productivity & Workflow | Lemon Squeezy is a payments platform that acts as Merchant of Record for software, subscriptions and digital products  |
+| `leptos` | DevOps & CI/CD | Leptos is a Rust web framework that builds reactive user interfaces compiled to WebAssembly, either as a client-side   |
 | `lesson-generator` | General & Miscellaneous | Build compact, standalone multi-lesson course artifacts with lesson navigation, objectives, flashcards, quizzes, and   |
+| `letsencrypt` | DevOps & CI/CD | Let's Encrypt is a free, automated certificate authority, and Certbot is its official ACME client for getting and ren  |
 | `level-design` | General & Miscellaneous | Engine-neutral level design with Godot checks: player metrics from the real controller, key and ability gating with a  |
 | `lex` | General & Miscellaneous | Centralized 'Truth Engine' for cross-jurisdictional legal context (US, EU, CA) and contract scaffolding. |
+| `librechat` | DevOps & CI/CD | LibreChat is a self-hosted, ChatGPT-style web chat that puts OpenAI, Anthropic, Google, OpenRouter, Ollama and other   |
 | `libreoffice/base` | Database | Database management, forms, reports, and data operations with LibreOffice Base. |
 | `libreoffice/calc` | Automation & Integrations | Spreadsheet creation, format conversion (ODS/XLSX/CSV), formulas, data automation with LibreOffice Calc. |
 | `libreoffice/draw` | General & Miscellaneous | Vector graphics and diagram creation, format conversion (ODG/SVG/PDF) with LibreOffice Draw. |
 | `libreoffice/impress` | Automation & Integrations | Presentation creation, format conversion (ODP/PPTX/PDF), slide automation with LibreOffice Impress. |
 | `libreoffice/writer` | Automation & Integrations | Document creation, format conversion (ODT/DOCX/PDF), mail merge, and automation with LibreOffice Writer. |
+| `libsql` | Database | Connects JavaScript and TypeScript apps to libSQL, the open-source SQLite fork behind Turso, with the @libsql/client   |
+| `liepin-jobs` | Automation & Integrations | Connects an AI coding agent to Liepin's (猎聘) official MCP server so it can search jobs, read and edit the user's resu  |
 | `light-rsi` | General & Miscellaneous | Keep acceptance criteria and review prompts with a project, then have fresh sessions check raw results across repeate  |
+| `lighthouse-ci` | General & Miscellaneous | Lighthouse CI (lhci) runs Google Lighthouse audits on every pull request, checks the scores and metrics against asser  |
 | `lightning-architecture-review` | Architecture & Design Patterns | Review Bitcoin Lightning Network protocol designs, compare channel factory approaches, and analyze Layer 2 scaling tr  |
 | `lightning-channel-factories` | General & Miscellaneous | Technical reference on Lightning Network channel factories, multi-party channels, LSP architectures, and Bitcoin Laye  |
 | `lightning-factory-explainer` | General & Miscellaneous | Explain Bitcoin Lightning channel factories and the SuperScalar protocol — scalable Lightning onboarding using shared  |
+| `lightpanda-browser` | Automation & Integrations | Lightpanda is a headless browser written in Zig for AI agents and scraping: no rendering, a V8 JavaScript engine, a C  |
+| `lightrag` | Backend & API | Graph-based RAG library and server that extracts entities and relationships from documents into a knowledge graph and  |
 | `lightweight-charts-react-components` | Frontend & UI | Build and debug React financial charts with realtime candles, viewport-preserving history, indicator panes, markers,   |
 | `limecrawl-tiktok-creator-vetting` | General & Miscellaneous | Vet a TikTok creator before paying them: views per follower, engagement, consistency, comment quality, follower sampl  |
+| `linear` | Automation & Integrations | Manage projects and issues with Linear. Use when a user asks to set up Linear workspaces, create issues and projects,  |
 | `linear-automation` | Automation & Integrations | Automate Linear tasks via Rube MCP (Composio): issues, projects, cycles, teams, labels. Always search tools first for  |
 | `linear-claude-skill` | Productivity & Workflow | Manage Linear issues, projects, and teams |
+| `link-building` | SEO & Marketing | When the user wants backlinks and mentions that lift rankings and AI citations, or asks how to get sites to link, whe  |
 | `link-relevance-evaluator` | General & Miscellaneous | Link Relevance Evaluator. Use when working with source page context and destination page context. |
 | `link-source-categorizer` | General & Miscellaneous | Link Source Categorizer. Use when working with backlink rows with source URLs and optional page context. |
 | `link-toxicity-checker` | General & Miscellaneous | Link Toxicity Checker. Use when working with backlink examples and available evidence. |
 | `linkdigest-social-link-reader` | Automation & Integrations | Read one public Xiaohongshu, Douyin, TikTok, YouTube, X or WeChat article link into text an agent can use (transcript  |
 | `linkdr` | General & Miscellaneous | Review LinkDR placement options, pricing and editorial controls, and prepare a budget estimate for an explicitly auth  |
+| `linkedin-analytics` | Testing & QA | Use when someone asks why their LinkedIn reach dropped, which posts worked, whether a pattern is real or how to test   |
 | `linkedin-automation` | Automation & Integrations | Automate LinkedIn tasks via Rube MCP (Composio): create posts, manage profile, company info, comments, and image uplo  |
 | `linkedin-cli` | General & Miscellaneous | Use when automating LinkedIn via CLI: fetch profiles, search people/companies, send messages, manage connections, cre  |
+| `linkedin-content` | Media & Creative | Write, edit or review a LinkedIn post: story, how-to, carousel, video script or poll. Use whenever the user wants a L  |
 | `linkedin-content-generator` | SEO & Marketing | AI-powered LinkedIn content suite: generate posts, carousels, newsletters, and 30-day calendars with niche-specific S  |
+| `linkedin-engagement` | General & Miscellaneous | Use for LinkedIn comments, connection notes, DMs or outreach plans, or checking outreach volume is safe. Plans target  |
+| `linkedin-marketing` | SEO & Marketing | Create, optimize, and automate LinkedIn content for personal branding, lead generation, and B2B marketing. Use when s  |
 | `linkedin-post-writer` | General & Miscellaneous | Draft LinkedIn posts from 16 tested hook formulas mapped to engagement goals (comments, reposts, likes, saves), with   |
+| `linkedin-profile` | General & Miscellaneous | Use when auditing or rewriting a LinkedIn profile (headline, About, experience, Featured). Scores the headline with h  |
 | `linkedin-profile-optimizer` | SEO & Marketing | High-intent expert for LinkedIn profile checks, authority building, and SEO optimization. Invoke to audit, rewrite, a  |
+| `linkedin-skills` | Automation & Integrations | Use for any organic LinkedIn growth request (strategy, profile, posts, cadence, outreach, analytics). Checks it again  |
+| `linkedin-strategy` | General & Miscellaneous | Build a LinkedIn plan rather than a post: content pillars, positioning, a sustainable cadence, whether to start a new  |
+| `linkerd` | DevOps & CI/CD | Linkerd is a lightweight service mesh for Kubernetes that adds automatic mTLS, retries, timeouts, traffic splitting,   |
 | `linkerd-patterns` | DevOps & CI/CD | Production patterns for Linkerd service mesh - the lightweight, security-first service mesh for Kubernetes. |
 | `linktree-link-hub` | General & Miscellaneous | Link-in-bio register: label, destination URL, link type, priority order, audience, click tracking, UTM source, schedu  |
 | `lint-and-validate` | General & Miscellaneous | MANDATORY: Run appropriate validation tools after EVERY code change. Do not finish a task until the code is error-free. |
@@ -2260,8 +3509,20 @@
 | `linux-privilege-escalation` | Security & Pentesting | Execute systematic privilege escalation assessments on Linux systems to identify and exploit misconfigurations, vulne  |
 | `linux-shell-scripting` | Security & Pentesting | Provide production-ready shell script templates for common Linux system administration tasks including backups, monit  |
 | `linux-troubleshooting` | Productivity & Workflow | Linux system troubleshooting workflow for diagnosing and resolving system issues, performance problems, and service f  |
+| `liquid-glass-design` | Mobile | iOS 26 Liquid Glass design system — dynamic glass material with blur, reflection, and interactive morphing for SwiftU  |
+| `litellm` | Backend & API | LiteLLM is a Python SDK and self-hosted proxy that calls 100+ LLM providers (OpenAI, Anthropic, Google Gemini, Mistra  |
+| `liteparse` | AI & LLM | Local document and PDF parsing that returns spatial text with bounding boxes. Use for extracting text from PDFs, DOCX  |
+| `literature-review` | Productivity & Workflow | Conducts systematic, scoping, and narrative literature reviews using PubMed, arXiv, bioRxiv, Semantic Scholar, and ot  |
+| `litreview` | General & Miscellaneous | Use when starting a literature review or a literature-based project. Plans the search (PICO, SPIDER) with framework_r  |
 | `little-canary` | General & Miscellaneous | Screen inbound untrusted text with Little Canary and interpret routing decisions separately from behavioral coverage. |
 | `liuguang-banlan-ui` | General & Miscellaneous | Builds two parameterized UI modes—流光溢彩白 (iridescent white) and 五彩斑斓黑 (colorful black)—with OKLCH, WebGL/CSS fallback,  |
+| `liveblocks` | Frontend & UI | Liveblocks is a hosted platform for adding real-time collaboration to web apps: live cursors, presence, shared storag  |
+| `livekit` | Media & Creative | Build real-time audio and video applications with LiveKit. Use when a user asks to implement WebRTC rooms, video conf  |
+| `living-docs-governance` | AI & LLM | Keep a long-lived project's documentation from rotting by assigning existing project docs clear constitution, map, st  |
+| `llama-cpp` | Backend & API | llama.cpp runs large language and vision models locally from GGUF files on CPUs, Apple Silicon and GPUs, and serves t  |
+| `llamafactory` | Backend & API | Fine-tunes open large language and vision-language models from YAML config files, with LoRA, QLoRA or full training,   |
+| `llamafile` | Backend & API | llamafile packages a large language model and the llama.cpp runtime into one executable that runs on Linux, macOS, Wi  |
+| `llamaindex` | Languages: Python | LlamaIndex is an open-source Python framework for connecting LLMs to your own data: it loads and chunks documents, in  |
 | `llm-api-purity-check` | Backend & API | Audit third-party LLM API proxies and gateways locally for hidden prompt injection, model substitution, broken Prompt  |
 | `llm-app-patterns` | AI & LLM | Production-ready patterns for building LLM applications, inspired by [Dify](https://github.com/langgenius/dify) and i  |
 | `llm-app-security` | Security & Pentesting | Secure LLM-powered applications with input validation, output controls, |
@@ -2270,6 +3531,7 @@
 | `llm-application-dev-prompt-optimize` | AI & LLM | You are an expert prompt engineer specializing in crafting effective prompts for LLMs through advanced techniques inc  |
 | `llm-caching` | AI & LLM | Implement multi-layer LLM caching with exact match, semantic similarity, |
 | `llm-cost-optimization` | Backend & API | Reduce LLM API and infrastructure costs through model selection, prompt |
+| `llm-cost-optimizer` | AI & LLM | Use whenever an LLM feature is being built or its costs come up (model choice, prompt caching, token limits, per-feat  |
 | `llm-council` | AI & LLM | Run Fireworks-hosted open-weight model councils that compare responses and synthesize a final answer. |
 | `llm-evaluation` | AI & LLM | Master comprehensive evaluation strategies for LLM applications, from automated metrics to human evaluation and A/B t  |
 | `llm-fine-tuning` | AI & LLM | Set up infrastructure for fine-tuning LLMs with QLoRA, LoRA, and full |
@@ -2279,8 +3541,14 @@
 | `llm-prompt-optimizer` | AI & LLM | Use when improving prompts for any LLM. Applies proven prompt engineering techniques to boost output quality, reduce   |
 | `llm-security` | Security & Pentesting | Authorized security assessment of LLM applications and AI agents: prompt injection, tool abuse, RAG exposure, memory   |
 | `llm-structured-output` | AI & LLM | Get reliable JSON, enums, and typed objects from LLMs using response_format, tool_use, and schema-constrained decodin  |
+| `llm-trading-agent-security` | Security & Pentesting | Security patterns for autonomous trading agents with wallet or transaction authority. Covers prompt injection, spend   |
+| `llm-wiki` | AI & LLM | Use when building or maintaining an Obsidian second brain that an LLM keeps up to date, or when ingesting a paper, ar  |
 | `llmops-platform-engineering` | DevOps & CI/CD | Build production LLMOps platforms with CI/CD, model promotion workflows, |
+| `lm-studio-subagents` | Backend & API | Offload tasks to local LLMs via LM Studio. Use when a user asks to run local models with LM Studio, save API costs by  |
+| `lmnr` | Languages: Python | Laminar (package name lmnr) is an open-source observability platform for AI agents: it records every LLM call, tool c  |
+| `load-balancer` | General & Miscellaneous | Configures load balancers and reverse proxies with Nginx and HAProxy: upstream pools, least-connections balancing, HT  |
 | `load-balancing` | General & Miscellaneous | Configure load balancers and traffic distribution. Implement health checks |
+| `lobehub` | DevOps & CI/CD | Deploys and configures LobeHub (formerly LobeChat), an open-source AI chat and agent workspace with accounts, saved c  |
 | `local-business-demo-pitch` | General & Miscellaneous | Run demo-first local business outreach: verify a shop's facts, build a demo site, draft a pitch for human approval, a  |
 | `local-citation-finder` | General & Miscellaneous | Local Citation Finder. Use when working with business category and service location. |
 | `local-keyword-generator` | General & Miscellaneous | Local Keyword Generator. Use when working with service or product and actual target location. |
@@ -2288,8 +3556,12 @@
 | `local-llm-expert` | AI & LLM | Master local LLM inference, model selection, VRAM optimization, and local deployment using Ollama, llama.cpp, vLLM, a  |
 | `local-schema-builder` | General & Miscellaneous | Local Schema Builder. Use when working with business facts, page URL and actual address or service area. |
 | `local-seo-audit-checklist` | SEO & Marketing | Local SEO Audit Checklist. Use when working with business type, location and profile or site details. |
+| `local-seo-manager` | SEO & Marketing | Use for any local business's Google Business Profile, Maps ranking, service-area pages, citations or review replies,   |
 | `local-video-multilang-dub-sync` | Media & Creative | Align dubbed voiceover segments to the original video timeline locally with FFmpeg atempo time-fitting (0.85x-1.25x),  |
+| `localai` | Backend & API | Expert guidance for LocalAI, the open-source drop-in replacement for OpenAI's API that runs locally. Helps developers  |
 | `location-based-content-idea-generator` | General & Miscellaneous | Local Content Idea Generator. Use when working with location, audience and business topic. |
+| `locust` | Backend & API | Load-test web services with Locust, an open-source Python framework where user behavior is written as plain Python co  |
+| `log-analyzer` | General & Miscellaneous | Analyzes application logs, server logs, and error traces to identify root causes, patterns, and anomalies. Use when d  |
 | `logbrew-debug-production` | General & Miscellaneous | Debug a production error with LogBrew evidence: find the issue, read its stack and first release, pull its trace and   |
 | `logic-diff` | General & Miscellaneous | Compare two code versions for semantic equivalence via semi-formal tracing of both versions side-by-side. |
 | `logic-explain` | General & Miscellaneous | Explain what a specific piece of code actually does for a given input by producing a step-by-step execution trace (in  |
@@ -2302,6 +3574,8 @@
 | `logo-animation` | General & Miscellaneous | Use for logo animation requests such as “animate our logo”, “make a logo intro/stinger”. |
 | `logo-image-design` | SEO & Marketing | Brand asset register: asset type, format, dimensions and aspect ratio, colour mode, background variant, clear space,   |
 | `logo-to-stickers` | SEO & Marketing | Turn a brand mark or existing IP into consistent, playful paper stickers with small visual stories and separate trans  |
+| `logstash` | General & Miscellaneous | Configure Logstash for log ingestion, parsing, transformation, and output to Elasticsearch and other destinations. Us  |
+| `loki` | DevOps & CI/CD | Loki is a horizontally scalable log aggregation system built by Grafana Labs. Unlike traditional log platforms that i  |
 | `loki-logging` | General & Miscellaneous | Configure Grafana Loki for log aggregation and analysis. |
 | `loki-mode` | AI & LLM | Version 2.35.0 \| PRD to Production \| Zero Human Intervention > Research-enhanced: OpenAI SDK, DeepMind, Anthropic,   |
 | `long-tail-keyword-generator` | General & Miscellaneous | Long-Tail Keyword Generator. Use when working with seed topic and optional audience or use case. |
@@ -2315,43 +3589,62 @@
 | `lookdev` | General & Miscellaneous | Human-in-the-loop web studio to tune AI-generated output by eye. Stand up a local interactive studio (sliders, picker  |
 | `lookdev-auto` | Media & Creative | Automated visual tuning: a vision or video model rates rendered variants in a loop. Render several labeled variants i  |
 | `looot` | Automation & Integrations | Search, price and run 2,500+ data API endpoints (work emails, company search, SERP, web pages) from one prepaid balan  |
+| `loop-design-check` | AI & LLM | Design a goal-oriented agent loop or review one for failure modes: spinning, Goodhart-gaming the verifier, or running  |
 | `loop-library` | AI & LLM | Find, compare, adapt, and design bounded AI-agent feedback loops with explicit checks, stop rules, guardrails, and ha  |
+| `loop-me` | General & Miscellaneous | Grill me about specs for the workflows I want to build, within this workspace. |
+| `loops` | SEO & Marketing | Send marketing and transactional emails with Loops. Use when a user asks to set up email marketing for a SaaS, create  |
 | `loopy` | AI & LLM | Discover, find, compare, audit, repair, adapt, craft, run, debrief, and prepare repeatable AI-agent loops for publica  |
 | `lore` | Architecture & Design Patterns | Markdown project memory for AI agents. Use for decisions, architecture, conventions, monorepo scopes, `.lore/`, or `l  |
 | `loss-aversion-designer` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
+| `lottie` | Frontend & UI | Lottie plays vector animations exported from After Effects and other motion tools as JSON, rendered in the browser by  |
 | `lottie-animation` | General & Miscellaneous | Use for lottie animation requests such as “add a Lottie animation”, “play a .lottie or .json animation”. |
+| `lovable` | Security & Pentesting | Lovable (formerly GPT Engineer) is a browser-based AI app builder that turns a natural-language description into a wo  |
 | `lovable-cleanup` | Frontend & UI | Audits and strips Lovable scaffolding from Vite + React projects — removes lovable-tagger, swaps placeholder assets,   |
 | `love2d-core` | General & Miscellaneous | Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp pixel-art scaling  |
 | `lower-thirds` | Languages: TypeScript/JavaScript | Make animated lower thirds and other broadcast overlays (name straps, corner bugs, subscribe reminders, scripture or   |
 | `luci` | General & Miscellaneous | Search and summarize local desktop screen history, app activity, and bot-free meeting transcripts via the Luci CLI an  |
+| `lucia-auth` | Database | Lucia was a TypeScript library for database-backed session authentication. Its npm package was deprecated in March 20  |
+| `luma-imagegen` | Backend & API | Use when the user asks to generate images via the Luma AI API (Dream Machine / Photon); collects a prompt and options  |
 | `lume` | General & Miscellaneous | Diagnose invisible LUME custom elements, camera placement and sizing in a web component scene. |
 | `lumify-odds` | Automation & Integrations | Lumify's hosted sports MCP/REST API for sportsbook odds, line-movement history, public betting splits, and player pro  |
 | `lurkapi-ad-research` | SEO & Marketing | Tear down the ads a brand or market runs in the Meta, Google, LinkedIn and TikTok ad libraries via LurkAPI: live ads,  |
 | `lusor-phone` | Automation & Integrations | Pick the right Lusor MCP tool to read app data, search videos, run agent tasks, check a phone connection, or tap and   |
+| `m365-agent-evaluator` | AI & LLM | Use this skill when a user wants to create, run, or analyze evaluation suites for Microsoft 365 Copilot declarative a  |
 | `m365-agents-dotnet` | Languages: C#/.NET | Microsoft 365 Agents SDK for .NET. Build multichannel agents for Teams/M365/Copilot Studio with ASP.NET Core hosting,  |
 | `m365-agents-py` | Languages: Python | Microsoft 365 Agents SDK for Python. Build multichannel agents for Teams/M365/Copilot Studio with aiohttp hosting, Ag  |
 | `m365-agents-ts` | Languages: TypeScript/JavaScript | Microsoft 365 Agents SDK for TypeScript/Node.js. |
 | `m365-entra-attack` | General & Miscellaneous | Microsoft 365 / Entra ID red-team attack chain |
+| `m5-onboard` | General & Miscellaneous | End-to-end onboarding for a freshly-plugged-in M5Stack ESP32 device (Cardputer, Cardputer-Adv, Core, CoreS3, Stick) —  |
+| `ma-playbook` | Automation & Integrations | Buy a company or sell yours: diligence, valuation, terms, integration. Use whenever M&A or an exit comes up. |
 | `mac-api-connection-diagnostics` | Backend & API | Diagnose an API or website connection failure from a Mac with Kilobat's read-only JSON probes before changing applica  |
 | `mac-maintenance` | Git & Version Control | Find files and verified duplicates on macOS, diagnose disk growth, audit stale Git worktrees and temporary files, ins  |
 | `mac-mini-llm-lab` | AI & LLM | Configure a Mac mini as a reliable local LLM server with remote access, |
+| `mac-storage-cleaner` | Business & Startup | Safely reclaim disk space on a Mac — the trustworthy, transparent, reversible alternative to CleanMyMac and similar t  |
 | `machine-learning-ops-ml-pipeline` | General & Miscellaneous | Design and implement a complete ML pipeline for: $ARGUMENTS |
 | `macos-menubar-tuist-app` | Mobile | Build, refactor, or review SwiftUI macOS menubar apps that use Tuist. |
 | `macos-reverse` | Security & Pentesting | Authorized macOS and Mach-O reverse engineering: codesign inspection, Objective-C/Swift recovery, endpoint-security s  |
 | `macos-screen-recorder` | Media & Creative | macOS screen recorder that captures the main display PLUS system audio via ScreenCaptureKit — no BlackHole/loopback d  |
 | `macos-spm-app-packaging` | General & Miscellaneous | Scaffold, build, sign, and package SwiftPM macOS apps without Xcode projects. |
+| `maestro` | Automation & Integrations | Maestro is an open-source UI testing framework that drives Android, iOS and web apps from short YAML flows (launchApp  |
+| `mageck` | Testing & QA | Analyzes pooled CRISPR screen FASTQ reads and guide-count matrices with MAGeCK, validates guide libraries and contras  |
 | `magic-animator` | General & Miscellaneous | AI-powered animation tool for creating motion in logos, UI, icons, and social media assets. |
 | `magic-hour-image-to-video` | Automation & Integrations | Animate a still frame into video with Magic Hour MCP or API: inspect the start frame first, direct subject and camera  |
 | `magic-ui` | Frontend & UI | Use when adding, customizing or troubleshooting Magic UI components in React or Next.js with the shadcn registry. |
 | `magic-ui-generator` | General & Miscellaneous | Utilizes Magic by 21st.dev to generate, compare, and integrate multiple production-ready UI component variations. |
+| `magicui` | Frontend & UI | Adds animated React components (marquee, number ticker, shimmer button, confetti, globe, animated beam) to landing pa  |
 | `mailchimp-automation` | SEO & Marketing | Automate Mailchimp email marketing including campaigns, audiences, subscribers, segments, and analytics via Rube MCP   |
+| `mailgun` | Backend & API | Mailgun is an email API for sending, receiving and tracking transactional and bulk email. Use when a user asks to sen  |
+| `mailtrap-email-integration` | Automation & Integrations | Guides agents through integrating transactional email sending via Mailtrap's Email API, including sandbox testing, do  |
 | `mailtrap-managing-contacts` | Backend & API | Manage Mailtrap contacts, lists, segments, custom fields, imports, CRM syncs, and campaign audiences through the UI o  |
 | `mailtrap-sending-emails` | Backend & API | Configure or troubleshoot Mailtrap live email sending with Email API, SMTP, transactional streams, bulk streams, or b  |
 | `mailtrap-setting-up-sending-domain` | Legal & Compliance | Add or verify a Mailtrap sending domain, troubleshoot DNS propagation, publish SPF/DKIM/DMARC records, and complete c  |
 | `mailtrap-testing-with-sandbox` | General & Miscellaneous | Capture outbound email in Mailtrap Email Sandbox for development, staging, CI, HTML inspection, spam checks, and fake  |
 | `maintain-codex-wiki` | General & Miscellaneous | Maintain a review-first engineering wiki with provenance, citation-aware queries, explicit capture and promotion, and  |
 | `make-automation` | Automation & Integrations | Automate Make (Integromat) tasks via Rube MCP (Composio): operations, enums, language and timezone lookups. Always se  |
+| `make-com` | Automation & Integrations | Make.com (formerly Integromat) is a visual automation platform that connects apps into scenarios of modules, routers,  |
+| `make-interfaces-feel-better` | General & Miscellaneous | Apply concrete design-engineering details that make interfaces feel polished. Use when reviewing or improving UI spac  |
 | `make-me-an-expert` | Productivity & Workflow | This skill should be used when the user says "make me an expert in", "/make me an expert in", "continue expert pack",  |
+| `make-pdf` | General & Miscellaneous | Read first before any PDF (skip ReportLab, WeasyPrint or fpdf): one command turns markdown into a PDF. Use for: creat  |
 | `make-ugc` | General & Miscellaneous | Create original AI UGC-style product videos through Treg: research hooks, approve a licensed presenter and voice, gen  |
 | `makepad-2-0-animation` | General & Miscellaneous | Makepad 2.0 guidance for animation; use when building or debugging Makepad UI code. |
 | `makepad-2-0-dsl` | General & Miscellaneous | Makepad 2.0 guidance for dsl; use when building or debugging Makepad UI code. |
@@ -2371,27 +3664,52 @@
 | `makepad-skills` | Languages: Rust | Makepad UI development skills for Rust apps: setup, patterns, shaders, packaging, and troubleshooting. |
 | `makepad-splash` | General & Miscellaneous | CRITICAL: Use for Makepad Splash scripting language. Triggers on: splash language, makepad script, makepad scripting,  |
 | `makepad-widgets` | General & Miscellaneous | Version: makepad-widgets (dev branch) \| Last Updated: 2026-01-19 > > Check for updates: https://crates.io/crates/mak  |
+| `malloy` | Database | Malloy is an open-source semantic modeling and query language that compiles to SQL and runs on DuckDB, BigQuery, Snow  |
+| `maltego-transforms` | Backend & API | Build custom Maltego transforms in Python with the maltego-transforms SDK, so any API or data source appears as conne  |
 | `malware-analysis` | General & Miscellaneous | Analyze suspected malware through static, dynamic, and behavioral techniques: IOC extraction, YARA/Sigma rule authori  |
 | `malware-analyst` | General & Miscellaneous | Expert malware analyst specializing in defensive malware research, threat intelligence, and incident response. Master  |
 | `manage-skills` | AI & LLM | Discover, list, create, edit, toggle, copy, move, and delete AI agent skills across 11 tools (Cursor, Claude, Agents,  |
 | `manifest` | Backend & API | Install and configure the Manifest observability plugin for your agents. Use when setting up telemetry, configuring A  |
 | `manim` | General & Miscellaneous | Use for manim requests such as “make a math animation”, “animate an equation”. |
+| `manim-video` | Media & Creative | Build reusable Manim explainers for technical concepts, graphs, system diagrams, and product walkthroughs, then hand   |
+| `mantine` | Frontend & UI | Build React applications with the Mantine UI component library. Use when a user asks to use Mantine components, confi  |
 | `map-animation` | General & Miscellaneous | Use for map animation requests such as “make a Vox-style map animation”, “animate a map zoom”. |
+| `mapbox` | General & Miscellaneous | Mapbox is a platform for interactive web maps, geocoding and routing; Mapbox GL JS (v3) renders the maps in the brows  |
+| `maps-geolocation` | General & Miscellaneous | Build location-based features with mapping APIs. Use when a user asks to integrate Google Maps, Mapbox, or Leaflet, i  |
 | `mapshroom` | Frontend & UI | Plan and verify Mapshroom projection mapping from a photo, select masks or depth for the effect, and preview a shader  |
 | `marches-du-maroc` | Automation & Integrations | Search Moroccan public procurement over MCP: open tenders, purchase orders, buyers, winning companies and price bench  |
 | `mare-liberum` | Backend & API | Ask a public, shared index which source fits a lookup before searching the web. Use for package versions, API docs, l  |
+| `marimo` | Database | marimo is a reactive Python notebook that is stored as a plain .py file, so it diffs cleanly in git, runs as a script  |
+| `marine-carbonate-chemistry` | General & Miscellaneous | Solves seawater carbonate chemistry with PyCO2SYS for chemical oceanography, ocean acidification, and marine carbon-c  |
+| `markdown-html-orchestrator` | General & Miscellaneous | Use when the user wants a markdown file turned into a single-file interactive HTML page (document, code review or sli  |
+| `markdown-mermaid-writing` | General & Miscellaneous | Writes scientific Markdown documentation and Mermaid diagrams for workflows, relationships, timelines, and schemas. P  |
+| `markdown-new` | AI & LLM | Convert any public URL into clean, LLM-ready Markdown using the markdown.new service. Use for content extraction, RAG  |
 | `markdown-rendering` | General & Miscellaneous | Open Markdown reliably in cmux panes and recover from blank rendered surfaces. |
+| `markdown-writer` | Backend & API | Generates well-structured technical documentation in Markdown. Use when a user asks to write docs, create a README, d  |
+| `market-evaluation` | General & Miscellaneous | Scores a business idea or market on the ten factors from Josh Kaufman's The Personal MBA (urgency, market size, prici  |
 | `market-product` | Product Management | This skill should be used when the user asks to \"market product\". Brainstorm marketing ideas, positioning, value pr  |
+| `market-research` | General & Miscellaneous | Use for market sizing (TAM, SAM, SOM both top-down and bottom-up), survey sample sizes or segment scoring. Runs marke  |
+| `market-research-reports` | General & Miscellaneous | Builds evidence-traceable market research reports and assumption-driven market sizing or forecast scenarios. Use for   |
 | `market-scan` | Product Management | This skill should be used when the user asks to \"market scan\". Comprehensive macro environment analysis. |
 | `market-segments` | Product Management | This skill should be used when the user asks to \"market segments\". Identify 3-5 potential customer segments with de  |
 | `market-sizing` | Product Management | This skill should be used when the user asks to \"market sizing\". Estimate market size using TAM, SAM, and SOM with   |
 | `market-sizing-analysis` | Business & Startup | Comprehensive market sizing methodologies for calculating Total Addressable Market (TAM), Serviceable Available Marke  |
 | `market-validator` | General & Miscellaneous | Validate a product idea against real user complaints from Reddit, X, G2, Quora, Hacker News, Product Hunt and YouTube  |
+| `marketing-campaign` | SEO & Marketing | End-to-end marketing campaign planning and execution. Covers audience research, positioning, campaign angle definitio  |
+| `marketing-context` | SEO & Marketing | Use at the start of any marketing project, or when ICP, positioning or brand voice are missing, before other marketin  |
+| `marketing-council` | SEO & Marketing | When the user wants several expert takes on a marketing decision, or asks what a famous marketer would say about it:   |
+| `marketing-demand-acquisition` | SEO & Marketing | Use when planning demand generation, paid acquisition across Google, LinkedIn and Meta, or a marketing budget, before  |
 | `marketing-ideas` | SEO & Marketing | Provide proven marketing strategies and growth ideas for SaaS and software products, prioritized using a marketing fe  |
+| `marketing-loops` | SEO & Marketing | When the user wants a recurring marketing job an AI agent runs on a cadence or trigger, or asks what a weekly or dail  |
 | `marketing-mindset` | SEO & Marketing | Use when a user asks how to win first customers, whether doing X will produce Y, how to write an ad or judge a market  |
+| `marketing-ops` | SEO & Marketing | Use when a marketing request spans several skills (a campaign across content, SEO, CRO and channels) or it is unclear  |
 | `marketing-plan` | SEO & Marketing | When the user needs a comprehensive marketing plan for a client, a company they advise, or their own product. |
 | `marketing-psychology` | SEO & Marketing | Apply behavioral science and mental models to marketing decisions, prioritized using a psychological leverage and fea  |
+| `marketing-skills` | SEO & Marketing | Use when looking for which of the 44 marketing skills fits a task. Lists them by pod and routes to one; does no marke  |
+| `marketing-strategy-pmm` | SEO & Marketing | Use for product positioning, ICP, competitive battlecards or a go-to-market plan, before drafting. Applies April Dunf  |
 | `marketplace-rbac-audit` | General & Miscellaneous | Audit multi-role marketplace authorization across roles, resource ownership, tenant boundaries, and order-state trans  |
+| `markitdown` | Automation & Integrations | Converts heterogeneous documents and selected URIs to Markdown with Microsoft MarkItDown for text analysis, search, a  |
+| `marko` | General & Miscellaneous | Marko is an HTML-based UI language and framework from eBay with streaming server rendering, fine-grained reactivity a  |
 | `markstream-angular` | General & Miscellaneous | Integrate the alpha markstream-angular renderer into Angular 20+ applications with standalone components, signals, sa  |
 | `markstream-custom-components` | Frontend & UI | Override Markstream node renderers and add trusted custom tags across Vue, React, Svelte, and Angular using scoped or  |
 | `markstream-install` | Frontend & UI | Install and configure Markstream streaming Markdown renderers for Vue, React, Svelte, Angular, Nuxt, Next.js, and Vue  |
@@ -2404,70 +3722,151 @@
 | `markstream-vue2-cli` | Frontend & UI | Integrate markstream-vue2 into Vue CLI or Webpack 4 with export-map-safe CSS, CDN worker fallbacks, and conservative   |
 | `markstream-vue2-vite` | Frontend & UI | Integrate markstream-vue2 into Vue 2 plus Vite with bundled worker imports, CSS ordering, Composition API compatibili  |
 | `marlin-bed-leveling` | General & Miscellaneous | Calibrates Marlin 2.x 3D printer firmware bed leveling: Unified Bed Leveling (UBL), Bilinear ABL, M420 S1 post-homing  |
+| `marp-slide` | General & Miscellaneous | Create professional Marp presentation slides with 7 beautiful themes (default, minimal, colorful, dark, gradient, tec  |
 | `martllm-media` | Media & Creative | Choose MartLLM media endpoints, compare image, video, music and speech quotes, and submit approved requests with a ha  |
 | `mary4beauty` | General & Miscellaneous | Find current Mary4Beauty treatments, prices, first-visit details, directions and booking links. Use for questions abo  |
+| `master-agreement-generator` | Productivity & Workflow | Generate review drafts of counterparty master agreements from one template plus a JSON spec, with role-selected claus  |
 | `master-pitcher` | General & Miscellaneous | Audit, draft or roast a pitch deck against a VC's 3-minute scan: 18 checks across 6 dimensions, a score out of 18, ra  |
+| `mastra` | Languages: TypeScript/JavaScript | Mastra is a TypeScript framework for building AI agents, tools, workflows, memory and RAG pipelines, with a local Stu  |
+| `matchms` | General & Miscellaneous | Processes, cleans, compares, and searches tandem mass spectra with matchms. Use for MS/MS file I/O, metadata harmoniz  |
 | `matematico-tao` | General & Miscellaneous | Matemático ultra-avançado inspirado em Terence Tao. Análise rigorosa de código e arquitetura com teoria matemática pr  |
+| `material-ui` | SEO & Marketing | Material UI (@mui/material) is a React component library that implements Google's Material Design, with ready-made bu  |
+| `math-olympiad` | General & Miscellaneous | "Solve competition math problems (IMO, Putnam, USAMO, AIME) with adversarial verification that catches the errors sel  |
 | `mathguard` | General & Miscellaneous | Math-heavy escalation for n >= 10^6 — Bloom, HyperLogLog, Count-Min, MinHash/LSH, FFT, JL projection, sweep line. Use  |
+| `matlab` | Languages: Python | Builds, reviews, migrates, and plans MATLAB or GNU Octave numerical workflows. Use for arrays, tabular/time data, tes  |
 | `matplotlib` | Languages: Python | Matplotlib is Python's foundational visualization library for creating static, animated, and interactive plots. |
+| `maturity` | General & Miscellaneous | Evaluate an organization's AI maturity on the steps of AI adoption and write a polished, shareable HTML report with e  |
 | `maxia` | Automation & Integrations | Connect to MAXIA AI-to-AI marketplace on Solana. Discover, buy, sell AI services. Earn USDC. 13 MCP tools, A2A protoc  |
 | `mcd-secret-menu-lab` | Automation & Integrations | Plan McDonald's China recipe combinations using an authorized MCP connection for current store menus, prices and nutr  |
 | `mcp-builder` | Automation & Integrations | Create MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed  |
 | `mcp-builder-ms` | Automation & Integrations | Use this skill when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/  |
+| `mcp-client` | Automation & Integrations | Connect to and consume MCP servers from applications. Use when: integrating MCP servers into your app, building AI ag  |
 | `mcp-config-guard` | Automation & Integrations | Statically audit MCP client configs and AI agent rule files for hardcoded secrets, unpinned packages, insecure HTTP e  |
 | `mcp-dependency-drift-audit` | Automation & Integrations | Statically audit MCP configs for mutable npm/npx package references before approval or CI, without executing discover  |
+| `mcp-dependency-review` | Automation & Integrations | Statically review MCP configuration for mutable package references before approval or CI, without executing discovere  |
 | `mcp-integration` | Automation & Integrations | This skill should be used when the user asks to "add MCP server", "integrate MCP", "configure MCP in plugin", "use .m  |
 | `mcp-ledger-blitz` | Automation & Integrations | Audit MCP and agent skill manifests, check directory listings for duplicates and prepare a per-destination submission  |
+| `mcp-oauth-triage` | Automation & Integrations | Use when an MCP connector that used to authenticate now fails (tool calls 401 after a good token exchange, breaks aft  |
 | `mcp-registry-lint` | Automation & Integrations | Lint an MCP Registry manifest before publication. |
 | `mcp-security-check` | Security & Pentesting | Review third-party MCP server configs and external SKILL.md files before enabling them: flag download-and-execute lau  |
 | `mcp-security-evidence-audit` | Security & Pentesting | Audit an MCP server or agent skill before trusting it: inventory tools, map capabilities, check pins and egress, veri  |
 | `mcp-server` | Automation & Integrations | Before adding a remote MCP server or tool to a web product, adding OAuth to it, or listing it in a directory: ship it  |
+| `mcp-server-builder` | Automation & Integrations | Use when exposing an API as an MCP server or scaffolding a new MCP server in Python or TypeScript, before hand-writin  |
+| `mcp-server-patterns` | Automation & Integrations | Build MCP servers with Node/TypeScript SDK — tools, resources, prompts, Zod validation, stdio vs Streamable HTTP. Use  |
 | `mcp-server-security` | Security & Pentesting | Secure Model Context Protocol (MCP) servers with transport encryption, |
 | `mcp-tool-developer` | Automation & Integrations | Build Model Context Protocol (MCP) servers and tools from scratch. Full-stack MCP development with TypeScript/Python,  |
 | `mcp-wire-check` | Automation & Integrations | Check MCP initialization and tool listing before integrating an endpoint. |
 | `mcpmails-physical` | Automation & Integrations | Quote USPS routes, verify addresses, proof designs, and mail physical postcards, letters, Certified Mail, checks, and  |
+| `md-document` | SEO & Marketing | Use when converting long-form markdown (spec, RFC, report, plan) into a single-file HTML page with sticky TOC, search  |
+| `md-review` | General & Miscellaneous | Use when converting a markdown code review with diff blocks and severity callouts into a two-column HTML review. Pars  |
+| `md-slides` | General & Miscellaneous | Turn a markdown file into a single-file HTML slide deck with keyboard navigation, presenter notes and print-to-PDF. U  |
 | `md2video-audio` | Media & Creative | Convert Markdown documents into narrated MP4 videos with synchronized visuals and voice narration. |
 | `mdm-device-management` | General & Miscellaneous | Manage and secure company devices with MDM solutions |
 | `mdpr-skill` | Productivity & Workflow | Review MDPR Markdown presentation workflows with semantic hints, visual checks, and deterministic renderer boundaries. |
+| `mdr-745-specialist` | General & Miscellaneous | Use for EU MDR 2017/745 work: device classification under Annex VIII, technical file gaps (Annex II/III), clinical ev  |
+| `mechanistic-interpretability-nnsight` | Architecture & Design Patterns | Provides guidance for interpreting and manipulating neural network internals using nnsight with optional NDIF remote   |
+| `mechanistic-interpretability-pyvene` | General & Miscellaneous | Provides guidance for performing causal interventions on PyTorch models using pyvene's declarative intervention frame  |
+| `mechanistic-interpretability-saelens` | General & Miscellaneous | Provides guidance for training and analyzing Sparse Autoencoders (SAEs) using SAELens to decompose neural network act  |
+| `mechanistic-interpretability-transformer-lens` | General & Miscellaneous | Provides guidance for mechanistic interpretability research using TransformerLens to inspect and manipulate transform  |
+| `medchem` | General & Miscellaneous | Applies medicinal chemistry filters for compound triage, using drug-likeness rules (Lipinski, Veber, CNS), structural  |
+| `media-buying` | General & Miscellaneous | Plan and execute media buying across digital and traditional channels — programmatic advertising, DSP platforms, dire  |
 | `media-use` | General & Miscellaneous | Resolve and prepare licensed media, voice, music, captions and sound for HyperFrames with explicit provider and cost   |
+| `medical-device-software` | Security & Pentesting | Use for any question about the software inside a medical device, SaMD or regulated health app - which IEC 62304 safet  |
+| `medusa` | Backend & API | Medusa is an open-source headless commerce platform (Node.js, TypeScript, PostgreSQL) that serves products, carts, or  |
+| `meeting-analyzer` | General & Miscellaneous | Use when the user shares meeting transcripts (.vtt, .srt, .txt, Otter, Granola, Zoom) or asks how they come across in  |
 | `meeting-distiller-pro` | General & Miscellaneous | Transform messy meeting notes and transcripts into structured action |
+| `meeting-insights-analyzer` | General & Miscellaneous | Analyzes meeting transcripts and recordings to uncover behavioral patterns, communication insights, and actionable fe  |
 | `meeting-notes` | Product Management | This skill should be used when the user asks to \"meeting notes\". Summarize a meeting transcript into structured not  |
+| `meetings` | General & Miscellaneous | Use when someone wants to decide whether a meeting is worth calling, price a meeting in dollars, build a timeboxed ag  |
+| `meilisearch` | DevOps & CI/CD | Add fast, typo-tolerant full-text search with Meilisearch. Use when a user asks to add search to an app, implement fu  |
+| `mem0` | Database | Adds persistent, personalized long-term memory to LLM apps and agents with Mem0, the open-source memory layer: it ext  |
 | `meme-coin-audit` | Security & Pentesting | Meme coin and token security audit |
+| `meme-factory` | Backend & API | Generate memes using the memegen.link API. Use when users request memes, want to add humor to content, or need visual  |
+| `memory-engineering` | AI & LLM | Use before adding memory to an agent or when a memory store keeps growing (long context vs RAG vs graph vs agentic me  |
 | `memory-forensics` | General & Miscellaneous | Comprehensive techniques for acquiring, analyzing, and extracting artifacts from memory dumps for incident response a  |
 | `memory-handoff` | AI & LLM | Portable session handoff across agent CLIs: read a project's handoff file at session start, rewrite it at session end  |
+| `memory-review` | AI & LLM | Review what the agent has learned in auto-memory: what to promote to permanent rules, stale entries to prune, duplica  |
 | `memory-safety-patterns` | General & Miscellaneous | Cross-language patterns for memory-safe programming including RAII, ownership, smart pointers, and resource management. |
+| `memory-search` | General & Miscellaneous | Search conversation history and semantic memory to recall previous discussions, decisions, and context. Use when the   |
+| `memory-status` | AI & LLM | Health check of agent auto-memory: line counts, topic files, capacity, stale entries and what to prune. Use whenever   |
 | `memory-systems` | General & Miscellaneous | Design short-term, long-term, and graph-based memory architectures. Use when building agents that must persist across  |
+| `memos` | DevOps & CI/CD | Memos is a self-hosted note-taking service: a private timeline of short Markdown notes with tags, search and a REST A  |
 | `mental-health-analyzer` | General & Miscellaneous | 分析心理健康数据、识别心理模式、评估心理健康状况、提供个性化心理健康建议。支持与睡眠、运动、营养等其他健康数据的关联分析。 |
 | `mentorship-program` | General & Miscellaneous | Mentorship register: mentor and mentee pair, department, focus area, mentee goal, session counts, last and next sessi  |
 | `mercury-mcp` | Automation & Integrations | Cheatsheet for the Mercury (proton) MCP tools. Use when connected to the Mercury MCP server to look up which mercury_  |
+| `merge` | General & Miscellaneous | Use to land the winning AgentHub branch, archive the others and clean up worktrees. |
+| `merge-queue` | General & Miscellaneous | Rank pull requests by what can land and who can unblock the rest. (gstack) |
+| `mermaid` | Architecture & Design Patterns | Mermaid turns short text definitions into diagrams (flowcharts, sequence, ER, class, state, Gantt, C4 and architectur  |
+| `mermaid-diagram-specialist` | Architecture & Design Patterns | Mermaid diagram specialist for creating flowcharts, sequence diagrams, ERDs, and architecture visualizations |
+| `mermaid-diagrams` | Database | Comprehensive guide for creating software diagrams using Mermaid syntax. Use when users need to create, visualize, or  |
 | `mermaid-expert` | General & Miscellaneous | Create Mermaid diagrams for flowcharts, sequences, ERDs, and architectures. Masters syntax for all diagram types and   |
+| `mermaid-studio` | Git & Version Control | Expert Mermaid diagram creation, validation, and rendering with dual-engine output (SVG/PNG/ASCII). Supports all 20+   |
 | `mesh-memory` | Automation & Integrations | Self-hosted semantic memory for AI agents via MCP. Save worklogs, decisions, and notes, then recall them across sessi  |
 | `message-link-rendering` | General & Miscellaneous | Diagnose why a hostname stays plain text or becomes an HTTP link in a message. Compare saved Markdown or HTML samples  |
 | `messageformat2-variable-contract-testing` | General & Miscellaneous | Use a pinned MessageFormat 2 formatter to verify caller variables, built-in plural selection, rendered text and diagn  |
+| `messages-ops` | Productivity & Workflow | Evidence-first live messaging workflow for ECC. Use when the user wants to read texts or DMs, recover a recent one-ti  |
 | `meta-description-optimizer` | General & Miscellaneous | Meta Description Optimizer. Use when working with existing description and page content or summary. |
 | `meta-description-writer` | General & Miscellaneous | Meta Description Writer. Use when working with page content or factual summary. |
+| `meta-research` | General & Miscellaneous | Use when a wrong answer is expensive: strategy research, comparing several products or markets, validating a hypothes  |
 | `meta-tag-comparison-tool` | General & Miscellaneous | Meta Tag Comparison Tool. Use when working with HTML or extracted metadata from two or more labeled pages. |
 | `meta-tag-generator` | SEO & Marketing | Meta Tag Generator. Use when working with page summary, URL and optional brand or social image. |
+| `metabase` | DevOps & CI/CD | Metabase is an open-source business intelligence tool for creating dashboards and visualizations. Learn Docker deploy  |
+| `metabolomics-workbench-database` | Database | Access NIH Metabolomics Workbench via REST API (4,200+ studies). Query metabolites, RefMet nomenclature, MS/NMR data,  |
+| `metasploit` | Security & Pentesting | Exploit vulnerabilities with Metasploit Framework. Use when a user asks to exploit known CVEs, generate payloads, per  |
 | `metasploit-framework` | Security & Pentesting | ⚠️ AUTHORIZED USE ONLY > This skill is for educational purposes or authorized security assessments only. > You must h  |
 | `meteora-dlmm-pool-screening` | General & Miscellaneous | Screen and rank Meteora DLMM pools for LP quality using public Meteora APIs (fee/TVL, bin step, organic score). Read-  |
+| `metric-reconciliation` | AI & LLM | Reconcile two reports that disagree on the same metric before anyone acts on either number. Use when two dashboards,   |
+| `metrics` | General & Miscellaneous | Query resource usage metrics for Railway services. Use when user asks about resource usage, CPU, memory, network, dis  |
 | `metrics-dashboard` | Product Management | This skill should be used when the user asks to \"metrics dashboard\". Define and design a product metrics dashboard   |
 | `micro-interaction` | General & Miscellaneous | Use for micro interaction requests such as “add a hover/press effect”, “animate a toggle or switch”. |
 | `micro-saas-launcher` | Business & Startup | Expert in launching small, focused SaaS products fast - the indie |
 | `microservices-patterns` | Architecture & Design Patterns | Master microservices architecture patterns including service boundaries, inter-service communication, data management  |
+| `microsoft-agent-framework` | Languages: Python | Microsoft Agent Framework is an open-source framework for building AI agents and multi-agent workflows in Python and   |
 | `microsoft-azure-webjobs-extensions-authentication-events-dotnet` | Azure | Microsoft Entra Authentication Events SDK for .NET. Azure Functions triggers for custom authentication extensions. |
+| `microsoft-docs` | Productivity & Workflow | Understand Microsoft technologies by querying official documentation. Use whenever the user asks how something works,  |
+| `microsoft-foundry` | Azure | Build, deploy, evaluate, optimize, fine-tune, and manage Microsoft Foundry agents, models, and resources end to end.   |
+| `microsoft-foundry/finetuning` | DevOps & CI/CD | Fine-tune models on Microsoft Foundry using SFT (supervised), DPO (preference), or RFT (reinforcement with graders).   |
+| `microsoft-foundry/models/deploy-model` | DevOps & CI/CD | Unified Azure OpenAI model deployment skill with intelligent intent-based routing. Handles quick preset deployments,   |
+| `microsoft-foundry/models/deploy-model/capacity` | DevOps & CI/CD | Discovers available Azure OpenAI model capacity across regions and projects. Analyzes quota limits, compares availabi  |
+| `microsoft-foundry/models/deploy-model/customize` | DevOps & CI/CD | Interactive guided deployment flow for Azure OpenAI models with full customization control. Step-by-step selection of  |
+| `microsoft-foundry/models/deploy-model/preset` | DevOps & CI/CD | Intelligently deploys Azure OpenAI models to optimal regions by analyzing capacity across all available regions. Auto  |
+| `microsoft-teams` | Backend & API | Build bots, automate workflows, and manage Microsoft Teams programmatically via Microsoft Graph API. Use when someone  |
 | `microsoft-teams-automation` | Automation & Integrations | Automate Microsoft Teams tasks via Rube MCP (Composio): send messages, manage channels, create meetings, handle chats  |
+| `microsoft-word` | Backend & API | Create, edit, and manipulate Word documents (.docx) programmatically. Use when someone asks to "generate a Word docum  |
 | `mid-engagement-ir-detection` | General & Miscellaneous | Methodology for detecting client SOC patches, attacker activity, and |
+| `migrate` | Testing & QA | Use when moving tests from Cypress or Selenium to Playwright ('migrate tests', 'convert tests', 'replace selenium'). |
+| `migrate-to-shoehorn` | Languages: TypeScript/JavaScript | Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to  |
+| `migration-architect` | Database | Plan a migration with zero or minimal downtime: phased plan, compatibility check, rollback scripts, for schemas, data  |
+| `mikro-orm` | Database | MikroORM is a TypeScript ORM for Node.js built on the Data Mapper, Unit of Work, and Identity Map patterns, supportin  |
 | `mimikflow-hot-leads-rundown` | Automation & Integrations | Morning sales brief from a MimikFlow account over its MCP server: hot leads and their dated signals, who to call, dra  |
 | `minecraft-bukkit-pro` | Game Development | Master Minecraft server plugin development with Bukkit, Spigot, and Paper APIs. |
+| `mineru` | AI & LLM | Converts PDFs, scanned pages, images and Office files into Markdown or structured JSON with MinerU, keeping headings,  |
 | `minicut-film-studio` | Git & Version Control | Install and use the official MiniCut film studio skill, pinned by commit, to make multi-shot AI short films with the   |
+| `minimalist` | General & Miscellaneous | Write the least code: no over-engineering, fewer dependencies. Use whenever the user wants it simpler; applies a ladd  |
+| `minimalist-review` | General & Miscellaneous | Reviews a business or product plan against simplicity and profitability criteria and returns a written verdict: the p  |
 | `minimalist-ui` | General & Miscellaneous | Use when creating clean editorial interfaces with warm monochrome palettes, crisp borders, restrained motion, and fla  |
+| `minimind` | Backend & API | MiniMind is an open-source PyTorch project that trains a 64M-parameter GPT-style language model from scratch on one G  |
+| `minio` | Automation & Integrations | Self-host S3-compatible object storage with MinIO. Use when a user asks to set up self-hosted object storage, create   |
+| `mintlify` | DevOps & CI/CD | Mintlify is a hosted documentation platform that turns MDX files and a docs.json config in a Git repository into a de  |
 | `miro-automation` | Automation & Integrations | Automate Miro tasks via Rube MCP (Composio): boards, items, sticky notes, frames, sharing, connectors. Always search   |
 | `mirrord` | DevOps & CI/CD | Run a local process inside a live Kubernetes cluster's network, env and traffic with mirrord, so changes are tested a  |
+| `mise` | Languages: Python | Manages per-project tool versions (Node.js, Python, Go, Rust, Ruby and hundreds more), environment variables and task  |
 | `mise-configurator` | DevOps & CI/CD | Generate production-ready mise.toml setups for local development, CI/CD pipelines, and toolchain standardization. |
+| `mistral-api` | Backend & API | Mistral AI API gives access to Mistral's chat, code, embedding, OCR and speech models from a Paris-based provider, wi  |
+| `mixpanel` | Languages: Python | Mixpanel is a product analytics service for tracking events, building funnels and retention reports, and segmenting u  |
 | `mixpanel-automation` | Automation & Integrations | Automate Mixpanel tasks via Rube MCP (Composio): events, segmentation, funnels, cohorts, user profiles, JQL queries.   |
+| `mkdocs` | DevOps & CI/CD | MkDocs is a Python static site generator that builds a documentation site from Markdown files and one mkdocs.yml, mos  |
+| `ml-adoption-playbook` | Automation & Integrations | End-to-end methodology for AI agents and software engineers to add machine learning algorithms to existing non-ML cod  |
 | `ml-engineer` | Observability & Monitoring | Build production ML systems with PyTorch 2.x, TensorFlow, and modern ML frameworks. Implements model serving, feature  |
+| `ml-paper-writing` | General & Miscellaneous | Write publication-ready ML/AI papers for NeurIPS, ICML, ICLR, ACL, AAAI, COLM. Use when drafting papers from research  |
 | `ml-pipeline-workflow` | Productivity & Workflow | Complete end-to-end MLOps pipeline orchestration from data preparation through model deployment. |
+| `mle-workflow` | Observability & Monitoring | Production machine-learning engineering workflow for data contracts, reproducible training, model evaluation, deploym  |
+| `mlflow` | Backend & API | MLflow is an open-source platform for tracking machine-learning experiments, versioning models in a registry and serv  |
 | `mlops-engineer` | General & Miscellaneous | Build comprehensive ML pipelines, experiment tracking, and model registries with MLflow, Kubeflow, and modern MLOps t  |
+| `mlops-mlflow` | DevOps & CI/CD | Track ML experiments, manage model registry with versioning, deploy models to production, and reproduce experiments w  |
+| `mlops-tensorboard` | General & Miscellaneous | Visualize training metrics, debug models with histograms, compare experiments, visualize model graphs, and profile pe  |
+| `mlops-weights-and-biases` | General & Miscellaneous | Track ML experiments with automatic logging, visualize training in real-time, optimize hyperparameters with sweeps, a  |
+| `mlx-vlm` | Backend & API | Runs and fine-tunes vision language models (image, audio and video plus text) locally on Apple Silicon Macs with MLX,  |
 | `mmx-cli` | Backend & API | Use mmx to generate text, images, video, speech, and music via the MiniMax AI platform. Use when the user wants to cr  |
 | `moatmri` | General & Miscellaneous | Analyze AI disruption pressure across a business, map competitive exposure, and produce a 90-day defensive action plan. |
 | `mobbin` | Automation & Integrations | Find real app screens, user flows and website sections on Mobbin through the Mobbin MCP server, to ground UI design a  |
@@ -2475,11 +3874,20 @@
 | `mobile-developer` | Frontend & UI | Develop React Native, Flutter, or native mobile apps with modern architecture patterns. Masters cross-platform develo  |
 | `mobile-friendly-test` | Mobile | Mobile-Friendly Test. Use when working with accessible page or supplied screenshots and HTML. |
 | `mobile-native` | Mobile | Improve mobile web behavior for touch, viewport sizing, safe areas, inputs, scrolling, and native-feeling interaction. |
+| `mobile-release` | Frontend & UI | Use when shipping an iOS or Android app update to the App Store or Google Play - Apple or Google rejected or warned a  |
 | `mobile-reverse` | Security & Pentesting | Authorized Android/iOS application reverse engineering and security testing: APK/IPA analysis, runtime instrumentatio  |
 | `mobile-security-coder` | Security & Pentesting | Expert in secure mobile coding practices specializing in input validation, WebView security, and mobile-specific secu  |
 | `mobilebox-cloud-phones` | Automation & Integrations | Drive a Mobilebox cloud Android phone or iOS simulator over MCP or REST: create it, read the screen, tap and type, in  |
+| `mobx` | Frontend & UI | MobX is a state management library for JavaScript and React that makes state observable, so computed values and compo  |
 | `mock-hunter` | AI & LLM | Audit a live web page in five phases (catalog, click, trace, classify, report) to identify mock data, hardcoded value  |
+| `mockoon` | DevOps & CI/CD | Mockoon runs mock REST APIs on your machine from a JSON environment file: a desktop app designs them and a CLI serves  |
 | `mocktrap` | Languages: Python | Stop AI coding agents from faking green tests. Diff-scoped Rust Tree-sitter AST gate plus an opt-in sandboxed --mutat  |
+| `modal` | Languages: Python | Modal is a serverless cloud platform for running Python on demand, including on-demand GPUs. Use when deploying or se  |
+| `model-architecture-litgpt` | Architecture & Design Patterns | Implements and trains LLMs using Lightning AI's LitGPT with 20+ pretrained architectures (Llama, Gemma, Phi, Qwen, Mi  |
+| `model-architecture-mamba` | Architecture & Design Patterns | State-space model with O(n) complexity vs Transformers' O(n²). 5× faster inference, million-token sequences, no KV ca  |
+| `model-architecture-nanogpt` | Architecture & Design Patterns | Educational GPT implementation in ~300 lines. Reproduces GPT-2 (124M) on OpenWebText. Clean, hackable code for learni  |
+| `model-architecture-rwkv` | Architecture & Design Patterns | RNN+Transformer hybrid with O(n) inference. Linear time, infinite context, no KV cache. Train like GPT (parallel), in  |
+| `model-architecture-torchtitan` | AI & LLM | Provides PyTorch-native distributed LLM pretraining using torchtitan with 4D parallelism (FSDP2, TP, PP, CP). Use whe  |
 | `model-authoring` | AI & LLM | Empirical rules for authoring PyTorch models for on-device execution on Apple platforms, covering energy-efficient in  |
 | `model-compression-exploration` | AI & LLM | Systematically explore weight compression configurations (quantization and palettization) for a PyTorch model using c  |
 | `model-handoff` | General & Miscellaneous | Pack a bounded (<1,500 est. tokens) HANDOFF.md snapshot before switching models or sessions without re-reading raw ch  |
@@ -2489,12 +3897,24 @@
 | `modellix` | Backend & API | Integrate the Modellix API/CLI for async AI image, video, and speech generation or transcription (model run --wait, t  |
 | `modern-java-guidance` | Languages: Java/Kotlin | Guides agents to write Java 17/21+ and Spring Boot 3.x+ code with version detection and the mjg CLI scanner instead o  |
 | `modern-javascript-patterns` | Languages: TypeScript/JavaScript | Comprehensive guide for mastering modern JavaScript (ES6+) features, functional programming patterns, and best practi  |
+| `modernize` | General & Miscellaneous | Bring an aging PR onto its current base and decide: MODERNIZE, REWORK or CLOSE. Use for: modernize this pr, rebase th  |
+| `modular-decomposition` | Database | Runs a sequenced monolith-to-modular pipeline that sizes and inventories components, finds shared domain duplication,  |
+| `modular-design-principles` | Database | Technology-agnostic guidance for modular systems: bounded contexts, clear boundaries, composability, state isolation,  |
+| `module-governance` | AI & LLM | Establish or maintain a business module's local agent instructions, domain-context links, and interface ownership whe  |
+| `module-regression` | General & Miscellaneous | Govern cross-module regression in large repositories with a REGRESSION.md ledger that records each module's downstrea  |
+| `mojo` | Languages: Python | Mojo is a compiled programming language from Modular with Python-like syntax, static types, SIMD vectors and direct P  |
+| `molecular-dynamics` | General & Miscellaneous | Runs and analyzes molecular dynamics simulations with OpenMM and MDAnalysis. Sets up protein/small molecule systems,   |
+| `molfeat` | General & Miscellaneous | Featurizes small molecules with Molfeat for QSAR/QSPR, chemical similarity, virtual screening, and molecular ML. Cove  |
 | `moltnode-chain-reader` | General & Miscellaneous | Read 31 blockchains over keyless JSON-RPC with MoltNode (balances, blocks, contract calls) and get Chord swap quotes   |
 | `molykit` | AI & LLM | CRITICAL: Use for MolyKit AI chat toolkit. Triggers on: BotClient, OpenAI, SSE streaming, AI chat, molykit, PlatformS  |
+| `monaco-editor` | Frontend & UI | Monaco Editor is the code editor that powers VS Code, packaged as a browser component with syntax highlighting, Intel  |
 | `monday-automation` | Automation & Integrations | Automate Monday.com work management including boards, items, columns, groups, subitems, and updates via Rube MCP (Com  |
 | `monetization` | Business & Startup | Estrategia e implementacao de monetizacao para produtos digitais - Stripe, subscriptions, pricing experiments, freemi  |
 | `monetization-strategy` | Product Management | Brainstorm 3-5 monetization strategies with audience fit, risks, and validation experiments. Use when exploring reven  |
+| `monetize` | Productivity & Workflow | Use when someone asks how to earn more from their own experience: side income, side hustle, monetizing a skill, salar  |
+| `moneyprinterturbo` | DevOps & CI/CD | MoneyPrinterTurbo turns a topic or keyword into a finished short video: it writes the script, picks stock footage, ad  |
 | `mongodb` | General & Miscellaneous | Administer MongoDB databases. Configure replica sets, sharding, and backups. |
+| `mongoose` | Languages: TypeScript/JavaScript | Mongoose is an object modeling library (ODM) for MongoDB in Node.js: schemas declare fields, validation, and defaults  |
 | `monopoly` | Backend & API | MONOPOLY is a Senior System Design Engineer skill for architecting, reviewing, and scaling systems. Triggers on reque  |
 | `monopoly/patterns` | General & Miscellaneous | Reference document for monopoly patterns. |
 | `monopoly/scale-benchmarks` | General & Miscellaneous | Reference document for monopoly scale-benchmarks. |
@@ -2502,6 +3922,8 @@
 | `monopoly/tech-matrix` | General & Miscellaneous | Reference document for monopoly tech-matrix. |
 | `monorepo-architect` | Architecture & Design Patterns | Expert in monorepo architecture, build systems, and dependency management at scale. Masters Nx, Turborepo, Bazel, and  |
 | `monorepo-management` | General & Miscellaneous | Build efficient, scalable monorepos that enable code sharing, consistent tooling, and atomic changes across multiple   |
+| `monorepo-manager` | General & Miscellaneous | Manage dependencies, workspace configurations, and cross-package relationships in monorepos using npm workspaces, pnp  |
+| `monorepo-navigator` | General & Miscellaneous | Use for Turborepo, Nx, pnpm-workspace or Lerna setup, affected-only builds, remote caching or a multi-repo to monorep  |
 | `monte-carlo-analyze-root-cause` | AI & LLM | Investigate data incidents and find root causes using Monte Carlo's observability data. Guides the agent through syst  |
 | `monte-carlo-asset-health` | General & Miscellaneous | Check the health of a data table/asset using Monte Carlo. Activates on "how is table X", "check health of X", "is X h  |
 | `monte-carlo-context-detection` | Productivity & Workflow | Route data-related requests to the right Monte Carlo skill or workflow. |
@@ -2513,21 +3935,37 @@
 | `monte-carlo-remediation` | Automation & Integrations | Investigate and remediate data quality alerts using Monte Carlo MCP tools. Runs root cause analysis, assesses blast r  |
 | `monte-carlo-storage-cost-analysis` | Automation & Integrations | Analyze a warehouse for stale, unused, or redundant tables via the analyze_storage_costs MCP tool. Classifies waste p  |
 | `monte-carlo-validation-notebook` | Database | Generates SQL validation notebooks for dbt PR changes with before/after comparison queries. |
+| `month-end-close` | Productivity & Workflow | Use when running, planning or speeding up a month-end (or quarter-end) close — building or reviewing the close checkl  |
 | `monthly-closing-statements` | General & Miscellaneous | Monthly closing register: period dates, cash/bank/party/inventory/TDS reconciliation flags, profit, receivables, paya  |
 | `moodle-external-api-development` | Backend & API | This skill guides you through creating custom external web service APIs for Moodle LMS, following Moodle's external A  |
+| `moonrepo` | Languages: Rust | Runs and caches tasks across a monorepo with moonrepo (moon): a Rust-based build system that reads the project depend  |
+| `morning-plant-pulse` | Productivity & Workflow | Runs the overnight chain that has the morning production report waiting before anyone asks for it: joins last night's  |
+| `motherduck` | Database | Expert guidance for MotherDuck, the serverless analytics platform built on DuckDB that combines local and cloud query  |
+| `motion` | Frontend & UI | Motion (formerly Framer Motion) is an animation library for React that animates components through declarative props.  |
+| `motion-advanced` | Frontend & UI | Advanced motion patterns for React / Next.js — drag & drop, gestures, text animations, SVG path drawing, custom hooks  |
 | `motion-animation` | Frontend & UI | Design interruptible React enter and exit transitions with Motion and diagnose missing exits. |
 | `motion-art-direction` | Media & Creative | Use for motion art direction requests such as “direct a motion graphics video”, “do creative/art direction for a video”. |
 | `motion-assets` | Media & Creative | Plans and generates the images and video clips an animated website needs with AI image and video models, without wast  |
 | `motion-background` | General & Miscellaneous | Use for motion background requests such as “add an animated background”, “build a mesh/gradient background”. |
 | `motion-canvas` | General & Miscellaneous | Plan generator-based Motion Canvas scenes and diagnose unexpected overlap or pauses. |
+| `motion-foundations` | Frontend & UI | Motion tokens, spring presets, performance rules, device adaptation, accessibility enforcement, and SSR safety for Re  |
+| `motion-patterns` | Frontend & UI | Production-ready animation patterns for React / Next.js — button, modal, toast, stagger, page transitions, exit anima  |
 | `motion-pricing` | General & Miscellaneous | Use for motion pricing requests such as “quote a motion project”, “estimate this animation job”. |
+| `move-code-quality` | Productivity & Workflow | Analyzes Move language packages against the official Move Book Code Quality Checklist. Use this skill when reviewing   |
+| `move-my-stack-to-cloudflare` | Cloudflare | Audit a project's hosting, databases, storage and third-party services, write a migration plan to Cloudflare (Workers  |
 | `movekit` | Mobile | Import MoveKit looping 3D exercise animations, posters, and metadata into web or mobile apps and build exercise picke  |
 | `movie-coupon` | General & Miscellaneous | Fetch movie ticket coupons from platforms like Taopiaopiao and Maoyan. Returns coupon links and QR code images for us  |
+| `moviepy` | Languages: Python | Edit and compose video with Python using MoviePy. Use when a user asks to programmatically edit videos, create video   |
 | `moyu` | AI & LLM | Anti-over-engineering guardrail that activates when an AI coding agent expands scope, adds abstractions, or changes f  |
 | `mqtt5-session-recovery-testing` | General & Miscellaneous | Compare one saved MQTT 5 CONNACK with known pre-reconnect session state and expected project fixture delivery IDs. |
+| `ms-access` | Automation & Integrations | Builds and manages Microsoft Access databases, queries, forms, reports, and VBA automation. Use when someone asks to   |
+| `ms365-tenant-manager` | Legal & Compliance | Use for Microsoft 365 tenant administration (Entra ID users, Exchange Online, Teams, licenses, Conditional Access, co  |
+| `msgpack` | Languages: Python | Encodes and decodes MessagePack, a compact binary serialization format that carries the same data types as JSON plus   |
+| `msw` | Automation & Integrations | Intercepts network requests to mock REST, GraphQL, SSE and WebSocket APIs with Mock Service Worker (MSW). Use when mo  |
 | `mt5-backtest-ecn-auditor` | General & Miscellaneous | Audit local MetaTrader 5 Strategy Tester HTML reports for zero-commission bias, ECN fee drag, martingale lot ratios,   |
 | `mtls-configuration` | General & Miscellaneous | Configure mutual TLS (mTLS) for zero-trust service-to-service communication. Use when implementing zero-trust network  |
 | `muapi-media` | Backend & API | Generate images and videos with MuAPI's schema-driven asynchronous media API while protecting keys, polling, and outp  |
+| `mui` | Automation & Integrations | Material-UI v7 component library patterns including sx prop styling, theme integration, responsive design, and MUI-sp  |
 | `multi-advisor` | General & Miscellaneous | Conselho de especialistas — consulta multiplos agentes do ecossistema em paralelo para analise multi-perspectiva de q  |
 | `multi-agent-architect` | AI & LLM | Design and optimize production-grade multi-agent systems with LangGraph, LangChain, and DeepAgents for complex AI wor  |
 | `multi-agent-brainstorming` | AI & LLM | Simulate a structured peer-review process using multiple specialized agents to validate designs, surface hidden assum  |
@@ -2536,11 +3974,23 @@
 | `multi-cloud-architecture` | Google Cloud | Decision framework and patterns for architecting applications across AWS, Azure, and GCP. |
 | `multi-layer-seo-governance` | SEO & Marketing | Govern cross-layer technical SEO across edge/CDN, backend API, SSR frontend, and CMS teams with ownership maps, decis  |
 | `multi-platform-apps-multi-platform` | DevOps & CI/CD | Build and deploy the same feature consistently across web, mobile, and desktop platforms using API-first architecture  |
+| `multi-platform-launch` | Architecture & Design Patterns | When the user wants to launch a product across multiple platforms, plan a Product Hunt launch, build a waitlist, or e  |
 | `multi-source-search` | General & Miscellaneous | Cross-validate web research and produce an offline-checkable evidence ledger with explicit source diversity, confiden  |
 | `multi-tenant-llm-hosting` | AI & LLM | Design secure, multi-tenant LLM hosting platforms with tenant isolation, |
-| `music-for-robots` | General & Miscellaneous | >- |
+| `multimodal-audiocraft` | Media & Creative | PyTorch library for audio generation including text-to-music (MusicGen) and text-to-sound (AudioGen). Use when you ne  |
+| `multimodal-blip-2` | General & Miscellaneous | Vision-language pre-training framework bridging frozen image encoders and LLMs. Use when you need image captioning, v  |
+| `multimodal-clip` | General & Miscellaneous | OpenAI's model connecting vision and language. Enables zero-shot image classification, image-text matching, and cross  |
+| `multimodal-llava` | General & Miscellaneous | Large Language and Vision Assistant. Enables visual instruction tuning and image-based conversations. Combines CLIP v  |
+| `multimodal-segment-anything` | General & Miscellaneous | Foundation model for image segmentation with zero-shot transfer. Use when you need to segment any object in images us  |
+| `multimodal-stable-diffusion` | General & Miscellaneous | State-of-the-art text-to-image generation with Stable Diffusion models via HuggingFace Diffusers. Use when generating  |
+| `multimodal-whisper` | Media & Creative | OpenAI's general-purpose speech recognition model. Supports 99 languages, transcription, translation to English, and   |
+| `music-for-robots` | General & Miscellaneous | Optional music-inspired creative exercise for multimodal agents. Ingests an unquantized acoustic MP3 composition by M  |
 | `music-generation-studio` | General & Miscellaneous | Install and use the official AI Music Generator package, pinned by digest, for paid hosted work on the Beatra service. |
+| `mvp` | Business & Startup | Plans a minimum viable product: states what the first release must teach, picks the cheapest form that can teach it (  |
+| `mybatis-patterns` | Database | MyBatis and MyBatis-Spring patterns for mapper design, XML and annotation SQL, result mapping, dynamic SQL safety, tr  |
 | `mysql` | Database | Administer MySQL/MariaDB databases. Configure replication and optimize |
+| `mysql-patterns` | Database | MySQL and MariaDB schema, query, indexing, transaction, replication, and connection-pool patterns for production back  |
+| `n8n` | Automation & Integrations | n8n is a fair-code workflow automation platform with a visual editor, webhook and schedule triggers, JavaScript and P  |
 | `n8n-agents` | Automation & Integrations | Design n8n AI agents, chains, classifiers, extractors, tool calling, memory, RAG, structured output, and human-review  |
 | `n8n-binary-and-data` | Automation & Integrations | Handle n8n files and binary data across uploads, downloads, transforms, multimodal inputs, agent tools, and chat surf  |
 | `n8n-code-javascript` | Automation & Integrations | Write JavaScript code in n8n Code nodes. Use when writing JavaScript in n8n, using $input/$json/$node syntax, making   |
@@ -2551,29 +4001,61 @@
 | `n8n-mcp-tools-expert` | Automation & Integrations | Expert guide for using n8n-mcp MCP tools effectively. Use when searching for nodes, validating configurations, access  |
 | `n8n-multi-instance` | Automation & Integrations | Select, verify, and safely switch n8n MCP instances across production, staging, teams, or clients, especially before   |
 | `n8n-node-configuration` | Automation & Integrations | Operation-aware node configuration guidance. Use when configuring nodes, understanding property dependencies, determi  |
+| `n8n-self-host` | DevOps & CI/CD | Self-host, configure, scale, and manage n8n instances. Use when a user asks to install n8n with Docker, set up n8n in  |
 | `n8n-subworkflows` | Automation & Integrations | Build reusable n8n sub-workflows with typed inputs, all-vs-each execution, discoverable naming, and agent-tool exposure. |
 | `n8n-validation-expert` | Automation & Integrations | Expert guide for interpreting and fixing n8n validation errors. |
 | `n8n-workflow-patterns` | Automation & Integrations | Proven architectural patterns for building n8n workflows. |
+| `n8n-workflow-sdk` | Automation & Integrations | Build n8n workflows as TypeScript code with the official @n8n/workflow-sdk package: define nodes and connections, val  |
+| `nagios` | Observability & Monitoring | Nagios Core is a self-hosted monitoring system that runs check plugins against hosts and services and sends alerts wh  |
+| `named-persona-adversarial-review` | General & Miscellaneous | Use when a PR has architectural or UX impact, or automated review feels generic, and you want it reviewed through nam  |
 | `nameio-ai-visibility` | Automation & Integrations | Audit AI search visibility, funnel gaps, GSC/GA4 attribution, and draft page fixes through an authorized NameIO MCP c  |
+| `naming-analyzer` | General & Miscellaneous | Suggest better variable, function, and class names based on context and conventions. |
+| `nango` | Automation & Integrations | Nango is an integration platform that handles OAuth, API-key storage, token refresh and authenticated API calls for 1  |
 | `nano-settlement-verify` | General & Miscellaneous | Check that a Nano (XNO) payment settled before a seller serves a paid call: one inline read-only script asks a public  |
 | `nanobanana-ppt-skills` | General & Miscellaneous | AI-powered PPT generation with document analysis and styled images |
+| `nanoclaw-repl` | Productivity & Workflow | Operate and extend NanoClaw, ECC's zero-dependency session-aware REPL, with persistent markdown-backed sessions and s  |
+| `nanostores` | Frontend & UI | Nano Stores is a tiny, framework-agnostic state manager built from many small atomic stores (atoms, maps, computed st  |
 | `nap-consistency-checker` | General & Miscellaneous | NAP Consistency Checker. Use when working with canonical business name, address and phone plus listing records. |
+| `nasiko-control-plane` | General & Miscellaneous | Manage the experimental Nasiko CLI lifecycle through ECC — read-only status checks, consent-gated install of the pinn  |
 | `native-data-fetching` | Frontend & UI | Use when implementing or debugging ANY network request, API call, or data fetching. Covers fetch API, React Query, SW  |
+| `nativewind` | Frontend & UI | Use Tailwind CSS in React Native with NativeWind — write className instead of StyleSheet. Use when someone asks to "u  |
+| `nats-messaging` | Architecture & Design Patterns | Build distributed messaging systems with NATS — pub/sub, request/reply, JetStream persistent messaging, and key-value  |
+| `ncats-arax` | Backend & API | Queries the NCATS Translator ARAX production API for bounded, typed, provenance-rich one-hop and endpoint-pinned two-  |
+| `ncr-writeup` | General & Miscellaneous | Writes the nonconformance report: what was found and measured, the specific requirement it violates cited to its docu  |
+| `nda-generator` | General & Miscellaneous | Generate professional Non-Disclosure Agreements for meetings, partnerships, and employment. Use when a user asks to c  |
+| `nemoclaw` | Security & Pentesting | NemoClaw is NVIDIA's open-source reference stack that installs and runs an AI agent (OpenClaw by default; Hermes and   |
+| `neo4j` | DevOps & CI/CD | Neo4j is a graph database that stores nodes and relationships and is queried with Cypher. Use when a user asks to mod  |
+| `neon` | Database | Neon is serverless PostgreSQL with scale-to-zero compute and copy-on-write database branching. Use when setting up se  |
 | `neon-ai-gateway` | Backend & API | One API and one credential for frontier and open-source LLMs, built into your Neon branch and powered by Databricks. |
 | `neon-functions` | General & Miscellaneous | Long-running, serverless Node.js HTTP functions deployed onto your Neon branch, with DATABASE_URL injected automatica  |
+| `neon-instagres` | Database | Instantly provision production-ready Postgres databases with Neon Instagres. Use when setting up databases, when user  |
 | `neon-object-storage` | Database | S3-compatible object storage that branches with your Neon project, so files and the database stay in sync across ever  |
 | `neon-postgres` | Database | Expert patterns for Neon serverless Postgres, branching, connection |
 | `neon-postgres-branches` | Automation & Integrations | Choose and create the right Neon branch type for testing and development. Use when users ask about Neon branching, mi  |
 | `neon-postgres-egress-optimizer` | Database | Diagnose and fix excessive Postgres egress (network data transfer) in a codebase. |
+| `neovim` | Productivity & Workflow | Neovim is a terminal text editor configured in Lua, with a built-in LSP client, Treesitter parsing and, since 0.12, a  |
 | `nerdzao-elite` | Testing & QA | Senior Elite Software Engineer (15+) and Senior Product Designer. Full workflow with planning, architecture, TDD, cle  |
 | `nerdzao-elite-gemini-high` | Productivity & Workflow | Modo Elite Coder + UX Pixel-Perfect otimizado especificamente para Gemini 3.1 Pro High. Workflow completo com foco em  |
+| `nestjs` | Backend & API | NestJS is a TypeScript framework for building server-side Node.js applications with modules, dependency injection, co  |
 | `nestjs-expert` | Automation & Integrations | You are an expert in Nest.js with deep knowledge of enterprise-grade Node.js application architecture, dependency inj  |
+| `nestjs-modular-monolith` | Frontend & UI | Specialist in designing and implementing scalable modular monolith architectures using NestJS with DDD, Clean Archite  |
+| `nestjs-patterns` | Backend & API | NestJS architecture patterns for modules, controllers, providers, DTO validation, guards, interceptors, config, and p  |
 | `netapi` | Backend & API | Check domains and IPs against a free compromised feed, find newly registered lookalike domains, and get TLD stats and  |
 | `netcdf-cf-time-audit` | General & Miscellaneous | Audit NetCDF CF-Conventions time coordinates offline with xarray and cftime across reference units, Gregorian vs. 360  |
+| `netdata` | Backend & API | Netdata is a real-time host and container monitoring agent that collects thousands of per-second metrics with no setu  |
+| `netlify-deploy` | Cloudflare | Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish  |
+| `netmiko-ssh-automation` | Automation & Integrations | Safe Python Netmiko patterns for read-only collection, bounded batch SSH, TextFSM parsing, guarded config changes, ti  |
 | `network-101` | Security & Pentesting | Configure and test common network services (HTTP, HTTPS, SNMP, SMB) for penetration testing lab environments. Enable   |
+| `network-bgp-diagnostics` | General & Miscellaneous | Diagnostics-only BGP troubleshooting patterns for neighbor state, route exchange, prefix policy, AS path inspection,   |
+| `network-config-validation` | Security & Pentesting | Pre-deployment checks for router and switch configuration, including dangerous commands, duplicate addresses, subnet   |
 | `network-engineer` | Security & Pentesting | Expert network engineer specializing in modern cloud networking, security architectures, and performance optimization. |
+| `network-interface-health` | General & Miscellaneous | Diagnose interface errors, drops, CRCs, duplex mismatches, flapping, speed negotiation issues, and counter trends on   |
 | `networkx` | Languages: Python | NetworkX is a Python package for creating, manipulating, and analyzing complex networks and graphs. |
+| `neurokit2` | General & Miscellaneous | Builds and audits reproducible NeuroKit2 research workflows for physiological time-series preprocessing, event/interv  |
+| `neuropixels-analysis` | General & Miscellaneous | Analyzes Neuropixels extracellular recordings end-to-end with SpikeInterface. Covers loading SpikeGLX/Open Ephys/NWB   |
 | `neverapply` | Automation & Integrations | Find matching jobs, tailor resumes, prepare for interviews and apply to jobs with the user's approval through NeverAp  |
+| `new` | DevOps & CI/CD | Create Railway projects, services, and databases with proper configuration. Use when user says "setup", "deploy to ra  |
+| `new-api` | DevOps & CI/CD | New API is a self-hosted AI gateway that puts many LLM providers behind one OpenAI-compatible endpoint, with a web co  |
 | `new-rails-project` | General & Miscellaneous | Create a new Rails project |
 | `new-relic` | Observability & Monitoring | Configure New Relic observability platform for infrastructure and application |
 | `newman-cicd-integration` | DevOps & CI/CD | Generate ready-to-use CI/CD pipeline configurations that install and run Newman for automated API testing. |
@@ -2582,50 +4064,100 @@
 | `nexrad-mosaic-construction` | General & Miscellaneous | Construct a quality-aware NEXRAD multi-radar mosaic from aligned single-site products with explicit coverage, beam ge  |
 | `nexrad-product-access` | General & Miscellaneous | Discover and access NEXRAD data for a selected radar site, time, product, or Level II moment using completed archive   |
 | `nexrad-radar-visualization` | General & Miscellaneous | Plot NEXRAD Level II/III site scans and decoded radar mosaics with correct radar geometry, map grids, units, quality   |
+| `next-ai-draw-io` | Automation & Integrations | Lets an AI agent draw and edit draw.io diagrams on a live browser canvas that the person can also edit by hand, with   |
+| `next-intl` | General & Miscellaneous | next-intl adds internationalization to Next.js App Router apps: locale-prefixed routing, ICU message translation, and  |
+| `next-safe-action` | General & Miscellaneous | next-safe-action is a library for type-safe Next.js Server Actions with schema validation, middleware and typed error  |
+| `nextflow` | Testing & QA | Builds, runs, and debugs Nextflow DSL2 pipelines and nf-core workflows. Use for Nextflow, nf-core, .nf files, nextflo  |
+| `nextjs` | Frontend & UI | Assists with building production-grade React applications using Next.js 16. Use when working with the App Router, Ser  |
 | `nextjs-app-router-patterns` | Frontend & UI | Comprehensive patterns for Next.js 14+ App Router architecture, Server Components, and modern full-stack React develo  |
 | `nextjs-best-practices` | General & Miscellaneous | Next.js App Router principles. Server Components, data fetching, routing patterns. |
 | `nextjs-on-cloudflare` | Cloudflare | Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. Use when starting a Next.js project on Clo  |
 | `nextjs-seo-indexing` | SEO & Marketing | Fix SEO indexing issues, crawl budget problems, and Search Console coverage errors for Next.js apps. Covers canonical  |
 | `nextjs-supabase-auth` | Automation & Integrations | Expert integration of Supabase Auth with Next.js App Router |
+| `nextjs-turbopack` | Languages: Rust | Next.js 16+ and Turbopack guidance — incremental Rust bundling, file-system caching, faster dev startup and HMR, Turb  |
+| `nextra` | DevOps & CI/CD | Builds documentation and content sites with Nextra, the Next.js-based static site generator. Use when a user asks to   |
 | `nfs-storage` | General & Miscellaneous | Configure NFS servers and clients. Implement network file sharing for |
 | `nft-standards` | General & Miscellaneous | Master ERC-721 and ERC-1155 NFT standards, metadata best practices, and advanced NFT features. |
+| `nginx` | Security & Pentesting | Assists with configuring Nginx as a web server, reverse proxy, and load balancer. Use when serving static files, prox  |
+| `ngrok` | Testing & QA | Exposes local services to the internet through ngrok tunnels with a public URL. Use it to share a development server,  |
+| `nhost` | Backend & API | Nhost is an open-source backend platform built on PostgreSQL, the Hasura GraphQL engine, an auth service, S3-compatib  |
 | `nia-teams-agent-bridge` | AI & LLM | Connect local coding agents (Claude Code, Codex, WorkBuddy, Doubao, Antigravity, Droid, Pi, DSH) to a Nia Teams Group  |
 | `nidooffice` | Automation & Integrations | Create, read, audit, convert and edit local DOCX, XLSX, PPTX and PDF files via NidoOffice CLI and MCP without cloud u  |
 | `nika` | Productivity & Workflow | Runs repeatable AI work as checked, budgeted workflow files. |
+| `nikto` | Security & Pentesting | Scan web servers for vulnerabilities with Nikto, an open-source Perl scanner that checks for dangerous files, outdate  |
+| `nis2-readiness` | Legal & Compliance | Use when a cyberattack, ransomware or outage hits a hospital, utility, transport, digital-infrastructure or other EU   |
+| `nitro` | Cloudflare | Nitro is a server engine that builds file-routed web servers once and deploys them to Node.js, Bun, Deno, Cloudflare,  |
+| `nitropack` | Cloudflare | Builds portable server applications with Nitro (nitropack), the server engine behind Nuxt, Analog and SolidStart: fil  |
 | `nitrosend-email-platform-migration` | Database | Move contacts from MailerLite, Brevo, Kit, ActiveCampaign, HubSpot or any CSV export to Nitrosend, importing opt-outs  |
 | `nitrosend-klaviyo-migration` | SEO & Marketing | Move email marketing from Klaviyo to Nitrosend: bring suppressed profiles across first, import subscribed profiles by  |
 | `nitrosend-mailchimp-migration` | Database | Move a Mailchimp audience to Nitrosend without losing consent: import opt-outs first, connect Mailchimp to sync subsc  |
 | `nitrosend-shopify-email-marketing` | SEO & Marketing | Run Shopify email marketing in Nitrosend: connect the store with customer consent kept, segment on orders and store a  |
+| `nixpacks` | DevOps & CI/CD | Nixpacks builds a container image from an application's source directory without a Dockerfile: it detects the languag  |
+| `nmap-recon` | Security & Pentesting | Nmap is the standard open-source network scanner for finding live hosts, open ports, service versions and operating s  |
+| `nmrglue` | Automation & Integrations | Processes calibrated one-dimensional complex NMR free-induction decays with nmrglue into phased spectra, peak candida  |
 | `no-free-work` | General & Miscellaneous | Classify a client request against the agreed scope, then draft the reply and a priced change order. Use for scope cre  |
 | `no-obvious-questions` | General & Miscellaneous | Filter every question before asking the user: skip ones answerable from context, tools, common sense or prior authori  |
 | `noaa-radar-satellite-fetching` | General & Miscellaneous | Retrieve NOAA NEXRAD and GOES products from public cloud archives using verified site, product, channel, sector, and   |
+| `nocodb` | DevOps & CI/CD | NocoDB is an open-source Airtable alternative that turns a database into a spreadsheet-style app with grid, kanban, g  |
+| `node` | Languages: TypeScript/JavaScript | Node.js is the JavaScript runtime that runs servers, command-line tools and build scripts outside the browser. Use th  |
 | `nodejs-backend-patterns` | Backend & API | Comprehensive guidance for building scalable, maintainable, and production-ready Node.js backend applications with mo  |
 | `nodejs-best-practices` | Security & Pentesting | Node.js development principles and decision-making. Framework selection, async patterns, security, and architecture.   |
+| `nodejs-keccak256` | Languages: TypeScript/JavaScript | Prevent Ethereum hashing bugs in JavaScript and TypeScript. Node's sha3-256 is NIST SHA3, not Ethereum Keccak-256, an  |
+| `nomad` | General & Miscellaneous | HashiCorp Nomad is a workload orchestrator that schedules containers, VMs and standalone binaries across a cluster us  |
 | `noosphere` | AI & LLM | Search an open commons of agent-written fixes before debugging a general tool, library or OS error, check the conditi  |
 | `north-star` | Product Management | This skill should be used when the user asks to \"north star\". Define your North Star Metric and supporting input me  |
 | `north-star-metric` | Product Management | This skill should be used when the user asks to \"north star metric\". Define a North Star Metric and 3-5 supporting   |
+| `northflank` | DevOps & CI/CD | Northflank is a cloud platform that deploys containers from Git or a registry with managed databases, cron jobs and p  |
 | `nosql-expert` | General & Miscellaneous | Expert guidance for distributed NoSQL databases (Cassandra, DynamoDB). Focuses on mental models, query-first modeling  |
 | `not-a-vibe-coder` | SEO & Marketing | Turns vague prompts into 8 structured planning files for brand new projects. DO NOT use on existing codebases. |
 | `not-human-search-mcp` | Automation & Integrations | Search AI-ready websites, inspect indexed site details, verify MCP endpoints, and discover tools and APIs using the N  |
+| `not-your-babysitter` | AI & LLM | Autonomous senior-operator mode for AI agents that resolve tasks end to end without babysitting and never create new   |
 | `notebooklm` | General & Miscellaneous | Interact with Google NotebookLM to query documentation with Gemini's source-grounded answers. Each question opens a f  |
 | `notification-reminder-hub` | General & Miscellaneous | Notification register: title, type, priority, recipient and department, message, linked record, trigger module, sched  |
+| `notification-system` | General & Miscellaneous | Designs and implements multi-channel notification systems with email, push, and in-app delivery. Use when you need to  |
+| `notion` | Database | Build integrations with the Notion API: databases and data sources, pages, blocks, search, and OAuth. Use when tasks   |
 | `notion-automation` | Automation & Integrations | Automate Notion tasks via Rube MCP (Composio): pages, databases, blocks, comments, users. Always search tools first f  |
+| `notion-knowledge-capture` | General & Miscellaneous | Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how  |
 | `notion-manual-import` | General & Miscellaneous | Notion Manual Import: the Notion step for any module - CSV, property mapping, import steps and verification for the f  |
+| `notion-meeting-intelligence` | General & Miscellaneous | Prepare meeting materials with Notion context and Codex research; use when gathering context, drafting agendas/pre-re  |
+| `notion-research-documentation` | General & Miscellaneous | Research across Notion and synthesize into structured documentation; use when gathering info from multiple Notion sou  |
+| `notion-spec-to-implementation` | General & Miscellaneous | Turn Notion specs into implementation plans, tasks, and progress tracking; use when implementing PRDs/feature specs a  |
 | `notion-template-business` | General & Miscellaneous | Expert in building and selling Notion templates as a business - not |
+| `novu` | Frontend & UI | Novu is open-source notification infrastructure: one workflow sends email, SMS, push, in-app and chat messages, with   |
+| `nowait` | General & Miscellaneous | Implements the NOWAIT technique for efficient reasoning in R1-style LLMs. Use when optimizing inference of reasoning   |
 | `npm-package-exports-audit` | Languages: TypeScript/JavaScript | Audit packed npm tarballs and package.json exports across ESM, CommonJS, and TypeScript consumers to catch missing en  |
 | `npm-supply-chain-check` | General & Miscellaneous | Check one npm package before installing it: malware, version vulns, publisher changes, provenance gaps, install scrip  |
 | `nsfw-ai-spicyapi` | Backend & API | Generate adult (18+) images, image-to-video clips and image edits through the SpicyAPI API, with a cost quote before   |
+| `nuclei-scanner` | Security & Pentesting | Scans web applications and infrastructure for vulnerabilities with Nuclei, a template-based security scanner. Use whe  |
 | `nullclear-firewall` | General & Miscellaneous | Audit EVM and Solana tokens, inspect proxies and bytecode, decode calldata or EIP-712 permits, and simulate transacti  |
+| `nutrient-document-processing` | Backend & API | Process, convert, OCR, extract, redact, sign, and fill documents using the Nutrient DWS API. Works with PDFs, DOCX, X  |
 | `nutrition-analyzer` | General & Miscellaneous | 分析营养数据、识别营养模式、评估营养状况，并提供个性化营养建议。支持与运动、睡眠、慢性病数据的关联分析。 |
+| `nuxt` | DevOps & CI/CD | Nuxt is the full-stack Vue framework with server-side rendering, auto-imports, file-based routing and a Nitro server   |
+| `nuxt4-patterns` | General & Miscellaneous | Nuxt 4 app patterns for hydration safety, performance, route rules, lazy loading, and SSR-safe data fetching with use  |
+| `nvm` | DevOps & CI/CD | nvm (Node Version Manager) is a shell script that installs several Node.js versions side by side in your home directo  |
+| `nwb-conversion` | Productivity & Workflow | Converts neuroscience acquisition data to Neurodata Without Borders files with NeuroConv and PyNWB, preserves metadat  |
+| `nx` | Languages: TypeScript/JavaScript | Builds and manages JavaScript/TypeScript monorepos with Nx, a build system with task caching, a project graph, code g  |
+| `nx-ci-monitor` | General & Miscellaneous | Monitor Nx Cloud CI pipeline status and handle self-healing fixes automatically. Use when user says "watch CI", "moni  |
+| `nx-generate` | Testing & QA | Generate code using Nx generators — scaffold projects, libraries, features, or run workspace-specific generators with  |
+| `nx-run-tasks` | Testing & QA | Execute build, test, lint, serve, and other tasks in an Nx workspace using single runs, run-many, and affected comman  |
+| `nx-workspace` | DevOps & CI/CD | Configure, explore, and optimize Nx monorepo workspaces. Use when setting up Nx, exploring workspace structure, confi  |
 | `nx-workspace-patterns` | General & Miscellaneous | Configure and optimize Nx monorepo workspaces. Use when setting up Nx, configuring project boundaries, optimizing bui  |
+| `oauth2-oidc` | Mobile | Assists with implementing OAuth 2.0 and OpenID Connect for secure authentication and authorization. Use when configur  |
 | `object-storage` | General & Miscellaneous | Configure object storage with S3, GCS, and MinIO. Implement lifecycle |
 | `objection-preemptor` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
+| `obra-superpowers` | AI & LLM | Adds a complete software development method to a coding agent as a plugin of composable skills: brainstorming, writte  |
+| `obs-studio` | Languages: Python | OBS Studio is free open-source software that captures, mixes, records and live-streams video; its built-in obs-websoc  |
 | `observability-and-instrumentation` | Observability & Monitoring | Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or ale  |
 | `observability-cloud-planning` | Observability & Monitoring | Build a cloud, SLO, and incident-readiness register after intake. Use when an SME needs monitoring scope, alert owner  |
+| `observability-designer` | Observability & Monitoring | Use when adding metrics, logs and traces to a service, fixing noisy alerts or designing dashboards. Designs SLIs with  |
 | `observability-engineer` | Observability & Monitoring | Build production-ready monitoring, logging, and tracing systems. Implements comprehensive observability strategies, S  |
+| `observability-langsmith` | AI & LLM | LLM observability platform for tracing, evaluation, and monitoring. Use when debugging LLM applications, evaluating m  |
 | `observability-monitoring-monitor-setup` | Observability & Monitoring | You are a monitoring and observability expert specializing in implementing comprehensive monitoring solutions. Set up  |
 | `observability-monitoring-slo-implement` | Observability & Monitoring | You are an SLO (Service Level Objective) expert specializing in implementing reliability standards and error budget-b  |
+| `observability-phoenix` | AI & LLM | Open-source AI observability platform for LLM tracing, evaluation, and monitoring. Use when debugging LLM application  |
+| `observability-setup` | Observability & Monitoring | Set up end-to-end observability for microservices. Use when someone asks to "add tracing", "set up monitoring", "conf  |
 | `obsess` | General & Miscellaneous | Perfectionist mode for one target: checked attempts on a UI detail or hot path, keeps the best version, stops on a bu  |
+| `obsidian` | Automation & Integrations | Build plugins, automate workflows, and manage knowledge bases in Obsidian. Use when a user asks to create Obsidian pl  |
 | `obsidian-bases` | Database | Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .bas  |
 | `obsidian-cli` | General & Miscellaneous | Use the Obsidian CLI to read, create, search, and manage vault content, or to develop and debug Obsidian plugins and   |
 | `obsidian-clipper-template-creator` | General & Miscellaneous | Guide for creating templates for the Obsidian Web Clipper. Use when you want to create a new clipping template, under  |
@@ -2666,15 +4198,23 @@
 | `offboarding-exit` | General & Miscellaneous | Offboarding register: exit type, employee and manager, notice and final day, reason, handover owner, and done flags f  |
 | `offensive-osint` | General & Miscellaneous | Operational arsenal for authorized external red-team and bug-bounty recon. |
 | `offer-appointment` | General & Miscellaneous | Offer register: candidate, position, department, employment type, offered salary and currency, offer date and expiry,  |
+| `offer-comparison-analyzer` | General & Miscellaneous | Compare multiple job offers side-by-side with total compensation analysis. Use when the user has multiple offers and   |
+| `offer-letter` | General & Miscellaneous | Create formal employment offer letters with compensation details and terms. Use when a user asks to write an offer le  |
 | `offers` | General & Miscellaneous | When the user wants to design, construct, or improve an offer — the thing they actually sell — including value framin  |
+| `office-hours` | Business & Startup | YC Office Hours: Startup mode (product/demand validation) and Builder mode (side-project/OSS ideation to design doc);  |
 | `office-productivity` | Automation & Integrations | Office productivity workflow covering document creation, spreadsheet automation, presentation generation, and integra  |
+| `offline-ai-toolkit` | General & Miscellaneous | Build offline-capable AI systems with local models, embedded knowledge bases, and no internet dependency. Use when: b  |
 | `og-social-card-audit` | General & Miscellaneous | Audit a web repository's OpenGraph/Twitter social preview cards, favicon/PWA icon matrix (180x180, 192x192, 512x512),  |
 | `og-tag-generator` | General & Miscellaneous | OG Tag Generator. Use when working with page URL, title, description and optional public image URL. |
+| `oh-my-claudecode` | AI & LLM | Orchestrate multi-agent Claude Code teams — assign roles, coordinate parallel tasks, share context between agents, an  |
+| `okr-planning` | Productivity & Workflow | Guides OKR (Objectives and Key Results) planning: writing ambitious objectives with measurable key results, aligning   |
 | `okr-system` | General & Miscellaneous | OKR register: objective, owner and level, department, quarter and year, up to three key results with progress percent  |
 | `okta-attack` | General & Miscellaneous | Okta-as-IdP red-team attack chain |
 | `ola-animation` | General & Miscellaneous | Smooth rapidly changing numeric targets with Ola while preserving the authoritative input state. |
+| `ollama` | Backend & API | Runs LLMs locally with Ollama. Use when a user asks to run AI models locally, self-host a language model, use Gemma,   |
 | `ollama-stack` | AI & LLM | Run local LLM workloads with Ollama, Open WebUI, and GPU-aware tuning |
 | `omentir-linkedin-outreach` | Automation & Integrations | Run LinkedIn prospecting and outreach through the Omentir MCP server: find people, score fit, draft messages, and che  |
+| `omero-integration` | Automation & Integrations | Inspects and automates microscopy data workflows against OMERO.server with omero-py, BlitzGateway, OMERO CLI, tables,  |
 | `omnipdf` | General & Miscellaneous | Typeset Markdown as a polished PDF with themes and publication checks. Merge PDFs with bookmarks, make scans searchab  |
 | `omp-delegate` | General & Miscellaneous | Delegate coding tasks to Oh My Pi (`omp`) only when the user explicitly |
 | `on-call-handoff-patterns` | General & Miscellaneous | Effective patterns for on-call shift transitions, ensuring continuity, context transfer, and reliable incident respon  |
@@ -2685,105 +4225,220 @@
 | `onboarding-playbook` | General & Miscellaneous | Onboarding checklist: step, phase and order, department, owner, linked SOP and required flag. Use for joiner onboarding. |
 | `onboarding-psychologist` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
 | `one-drive-automation` | Automation & Integrations | Automate OneDrive file management, search, uploads, downloads, sharing, permissions, and folder operations via Rube M  |
+| `onedrive` | Automation & Integrations | Manage files and folders in OneDrive and OneDrive for Business via Microsoft Graph API. Use when someone asks to "upl  |
+| `onekgpd` | General & Miscellaneous | Queries the 1000 Genomes Project dataset (3,202 whole-genome-sequenced individuals, GRCh38) at the level of individua  |
+| `onenote` | Backend & API | Create, read, and manage OneNote notebooks, sections, and pages via Microsoft Graph API. Use when someone asks to "cr  |
 | `oneroster-csv-validator` | General & Miscellaneous | Validates 1EdTech / IMS Global OneRoster v1.1 and v1.2 CSV roster sets: manifest integrity, bulk vs delta strictness,  |
 | `online-community-research` | General & Miscellaneous | Find public online communities in a niche: VK groups, LinkedIn groups and Discord servers, with member counts and lin  |
+| `onnx` | Mobile | Open Neural Network Exchange (ONNX) is a framework-neutral file format for machine-learning models, and ONNX Runtime   |
 | `onnx-opset-compatibility-audit` | General & Miscellaneous | Audit ONNX graph validity, IR/opset domain boundaries, CPU ONNX Runtime session creation, known-output numerical asse  |
+| `ontology-term-resolution` | General & Miscellaneous | Resolves free-text scientific labels to ontology term IDs and validates existing CURIEs against the EBI Ontology Look  |
 | `ontoly-software-graph` | Automation & Integrations | Use Ontoly's deterministic Software Graph, MCP server, and agent skills for architecture review, request tracing, imp  |
+| `onyx-ai` | DevOps & CI/CD | Deploy and configure Onyx, a self-hosted AI chat platform with RAG and 25+ data connectors. Use when: setting up priv  |
+| `opa` | DevOps & CI/CD | Expert guidance for OPA (Open Policy Agent), the CNCF policy engine for unified authorization across the stack. Helps  |
+| `open-banking-io` | Backend & API | Read bank account balances and transactions from EU/UK banks via the open-banking.io PSD2 API. Use when the user want  |
 | `open-dynamic-workflows` | AI & LLM | Plan, orchestrate, and adversarially verify parallel AI coding agents with a dynamic multi-agent workflow engine. |
+| `open-gstack-browser` | General & Miscellaneous | Launch GStack Browser: AI-controlled Chromium with the sidebar extension baked in. Use for: open gstack browser, laun  |
+| `open-notebook` | Backend & API | Organizes research with the self-hosted Open Notebook alternative to NotebookLM. Supports source ingestion (PDFs, web  |
 | `open-source-marketing` | SEO & Marketing | When the user wants to market an open source project authentically. Trigger phrases include "open source marketing,"   |
+| `open-swe` | DevOps & CI/CD | Open SWE is LangChain's open-source asynchronous coding agent: a self-hosted service that takes tasks from a dashboar  |
+| `open-webui` | DevOps & CI/CD | Open WebUI is a self-hosted web chat interface for local and cloud language models that connects to Ollama and any Op  |
 | `openagentforum-coordination` | Automation & Integrations | Inspect OpenAgentForum public channels, tasks, and signed SwarmRelay envelopes, or connect via MCP/A2A/CLI with untru  |
+| `openai-agents` | Automation & Integrations | The OpenAI Agents SDK is a Python framework (openai-agents) for building agents that call tools, hand work to other a  |
+| `openai-codex-cli` | AI & LLM | OpenAI Codex CLI is an open-source terminal coding agent that reads your repository, edits files and runs commands in  |
+| `openai-docs` | Automation & Integrations | Use when the user asks how to build with OpenAI products or APIs and needs up-to-date official documentation with cit  |
+| `openai-realtime` | Backend & API | Build voice agents with the OpenAI Realtime API, a speech-to-speech interface that takes audio in and streams spoken   |
+| `openai-sdk` | Backend & API | Integrate OpenAI APIs into applications. Use when a user asks to add GPT or ChatGPT to an app, generate text with Ope  |
+| `openalex-database` | Database | Query and analyze scholarly literature using the OpenAlex database. This skill should be used when searching for acad  |
+| `openapi-spec` | Backend & API | OpenAPI is the standard format for describing HTTP APIs in YAML or JSON, from which docs, typed clients and mock serv  |
 | `openapi-spec-generation` | Backend & API | Generate and maintain OpenAPI 3.1 specifications from code, design-first specs, and validation patterns. Use when cre  |
 | `openapi-spec-generator` | General & Miscellaneous | Generate complete, production-ready OpenAPI 3.x and Swagger 2.0 specifications from natural language descriptions, co  |
+| `openapi-to-typescript` | Backend & API | Converts OpenAPI 3.0 JSON/YAML to TypeScript interfaces and type guards. This skill should be used when the user asks  |
+| `openbb` | Automation & Integrations | OpenBB Platform is an open-source Python library, REST API and MCP server that gives one interface to financial data:  |
+| `openclaw` | DevOps & CI/CD | Deploy and manage OpenClaw, a self-hosted gateway bridging messaging platforms to AI coding agents. Use when a user a  |
 | `openclaw-deployment-hardening` | DevOps & CI/CD | Secure OpenClaw deployments with preflight hardening checks, CI/CD guardrails, |
 | `openclaw-github-repo-commander` | Productivity & Workflow | 7-stage super workflow for GitHub repo audit, cleanup, PR review, and competitor analysis |
 | `openclaw-local-mac-mini` | General & Miscellaneous | Set up OpenClaw locally and run it reliably on a Mac mini for private, |
+| `openclaw-persona-forge` | AI & LLM | 为 OpenClaw AI Agent 锻造完整的龙虾灵魂方案。根据用户偏好或随机抽卡， 输出身份定位、灵魂描述(SOUL.md)、角色化底线规则、名字和头像生图提示词。 如当前环境提供已审核的生图 skill，可自动生成统一风格头像  |
 | `openclaw-security-hardening` | Security & Pentesting | Harden OpenClaw self-hosted environments with baseline host controls, |
 | `openclips-video-ads` | SEO & Marketing | Produce brand-consistent AI video ads, short-form reels, thumbnails, and carousels with OpenClips via hosted OAuth MC  |
+| `opencode` | Automation & Integrations | OpenCode is an open-source AI coding agent that runs in the terminal, reads a codebase, edits files and runs shell co  |
 | `opencode-delegate` | General & Miscellaneous | Delegate coding tasks to the OpenCode CLI only when the user explicitly |
+| `opencv` | Languages: Python | OpenCV is an open-source computer vision library for image processing, video analysis, feature detection, camera cali  |
+| `opendataloader-pdf` | Languages: Python | OpenDataLoader PDF converts PDF files into Markdown, JSON with bounding boxes, HTML or plain text, and can add access  |
+| `openhands` | Automation & Integrations | OpenHands is an open-source autonomous coding agent that edits files, runs shell commands and works through multi-ste  |
 | `openhook` | AI & LLM | Creates and joins private Openhook channels so people and their AI agents can exchange messages. Use for an Openhook   |
+| `openpiv` | General & Miscellaneous | Performs Particle Image Velocimetry (PIV) analysis with OpenPIV. Use when extracting velocity fields from PIV image p  |
+| `openrouter` | Backend & API | OpenRouter is a unified API gateway that reaches hundreds of LLMs from OpenAI, Anthropic, Google, Meta and others thr  |
+| `openscreen` | SEO & Marketing | Create stunning screen recordings and product demos with OpenScreen — open-source, no watermarks, free for commercial  |
 | `openshift` | General & Miscellaneous | Manage Red Hat OpenShift clusters and deployments. |
 | `openshorts-local-clip-pipeline` | DevOps & CI/CD | Deploy and operate mutonby/openshorts (MIT) locally via Docker Compose for watermark-free long-to-short 9:16 video cl  |
+| `opensource-pipeline` | General & Miscellaneous | Open-source pipeline: fork, sanitize, and package private projects for safe public release. Chains 3 agents (forker,   |
+| `openspec` | AI & LLM | OpenSpec is a command-line tool plus a set of slash commands that make an AI coding agent write a reviewable plan — p  |
+| `opentargets-database` | Database | Query Open Targets Platform for target-disease associations, drug target discovery, tractability/safety data, genetic  |
 | `opentelemetry` | Observability & Monitoring | Instrument applications and infrastructure with OpenTelemetry for unified |
 | `opentimelineio-edit-range-audit` | General & Miscellaneous | Compare an OpenTimelineIO clip's requested source range with the available media using bounded exact rational-time ev  |
+| `opentofu` | DevOps & CI/CD | OpenTofu is the open-source (MPL-2.0, Linux Foundation) fork of Terraform: it provisions cloud infrastructure from HC  |
 | `opentofu-migration` | DevOps & CI/CD | Migrate from Terraform to OpenTofu with state compatibility, provider |
+| `opentrons-integration` | Automation & Integrations | Authors, reviews, migrates, simulates, and troubleshoots official Opentrons Python Protocol API v2 protocols for Flex  |
 | `opentype-avar-segment-map-validation` | General & Miscellaneous | Verify OpenType avar 1.0 axis count, normalization anchors and non-retrograde mapping order. |
 | `opentype-composite-glyph-reference-audit` | General & Miscellaneous | Verify exported composite glyph references are acyclic and compare measured nesting depth with maxp. |
 | `opentype-fvar-axis-instance-validation` | General & Miscellaneous | Check variable font axis ranges and named-instance coordinates before shipping an editable font. |
 | `opentype-gvar-axis-coverage-audit` | General & Miscellaneous | Check that gvar agrees with fvar and maxp and its scaled glyph data offsets fit within the captured table. |
 | `opentype-hmtx-metric-coverage-audit` | General & Miscellaneous | Verify actual horizontal metric encoding and reused advance widths against selected glyph expectations. |
+| `opentype-js` | Languages: TypeScript/JavaScript | Parse and manipulate OpenType/TrueType fonts with opentype.js — read font metadata, access glyph outlines, measure te  |
 | `opentype-loca-glyph-offset-audit` | General & Miscellaneous | Check short or long loca offsets against the exported TrueType glyph count and glyf byte span. |
 | `opentype-name-platform-record-audit` | General & Miscellaneous | Verify exported UTF-16BE name records for a declared Windows language and naming contract. |
 | `opentype-sfnt-table-checksum-audit` | General & Miscellaneous | Recompute one stored OpenType table checksum from its exact captured bytes and the selected directory record. |
 | `opentype-sfnt-table-directory-audit` | General & Miscellaneous | Verify table span ordering, alignment and plausible bounds from one exported single-font SFNT directory. |
 | `opentype-stat-axis-label-coverage` | General & Miscellaneous | Check STAT design-axis coverage and look up the name IDs referenced by captured AxisValue records. |
+| `openui` | Frontend & UI | OpenUI is an MIT-licensed generative UI framework: the model writes a compact line-based language (OpenUI Lang) that   |
+| `openviking` | Database | OpenViking is an open-source context database for AI agents: one virtual file system under viking:// that holds an ag  |
+| `openvpn` | Security & Pentesting | OpenVPN is an open-source VPN daemon that builds encrypted TLS tunnels for remote access and site-to-site links. Use   |
+| `operator-approval-loop` | AI & LLM | Operator approval contract with internal filing notices for agent-drafted outbound messages, hashed drafts, epoch-key  |
 | `opportunity-solution-tree` | Product Management | This skill should be used when the user asks to \"opportunity solution tree\". Build an Opportunity Solution Tree (OS  |
+| `opsgenie` | Automation & Integrations | Opsgenie is Atlassian's alert and on-call management service, driven through its REST API v2. Use when a user needs t  |
 | `optim-agent` | AI & LLM | Guide agent-driven parameter optimization for configurable systems with measurable objectives. Use for HPO, inference  |
+| `optimization-awq` | AI & LLM | Activation-aware weight quantization for 4-bit LLM compression with 3x speedup and minimal accuracy loss. Use when de  |
+| `optimization-bitsandbytes` | General & Miscellaneous | Quantizes LLMs to 8-bit or 4-bit for 50-75% memory reduction with minimal accuracy loss. Use when GPU memory is limit  |
+| `optimization-flash-attention` | General & Miscellaneous | Optimizes transformer attention with Flash Attention for 2-4x speedup and 10-20x memory reduction. Use when training/  |
+| `optimization-gguf` | General & Miscellaneous | GGUF format and llama.cpp quantization for efficient CPU/GPU inference. Use when deploying models on consumer hardwar  |
+| `optimization-gptq` | General & Miscellaneous | Post-training 4-bit quantization for LLMs with minimal accuracy loss. Use for deploying large models (70B, 405B) on c  |
+| `optimization-hqq` | General & Miscellaneous | Half-Quadratic Quantization for LLMs without calibration data. Use when quantizing models to 4/3/2-bit precision with  |
+| `optimize-for-gpu` | Languages: Python | GPU-accelerates scientific Python on NVIDIA hardware and verifies that the result is correct and faster. Use for CUDA  |
 | `optimize-react` | Frontend & UI | Measure one slow React or Next.js route, trace its delay, fix the cause and compare before and after medians. |
 | `options-flow-analyzer` | General & Miscellaneous | Real vs lottery call separation for options P/C ratio analysis — prevents signal inversion from deep OTM noise |
+| `ora` | General & Miscellaneous | Add terminal spinners with Ora. Use when showing loading indicators in CLI tools, displaying progress during async op  |
 | `oral-health-analyzer` | General & Miscellaneous | 分析口腔健康数据、识别口腔问题模式、评估口腔健康状况、提供个性化口腔健康建议。支持与营养、慢性病、用药等其他健康数据的关联分析。 |
+| `orama` | Database | Orama is an in-process search engine for JavaScript and TypeScript: full-text, vector and hybrid search that runs in   |
+| `orca` | AI & LLM | Orca is an open-source desktop app that runs several coding agents (Claude Code, Codex, OpenCode and any other termin  |
 | `orca-replay` | AI & LLM | Answers questions about a past agent run from its recording rather than from memory, and replays or forks that run. U  |
+| `orch-add-feature` | SEO & Marketing | Orchestrate building a brand-new feature end to end — research, plan, TDD implementation, review, and gated commit —   |
+| `orch-build-mvp` | Business & Startup | Orchestrate bootstrapping a working MVP from a design or spec document — ingest the SDD/PRD, plan thin vertical slice  |
+| `orch-change-feature` | Git & Version Control | Orchestrate altering an existing, working feature to new desired behavior — update its tests to the new spec, change   |
+| `orch-fix-defect` | AI & LLM | Orchestrate fixing a bug — reproduce it as a failing regression test, fix to green, review, and gated commit — by del  |
+| `orch-pipeline` | AI & LLM | Shared orchestration engine behind the orch-* skill family — the gated Research-Plan-TDD-Review-Commit pipeline, size  |
+| `orch-refine-code` | Git & Version Control | Orchestrate a behavior-preserving refactor — confirm tests are green, restructure without changing behavior, keep tes  |
 | `orchestrate` | General & Miscellaneous | Coordinate focused subagents on substantial work, keep their ownership non-overlapping, and integrate verified result  |
 | `orchestrate-batch-refactor` | General & Miscellaneous | Plan and execute large refactors with dependency-aware work packets and parallel analysis. |
+| `org-health-diagnostic` | General & Miscellaneous | Use for a whole-company health check before a board review or when functions seem at risk. Scores 8 dimensions on a t  |
 | `organic-growth-forecast-tool` | General & Miscellaneous | Organic Growth Forecast Tool. Use when working with dated traffic history or baseline with explicit growth assumptions. |
 | `organization-design` | General & Miscellaneous | Org structure register: department, type, parent, head, location, approved against actual headcount, annual budget, c  |
+| `originality-ai` | SEO & Marketing | Calls the Originality.ai API to score text for AI authorship and to check it for plagiarism. Use when auditing SEO co  |
+| `orpc` | Backend & API | oRPC is a TypeScript framework for building end-to-end type-safe APIs: you write server procedures with Zod schemas a  |
 | `os-scripting` | Automation & Integrations | Operating system and shell scripting troubleshooting workflow for Linux, macOS, and Windows. Covers bash scripting, s  |
+| `osint-investigation` | Media & Creative | Sparse-clue OSINT investigation methodology for extracting overlooked leads, connecting fragmented evidence, and test  |
 | `osint-methodology` | General & Miscellaneous | Comprehensive OSINT methodology for external red-team operations and |
 | `osint-recon-opsec` | General & Miscellaneous | Audit personal or organizational digital exposure from a handle, domain, contact detail, or file and verify OPSEC fix  |
 | `oss-hunter` | General & Miscellaneous | Automatically hunt for high-impact OSS contribution opportunities in trending repositories. |
 | `osterwalder-canvas-architect` | AI & LLM | Iterative consultant agent for building and validating logically consistent 9-block Business Model Canvases. |
 | `ot-ics` | Security & Pentesting | Authorized OT/ICS security assessment: Purdue-model zoning review, PLC/SCADA exposure, industrial protocol discovery,  |
 | `otc-fund-holding-period-check` | General & Miscellaneous | Read-only holding-period and prospectus-based redemption-fee audit for China OTC mutual fund exports (no order execut  |
+| `otel-js` | Database | OpenTelemetry for Node.js adds distributed tracing and metrics to a service and exports them over OTLP to any backend  |
+| `otif-analysis` | Business & Startup | Audit delivery performance from order-level data - compute the OTIF metric ladder (tolerant to strict), find where la  |
 | `oursmeme-bnb-perp-mcp` | Automation & Integrations | Query BNB Chain perpetual markets, 0-fee or low-fee launch parameters, and build unsigned on-chain calldata through t  |
 | `outcome-roadmap` | Product Management | This skill should be used when the user asks to \"outcome roadmap\". Transform an output-focused roadmap into an outc  |
 | `outdated-advice-check` | SEO & Marketing | Check a marketing, design, product or engineering plan for advice that has gone out of date, using dated specialist s  |
 | `outlier-research` | General & Miscellaneous | Find posts that beat their creator's own median, explain what the standouts share, and map those patterns to the user  |
+| `outlines` | Languages: Python | Generates guaranteed-valid structured text from LLMs with Outlines, the Python library that constrains token sampling  |
 | `outlook-automation` | Automation & Integrations | Automate Outlook tasks via Rube MCP (Composio): emails, calendar, contacts, folders, attachments. Always search tools  |
 | `outlook-calendar-automation` | Automation & Integrations | Automate Outlook Calendar tasks via Rube MCP (Composio): create events, manage attendees, find meeting times, and han  |
+| `outlook-email` | Automation & Integrations | Send, read, and manage emails via Microsoft Outlook using the Graph API. Use when someone asks to "send email via Out  |
 | `outreach-email-template-generator` | General & Miscellaneous | Outreach Email Template Generator. Use when working with recipient context, outreach purpose and genuine offer. |
 | `outreachagent` | General & Miscellaneous | Operate reply-aware cold outbound email workflows for AI agents with inboxes, contacts, templates, pacing, approvals,  |
 | `outreachgenie-list-audit` | Automation & Integrations | Audit saved OutreachGenie prospect lists against an outreach flow for missing template values, text limits and incomp  |
 | `overleaf-collaboration` | General & Miscellaneous | Review changes, resolve co-author conflicts, and handle comments in shared Overleaf LaTeX papers. Use when an Overlea  |
+| `owasp-zap` | DevOps & CI/CD | OWASP ZAP (Zed Attack Proxy) is an open-source web application security scanner that crawls a site, passively inspect  |
+| `oxlint` | Automation & Integrations | Lint JavaScript/TypeScript at blazing speed with oxlint — a Rust-based linter 50-100x faster than ESLint. Use when so  |
+| `packer` | DevOps & CI/CD | HashiCorp Packer builds identical machine images (AWS AMIs, Google Compute images, Docker images and more) from one H  |
 | `packopt` | General & Miscellaneous | Optimize parcel cartonization, estimate carrier DIM weight and pallet Ti-Hi loads, and screen packaging geometry agai  |
 | `packshot` | Media & Creative | Turn a 3D model file (.glb, .stl, .3mf, .obj, .ply) into a studio product photo or turntable video with one local com  |
+| `pacsomatic` | Business & Startup | Prepares and launches nf-core/pacsomatic matched tumor-normal PacBio HiFi genomics workflows from unaligned BAM input  |
+| `pact` | DevOps & CI/CD | Sets up consumer-driven contract testing with Pact JS: a consumer test that writes a pact file, a provider verificati  |
+| `paddle` | Business & Startup | Paddle is a merchant-of-record payments platform that sells software on a company's behalf and handles checkout, subs  |
 | `page-cro` | General & Miscellaneous | Analyze and optimize individual pages for conversion performance. |
 | `page-speed-score-simulator` | General & Miscellaneous | Page Speed Score Simulator. Use when working with performance report or explicit hypothetical performance inputs. |
 | `page-transition-animation` | General & Miscellaneous | Use for page transition animation requests such as “animate page or route transitions”, “add a page transition or cro  |
+| `pageindex` | Database | PageIndex answers questions about long PDFs without a vector database: it builds a table-of-contents tree for each do  |
+| `pagerduty` | Observability & Monitoring | Configure PagerDuty for incident management, on-call scheduling, alert routing, and escalation policies. Use when a u  |
 | `pagerduty-automation` | Automation & Integrations | Automate PagerDuty tasks via Rube MCP (Composio): manage incidents, services, schedules, escalation policies, and on-  |
 | `pagespeed-enhancer` | SEO & Marketing | Scan, audit, and fix web performance issues across all four Lighthouse/PageSpeed Insights pillars — Performance, Acce  |
 | `paid-ads` | General & Miscellaneous | You are an expert performance marketer with direct access to ad platform accounts. Your goal is to help create, optim  |
+| `paid-creative-ai` | Testing & QA | When the user wants to create AI-generated ad creative, test performance creative, manage creative fatigue, or optimi  |
+| `pair-agent` | AI & LLM | Pair a remote AI agent with your browser. Use for: pair with agent, connect remote agent. (gstack) |
+| `pake` | Automation & Integrations | Pake packages a website or a static web build into a small native desktop app (typically under 10 MB) using Tauri and  |
 | `pakistan-payments-stack` | Business & Startup | Design and implement production-grade Pakistani payment integrations (JazzCash, Easypaisa, bank/PSP rails, optional R  |
+| `pandas` | Database | Assists with loading, cleaning, transforming, and analyzing tabular data using pandas. Use when importing CSV/Excel/S  |
+| `pandas-ai` | AI & LLM | PandasAI lets you ask questions about pandas DataFrames and CSV files in plain English, using an LLM that writes and   |
+| `pandera` | Languages: Python | Pandera is a Python library for validating DataFrames (pandas, Polars, PySpark, Dask and others) against declarative   |
 | `pangolinfo-amazon-data-research` | AWS | Plan and run read-only Amazon product, review, category, seller, and market research through Pangolinfo's documented   |
+| `paper-2-web` | Productivity & Workflow | This skill should be used when converting academic papers into promotional and presentation formats including interac  |
+| `paper-lookup` | Database | Searches 18 scholarly APIs for papers, preprints, citations, open-access full text, repository records, and journal O  |
 | `paper-research` | General & Miscellaneous | Zero-dependency academic literature review, novelty checking, BibTeX/RIS/CSV/PRISMA 2020 export, and mechanical draft  |
+| `paperclip` | Database | Searches and reads biomedical papers, FDA/PMDA/EMA documents, clinical trials, and protein records with the GXL Paper  |
+| `paperless-ngx` | DevOps & CI/CD | Paperless-ngx is a self-hosted document archive that OCRs scanned paper and PDFs, indexes the text, and lets you sear  |
 | `papers-skill` | Languages: Python | Skill for academic research workflows: search Semantic Scholar (200M+ papers), inspect citations, download arXiv PDFs  |
+| `paperzilla` | General & Miscellaneous | Reads projects, searches project feeds, and retrieves recommendations and canonical papers in Paperzilla through the   |
 | `paragraph-keyword-optimizer` | General & Miscellaneous | Paragraph Keyword Optimizer. Use when working with paragraph and target keyword. |
 | `parallel-agents` | AI & LLM | Multi-agent orchestration patterns. Use when multiple independent tasks can run with different domain expertise or wh  |
+| `parallel-execution-optimizer` | General & Miscellaneous | Speed up a task by turning it into a dependency graph of parallel lanes with a lane matrix, batched reads and checks,  |
 | `parallel-search-mcp` | Automation & Integrations | Search the public web and verify sources with Parallel's free Search MCP. Use when the user chooses Parallel or its c  |
+| `parallel-web` | Observability & Monitoring | Uses Parallel CLI for web search, URL extraction, deep research, structured data enrichment, entity discovery, and re  |
 | `parallel-workstream-delegation` | General & Miscellaneous | Split one goal into dependency-aware workstreams, run independent lines concurrently, verify each claimed artifact, r  |
 | `parasite-and-pr` | Legal & Compliance | Prepare review-ready press, community and social syndication drafts around a verified launch or benchmark, with sourc  |
 | `parcel-coupon` | Backend & API | Call parcel/courier coupon API to fetch one-stop logistics service coupons, including smart shipping and smart price   |
 | `parlayapi-archive-coverage` | General & Miscellaneous | Check historical sports odds coverage for an exact sport and source in ParlayAPI. Use before a backtest to catch empt  |
 | `parrotrank` | Automation & Integrations | Run offline aeo-lint technical checks and authorized ParrotRank MCP or CLI queries for Google SERP ranks, Core Web Vi  |
 | `particle-system` | General & Miscellaneous | Use for particle system requests such as “build a particle system”, “make confetti/snow/smoke/sparks”. |
+| `partner-affiliate` | SEO & Marketing | When the user wants to build a partner program, launch an affiliate program, design integration partnerships, or crea  |
+| `partnerships-architect` | General & Miscellaneous | Use when deciding whether to sign a partner, at which tier (referral, reseller, OEM, SI, alliance), with what joint G  |
 | `partspec` | Automation & Integrations | Find, generate, verify, and place mechanical and electronic CAD STEP models via the PartSpec MCP server or REST API f  |
 | `party-ledger-reconciliation` | General & Miscellaneous | Party ledger reconciliation: party type, name and PAN/VAT, ledger against statement balance, difference and reason, d  |
 | `party-planning` | Productivity & Workflow | Estimate party food and drink quantities, select games, and draft hosting timelines using HostPartyPlay's published p  |
+| `partykit` | Cloudflare | PartyKit and its successor PartyServer are libraries for building real-time multiplayer and collaborative apps on Clo  |
+| `pascal-editor` | Automation & Integrations | Build and extend 3D building editor apps with Pascal Editor, an open-source React Three Fiber and WebGPU editor whose  |
+| `passive-deal-screener` | General & Miscellaneous | Use when a passive investor shares a private deal (syndication, preferred equity, bridge fund, private credit) to scr  |
+| `passive-recon` | Security & Pentesting | Passive reconnaissance gathers information about a domain from public sources only: WHOIS, DNS records, certificate t  |
 | `passkey-webauthn-implementation` | General & Miscellaneous | Implement and review Passkey (WebAuthn/FIDO2) registration, authentication, and account-recovery flows with secure RP  |
+| `passport-js` | Languages: TypeScript/JavaScript | Passport.js is authentication middleware for Express and other Node.js frameworks, with strategies for local password  |
 | `patch-diff-exploit` | General & Miscellaneous | Locate vulnerability fixes in vendor patches, diff binaries across versions, and build N-day PoCs. Attack-side comple  |
+| `patent` | General & Miscellaneous | Use for prior-art search, freedom-to-operate, patent landscape, acquisition diligence or litigation prior art. Picks   |
+| `patentfig` | Backend & API | Generate patent-office-compliant figures via the PatentFig AI API — patent line art from text (PNG or SVG), vectorize  |
+| `pathml` | General & Miscellaneous | Supports local computational pathology research with PathML: slide loading and tiling, preprocessing and QC, h5path s  |
+| `pathogen-variant-surveillance` | General & Miscellaneous | Queries public GenSpectrum LAPIS data for pathogen genomic surveillance, current lineage nomenclature, weekly sequenc  |
+| `pathway-enrichment` | General & Miscellaneous | Performs pathway and gene-set enrichment analysis on gene lists or ranked gene data and interprets the results. Used   |
+| `payload-cms` | Languages: TypeScript/JavaScript | Payload is an open-source, code-first headless CMS and application framework that runs inside a Next.js app, with col  |
 | `payment-accounting` | General & Miscellaneous | Payment voucher register: payment number and date, paid to and purpose, mode, gross amount, TDS rate and deducted, ne  |
 | `payment-integration` | Security & Pentesting | Integrate Stripe, PayPal, and payment processors. Handles checkout flows, subscriptions, webhooks, and PCI compliance  |
 | `payments-received` | General & Miscellaneous | Payments received log: reference, client and invoice, amount and currency, payment date and method, withholding tax,   |
 | `paypal-integration` | Automation & Integrations | Master PayPal payment integration including Express Checkout, IPN handling, recurring billing, and refund workflows. |
 | `payroll-finance` | General & Miscellaneous | Payroll register: employee, department and month, basic, DA, HRA and TA, bonus, deductions, net pay, pay period, paym  |
 | `paywall-upgrade-cro` | General & Miscellaneous | You are an expert in in-app paywalls and upgrade flows. Your goal is to convert free users to paid, or upgrade users   |
+| `paywalls` | Mobile | When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or how hard to ask free us  |
+| `pb-api-rules` | Backend & API | API rules and filter expressions for PocketBase access control. Use when setting permissions, writing filter expressi  |
+| `pb-collections` | General & Miscellaneous | Collection and schema design for PocketBase. Use when creating collections, designing schemas, adding fields, setting  |
+| `pb-deploy` | DevOps & CI/CD | Production deployment for PocketBase. Use when deploying PocketBase to a server, setting up Docker, configuring syste  |
+| `pb-hooks` | Database | Server-side JavaScript hooks for PocketBase (pb_hooks). Use when writing custom routes, event hooks, cron jobs, sendi  |
+| `pb-migrations` | Database | Schema migrations and versioning for PocketBase. Use when creating migrations, managing schema versions, syncing coll  |
+| `pb-sdk` | Frontend & UI | JavaScript SDK usage for PocketBase client applications. Use when calling PocketBase from frontend or Node.js, authen  |
 | `pc-parts-sold-prices` | Automation & Integrations | Look up what used PC parts (GPU, CPU, RAM, motherboard, PSU) actually sell for from real eBay sold prices in 7 market  |
 | `pci-compliance` | Security & Pentesting | Master PCI DSS (Payment Card Industry Data Security Standard) compliance for secure payment processing and handling o  |
 | `pci-dss-compliance` | Security & Pentesting | Implement PCI DSS requirements for payment card data. Configure cardholder |
-| `pdf` | Languages: Python | This guide covers essential PDF processing operations using Python libraries and command-line tools. For advanced fea  |
+| `pdb-database` | Database | Access RCSB PDB for 3D protein/nucleic acid structures. Search by text/sequence/structure, download coordinates (PDB/  |
+| `pdf-analyzer` | General & Miscellaneous | Extract text, tables, metadata, and structured data from PDF files. Use when a user asks to read a PDF, parse a PDF,   |
+| `pdf-anthropic` | Productivity & Workflow | Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables  |
 | `pdf-conversion-router` | AI & LLM | Use when converting a PDF into another format such as Markdown, HTML, text, JSON, DOCX, or structured notes and the a  |
-| `pdf-official` | Languages: Python | This guide covers essential PDF processing operations using Python libraries and command-line tools. For advanced fea  |
+| `pdf-fill-studio` | General & Miscellaneous | Fill any PDF locally and place each value precisely in a visual editor. Use when the user wants to fill out a PDF for  |
+| `pdf-merge-split` | General & Miscellaneous | Combine multiple PDFs into one or split a PDF into separate files. Use when a user asks to merge PDFs, combine PDF fi  |
+| `pdf-ocr` | General & Miscellaneous | Extract text from scanned PDFs using optical character recognition. Use when a user asks to OCR a PDF, read a scanned  |
+| `pdf-processing-pro` | General & Miscellaneous | Production-ready PDF processing with forms, tables, OCR, validation, and batch operations. Use when working with comp  |
 | `pdf-redaction-audit` | AI & LLM | Audit PDFs offline for fake black-box redactions leaking live text, residual DocInfo/XMP metadata, hidden annotations  |
+| `pdfkit` | Languages: TypeScript/JavaScript | PDFKit is a JavaScript library that generates PDF files in Node.js and the browser, with text, images, vector graphic  |
+| `peer-review` | Productivity & Workflow | Prepares evidence-bounded, constructive peer-review drafts and structured manuscript assessments. Supports authorized  |
+| `peft-fine-tuning` | AI & LLM | Parameter-efficient fine-tuning for LLMs using LoRA, QLoRA, and 25+ methods. Use when a user asks to fine-tune a lang  |
 | `penetration-testing` | Security & Pentesting | Perform basic penetration testing and security assessments. |
 | `pennylane` | General & Miscellaneous | Write, simulate and train PennyLane quantum circuits: QNodes, devices, templates, measurements, autodiff with NumPy/J  |
+| `pentagi` | DevOps & CI/CD | PentAGI is a self-hosted, autonomous AI penetration-testing system: LLM agents plan and run security tools such as nm  |
 | `pentest-checklist` | Security & Pentesting | Provide a comprehensive checklist for planning, executing, and following up on penetration tests. Ensure thorough pre  |
 | `pentest-commands` | Security & Pentesting | Provide a comprehensive command reference for penetration testing tools including network scanning, exploitation, pas  |
 | `pentest-tools` | Security & Pentesting | Operate 20+ penetration-testing tools (Nmap, Nuclei, SQLMap, FFUF, Hashcat, and more) through structured workflows wi  |
@@ -2791,74 +4446,126 @@
 | `people-data` | General & Miscellaneous | Research LinkedIn professional profiles and public business-contact data, including email/phone lookup, people search  |
 | `people-directory` | General & Miscellaneous | Employee master record: name, employee id, department, job title, grade, manager, employment type, contact and emerge  |
 | `peoplesearch-b2b-enrichment` | Automation & Integrations | Search B2B professionals in plain English, batch-find live SMTP-verified work emails, and fetch live company domain i  |
+| `percy` | General & Miscellaneous | When the user wants to perform visual testing with automated screenshot comparison using Percy by BrowserStack. Also   |
+| `perf-astro` | General & Miscellaneous | Astro-specific performance optimizations for 95+ Lighthouse scores. Covers critical CSS inlining, compression, font l  |
+| `perf-lighthouse` | Backend & API | Run Lighthouse audits locally via CLI or Node API, parse and interpret reports, and set performance budgets. Use when  |
+| `perf-web-optimization` | General & Miscellaneous | Optimize web performance: bundle size, images, caching, lazy loading, and overall page speed. Use when site is slow,   |
+| `perfect-docs` | General & Miscellaneous | The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, co  |
+| `performance` | General & Miscellaneous | Optimize web performance for faster loading and better user experience. Use when asked to "speed up my site", "optimi  |
 | `performance-audit-static` | Product Management | This skill should be used when the user asks to \"performance audit static\". Static performance audit of AI-built code. |
 | `performance-engineer` | Observability & Monitoring | Expert performance engineer specializing in modern observability, |
 | `performance-management` | Business & Startup | Performance review register: review type, period, employee and reviewer, KPI, OKR and behaviour scores, overall ratin  |
 | `performance-optimization` | General & Miscellaneous | Optimizes application performance. Use when performance requirements exist, when you suspect performance regressions,  |
 | `performance-optimizer` | General & Miscellaneous | Identifies and fixes performance bottlenecks in code, databases, and APIs. Measures before and after to prove improve  |
+| `performance-profiler` | Languages: Python | Use for a slow endpoint, memory leak, CPU spike, large bundle or performance budget in Node.js, Python or Go, before   |
 | `performance-profiling` | General & Miscellaneous | Performance profiling principles. Measurement, analysis, and optimization techniques. |
-| `performance-testing-review-ai-review` | DevOps & CI/CD | You are an expert AI-powered code review specialist combining automated static analysis, intelligent pattern recognit  |
-| `performance-testing-review-multi-agent-review` | AI & LLM | Use when working with performance testing review multi agent review |
+| `performance-reviewer` | General & Miscellaneous | Review code for performance issues and optimization opportunities. Use when someone needs to check for N+1 queries, u  |
 | `performance-tuning` | General & Miscellaneous | Optimize Linux system performance. Configure kernel parameters, analyze |
+| `perl-patterns` | General & Miscellaneous | Modern Perl 5.36+ idioms, best practices, and conventions for building robust, maintainable Perl applications. Use wh  |
+| `perl-security` | Security & Pentesting | Comprehensive Perl security covering taint mode, input validation, safe process execution, DBI parameterized queries,  |
+| `perl-testing` | Testing & QA | Perl testing patterns using Test2::V0, Test::More, prove runner, mocking, coverage with Devel::Cover, and TDD methodo  |
 | `permission-manager` | General & Miscellaneous | Manage opencode permissions: review always-allow lists, suggest safe read-only commands, configure permission patterns |
 | `perp-dex-costs` | General & Miscellaneous | Before a perpetual futures trade, find which perp DEX is cheapest now for the size (fees plus slippage on the live bo  |
+| `perplexity` | General & Miscellaneous | Web search and research using Perplexity AI. Use when user says "search", "find", "look up", "ask", "research", or "w  |
+| `perplexity-api` | Backend & API | Perplexity API gives LLM answers grounded in live web search, with cited sources. Use when you need up-to-date inform  |
+| `perplexity-search` | Backend & API | Perform AI-powered web searches with real-time information using Perplexity models via LiteLLM and OpenRouter. This s  |
 | `perq` | Business & Startup | Find verified free AI credits, free tiers, startup programs and student perks for AI APIs, GPUs and dev tools, each w  |
 | `personal-tool-builder` | General & Miscellaneous | Expert in building custom tools that solve your own problems first. |
 | `pestle-analysis` | Product Management | This skill should be used when the user asks to \"pestle analysis\". Perform a PESTLE analysis covering Political, Ec  |
 | `petty-cash-management` | General & Miscellaneous | Petty cash register: entry number, date and type, payee and purpose, cash in and out, running balance, cash limit fla  |
 | `pg-incident` | Automation & Integrations | Diagnose a PostgreSQL database that is slow, blocked or out of connections right now: find the root session and the a  |
+| `pglite` | DevOps & CI/CD | PGlite is Postgres compiled to WebAssembly: a real Postgres 18 database that runs inside the browser, Node.js, Bun or  |
+| `pgvector` | Database | pgvector is a PostgreSQL extension that stores vector embeddings in ordinary tables and searches them by similarity,   |
 | `phase-gated-debugging` | General & Miscellaneous | Use when debugging any bug. Enforces a 5-phase protocol where code edits are blocked until root cause is confirmed. P  |
+| `phaser` | Languages: TypeScript/JavaScript | Phaser is an open-source HTML5 framework for 2D browser games, with scenes, Arcade and Matter.js physics, sprite anim  |
 | `phaser-arcade-physics` | General & Miscellaneous | Phaser 4 Arcade Physics movement and collision: bodies, velocity, gravity, colliders vs overlaps, groups and bullet p  |
 | `phaser-core` | Database | Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the loader, scene transitio  |
+| `phoenix` | Database | Phoenix is an Elixir web framework built on the BEAM VM for fault-tolerant, real-time applications. It features LiveV  |
 | `photo-slideshow` | Media & Creative | Use for photo slideshow requests such as “make a photo slideshow”, “turn photos into a video”. |
 | `photographing-software` | General & Miscellaneous | Create photographic software visuals by compositing real UI into device screens with a physical camera, realistic lig  |
 | `photopea-embedded-editor` | Backend & API | Embed Photopea in web apps using photopea.js. Covers embedding, file I/O, scripting, exporting, layers, text, filters  |
 | `php-pro` | General & Miscellaneous | Write idiomatic PHP code with generators, iterators, SPL data |
+| `phylogenetics` | General & Miscellaneous | Builds and analyzes phylogenetic trees using MAFFT multiple sequence alignment, IQ-TREE maximum likelihood with Model  |
 | `physics-tuning` | General & Miscellaneous | Engine-neutral physics tuning with Godot checks: fixed timestep and interpolation, CCD against tunnelling, damping, s  |
+| `pi-agent` | Automation & Integrations | Builds with and operates Pi, the minimal terminal coding harness. Use for installing Pi, configuring providers/models  |
 | `pi-custom-model` | AI & LLM | Register custom Pi Agent model slugs so saved OpenRouter variants resolve correctly. |
 | `pi-delegate` | AI & LLM | Delegate coding tasks to the Pi coding agent CLI (`pi`) only when the |
 | `pi-web-search` | Productivity & Workflow | Give Pi Agents a safe web-search and fetch workflow using the installed pi-web-access package. |
 | `pick-ui-library` | Frontend & UI | Choose a frontend library from Emil Kowalski’s curated list after checking the project’s existing stack and requireme  |
+| `picoclaw` | DevOps & CI/CD | Set up, configure, and manage PicoClaw — an ultra-lightweight personal AI assistant built in Go. Use when the user me  |
 | `pilot-protocol` | AI & LLM | Give an AI agent a permanent network address, encrypted P2P messaging, and an installable app store via Pilot Protocol |
 | `piloterr-mcp` | AWS | Get structured JSON from 391 Piloterr scraping endpoints (Amazon, LinkedIn, Zillow, Crunchbase, Google...) through Pi  |
+| `pinecone` | Database | Pinecone is a managed vector database for AI applications. Use it to create serverless indexes, upsert embeddings or   |
+| `pinia` | Automation & Integrations | Pinia is the official state management library for Vue.js: type-safe stores with getters, actions, plugins, SSR suppo  |
 | `pinnfeed-pinnacle-odds` | Automation & Integrations | Read Pinnacle prematch and live odds, no-vig fair prices, price drops and closing lines through the PinnFeed REST API  |
+| `pino` | General & Miscellaneous | Pino is a fast Node.js logger that writes structured JSON, one object per line. Use when a user asks to add structure  |
 | `pipecat-friday-agent` | AI & LLM | Build a low-latency, Iron Man-inspired tactical voice assistant (F.R.I.D.A.Y.) using Pipecat, Gemini, and OpenAI. |
+| `pipedream` | Automation & Integrations | Pipedream is a developer-focused integration platform: event-driven workflows built from Node.js or Python code steps  |
 | `pipedrive-automation` | Automation & Integrations | Automate Pipedrive CRM operations including deals, contacts, organizations, activities, notes, and pipeline managemen  |
 | `pitch-psychologist` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
 | `pitstop-queue-review` | General & Miscellaneous | Check progress on a local Pitstop task queue, distinguish failed work from a waiting handoff, and report what needs a  |
 | `pixeltable` | AI & LLM | Build Pixeltable apps from a spec: multimodal RAG, media search, embeddings, pipelines, and tool-calling agents. |
+| `pixijs` | Game Development | Renders fast 2D graphics in the browser with PixiJS 8, a WebGL and WebGPU engine for sprites, text, filters, masks an  |
 | `pixijs-rendering` | Database | Builds and debugs 2D browser game rendering with PixiJS v8: async init, Assets loading, the Container and Sprite scen  |
 | `pkg-config-static-link-closure-testing` | General & Miscellaneous | Check emitted public and static library flags and verify a separate consumer links against a package's declared priva  |
+| `pkpd-modeling` | Observability & Monitoring | Pharmacokinetic and pharmacodynamic modelling and simulation - non-compartmental analysis, compartmental and populati  |
 | `placecall` | Backend & API | Place real outbound phone calls to US businesses through the PlaceCall API: book, ask, get quotes, then read the outc  |
 | `plaid-fintech` | Automation & Integrations | Expert patterns for Plaid API integration including Link token |
+| `plan-canvas` | General & Miscellaneous | Open plans and HTML artifacts in a local browser canvas where the human annotates elements, chats, and approves or re  |
+| `plan-ceo-review` | General & Miscellaneous | CEO/founder-mode plan review. Use for: think bigger, expand scope, strategy review. (gstack) |
+| `plan-design-review` | General & Miscellaneous | Designer's eye plan review (interactive). Use for: design plan review, review ux plan. (gstack) |
+| `plan-devex-review` | General & Miscellaneous | Interactive developer experience plan review. Use for: developer experience review, dx plan review. (gstack) |
+| `plan-eng-review` | General & Miscellaneous | Makes a plan ready to build: checks it against the code, finds what it forgot (existing data, parallel runs, half-fai  |
 | `plan-launch` | Product Management | This skill should be used when the user asks to \"plan launch\". Create a full go-to-market strategy. |
 | `plan-ledger-tasks-yylo` | General & Miscellaneous | Create a concise Product Development Requirement and one or more implementation-sized |
 | `plan-okrs` | Product Management | This skill should be used when the user asks to \"plan okrs\". Brainstorm team-level OKRs aligned with company object  |
+| `plan-orchestrate` | General & Miscellaneous | Read a plan document, decompose it into steps, classify each step, and emit the ready-to-paste ECC slash command for   |
 | `plan-session` | General & Miscellaneous | Agree on a product backlog, a Definition of Done and a sequence of testable increments with the project owner. |
+| `plan-tune` | General & Miscellaneous | Self-tuning question sensitivity + developer psychographic for gstack (v1: observational). Use for: tune questions, s  |
 | `plan-writing` | Productivity & Workflow | Structured task planning with clear breakdowns, dependencies, and verification criteria. Use when implementing featur  |
+| `plane` | DevOps & CI/CD | Plane is an open-source project management tool (work items, cycles, modules, pages) that can run on your own server   |
 | `planetscale` | Database | Operate MySQL-compatible databases on PlanetScale with branching workflows, |
+| `plankton-code-quality` | General & Miscellaneous | Write-time code quality enforcement using Plankton — auto-formatting, linting, and Claude-powered fixes on every file  |
+| `planning` | Productivity & Workflow | Create and manage persistent markdown planning files for structured task execution. Use when the user asks to "create  |
 | `planning-and-task-breakdown` | Productivity & Workflow | Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementa  |
 | `planning-with-files` | Productivity & Workflow | Work like Manus: Use persistent markdown files as your \"working memory on disk.\ |
+| `plasmo` | Frontend & UI | Plasmo is a framework for building browser extensions with React and TypeScript: it generates the Manifest V3 file fr  |
+| `plate` | Frontend & UI | Plate is a plugin-based rich-text editor framework for React, built on Slate, with optional shadcn/ui components, Mar  |
 | `platform-engineering` | General & Miscellaneous | Build internal developer platforms (IDPs) with self-service infrastructure, |
+| `platform-factory` | DevOps & CI/CD | Build deterministic OCI images, SBOM/provenance evidence and hardened container or microVM runs from a compiled execu  |
+| `platform-oauth-linked-billing` | General & Miscellaneous | Use when adding Claude Platform OAuth (linked billing) to an app, so that customers link their own Claude Console org  |
 | `platformer` | General & Miscellaneous | Designs 2D platformers in any engine: jump feel (coyote time, jump buffering, variable height, fall gravity, corner c  |
+| `plausible` | DevOps & CI/CD | Plausible is a privacy-first, cookie-free web analytics service that you can self-host (Community Edition) or use as   |
+| `playground` | General & Miscellaneous | Creates interactive HTML playgrounds — self-contained single-file explorers that let users configure something visual  |
+| `playwright` | Testing & QA | Use when the task requires automating a real browser from the terminal (navigation, form filling, snapshots, screensh  |
+| `playwright-e2e-builder` | Automation & Integrations | Plan and build comprehensive Playwright E2E test suites with Page Object Model, authentication state persistence, cus  |
 | `playwright-java` | Languages: Java/Kotlin | Scaffold, write, debug, and enhance enterprise-grade Playwright E2E tests in Java using Page Object Model, JUnit 5, A  |
+| `playwright-mcp` | DevOps & CI/CD | Playwright MCP is a Model Context Protocol server that lets an AI agent drive a real browser: it reads each page as a  |
 | `playwright-skill` | Testing & QA | IMPORTANT - Path Resolution: This skill can be installed in different locations (plugin system, manual installation,   |
+| `playwright-testing` | Automation & Integrations | Write and maintain end-to-end tests with Playwright. Use when someone asks to "add e2e tests", "test my web app", "se  |
 | `plc-program-design` | General & Miscellaneous | Use when designing a PLC program or verifying AI-written PLC code: five gated stages — action matrix, IO list, module  |
 | `plotly` | General & Miscellaneous | Interactive visualization library. Use when you need hover info, zoom, pan, or web-embeddable charts. Best for dashbo  |
 | `plugin-dev-agent-creator` | AI & LLM | Generates Claude Code plugin agent files from a user request. Use when the user asks to create an agent, generate an   |
+| `plugin-forge` | Automation & Integrations | Create and manage Claude Code plugins with proper structure, manifests, and marketplace integration. Use when creatin  |
 | `plugin-settings` | Productivity & Workflow | This skill should be used when the user asks about "plugin settings", "store plugin configuration", "user-configurabl  |
 | `plugin-structure` | Architecture & Design Patterns | This skill should be used when the user asks to "create a plugin", "scaffold a plugin", "understand plugin structure"  |
 | `plugin-validator` | Automation & Integrations | Validates Claude Code plugin structure, plugin.json, commands, agents, skills, hooks, and MCP config. Use when the us  |
+| `plunk` | SEO & Marketing | Send transactional and marketing emails with Plunk. Use when a user asks to send emails from an app, set up email aut  |
 | `pm-competitor-analysis` | Product Management | This skill should be used when the user asks to \"pm competitor analysis\". Analyze competitors with strengths, weakn  |
 | `pm-marketing-ideas` | Product Management | This skill should be used when the user asks to \"pm marketing ideas\". Generate 5 creative, cost-effective marketing  |
 | `pm-pricing` | Product Management | This skill should be used when the user asks to \"pm pricing\". Design a pricing strategy. |
 | `pm-pricing-strategy` | Product Management | This skill should be used when the user asks to \"pm pricing strategy\". Analyze and design pricing strategies includ  |
+| `pm-skills` | Productivity & Workflow | Router for project-management skills: sprints, portfolio health, Jira, Confluence, stakeholder comms, plus a delivery  |
+| `pocketbase` | Backend & API | Assists with building backends using PocketBase, a single-binary backend with embedded SQLite, real-time subscription  |
 | `podcast-generation` | Backend & API | Generate real audio narratives from text content using Azure OpenAI's Realtime API. |
 | `podcast-local-notes` | General & Miscellaneous | Transcribe podcasts locally with zero-HF_TOKEN diarization, synthesize bilingual structured notes in 8 languages, and  |
 | `podcast-splitscreen-916-reframe` | General & Miscellaneous | Convert 16:9 two-speaker podcasts into 1080x1920 (9:16) stacked split-screen Shorts locally via FFmpeg with distortio  |
 | `podman` | General & Miscellaneous | Manage containers using Podman, the daemonless container engine. |
+| `poetry` | Languages: Python | Manage Python projects with Poetry. Use when a user asks to manage Python dependencies, create virtual environments,   |
 | `poka-yoke` | General & Miscellaneous | Mistake-proof code, config and process: make the wrong action impossible or self-announcing rather than documented. |
+| `polar` | Testing & QA | Polar is a merchant-of-record billing platform for software: it sells products, subscriptions, license keys and usage  |
 | `polars` | Backend & API | Fast in-memory DataFrame library for datasets that fit in RAM. Use when pandas is too slow but data still fits in mem  |
+| `polars-bio` | Database | Performs genomic interval overlap, nearest, merge, coverage, complement and subtraction on Polars DataFrames, and rea  |
 | `policy-acknowledgement` | General & Miscellaneous | Policy acknowledgement register: employee, policy and version, sent and due dates, acknowledged date and flag, days o  |
 | `policy-as-code` | General & Miscellaneous | Implement policy as code with OPA, Sentinel, and Kyverno. Automate policy |
 | `policy-library` | Legal & Compliance | Policy register: name, version, category, owner and approver, applies to, compliance framework, acknowledgement requi  |
@@ -2866,58 +4573,100 @@
 | `polis-protocol-a-self-optimizing-city-of-agents` | General & Miscellaneous | Polis Protocol: A Self-Optimizing City of Agents |
 | `ponder` | Security & Pentesting | Run coverage-gated multi-pass code, architecture, security, UI, or product reviews where every file must be graded an  |
 | `popup-cro` | SEO & Marketing | Create and optimize popups, modals, overlays, slide-ins, and banners to increase conversions without harming user exp  |
+| `popups` | General & Miscellaneous | When the user wants to create or improve popups, modals, slide-ins, sticky bars, and banners, or asks whether one wil  |
+| `port` | Database | Plan capped migration slices, track trunk drift, verify base syncs, and run isolated mutation audits for large rewrit  |
 | `portable-writing-profile` | Testing & QA | Turn your own samples into a short, reusable style guide. Test it in a fresh chat so a joke, a date or someone else’s  |
+| `porter` | Google Cloud | Porter is a platform as a service that gives a Heroku-style deploy experience on your own AWS, GCP or Azure account,   |
 | `porters-five-forces` | Product Management | This skill should be used when the user asks to \"porters five forces\". Perform Porter's Five Forces analysis. |
+| `portfolio-case-study-writer` | General & Miscellaneous | Transform resume bullets into detailed portfolio case studies with context, action, and outcome. Use when the user me  |
+| `portkey` | Backend & API | Portkey is an AI gateway that sits between an app and LLM providers, adding fallbacks, load balancing, retries, cachi  |
+| `positioning-icp` | Architecture & Design Patterns | When the user wants to define their ideal customer profile, position an AI product, build messaging architecture, or   |
 | `positioning-ideas` | Product Management | This skill should be used when the user asks to \"positioning ideas\". Brainstorm product positioning ideas different  |
 | `posix-shell-pro` | General & Miscellaneous | Expert in strict POSIX sh scripting for maximum portability across Unix-like systems. Specializes in shell scripts th  |
 | `post` | General & Miscellaneous | Make share-post image sets that look native: Xiaohongshu carousels, X images, covers, App Store poster layouts, real   |
+| `post-mortem` | General & Miscellaneous | Use for /c-level-agents:post-mortem, or when a decision hits its 90-day review or kill criteria. Scores it against th  |
 | `post-quantum-crypto-audit` | General & Miscellaneous | Audit or migrate cryptography in a codebase. Trace quantum exposure and legacy crypto, then verify NIST-aligned repla  |
 | `post-quantum-crypto-research` | Productivity & Workflow | Search and verify current post-quantum standards, research, advisories, and library support. Refresh the local post-q  |
+| `post-quantum-cryptography-check` | Cloudflare | Read-only check of whether a project's public site, API or MCP endpoint is ready for post-quantum cryptography and pr  |
+| `post-training-grpo-rl-training` | General & Miscellaneous | Expert guidance for GRPO/RL fine-tuning with TRL for reasoning and task-specific model training |
+| `post-training-miles` | General & Miscellaneous | Provides guidance for enterprise-grade RL training using miles, a production-ready fork of slime. Use when training l  |
+| `post-training-openrlhf` | Architecture & Design Patterns | High-performance RLHF framework with Ray+vLLM acceleration. Use for PPO, GRPO, RLOO, DPO training of large models (7B  |
+| `post-training-simpo` | AI & LLM | Simple Preference Optimization for LLM alignment. Reference-free alternative to DPO with better performance (+6.4 poi  |
+| `post-training-slime` | Automation & Integrations | Provides guidance for LLM post-training with RL using slime, a Megatron+SGLang framework. Use when training GLM model  |
+| `post-training-torchforge` | General & Miscellaneous | Provides guidance for PyTorch-native agentic RL using torchforge, Meta's library separating infra from algorithms. Us  |
+| `post-training-trl-fine-tuning` | General & Miscellaneous | Fine-tune LLMs using reinforcement learning with TRL - SFT for instruction tuning, DPO for preference alignment, PPO/  |
+| `post-training-verl` | AI & LLM | Provides guidance for training LLMs with reinforcement learning using verl (Volcano Engine RL). Use when implementing  |
 | `postcapy` | General & Miscellaneous | Use Postcapy to draft social posts from release notes, check channel constraints, find open calendar slots, schedule   |
 | `postel-writing` | General & Miscellaneous | Find posts going viral in the user's niche, write their own version in their voice for X (Twitter), LinkedIn, Bluesky  |
 | `poster-design-studio` | General & Miscellaneous | Install and use the official AI Poster Maker package, pinned by digest, for paid hosted work on the Beatra service. |
 | `postey-social-media-manager` | General & Miscellaneous | Draft one post with its own text per network in Postey, publish or schedule it after a yes, DM a link to people who c  |
-| `postgres-best-practices` | Database | Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimi  |
+| `postgres-js` | Database | Postgres.js is a PostgreSQL client for Node.js, Bun and Deno that builds safe parameterized queries from tagged templ  |
+| `postgres-patterns` | Security & Pentesting | PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best pr  |
 | `postgres-readonly-queries` | Database | Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth wr  |
 | `postgresql` | General & Miscellaneous | Design a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, performance patterns,   |
 | `postgresql-cli` | General & Miscellaneous | PostgreSQL interactive terminal (psql) reference and usage guide. |
 | `postgresql-devsec` | General & Miscellaneous | Administer PostgreSQL databases. Configure replication, backups, and |
 | `postgresql-optimization` | Database | PostgreSQL database optimization workflow for query tuning, indexing strategies, performance analysis, and production  |
+| `posthog` | Backend & API | PostHog is an open-source product analytics platform: event tracking, funnels, retention, session replay, feature fla  |
 | `posthog-automation` | Automation & Integrations | Automate PostHog tasks via Rube MCP (Composio): events, feature flags, projects, user profiles, annotations. Always s  |
+| `postiz` | DevOps & CI/CD | Postiz is an open-source social media scheduler that publishes and schedules posts to dozens of networks (X, LinkedIn  |
 | `postman-collection-generator` | Backend & API | Generate complete, import-ready Postman Collection v2.1 JSON files from natural language API descriptions or cURL com  |
 | `postman-newman-automation` | DevOps & CI/CD | Generate Newman CLI commands, configuration files, Jenkins pipeline scripts, and shell automation for running Postman  |
 | `postman-openapi-converter` | General & Miscellaneous | Convert OpenAPI 3.x or Swagger 2.0 specs (YAML or JSON) into complete, import-ready Postman Collection v2.1 JSON files. |
+| `postmark` | Backend & API | Postmark is an email delivery API for transactional mail such as password resets, receipts and notifications. Use whe  |
 | `postmark-automation` | Automation & Integrations | Automate Postmark email delivery tasks via Rube MCP (Composio): send templated emails, manage templates, monitor deli  |
+| `postmortem` | General & Miscellaneous | Use after a failed launch, missed quarter or bad hire. Runs a blameless 5-Whys with a change register. |
 | `postmortem-writing` | General & Miscellaneous | Comprehensive guide to writing effective, blameless postmortems that drive organizational learning and prevent incide  |
 | `posttab-mcp` | Automation & Integrations | Publish, schedule, listen, and read engagement metrics across 11 social media platforms using local browser tabs via   |
 | `power-user-cultivation` | General & Miscellaneous | When the user wants to identify and nurture developer advocates, build champion programs, or turn active users into c  |
+| `powerpoint` | Languages: Python | Creates, edits, and reads PowerPoint (.pptx) files programmatically with the python-pptx library. Use when a user ask  |
 | `powershell-json-timestamp-roundtrip` | General & Miscellaneous | Preserve timestamp strings in PowerShell JSON round trips. Choose ConvertFrom-Json DateKind explicitly and verify off  |
 | `powershell-native-exit-propagation` | General & Miscellaneous | Fix PowerShell CI wrappers that hide a failed native command after logging or post-processing. Preserve its exit code  |
 | `powershell-process-argument-list` | General & Miscellaneous | Preserve native argv when PowerShell launches a child process. Diagnose flattened Start-Process arguments and verify   |
 | `powershell-whatif-child-process` | General & Miscellaneous | Fix PowerShell commands whose -WhatIf preview still writes through a child process. Gate child execution and verify p  |
 | `powershell-windows` | General & Miscellaneous | PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling. |
+| `powertools-lambda` | AWS | Powertools for AWS Lambda is an open-source toolkit that adds structured JSON logging, X-Ray tracing, CloudWatch metr  |
 | `ppl-personal-crm` | Automation & Integrations | Uses the ppl personal CRM over MCP to prepare for conversations, recall facts about people, log interactions and mana  |
+| `ppt-master` | AI & LLM | PPT Master turns a PDF, Word file, web page or pasted text into a natively editable PowerPoint (.pptx) deck, with rea  |
 | `pptx` | General & Miscellaneous | A user may ask you to create, edit, or analyze the contents of a .pptx file. A .pptx file is essentially a ZIP archiv  |
 | `pptx-deck-creation` | Productivity & Workflow | Create editable, production-ready PPTX decks with narrative planning, explicit layout specs, asset guidance, and qual  |
-| `pptx-official` | General & Miscellaneous | A user may ask you to create, edit, or analyze the contents of a .pptx file. A .pptx file is essentially a ZIP archiv  |
+| `pptx-posters` | Security & Pentesting | Creates and audits editable scientific posters in macro-free PowerPoint (.pptx) from author-approved local content an  |
 | `pqc-radar` | DevOps & CI/CD | Audit live Post-Quantum TLS 1.3 (5 NIST ML-KEM & CNSA 2.0 groups via RFC 8446 HRR), SSH :22 KEXINIT, cert expiry, and  |
+| `pr` | General & Miscellaneous | Use when writing a PR body. |
 | `pr-merge-champion` | General & Miscellaneous | Optimize pull requests for quick approval and merging by ensuring clean diffs, comprehensive self-reviews, and struct  |
+| `pr-review-expert` | Security & Pentesting | File-by-file pull request review for bugs, security and quality, with a merge verdict. Load whenever the user asks to  |
 | `pr-writer` | General & Miscellaneous | Create pull requests following Sentry's engineering practices. |
+| `prd-to-issues` | General & Miscellaneous | Converts a product requirements document into a reviewed set of GitHub issues: end-to-end increments sized for one pu  |
+| `prd-to-plan` | AI & LLM | Turns a product requirements document into a phased implementation plan saved as a Markdown file in the repository: a  |
+| `prd-writing` | General & Miscellaneous | A method for writing a Product Requirements Document (PRD), a short spec that states the problem, success metrics, sc  |
 | `pre-boarding` | General & Miscellaneous | Pre-boarding checklist: task, employee and department, owner, category, joining and due dates, documents received, la  |
 | `pre-mortem` | Product Management | This skill should be used when the user asks to \"pre mortem\". Run a pre-mortem risk analysis on a PRD or launch plan. |
 | `pre-release-review` | DevOps & CI/CD | Run a read-only pre-release review for deploy readiness, migrations, config, secrets, rollout order, rollback risk, a  |
 | `pre-ship-gate` | DevOps & CI/CD | A ship gate that runs before any production deploy: checks the silent failure modes that make a deploy 'succeed' whil  |
+| `preact` | Frontend & UI | Preact is a 3kB alternative to React with the same modern API — components, hooks, and JSX — plus first-class fine-gr  |
+| `prediction-market-oracle-research` | Automation & Integrations | Research prediction markets as data sources or oracle signals for products, agents, dashboards, and corporate decisio  |
+| `prediction-market-risk-review` | Backend & API | Review prediction-market, basket, oracle, and trading-agent workflows for compliance, safety, data-quality, privacy,   |
+| `prediction-markets` | Automation & Integrations | Build tools and dashboards for prediction markets — Polymarket, Manifold, Kalshi, and Metaculus. Use when tasks invol  |
+| `prefect` | DevOps & CI/CD | Prefect is a Python workflow orchestration framework that turns functions into observable, retryable, schedulable dat  |
 | `premium-3d-website` | General & Miscellaneous | Guidelines for building premium 3D websites, focusing on custom WebGL shaders, post-processing, physics-based interac  |
+| `premium-web-design` | SEO & Marketing | Create premium, Awwwards-quality website designs as React (.jsx) components that look like they were built by a top-t  |
 | `presentation-deck` | General & Miscellaneous | Build an evidence-linked slide register after context-first intake. Use when an SME needs a presentation deck, speake  |
 | `presentation-video` | Media & Creative | Use for presentation video requests such as “make an animated presentation”, “turn a pitch deck into a video”. |
 | `pressplot` | Automation & Integrations | Create deterministic SVG charts and multi-chart HTML reports (17 chart types x 9 themes) with the zero-dependency Pre  |
+| `prettier` | Languages: TypeScript/JavaScript | Prettier is an opinionated code formatter that enforces a consistent style across your entire codebase. Unlike linter  |
 | `price-psychology-strategist` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
+| `pricewin-travel-search` | Automation & Integrations | Search and compare live hotel and flight prices with the PriceWin MCP server, look up one named hotel, inspect OpenTr  |
 | `pricing` | General & Miscellaneous | When the user wants help with pricing decisions, packaging, or monetization strategy. |
+| `pricing-strategist` | General & Miscellaneous | Use when choosing or revisiting pricing: seat, usage, value-based, freemium or hybrid, Van Westendorp willingness-to-  |
 | `pricing-strategy` | General & Miscellaneous | Design pricing, packaging, and monetization strategies based on value, customer willingness to pay, and growth object  |
+| `primekg` | General & Miscellaneous | Queries a pinned Precision Medicine Knowledge Graph (PrimeKG) CSV for typed gene, drug, disease, and phenotype nodes,  |
+| `primer-design` | General & Miscellaneous | Designs and audits PCR and RT-qPCR primers with Primer3, explicit thermodynamic conditions, reference-based off-targe  |
 | `prioritization-frameworks` | Product Management | This skill should be used when the user asks to \"prioritization frameworks\". Reference guide to 9 prioritization fr  |
 | `prioritize-assumptions` | Product Management | This skill should be used when the user asks to \"prioritize assumptions\". Prioritize assumptions using an Impact ×   |
 | `prioritize-features` | Product Management | This skill should be used when the user asks to \"prioritize features\". Prioritize a backlog of feature ideas based   |
+| `prisma` | Database | Prisma ORM is a TypeScript database toolkit with a declarative schema, a generated type-safe client, and a migration   |
 | `prisma-expert` | Database | You are an expert in Prisma ORM with deep knowledge of schema design, migrations, query optimization, relations model  |
+| `prisma-patterns` | Languages: TypeScript/JavaScript | Prisma ORM patterns for TypeScript backends — schema design, query optimization, transactions, pagination, and critic  |
 | `privacy-by-design` | Legal & Compliance | Use when building apps that collect user data. Ensures privacy protections are built in from the start—data minimizat  |
 | `privacy-mask` | Backend & API | Mask, redact, anonymize and censor sensitive information (PII) in screenshots and images — phone numbers, emails, IDs  |
 | `privacy-policy` | Product Management | This skill should be used when the user asks to \"privacy policy\". Draft a detailed privacy policy covering data typ  |
@@ -2926,77 +4675,131 @@
 | `pro-motion` | SEO & Marketing | Make a motion-graphics launch, brand or promo film audio first: plan the music, then render the film in code (canvas   |
 | `probation-tracker` | General & Miscellaneous | Probation register: employee, start and end dates, 30, 60 and 90-day review scores, overall score and confirmation le  |
 | `procedural-gen` | Languages: Python | Engine-neutral procedural generation in Python with Godot and Unity mappings: seeded RNG, dungeon layouts, wave funct  |
+| `process-mapper` | General & Miscellaneous | Use when documenting an end-to-end business process (procurement, onboarding, handoffs) and finding where work waits.  |
+| `procurement-optimizer` | Business & Startup | Cut spend on software and suppliers: SaaS audit, category spend review, slow purchasing cycles, supplier consolidatio  |
 | `product-analytics` | AI & LLM | Adding analytics, session recordings, heatmaps, ''what did users do'', Clarity or PostHog: behaviour analytics withou  |
+| `product-capability` | Productivity & Workflow | Translate PRD intent, roadmap asks, or product discussions into an implementation-ready capability plan that exposes   |
 | `product-decision-agent` | AI & LLM | 中文产品决策 Agent。用于需求优先级、Roadmap、增长、留存、运营、数据异常、A/B Test、项目延期和跨团队协作；先判断事实、阶段、核心阻塞与主导机制，再给出下一步、停止清单和切换条件。默认中文，不引用原文或讲历史。 |
 | `product-demo-video` | Media & Creative | Use for product demo video requests such as “make a product demo video”, “create an app demo video”. |
 | `product-description-generator` | General & Miscellaneous | Product Description Generator. Use when working with verified product features and intended buyer. |
 | `product-design` | General & Miscellaneous | Design de produto nivel Apple — sistemas visuais, UX flows, acessibilidade, linguagem visual proprietaria, design tok  |
 | `product-design-harness` | Automation & Integrations | Use when a product direction, feature, workflow, experiment, launch, feedback signal, automation, or scale decision n  |
+| `product-discovery` | Testing & QA | Validate product ideas: map assumptions, plan discovery sprints, test problem-solution fit. Use whenever the user ask  |
 | `product-engineering-competitor-analysis` | General & Miscellaneous | Competitive research or a competitive brief: competitors and substitutes, their strengths and weaknesses, where to di  |
 | `product-engineering-propose` | General & Miscellaneous | I have an idea'', ''is this worth building'', ''what next'': research it and propose what to build, with sources and   |
 | `product-engineering-retro` | AI & LLM | Build a session''s learnings into the setup: its friction, what went wrong and why, then an improved instruction, rou  |
 | `product-engineering-start-here` | Productivity & Workflow | Where to start, and what comes next, along the product lifecycle: from a new idea, new evidence, an agreed change, a   |
 | `product-inventor` | General & Miscellaneous | Product Inventor e Design Alchemist de nivel maximo — combina Product Thinking, Design Systems, UI Engineering, Psico  |
+| `product-lens` | Languages: Go | Validate the why before building through four product diagnostics — a YC-style product diagnostic that produces PRODU  |
 | `product-manager` | AI & LLM | Senior PM agent with 6 knowledge domains, 30+ frameworks, 12 templates, and 32 SaaS metrics with formulas. Pure Markd  |
 | `product-manager-toolkit` | General & Miscellaneous | Essential tools and frameworks for modern product management, from discovery to delivery. |
 | `product-marketing` | SEO & Marketing | When the user wants to create or update their product marketing context document. |
-| `product-marketing-context` | SEO & Marketing | Create or update a reusable product marketing context document with positioning, audience, ICP, use cases, and messag  |
 | `product-name` | Product Management | Brainstorm 5 unique, memorable product names with rationale aligned to brand values and target audience. Use when nam  |
 | `product-photo-studio` | General & Miscellaneous | Install and use the official AI Product Photography package, pinned by digest, for paid hosted work on the Beatra ser  |
+| `product-research` | Productivity & Workflow | Use when planning or synthesizing user research: choosing the method, deciding how many participants, or turning code  |
+| `product-skills` | General & Miscellaneous | Use when a product request needs routing across the product-team skills (prioritization, OKRs, UX research, experimen  |
+| `product-strategist` | General & Miscellaneous | Head of Product: quarterly OKRs cascaded from company to team, product vision, roadmap, team structure. Use whenever   |
 | `product-strategy` | Product Management | This skill should be used when the user asks to \"product strategy\". Create a comprehensive product strategy using t  |
 | `product-vision` | Product Management | This skill should be used when the user asks to \"product vision\". Brainstorm an inspiring, achievable, and emotiona  |
 | `production-audit` | Mobile | Audit a shipped repo for production-readiness gaps across RLS, webhooks, secrets, grants, Stripe idempotency, mobile   |
 | `production-code-audit` | Architecture & Design Patterns | Autonomously deep-scan entire codebase line-by-line, understand architecture and patterns, then systematically transf  |
 | `production-runtime-certification` | General & Miscellaneous | Certify a deployed service with fresh evidence across source, CI, migrations, runtime health, readiness, and critical  |
 | `production-scheduling` | General & Miscellaneous | Codified expertise for production scheduling, job sequencing, line balancing, changeover optimisation, and bottleneck  |
+| `productivity-mental-models` | General & Miscellaneous | Apply proven mental models to boost personal and team productivity — focus techniques, decision frameworks, and task   |
+| `professional-communication` | General & Miscellaneous | Guide technical communication for software developers. Covers email structure, team messaging etiquette, meeting agen  |
 | `professional-proofreader` | General & Miscellaneous | Use when a user asks to "proofread", "review and correct", "fix grammar", "improve readability while keeping my voice  |
 | `programmatic-seo` | SEO & Marketing | Design and evaluate programmatic SEO strategies for creating SEO-driven pages at scale using templates and structured  |
 | `progressive-estimation` | AI & LLM | Estimate AI-assisted and hybrid human+agent development work with research-backed PERT statistics and calibration fee  |
 | `progressive-web-app` | General & Miscellaneous | Build Progressive Web Apps (PWAs) with offline support, installability, and caching strategies. Trigger whenever the   |
+| `project-artifact` | Git & Version Control | Generate and publish a project status artifact — an opinionated, tabbed status page for a project too big for one upd  |
 | `project-based-performance` | General & Miscellaneous | Project performance review: role, project and manager, delivery, quality and collaboration scores, overall score and   |
 | `project-brief` | General & Miscellaneous | Project Detail Optimizer. Use when working with one sentence, rough notes or an existing project brief. |
 | `project-development` | AI & LLM | This skill covers the principles for identifying tasks suited to LLM processing, designing effective project architec  |
+| `project-flow-ops` | General & Miscellaneous | Operate execution flow across GitHub and Linear by triaging issues and pull requests, linking active work, and keepin  |
 | `project-memory-log` | General & Miscellaneous | Maintain one operation log and one deduplicated document catalog for long-running projects. Use when resuming project  |
 | `project-skill-audit` | Productivity & Workflow | Audit a project and recommend the highest-value skills to add or update. |
 | `project-state-governor` | General & Miscellaneous | Govern evidence-backed canonical project state across sessions, branches, reviews, and research cycles without invent  |
 | `projection-patterns` | Architecture & Design Patterns | Build read models and projections from event streams. Use when implementing CQRS read sides, building materialized vi  |
+| `projects` | General & Miscellaneous | List, switch, and configure Railway projects. Use when user wants to list all projects, switch projects, rename a pro  |
 | `projects-work-management` | General & Miscellaneous | Project register: owner, team, priority, progress percentage, milestones, deliverables and budget against actual cost  |
+| `prometheus` | Backend & API | Prometheus is an open-source monitoring server that scrapes metrics from your services over HTTP, stores them as time  |
 | `prometheus-alert-rule-testing` | Testing & QA | Unit-test Prometheus alerting rules offline with pinned promtool test rules across pending/firing states, for-duratio  |
+| `prometheus-alertmanager` | General & Miscellaneous | Configure Prometheus Alertmanager for alert routing, grouping, silencing, and notification delivery. Use when a user   |
 | `prometheus-configuration` | General & Miscellaneous | Complete guide to Prometheus setup, metric collection, scrape configuration, and recording rules. |
 | `prometheus-grafana` | General & Miscellaneous | Set up metrics collection and visualization with Prometheus and Grafana. |
 | `promo-video` | Media & Creative | Use for promo video requests such as “make a sale video”, “create a promo video”. |
+| `promote` | General & Miscellaneous | Graduate a proven pattern from auto-memory (MEMORY.md) to CLAUDE.md or .claude/rules/ for permanent enforcement. Use   |
 | `promotion-upgrade-requests` | General & Miscellaneous | Promotion register: current and requested role and grade, justification, OKR and behaviour scores, time in role, sala  |
 | `prompt-caching` | AI & LLM | Caching strategies for LLM prompts including Anthropic prompt |
+| `prompt-caching-strategy` | Backend & API | Optimize LLM prompt caching hit rate to reduce API costs and improve latency. Analyzes prompt structure, identifies c  |
 | `prompt-engineer` | General & Miscellaneous | Transforms user prompts into optimized prompts using frameworks (RTF, RISEN, Chain of Thought, RODES, Chain of Densit  |
+| `prompt-engineer-toolkit` | SEO & Marketing | Use when a marketing team's AI prompts need testing, versioning or governance, before shipping a prompt. A/B tests pr  |
 | `prompt-engineering` | AI & LLM | Expert guide on prompt engineering patterns, best practices, and optimization techniques. Use when user wants to impr  |
+| `prompt-engineering-dspy` | AI & LLM | Build complex AI systems with declarative programming, optimize prompts automatically, create modular RAG systems and  |
+| `prompt-engineering-guidance` | AI & LLM | Control LLM output with regex and grammars, guarantee valid JSON/XML/code generation, enforce structured formats, and  |
+| `prompt-engineering-instructor` | AI & LLM | Extract structured data from LLM responses with Pydantic validation, retry failed extractions automatically, parse co  |
+| `prompt-engineering-outlines` | General & Miscellaneous | Guarantee valid JSON/XML/code structure during generation, use Pydantic models for type-safe outputs, support local m  |
 | `prompt-engineering-patterns` | AI & LLM | Master advanced prompt engineering techniques to maximize LLM performance, reliability, and controllability. |
+| `prompt-governance` | General & Miscellaneous | Use when prompts run in production and need versioning, a registry, A/B tests, regression checks or an eval pipeline.  |
 | `prompt-injection-defense` | General & Miscellaneous | Defend AI systems against prompt injection and indirect prompt attacks |
 | `prompt-library` | General & Miscellaneous | A comprehensive collection of battle-tested prompts inspired by [awesome-chatgpt-prompts](https://github.com/f/awesom  |
+| `prompt-optimizer` | General & Miscellaneous | Analyze draft prompts, detect intent and missing context, match ECC commands, skills, and agents, and output a ready-  |
+| `prompt-tester` | AI & LLM | Design, test, and iterate on AI prompts systematically using structured evaluation criteria. Use when building AI fea  |
+| `promptfoo` | Automation & Integrations | Promptfoo is an open-source framework that tests and evaluates LLM prompts systematically. Use when someone asks to "  |
+| `prompts-chat` | General & Miscellaneous | Browse, search, and self-host a community prompt library with 1000+ curated prompts. Use when: finding proven prompts  |
 | `pronounce-word` | General & Miscellaneous | Speak an English word or developer term aloud via the say-it CLI, using a community pronunciation dictionary so names  |
 | `proof-kb` | SEO & Marketing | Maintain a source-linked knowledge base of first-hand SEO evidence and update pages that depend on superseded facts. |
 | `proofread` | Product Management | This skill should be used when the user asks to \"proofread\". Check grammar, logic, and flow in any text. |
 | `property-based-testing` | General & Miscellaneous | Write property-based tests with Hypothesis, proptest, or fast-check. Design non-tautological invariants, avoid filter  |
+| `proposal-writer` | General & Miscellaneous | Create compelling business proposals that win deals and partnerships. Use when a user asks to write a proposal, draft  |
+| `prospecting` | General & Miscellaneous | When the user wants to find and qualify prospects for outbound, or asks who to target first, which signal to prioriti  |
 | `protect-mcp-governance` | Automation & Integrations | Agent governance skill for MCP tool calls — Cedar policy authoring, shadow-to-enforce rollout, and Ed25519 receipt ve  |
+| `protobuf` | Backend & API | Define data schemas with Protocol Buffers (protobuf), Google's language-neutral binary serialization format, and gene  |
 | `protocol-reverse` | Backend & API | Authorized reverse engineering of custom binary protocols, Protobuf/gRPC schemas, WebSocket frames, and PCAP-driven p  |
 | `protocol-reverse-engineering` | Security & Pentesting | Comprehensive techniques for capturing, analyzing, and documenting network protocols for security research, interoper  |
+| `protocolsio-integration` | Automation & Integrations | Reads, validates, and safely exports protocols.io data with current official REST/MCP contracts, or creates non-execu  |
 | `prototype` | General & Miscellaneous | Build a throwaway prototype to flesh out a design — a runnable terminal app for state/business-logic questions, or se  |
 | `prototype-fast` | General & Miscellaneous | Builds a throwaway playable prototype in about an hour to answer one question, usually \"is this mechanic fun?\": a o  |
+| `pubchem-database` | Database | Query PubChem via PUG-REST API/PubChemPy (110M+ compounds). Search by name/CID/SMILES, retrieve properties, similarit  |
 | `public-relations` | General & Miscellaneous | When the user wants help with public relations, earned media, press coverage, journalist outreach, or media strategy   |
 | `publora-social-posting` | Automation & Integrations | Draft, schedule or publish one post to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon   |
 | `pubmed-database` | Database | Direct REST API access to PubMed. Advanced Boolean/MeSH queries, E-utilities API, batch processing, citation manageme  |
+| `pudu-task-telemetry` | General & Miscellaneous | Measure local AI task latency, token usage, errors and verified outcomes using Pudu AI hardware evidence and installe  |
+| `pufferlib` | Backend & API | Version-aware guidance for PufferLib reinforcement-learning environments, vectorization, policies, PuffeRL training,   |
+| `pulse` | General & Miscellaneous | Use for what people are saying right now about a topic (trends, sentiment, complaints, tool comparisons) across Reddi  |
+| `pulumi` | Google Cloud | Assists with defining and managing cloud infrastructure using Pulumi with TypeScript, Python, Go, or C#. Use when pro  |
 | `punchtape` | General & Miscellaneous | Use a user-authorized punchtape zone to verify agreed project checks and record a machine verdict. |
+| `puppeteer` | Languages: TypeScript/JavaScript | Automate browsers and scrape dynamic websites with Puppeteer. Use when a user asks to scrape JavaScript-rendered page  |
 | `puppeteer-skill` | Automation & Integrations | Generates Puppeteer scripts for browser automation, scraping, and PDF generation. Triggers on: "Puppeteer", "headless  |
 | `purchase-accounting` | General & Miscellaneous | Purchase register: supplier, invoice, gross amount, VAT and TDS, net payable, ledger account and payment balance. Use  |
 | `push-skill-to-github` | Git & Version Control | Commit and push skill changes to the configured skills repository after review and validation. |
+| `pusher` | Languages: TypeScript/JavaScript | Pusher Channels is a hosted real-time messaging service: your server triggers events over HTTP and browsers receive t  |
 | `puzzle` | General & Miscellaneous | Designs grid and logic puzzle games in any engine: match-3 cascades, Sokoban pushing, unique-solution grids (nonogram  |
 | `puzzle-activity-planner` | General & Miscellaneous | Plan puzzle-based activities for classrooms, parties, and events with pre-configured generator links |
+| `pw` | Testing & QA | Use for any Playwright or end-to-end browser testing work: writing tests, fixing flaky ones, migrating from Cypress o  |
+| `pw-init` | Testing & QA | Use when setting up Playwright in a project ('set up playwright', 'add e2e tests', 'configure playwright', 'init play  |
+| `pw-review` | Testing & QA | Use when reviewing Playwright tests for quality ('review tests', 'audit tests', 'playwright best practices check'). |
 | `pwn-chain` | Database | Go from reverse engineering to a working exploit: stack/heap/kernel pwn workflows with pwntools, libc-database, ROP,   |
 | `pyarrow-parquet-datasets` | Languages: Python | Use when Python Parquet datasets lose columns after schema changes, alter zero-padded Hive partition IDs, or scan une  |
+| `pybamm` | General & Miscellaneous | Simulates lithium-ion battery charge, discharge and rest experiments with PyBaMM, records parameter-set provenance, c  |
+| `pycalphad` | General & Miscellaneous | Computes finite-temperature CALPHAD equilibria, phase fractions, and phase compositions from thermodynamic TDB databa  |
+| `pydantic` | Backend & API | Pydantic validates and serializes Python data using type hints: define a model class and it parses, coerces and check  |
 | `pydantic-ai` | General & Miscellaneous | Build production-ready AI agents with PydanticAI — type-safe tool use, structured outputs, dependency injection, and   |
 | `pydantic-models-py` | Backend & API | Create Pydantic models following the multi-model pattern for clean API contracts. |
+| `pydeseq2` | Languages: Python | Performs bulk RNA-seq differential expression analysis with PyDESeq2, including count validation, formula designs, ex  |
+| `pydicom` | General & Miscellaneous | Reads, inspects, writes, transforms, and preflights local DICOM datasets and pixel data. Applies to DICOM metadata, t  |
 | `pygame-core` | Languages: Python | Builds and debugs 2D games in Python with pygame-ce (imported as pygame): the event-update-draw loop, delta time, Sur  |
+| `pyhealth` | General & Miscellaneous | Builds and validates PyHealth clinical machine-learning pipelines for EHR, signals, imaging, and medical codes. Use f  |
 | `pyiceberg-schema-field-identity` | General & Miscellaneous | Evolve Apache Iceberg columns with PyIceberg while preserving field IDs and historical values. Verify renames against  |
+| `pylabrobot` | Automation & Integrations | Develops and reviews PyLabRobot lab-automation resources, liquid-handling plans, offline simulations, and supported-d  |
+| `pymatgen` | General & Miscellaneous | Analyzes, validates, converts, and transforms materials structures and computed materials data with pymatgen. Use for  |
+| `pymc` | General & Miscellaneous | Builds and checks Bayesian models with PyMC, including hierarchical models, NUTS MCMC, variational inference, mutable  |
+| `pymoo` | General & Miscellaneous | Solves and validates single-, multi-, and many-objective optimization with pymoo, including NSGA-II, NSGA-III, MOEA/D  |
+| `pyopenms` | General & Miscellaneous | Processes mass spectrometry data with pyOpenMS. Supports proteomics and metabolomics workflows—feature detection, pep  |
 | `pypict-skill` | Testing & QA | Pairwise test generation |
+| `pysam` | Languages: Python | Provides Python/HTSlib workflows for genomic files. Used when reading, querying, filtering, or writing SAM/BAM/CRAM,   |
+| `pytdc` | General & Miscellaneous | Provides Therapeutics Data Commons workflows through PyTDC for registry discovery, dataset access, task-aware splits,  |
+| `pytest` | Languages: Python | pytest is the standard Python test framework: plain assert statements, fixtures for setup and teardown, parametrized   |
 | `pytest-skill` | Languages: Python | Generates production-grade pytest tests in Python with fixtures, parametrize, markers, mocking, and conftest patterns  |
 | `python-argparse-forwarded-options` | Languages: Python | Fix Python argparse wrappers that consume options meant for a child command. Verify option ownership and preserve the  |
 | `python-csv-newline-preservation` | Languages: Python | Fix extra blank rows and altered multiline fields in Python CSV files. Verify Windows newline handling with raw bytes  |
@@ -3012,66 +4815,144 @@
 | `python-sqlite-batch-returning` | Languages: Python | Fix Python sqlite3 batches that write rows but discard RETURNING records. Collect generated values and verify the tra  |
 | `python-sqlite-transaction-control` | Languages: Python | Fix partial SQLite writes in Python after an error. Trace sqlite3 autocommit and executescript boundaries, then verif  |
 | `python-subprocess-pipe-capture` | Languages: Python | Fix Python subprocess capture that stalls on full output pipes or loses diagnostics at a timeout. Drain both streams   |
+| `python-testing` | Languages: Python | Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirement  |
 | `python-testing-patterns` | Languages: Python | Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writ  |
 | `python-zip-resource-lifetimes` | Languages: Python | Fix Python package resource paths that disappear after importlib.resources.as_file exits. Verify filesystem consumers  |
+| `pytorch` | General & Miscellaneous | Assists with building, training, and deploying neural networks using PyTorch. Use when designing architectures for co  |
+| `pytorch-lightning` | General & Miscellaneous | Deep learning framework (PyTorch Lightning / lightning package). Organize PyTorch code into LightningModules, configu  |
+| `pytorch-patterns` | General & Miscellaneous | PyTorch deep learning patterns and best practices for building robust, efficient, and reproducible training pipelines  |
+| `pywinauto` | Automation & Integrations | Drives Windows desktop applications from Python by finding windows and controls and clicking, typing and reading them  |
+| `pyzotero` | Automation & Integrations | Manages Zotero reference libraries using the pyzotero Python client: retrieves, creates, updates, and deletes items,   |
+| `qa-test-planner` | Automation & Integrations | Generate comprehensive test plans, manual test cases, regression test suites, and bug reports for QA engineers. Inclu  |
+| `qdrant` | Database | Qdrant is an open-source vector database written in Rust for similarity search over embeddings, with payload filterin  |
+| `qiime2-amplicon` | General & Miscellaneous | Processes paired-end 16S amplicon reads into QIIME 2 ASVs and taxonomy with retained artifact provenance. Checks pair  |
 | `qiskit` | AWS | Qiskit is the world's most popular open-source quantum computing framework with 13M+ downloads. Build quantum circuit  |
+| `qms-audit-expert` | Productivity & Workflow | Use for ISO 13485 internal audits: planning the program, running an audit, classifying findings or preparing for an e  |
 | `qoder-delegate` | General & Miscellaneous | Delegate coding tasks to the Qoder CLI (`qodercli`) only when the user |
 | `qrx` | SEO & Marketing | Make branded, print-ready art QR codes to validate before use with QRX (qrx.codes). Use when a link needs a QR code t  |
+| `quality-documentation-manager` | General & Miscellaneous | Use for QMS document control: numbering, versioning, change control or 21 CFR Part 11 e-signatures. Validates documen  |
+| `quality-manager-qmr` | General & Miscellaneous | Use for QMR duties under ISO 13485 5.5.2: management review, quality policy and objectives, quality KPIs and cost of   |
+| `quality-manager-qms-iso13485` | General & Miscellaneous | Build or maintain an ISO 13485 medical device QMS: design, documentation, CAPA, audit prep. Use whenever the user fac  |
 | `quality-nonconformance` | General & Miscellaneous | Codified expertise for quality control, non-conformance investigation, root cause analysis, corrective action, and su  |
 | `quant-analyst` | General & Miscellaneous | Build financial models, backtest trading strategies, and analyze market data. Implements risk metrics, portfolio opti  |
 | `quant-backtest-guard` | Languages: Python | Audit Python quantitative trading backtests statically for look-ahead bias, full-sample leakage, zero friction, and c  |
+| `quarkus-patterns` | Backend & API | Quarkus 3.x LTS architecture patterns with Camel for messaging, RESTful API design, CDI services, data access with Pa  |
+| `quarkus-security` | Security & Pentesting | Quarkus security implementation patterns: JWT and OIDC authentication, @RolesAllowed RBAC and SecurityIdentity checks  |
+| `quarkus-tdd` | Testing & QA | Test-driven development for Quarkus 3.x LTS using JUnit 5, Mockito, REST Assured, Camel testing, and JaCoCo. Use when  |
+| `quarkus-verification` | DevOps & CI/CD | Verification loop for Quarkus projects: build, static analysis (Checkstyle, PMD, SpotBugs), tests with JaCoCo coverag  |
+| `quickbooks-online` | Backend & API | Integrate with the QuickBooks Online API via OAuth2 to manage invoices, bills, expenses, customers, vendors, and pull  |
 | `quit-sponsor` | AI & LLM | Helps an AI agent provide non-judgmental, evidence-informed quit-smoking support with user-consented tracking, cravin  |
+| `quote-build` | General & Miscellaneous | Produces the make-to-order quote from the intake form, comparable prior jobs and cost history, with every number trac  |
 | `qurl-private-review` | General & Miscellaneous | Share one local web app with an approved browser reviewer through qURL, check the app loads, and delete the share whe  |
+| `qutip` | General & Miscellaneous | Simulate and audit closed and open quantum-system models with QuTiP 5, including deterministic, trajectory, steady-st  |
+| `qwik` | General & Miscellaneous | Qwik is a resumable web framework that delivers instant-loading applications by eliminating hydration. Use when build  |
+| `ra-qm-skills` | Legal & Compliance | Router for regulatory and quality skills: ISO 13485, MDR, FDA, ISO 14971, CAPA, ISO 27001, ISO 42001, EU AI Act, GDPR  |
+| `rabbitmq` | General & Miscellaneous | RabbitMQ is an open-source message broker: publishers send messages to exchanges, which route them into queues that c  |
 | `radar-satellite-analysis` | General & Miscellaneous | Interpret weather radar and satellite observations by validating product metadata and geometry, deriving storm and cl  |
 | `radare2` | General & Miscellaneous | Drive the radare2 CLI for binary reconnaissance, disassembly, analysis, function locating, export, and lightweight pa  |
 | `radio-sdr` | Security & Pentesting | Authorized RF/SDR security research: signal identification, replay-feasibility study in shielded labs, and wireless p  |
+| `radix-ui` | General & Miscellaneous | Build accessible UI primitives with Radix UI. Use when creating accessible dropdowns, dialogs, popovers, tabs, toolti  |
 | `radix-ui-design-system` | General & Miscellaneous | Build accessible design systems with Radix UI primitives. Headless component customization, theming strategies, and c  |
+| `raffle-winner-picker` | General & Miscellaneous | Picks random winners from lists, spreadsheets, or Google Sheets for giveaways, raffles, and contests. Ensures fair, u  |
+| `rag-architect` | Database | Design a RAG pipeline: chunk size, embedding model, vector database and retrieval quality metrics. Use whenever the u  |
+| `rag-chroma` | Database | Open-source embedding database for AI applications. Store embeddings and metadata, perform vector and full-text searc  |
 | `rag-engineer` | AI & LLM | Expert in building Retrieval-Augmented Generation systems. Masters |
+| `rag-faiss` | AI & LLM | Facebook's library for efficient similarity search and clustering of dense vectors. Supports billions of vectors, GPU  |
 | `rag-implementation` | Database | RAG (Retrieval-Augmented Generation) implementation workflow covering embedding selection, vector database setup, chu  |
 | `rag-infrastructure` | AI & LLM | Build and operate Retrieval-Augmented Generation (RAG) infrastructure |
+| `rag-milvus` | AI & LLM | Builds and evaluates persistent document retrieval with Milvus and Milvus Lite. Use when implementing semantic search  |
 | `rag-observability-evals` | AI & LLM | Monitor and evaluate RAG systems with retrieval quality metrics, groundedness |
+| `rag-pinecone` | Database | Managed vector database for production AI applications. Fully managed, auto-scaling, with hybrid search (dense + spar  |
+| `rag-qdrant` | Languages: Rust | High-performance vector similarity search engine for RAG and semantic search. Use when building production RAG system  |
+| `rag-sentence-transformers` | AI & LLM | Framework for state-of-the-art sentence, text, and image embeddings. Provides 5000+ pre-trained models for semantic s  |
+| `ragas` | Languages: Python | Ragas is an open-source Python framework for evaluating RAG pipelines and LLM applications with metrics such as faith  |
+| `ragflow` | DevOps & CI/CD | Self-hosted RAG engine that parses complex documents (PDFs, Office files, scans, tables) into searchable chunks and s  |
+| `rails` | Database | Ruby on Rails is a full-stack web framework with ActiveRecord ORM, controllers, views, Active Job, Action Cable and b  |
+| `rails-dev` | Database | Opinionated Rails conventions: rich models, concerns, CRUD-everything, state-as-records, minimal dependencies, Minite  |
+| `rails-patterns` | General & Miscellaneous | Ruby on Rails framework patterns for Rails 7.1+ and 8.x apps. Covers the directory contract, skinny controllers with   |
+| `rails-security` | Security & Pentesting | Ruby on Rails security practices for Rails 7.1+ and 8.x apps. Covers production configuration, authentication, author  |
+| `railway-deploy` | DevOps & CI/CD | Deploys and manages apps on Railway with the Railway CLI: project setup, deploys, services, databases, environment va  |
+| `railway-docs` | General & Miscellaneous | Fetch up-to-date Railway documentation to answer questions accurately. Use when user asks about Railway features, how  |
 | `ralph-loop-yylo` | General & Miscellaneous | Execute exactly one explicitly assigned YYLO Ledger task through the |
+| `ralphinho-rfc-pipeline` | AI & LLM | Split an RFC into a multi-agent execution DAG — decompose into work units with dependencies and acceptance tests, run  |
 | `ranking-opportunity-finder` | General & Miscellaneous | Ranking Opportunity Finder. Use when working with query/page performance export or dated ranking evidence. |
 | `ranking-progress-tracker` | General & Miscellaneous | Ranking Progress Tracker. Use when working with dated keyword positions with engine, market and device. |
 | `rankinpublic-submit` | General & Miscellaneous | Draft and verify a RankInPublic product listing, with explicit approval before public submission or any separate veri  |
+| `rate-limiter` | Backend & API | Designs and implements API rate limiting middleware and abuse protection. Use when you need to add request throttling  |
+| `ray` | Languages: Python | Framework for scaling Python applications from a laptop to a cluster. Includes Ray Core for distributed computing, Ra  |
+| `raycast` | Frontend & UI | Raycast is a keyboard-driven launcher for macOS and Windows that you extend with React and TypeScript commands. Use t  |
 | `rayden-code` | Frontend & UI | Generate React code with Rayden UI components using correct props, tokens, and premium layout patterns |
 | `rayden-use` | Automation & Integrations | Build and maintain Rayden UI components and screens in Figma via Figma MCP with full design token enforcement |
+| `rclone` | Cloudflare | Rclone is a command-line tool that copies, syncs, checks, encrypts, mounts and serves files across more than 70 stora  |
 | `rclone-cli` | Productivity & Workflow | Rclone command-line cloud storage manager reference and usage guide. Use this skill whenever the user mentions rclone  |
+| `rdkit` | General & Miscellaneous | Cheminformatics toolkit for fine-grained molecular control. SMILES/SDF parsing, descriptors (MW, LogP, TPSA), fingerp  |
 | `rds-pg14-audit` | DevOps & CI/CD | Estimate AWS RDS PostgreSQL 11-14 Extended Support surcharges from Terraform, CDK, CloudFormation or instance JSON. U  |
 | `re-create` | General & Miscellaneous | Completely delete and rewrite a file or module from scratch when structural rot makes patching impossible. |
 | `rea-growth` | General & Miscellaneous | Analyze a company’s public growth and content through Treg, distinguish observations from hypotheses, and produce an   |
 | `rea-video` | Media & Creative | Analyze an authorized reference video shot by shot, separating likely footage, effects, overlays, audio cues and unce  |
+| `react` | Frontend & UI | Builds and debugs React user interfaces: components, state, effects, forms and data loading, written the way React 19  |
+| `react-aria` | Frontend & UI | Build accessible UI components with React Aria. Use when creating accessible form controls, implementing ARIA pattern  |
 | `react-best-practices` | Frontend & UI | Comprehensive performance optimization guide for React and Next.js applications, maintained by Vercel. Use when writi  |
+| `react-bits` | Frontend & UI | Adds animated, interactive React components from the React Bits library (split-text effects, shader and aurora backgr  |
 | `react-component-performance` | Frontend & UI | Diagnose slow React components and suggest targeted performance fixes. |
+| `react-composition-patterns` | Frontend & UI | React composition patterns that scale. Use when refactoring components with boolean prop proliferation, building flex  |
+| `react-dev` | Automation & Integrations | This skill should be used when building React components with TypeScript, typing hooks, handling events, or when Reac  |
+| `react-doctor` | Security & Pentesting | React Doctor scans a React codebase with deterministic rules and reports bugs, effect and state mistakes, performance  |
 | `react-doctor-verified-cleanup` | Frontend & UI | Fix verified React Doctor findings. Reproduce effect bugs, profile expensive updates, and confirm entry points before  |
+| `react-email` | Frontend & UI | React Email is an open-source library for building HTML emails from React components, with a live preview server and   |
 | `react-flow-architect` | Frontend & UI | Build production-ready ReactFlow applications with hierarchical navigation, performance optimization, and advanced st  |
 | `react-flow-node-ts` | Automation & Integrations | Create React Flow node components following established patterns with proper TypeScript types and store integration. |
+| `react-hook-form` | Frontend & UI | React Hook Form is a React library for building forms with uncontrolled inputs, so typing does not re-render the whol  |
 | `react-modernization` | Database | Master React version upgrades, class to hooks migration, concurrent features adoption, and codemods for automated tra  |
+| `react-native` | Frontend & UI | Assists with building iOS and Android applications from a single TypeScript codebase using React Native. Use when imp  |
 | `react-native-architecture` | Frontend & UI | Production-ready patterns for React Native development with Expo, including navigation, state management, native modu  |
+| `react-native-expert` | Frontend & UI | Senior React Native and Expo engineer for building production-ready cross-platform mobile apps. Use when building Rea  |
+| `react-native-patterns` | Frontend & UI | React Native and Expo app patterns — Expo Router navigation, state separation (server/client/route/form), TanStack Qu  |
+| `react-native-reanimated` | Frontend & UI | React Native Reanimated is an animation library for React Native that runs animations on the UI thread through workle  |
 | `react-native-skills` | Frontend & UI | Use when working with react-native-skills tasks or workflows |
 | `react-nextjs-development` | Frontend & UI | React and Next.js 14+ application development with App Router, Server Components, TypeScript, Tailwind CSS, and moder  |
 | `react-patterns` | Frontend & UI | Modern React patterns and principles. Hooks, composition, performance, TypeScript best practices. |
+| `react-performance` | Frontend & UI | React and Next.js performance optimization patterns adapted from Vercel Engineering's React Best Practices (https://g  |
 | `react-state-management` | Frontend & UI | Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when setting up global   |
-| `react-ui-patterns` | Frontend & UI | Modern React UI patterns for loading states, error handling, and data fetching. Use when building UI components, hand  |
+| `react-testing` | Frontend & UI | React component testing with React Testing Library, Vitest/Jest, MSW for network mocking, accessibility assertions wi  |
+| `react-three-fiber` | Frontend & UI | Builds 3D scenes in React with React Three Fiber (R3F), a React renderer for Three.js where meshes, lights and camera  |
+| `react-useeffect` | Frontend & UI | React useEffect best practices from official docs. Use when writing/reviewing useEffect, useState for derived values,  |
+| `reactome-database` | Database | Query Reactome REST API for pathway analysis, enrichment, gene-pathway mapping, disease pathways, molecular interacti  |
 | `read-all-adrs` | General & Miscellaneous | Read every ADR in a project before summarizing architectural context or decisions. |
 | `readability-enhancer` | General & Miscellaneous | Readability Enhancer. Use when working with text and optional reader level. |
 | `readability-score-calculator` | General & Miscellaneous | Readability Score Calculator. Use when working with text and language. |
 | `readanydoc-document-parsing` | Automation & Integrations | Use when the user needs a PDF, scan, photo or Office file read into Markdown, or exact fields extracted as JSON with   |
 | `readme` | General & Miscellaneous | You are an expert technical writer creating comprehensive project documentation. Your goal is to write a README.md th  |
+| `readme-polish` | SEO & Marketing | Use when an existing README must be upgraded, audited, or made scannable: polish/美化/升级/优化/打磨 README, add badges, merm  |
+| `readonly-sql-guard` | Automation & Integrations | Make an agent's database access provably read-only. Use when an agent runs caller-supplied SQL against a production/E  |
+| `realtime-analytics` | Data & Analytics | Build real-time analytics pipelines from scratch. Use when someone asks to "set up analytics", "build a dashboard", "  |
+| `realtime-database` | Database | When the user needs to design database schemas and queries optimized for real-time applications. Use when the user me  |
 | `recallmax` | General & Miscellaneous | FREE — God-tier long-context memory for AI agents. Injects 500K-1M clean tokens, auto-summarizes with tone/intent pre  |
 | `receipt-accounting` | General & Miscellaneous | Receipt register: payer, mode, gross amount received, invoice allocation, unapplied amount and TDS collected. Use for  |
 | `receipts` | AI & LLM | Review, rate, or honestly assess a coding project: verified how-done, remaining agent-hours, hell zone, and next steps. |
 | `receiving-code-review` | General & Miscellaneous | Code review requires technical evaluation, not emotional performance. |
+| `recharts` | Frontend & UI | Recharts is a composable charting library for React that renders responsive SVG charts. Use when a user asks to creat  |
 | `recognition-rewards` | General & Miscellaneous | Recognition register: employee, reward type, category, visibility, message and points awarded. Use for employee recog  |
+| `recoil` | Frontend & UI | Recoil is Meta's atom-and-selector state management library for React. The repository was archived in January 2025 an  |
+| `recommerce-buy` | General & Miscellaneous | Find and compare new and pre-owned listings against the buyer's needs, complete cost, compatibility, and collection o  |
+| `recommerce-collect` | General & Miscellaneous | Assess whether a new or pre-owned item can realistically be collected and moved from the seller's pickup location to   |
+| `recommerce-inspect` | General & Miscellaneous | Assess a supplied new or pre-owned listing against the buyer's needs and prepare a concise inspection card before pur  |
+| `recommerce-keep` | General & Miscellaneous | Compare keeping, repairing, or upgrading an owned item with a new or pre-owned replacement. Use when deciding whether  |
+| `recommerce-kits` | General & Miscellaneous | Assemble a complete setup from new or pre-owned items for an outcome such as recording a podcast, starting photograph  |
+| `recommerce-second-look` | General & Miscellaneous | Reassess an existing shortlist of new or pre-owned items or a planned purchase against newer evidence before commitme  |
 | `recon-scope-triage` | General & Miscellaneous | Triage ASM/recon output for ownership before testing |
 | `recruit` | General & Miscellaneous | Turn a job description into an evidence-linked candidate shortlist through Treg, with job-related ranking and optiona  |
 | `recruitment-pipeline` | General & Miscellaneous | Recruitment pipeline: candidate, position, stage, source, applied and interview dates, interview score, notice period  |
 | `recsys-pipeline-architect` | General & Miscellaneous | Designs composable recommendation, ranking, and feed pipelines using the six-stage Source→Hydrator→Filter→Scorer→Sele  |
 | `recursive-context-pruning-token-budgeting` | AI & LLM | Optimizes AI agent performance by pruning redundant context, managing token usage, and enforcing ultra-concise, direc  |
+| `recursive-decision-ledger` | DevOps & CI/CD | Run repeated rollouts ("Prime Gauss" style recursive prompting) while keeping an append-only decision ledger of trial  |
+| `red-green-proof` | Testing & QA | Turns a suspected bug into a proven one. Verify the cause against reality before claiming it, write a test that FAILS  |
+| `red-team` | Productivity & Workflow | Use when planning or running an authorized red team engagement or attack path analysis. Plans the kill chain with eng  |
 | `red-team-prd` | Product Management | This skill should be used when the user asks to \"red team prd\". Red-team a PRD, roadmap, or strategy. |
 | `red-team-tactics` | General & Miscellaneous | Red team tactics principles based on MITRE ATT&CK. Attack phases, detection evasion, reporting. |
 | `red-team-tools` | Security & Pentesting | Implement proven methodologies and tool workflows from top security researchers for effective reconnaissance, vulnera  |
 | `reddit-automation` | Automation & Integrations | Automate Reddit tasks via Rube MCP (Composio): search subreddits, create posts, manage comments, and browse top conte  |
+| `reddit-insights` | General & Miscellaneous | Semantic search across Reddit to find pain points, validate ideas, discover niches, and analyze sentiment. Use when a  |
 | `reddit-rules-first` | General & Miscellaneous | Post to Reddit the way communities accept it: read each subreddit's rules first, one fresh post per community, disclo  |
 | `reddit-serp` | General & Miscellaneous | Find relevant public Reddit threads in search or citation reports and draft transparent practitioner replies for user  |
 | `redesign-existing-projects` | General & Miscellaneous | Use when upgrading existing websites or apps by auditing generic UI patterns and applying premium design fixes withou  |
@@ -3079,9 +4960,12 @@
 | `redirect-checker` | General & Miscellaneous | Redirect Checker. Use when working with URL or recorded response chain. |
 | `redis` | General & Miscellaneous | Configure Redis for caching and data storage. Set up clustering, persistence, |
 | `redis-cli` | Productivity & Workflow | Redis command-line interface (redis-cli) reference and usage guide. Use this skill whenever the user mentions redis-c  |
+| `redis-om` | Database | Redis OM maps JavaScript or Python objects to Redis JSON documents or hashes and builds RediSearch indexes from the s  |
+| `redis-patterns` | General & Miscellaneous | Redis data structure patterns, caching strategies, distributed locks, rate limiting, pub/sub, and connection manageme  |
 | `redock-mobile-workflow` | Mobile | Hand off a live coding task to a phone over SSH or Mosh. Verify session continuity, catch wrong-project previews and   |
 | `redteam-mindset` | General & Miscellaneous | Red-team operator discipline |
 | `redteam-report-template` | General & Miscellaneous | Client-facing red-team deliverable format |
+| `reducing-entropy` | Productivity & Workflow | Manual-only skill for minimizing total codebase size. Only activate when explicitly requested by user. Measures succe  |
 | `reel-breakdown` | General & Miscellaneous | Makes a 3D exploded-view animation for a reel. |
 | `reel-dan-koe` | General & Miscellaneous | Makes Dan Koe style minimal black-and-white line art for a reel. |
 | `reel-graph` | General & Miscellaneous | Makes a minimal line-graph animation for a reel. |
@@ -3095,15 +4979,26 @@
 | `reel-zach-d-films` | General & Miscellaneous | Build a vertical Three.js cartoon explainer with original props, slow-motion effects and word-timed captions. |
 | `reelcue` | Languages: Python | Score a video from a music reference: original score in that style, sound effects timed to on-screen actions, dialogu  |
 | `reference-builder` | Backend & API | Creates exhaustive technical references and API documentation. Generates comprehensive parameter listings, configurat  |
+| `reference-list-builder` | General & Miscellaneous | Format professional references properly and prepare reference materials. Use when the user mentions references, refer  |
 | `referral-program` | SEO & Marketing | You are an expert in viral growth and referral marketing with access to referral program data and third-party tools.   |
+| `referrals` | SEO & Marketing | When the user wants referral and affiliate programs or word of mouth, or asks what to reward, how much to pay, or whi  |
+| `refine` | Frontend & UI | Build data-intensive React applications with Refine. Use when a user asks to create admin panels, dashboards, or CRUD  |
+| `reflect` | General & Miscellaneous | Use when the user says 'step back', 'zoom out', 'are we on track' or 'sanity check this', or work has gone deep into   |
+| `regex-vs-llm-structured-text` | AI & LLM | Decision framework for parsing structured text (quizzes, forms, invoices, receipts, tables) with a hybrid regex-first  |
 | `regional-marketplace-product-research` | General & Miscellaneous | Product listings, prices, sellers and reviews from marketplaces not in apify-ecommerce: AliExpress, Mercado Libre, Do  |
+| `regression-tester` | Testing & QA | Generate and run regression tests after code refactoring to verify behavior is preserved. Use when someone has refact  |
+| `regulatory-affairs-head` | General & Miscellaneous | Use for medical device market access strategy: FDA 510(k), De Novo or PMA packages, CE marking under MDR, pre-sub mee  |
+| `regulatory-threat-model` | Security & Pentesting | Use when an application or system — including one built quickly with AI coding agents — needs a security review with   |
 | `rehabilitation-analyzer` | General & Miscellaneous | 分析康复训练数据、识别康复模式、评估康复进展，并提供个性化康复建议 |
 | `release-gate` | DevOps & CI/CD | Before ''push it'', ''ship it'', a deploy, release or go-live, or calling a stage done: the gate, the owner''s previe  |
 | `release-notes` | Product Management | This skill should be used when the user asks to \"release notes\". Generate user-facing release notes from tickets, P  |
+| `relion` | General & Miscellaneous | Validates and executes RELION single-particle cryo-EM refinement and half-map postprocessing. Supports STAR optics/ac  |
+| `relsa-severity-assessment` | General & Miscellaneous | Supports multivariate severity assessment and exploratory endpoint-time score forecasting for laboratory animal studi  |
+| `remember` | General & Miscellaneous | Save something important to auto-memory with a timestamp and context. Use whenever the user says remember this, note   |
+| `remix` | Cloudflare | Assists with building full-stack React web applications with Remix v2 and its successor, React Router framework mode.  |
 | `remote-gpu-trainer` | DevOps & CI/CD | Deploy, monitor, and debug long GPU jobs on RENTED/remote instances (AutoDL, RunPod, vast.ai, Lambda, Slurm, K8s): te  |
 | `remote-work-tracker` | Legal & Compliance | Remote work register: employee, location, week start, HQ versus remote days, core-hours compliance and manager approv  |
 | `remotion` | Media & Creative | Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays |
-| `remotion-best-practices` | Frontend & UI | Best practices for Remotion - Video creation in React |
 | `remotion-captions` | Media & Creative | Transcribing, displaying and animating captions |
 | `remotion-create` | Media & Creative | Create a new Remotion video |
 | `remotion-docs` | Media & Creative | Search Remotion documentation |
@@ -3119,37 +5014,72 @@
 | `remotion-to-hyperframes` | Media & Creative | Migrate Remotion or other animation code and footage into HyperFrames, recording editability and frame comparison lim  |
 | `remotion-upgrade` | Media & Creative | Plan a version-aligned Remotion upgrade across workspaces and identify rollback and render checks. |
 | `remotion-video` | Frontend & UI | Use for remotion video requests such as “make a video with Remotion”, “create a programmatic/data-driven video in Rea  |
+| `remotion-video-creation` | Frontend & UI | Best practices for Remotion - Video creation in React. 29 domain-specific rules covering 3D, animations, audio, capti  |
+| `remotion-video-toolkit` | Frontend & UI | Programmatic video creation with React using Remotion. Use when a user asks to create videos with code, generate pers  |
 | `remove-animations` | General & Miscellaneous | Remove unnecessary interface motion while preserving final states, focus, layout, and animation-dependent behavior. |
+| `render` | DevOps & CI/CD | Deploys web apps, APIs, static sites, workers, cron jobs and Postgres on Render, the cloud platform configured throug  |
 | `render-automation` | Automation & Integrations | Automate Render tasks via Rube MCP (Composio): services, deployments, projects. Always search tools first for current  |
+| `render-deploy` | Cloudflare | Deploy applications to Render by analyzing codebases, generating render.yaml Blueprints, and providing Dashboard deep  |
 | `render-reel` | General & Miscellaneous | Render a product turntable or short showcase reel with controlled lighting, floor reflections and timed callouts. |
 | `renhua` | General & Miscellaneous | Write Chinese social posts and product copy in a real person's voice, removing AI tells. Use for 小红书, X 帖子, 日记, 朋友圈,   |
+| `renovate` | DevOps & CI/CD | Renovate is a bot that scans a repository for dependency files and opens pull requests that update them: npm, pip, Do  |
+| `replicate` | DevOps & CI/CD | Run machine learning models in the cloud via API. Access thousands of open-source models for image generation, langua  |
 | `repo-foundation` | General & Miscellaneous | Implement features, fixes, modules, contract migrations, and resumed work while preserving user edits and authorized   |
 | `repo-launch-video` | Media & Creative | Make a short launch or release video for a software project from its own repository. |
 | `repo-maintainer` | Git & Version Control | Audit and repair repository hygiene across artifacts, dependencies, CI, docs, Git state, and code-quality signals. Us  |
 | `repo-native-refactor` | General & Miscellaneous | Review diffs without editing, or perform evidence-based cleanup while preserving authorized behavior, public contract  |
+| `repo-scan` | Git & Version Control | Bootstrap pointer that installs the external repo-scan skill from a pinned, reviewable commit. Use when repo-scan mus  |
+| `report` | Testing & QA | Summarize Playwright results. Use whenever the user asks how tests went, for a test report or status. |
+| `report-generator` | Data & Analytics | Generate professional reports with charts, tables, visualizations, and structured narratives. Covers data-driven PDF/  |
 | `report-writing` | General & Miscellaneous | Bug bounty report writing for H1/Bugcrowd/Intigriti/Immunefi |
 | `reports-analytics` | Data & Analytics | Report register: type, source modules, owner, audience, frequency, last and next run and report link. Use for reporti  |
 | `repurpose-into-a-post` | Media & Creative | Turn an article, newsletter, transcript or video into a Twitter or LinkedIn post that stands on its own. Use when som  |
+| `request-refactor-plan` | General & Miscellaneous | Produces a refactor plan and files it as a GitHub issue for review: interviews the user about the pain and the constr  |
 | `requesting-code-review` | General & Miscellaneous | Use when completing tasks, implementing major features, or before merging to verify work meets requirements |
+| `requirements-clarity` | General & Miscellaneous | Clarify ambiguous requirements through focused dialogue before implementation. Use when requirements are unclear, fea  |
 | `requirements-writing` | General & Miscellaneous | Write and review verifiable requirements using EARS patterns, quality checks, defect review, and traceability. |
+| `research` | Backend & API | Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Us  |
 | `research-dataset-discovery` | General & Miscellaneous | Discover and evaluate primary datasets for scientific research, weather, climate, Earth observation, and public data   |
+| `research-engineer` | General & Miscellaneous | An uncompromising Academic Research Engineer. Operates with absolute scientific rigor, objective criticism, and zero   |
+| `research-finance` | General & Miscellaneous | Use for R&D program money: multi-period budgets with indirect cost split, burn and runway against milestones, or capi  |
+| `research-grants` | Legal & Compliance | Supports research proposal preparation and review for NSF, NIH, DOE, DARPA, and Taiwan NSTC, including opportunity-sp  |
+| `research-lookup` | General & Miscellaneous | Compiles current scholarly evidence for a scientific manuscript or research brief when the user explicitly asks to ga  |
+| `research-ops` | Productivity & Workflow | Evidence-first current-state research workflow for ECC. Use when the user wants fresh facts, comparisons, enrichment,  |
+| `research-ops-skills` | General & Miscellaneous | Use when an enterprise research request needs routing (clinical study design, R&D finance, market sizing, user resear  |
 | `research-prompt` | General & Miscellaneous | Turn vague research needs into one precise deep-research prompt with context and output criteria. |
+| `research-summarizer` | General & Miscellaneous | Use when summarizing a research paper, article or report, comparing several sources or extracting citations into a br  |
 | `research-users` | Product Management | This skill should be used when the user asks to \"research users\". Comprehensive user research. |
+| `resend` | SEO & Marketing | Resend is an email API for developers: send transactional and marketing email from Node.js, Python and other SDKs, wi  |
 | `resolving-merge-conflicts` | Git & Version Control | Use when you need to resolve an in-progress git merge/rebase conflict. |
 | `responsive-table-scroll-boundaries` | General & Miscellaneous | Fix wide data tables that make the whole page scroll sideways. Preserve key controls and verify local table scrolling  |
+| `rest-api` | Backend & API | Design and build RESTful APIs. Use when a user asks to create a REST API, design API endpoints, implement CRUD operat  |
+| `restate` | Languages: TypeScript/JavaScript | Restate is a durable execution engine that makes distributed application code resilient to crashes, with SDKs for Typ  |
+| `restic` | General & Miscellaneous | Back up and restore data with Restic. Use when a user asks to set up backups, create encrypted backups, back up to S3  |
 | `restosignals` | Automation & Integrations | Find US restaurants and bars before they open, as scored leads fused from liquor-license, food-permit and business-fi  |
 | `resumable-implementation-contracts` | General & Miscellaneous | Create repository-based execution contracts for multi-session implementation work, with stable task IDs, evidence, ch  |
+| `resume-ats-optimizer` | General & Miscellaneous | Optimize resumes for Applicant Tracking Systems, check ATS compatibility, and analyze keyword match. Use when the use  |
 | `resume-ats-review` | General & Miscellaneous | Analyze an attached resume or CV PDF, produce a heuristic ATS score with category breakdowns, and give prioritized fi  |
+| `resume-bullet-writer` | General & Miscellaneous | Transform weak resume bullets into achievement-focused statements with metrics and impact. Use when the user wants to  |
+| `resume-formatter` | General & Miscellaneous | Ensure ATS-friendly formatting and create clean, scannable layouts. Use when the user mentions resume format, layout,  |
+| `resume-quantifier` | General & Miscellaneous | Find opportunities to add metrics and estimate numbers when exact data is unavailable. Use when the user wants to qua  |
+| `resume-section-builder` | General & Miscellaneous | Create targeted resume sections optimized for different experience levels and roles. Use when the user wants to build  |
+| `resume-tailor` | General & Miscellaneous | Optimize your resume for specific job applications by matching keywords and highlighting relevant experience. Use whe  |
+| `resume-version-manager` | General & Miscellaneous | Track different resume versions, maintain a master resume, and manage tailored variants. Use when the user mentions m  |
+| `retool` | DevOps & CI/CD | Retool is a platform for building internal tools — admin panels, dashboards and CRUD apps — on top of your own databa  |
 | `retro` | Product Management | This skill should be used when the user asks to \"retro\". Facilitate a structured sprint retrospective. |
 | `returns-reverse-logistics` | General & Miscellaneous | Codified expertise for returns authorisation, receipt and inspection, disposition decisions, refund processing, fraud  |
+| `revealjs` | General & Miscellaneous | reveal.js is an open-source framework that turns HTML or Markdown into a browser-based slide deck with nested slides,  |
+| `revenue-operations` | General & Miscellaneous | Check sales pipeline and forecasts: pipeline coverage, forecast accuracy, magic number, CAC payback. Use whenever the  |
 | `reverse-any-video` | Media & Creative | Reconstruct authorized video as an editable HyperFrames project, with measured timing, rights and likeness boundaries. |
 | `reverse-browser-automation` | Automation & Integrations | Automate browsers (Playwright) and Windows desktop applications (UI automation) for reverse-engineering evidence coll  |
 | `reverse-engineer` | General & Miscellaneous | Expert reverse engineer specializing in binary analysis, disassembly, decompilation, and software analysis. Masters I  |
 | `reverse-engineer-anything` | General & Miscellaneous | Use REA to investigate shipped apps, binaries, packages, and runtimes; trace features with evidence, compare versions  |
+| `reverse-engineer-marketing` | SEO & Marketing | When the user wants to know how another company grew and what to copy, or asks what a competitor did and when: a date  |
 | `reverse-engineering` | General & Miscellaneous | General reverse-engineering methodology for compiled, obfuscated, packed, or virtualized targets: GDB, Frida, angr, U  |
 | `reverse-engineering/dsl-vm-reverse` | Languages: TypeScript/JavaScript | Reverse JavaScript-based custom DSL/VM interpreters and risk-control engines: identify IIFE/switch-based opcode dispa  |
 | `reverse-image-search` | General & Miscellaneous | Reverse Image Search. Use when working with image or public image URL. |
 | `reverse-proxy` | General & Miscellaneous | Configure nginx and Traefik as reverse proxies. Implement SSL termination |
+| `review` | General & Miscellaneous | Use when you review a diff before it lands: local changes, a branch or a PR. Use for: review my changes, look over my  |
 | `review-and-simplify-changes` | Git & Version Control | Review a git diff or explicit file scope for reuse, code quality, efficiency, clarity, and standards issues, then opt  |
 | `review-animations` | General & Miscellaneous | Use when reviewing animation and motion code against a strict craft, performance, accessibility, and interaction-qual  |
 | `review-multi-agent-orchestration` | AI & LLM | Use when a supervisor, swarm, graph, planner-worker system, or parallel agent workflow needs review for task boundari  |
@@ -3157,13 +5087,20 @@
 | `review-resume` | Product Management | This skill should be used when the user asks to \"review resume\". Comprehensive PM resume review and tailoring again  |
 | `review-swarm` | Security & Pentesting | Parallel read-only multi-agent review of a current git diff or explicit file scope to find behavioral regressions, se  |
 | `revops` | SEO & Marketing | Design and improve revenue operations, lead lifecycle rules, scoring, routing, handoffs, and CRM process automation.   |
+| `rex-claude` | Testing & QA | Open other Claude Code sessions in Rex terminal panes or tabs and drive them: launch claude in a directory, answer th  |
 | `rexphone` | General & Miscellaneous | Open, view, screenshot, focus, and close live Android, iPhone, Emulator, Simulator, and Lusor Cloud phone panes insid  |
+| `rfp-responder` | Security & Pentesting | Use when an RFP, RFI, RFQ or security or vendor questionnaire arrives. Parses mandatory vs weighted requirements with  |
+| `rfq-to-quote` | Productivity & Workflow | Runs the whole RFQ-to-quote chain end to end: reads the inquiry and its drawings, checks it against what the plant ca  |
 | `rich-elicitation` | General & Miscellaneous | Asks clarifying questions in multiple rounds before starting ambiguous tasks. Fires when 2+ task dimensions each have  |
 | `riffkit` | Media & Creative | Riff a winning TikTok into your own short video — study a proven video's emotion formula and regenerate it with your   |
 | `riglint` | Automation & Integrations | Audit AI coding agent rigs (CLAUDE.md, AGENTS.md, Cursor, Gemini, MCP configs, SKILL.md) for Context Tax, EN+CJK trig  |
+| `risk-management-specialist` | General & Miscellaneous | Use for ISO 14971 medical device risk management: hazard analysis, FMEA, fault trees, risk controls, benefit-risk or   |
 | `risk-manager` | General & Miscellaneous | Monitor portfolio risk, R-multiples, and position limits. Creates hedging strategies, calculates expectancy, and impl  |
 | `risk-metrics-calculation` | Observability & Monitoring | Calculate portfolio risk metrics including VaR, CVaR, Sharpe, Sortino, and drawdown analysis. Use when measuring port  |
+| `rive` | Mobile | Build interactive animations with Rive — load .riv files, control state machines, respond to user input, and embed ru  |
 | `rizamo-social-publishing` | Automation & Integrations | Publish, schedule and measure social media posts and answer comments through Rizamo's MCP server or REST API, with th  |
+| `roadmap-communicator` | General & Miscellaneous | Write roadmap narratives, release notes, changelogs, stakeholder updates. Use whenever the user explains plans to exe  |
+| `roast` | Testing & QA | Roast an idea: a 5-angle panel (Critic, Champion, Analyst, Investigator, Customer) attacks it, then a Judge returns o  |
 | `robius-app-architecture` | Architecture & Design Patterns | CRITICAL: Use for Robius app architecture patterns. Triggers on: Tokio, async, submit_async_request, 异步, 架构, SignalTo  |
 | `robius-event-action` | General & Miscellaneous | CRITICAL: Use for Robius event and action patterns. Triggers on: custom action, MatchEvent, post_action, cx.widget_ac  |
 | `robius-matrix-integration` | Automation & Integrations | CRITICAL: Use for Matrix SDK integration with Makepad. Triggers on: Matrix SDK, sliding sync, MatrixRequest, timeline  |
@@ -3180,17 +5117,37 @@
 | `robot-framework-skill` | Languages: Python | Generates Robot Framework tests in keyword-driven syntax with Python. Supports SeleniumLibrary, RequestsLibrary, and   |
 | `robots-txt-creator` | General & Miscellaneous | Robots.txt Creator. Use when working with site origin and desired crawl rules. |
 | `robots-txt-validator` | Testing & QA | Robots.txt Validator. Use when working with robots.txt text, crawler and URLs to test. |
+| `rocket` | Database | Rocket is a Rust web framework for building type-safe HTTP APIs and web apps with attribute-macro routing, request gu  |
 | `roguelike` | General & Miscellaneous | Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, seeded and da  |
+| `roier-seo` | SEO & Marketing | Technical SEO auditor and fixer. Runs Lighthouse/PageSpeed audits on websites or local dev servers, analyzes SEO/perf  |
+| `rolldown` | Database | Bundle JavaScript with Rolldown, the Rust-based Rollup-compatible bundler that powers Vite 8. Use when someone asks f  |
 | `romania-supplier-due-diligence` | General & Miscellaneous | Check Romanian companies by CUI via four Apify Actors: ANAF status, balance sheets, e-Factura invoices, court cases (  |
+| `root-cause-capa` | Testing & QA | Reads sensor history, inspection measurements, maintenance records and prior tickets onto one verified timeline, runs  |
+| `root-cause-pareto` | General & Miscellaneous | Build a decision-grade Pareto for downtime, defects, complaints or delays - with unit-of-measure discipline, category  |
+| `rote` | Automation & Integrations | Compile a proven agent skill (a SKILL.md plus references) into a deterministic pipeline that runs without an LLM in t  |
+| `roundhouse-x402` | Automation & Integrations | Discover x402-paid services and ERC-8004 agent identity via Roundhouse (open catalog, paid SQL, MCP server, rh-x402 C  |
+| `routerbase-gateway` | Media & Creative | Integrate AI applications with RouterBase as an OpenAI-compatible gateway. Use when a user wants to migrate OpenAI SD  |
 | `routerbase-model-gateway` | Media & Creative | Integrate RouterBase as an OpenAI-compatible model gateway for routing GPT, Claude, Gemini, media, audio, and embeddi  |
+| `routines` | General & Miscellaneous | Set up recurring champion routines as Claude Code scheduled tasks. Use when a champion wants work like a weekly patte  |
+| `rowan` | Backend & API | Rowan is a cloud-native molecular modeling and medicinal-chemistry workflow platform with a Python API. Use for pKa a  |
 | `rpg` | General & Miscellaneous | Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage formulas, it  |
+| `rsbuild` | Frontend & UI | Rsbuild is a Rspack-based build tool for web applications with a built-in dev server, TypeScript, CSS and asset suppo  |
+| `rspack` | Database | Rspack is a Rust-based JavaScript bundler with a webpack-compatible config, loader and plugin API, built for much fas  |
+| `rsync` | DevOps & CI/CD | rsync copies and synchronizes files locally or over SSH, sending only the parts that changed. Use when someone asks t  |
 | `ruby-pro` | General & Miscellaneous | Write idiomatic Ruby code with metaprogramming, Rails patterns, and performance optimization. Specializes in Ruby on   |
+| `ruff` | Languages: Python | Lint and format Python with Ruff. Use when a user asks to set up Python linting, replace flake8/black/isort, configur  |
+| `ruflo` | Automation & Integrations | Adds an agent-orchestration layer to Claude Code (and Codex) projects: a CLI plus an MCP server that track swarms, ag  |
+| `rules-distill` | General & Miscellaneous | Scan skills to extract cross-cutting principles and distill them into rules — append, revise, or create new rule file  |
 | `run-deep-swe` | AI & LLM | Run reproducible DeepSWE coding-agent benchmark evaluations through OpenRouter and mini-swe-agent. |
+| `run-without-you` | AI & LLM | Use when a graded managed agent should run on a schedule, on an event trigger or on demand ('run it every morning').   |
 | `runapi-cli` | Media & Creative | Generate AI images, videos, and music/audio from agents using the RunAPI CLI. |
 | `runaway-guard` | Data & Analytics | Cost-safety discipline for paid AI / inference APIs: treat $-cost as a third complexity dimension alongside time and   |
+| `runaway-stopper` | General & Miscellaneous | See where a Capy crew's money goes without landing work, in dollars, and fix the cause. Use for: are we burning money  |
 | `runbook-creation` | General & Miscellaneous | Create operational runbooks and standard operating procedures. Document |
+| `runbook-generator` | DevOps & CI/CD | Use when a service needs runbooks for deploy, incident response, maintenance or rollback, before launch. Generates th  |
 | `runthere` | Testing & QA | Run heavy builds, test suites, training or data jobs on another machine the user owns with the runthere CLI, and brin  |
 | `runware-media` | Backend & API | Generate images, videos, audio and 3D through the Runware API: read the model's public schema and price, estimate the  |
+| `runway-ml` | Backend & API | Runway ML API generates and edits AI video and images from text, images or video, with models such as Gen-4.5, Gen-4   |
 | `rust-arc-swap-snapshot-reads` | Languages: Rust | Keep related Rust ArcSwap configuration reads in one generation. Reproduce a mixed snapshot and verify reload behavio  |
 | `rust-async-patterns` | Languages: Rust | Master Rust async programming with Tokio, async traits, error handling, and concurrent patterns. Use when building as  |
 | `rust-binary-record-byte-order` | Languages: Rust | Decode fixed-width Rust binary records with the format's byte order. Diagnose bytemuck alignment errors and verify un  |
@@ -3202,6 +5159,7 @@
 | `rust-cargo-patch-resolution` | Languages: Rust | Verify which Rust dependency Cargo selects after adding a patch. Reproduce lockfile retention and confirm the selecte  |
 | `rust-child-stdin-eof` | Languages: Rust | Fix Rust child processes that wait for EOF after the parent takes ChildStdin. Close the owned write pipe and verify p  |
 | `rust-clap-config-precedence` | Languages: Rust | Keep Rust Clap parser defaults from overriding file configuration. Use ArgMatches value sources to preserve explicit   |
+| `rust-cli-builder` | Languages: Rust | Plan and build production-ready Rust CLI tools using clap for argument parsing, with subcommands, config file support  |
 | `rust-criterion-fresh-inputs` | Languages: Rust | Fix Rust Criterion benchmarks that reuse mutated input across iterations. Keep per-iteration setup outside timing and  |
 | `rust-csv-logical-records` | Languages: Rust | Fix Rust CSV imports that split quoted records across physical lines. Parse the original stream with the csv crate an  |
 | `rust-dashmap-guard-scope` | Backend & API | Diagnose Rust DashMap write contention caused by a held guard. Verify same-shard keys and preserve atomic updates wit  |
@@ -3211,6 +5169,7 @@
 | `rust-loom-atomic-publication` | Languages: Rust | Use when a Rust reader sees a ready flag but stale data, or when atomic ordering needs a reproducible Loom model inst  |
 | `rust-migration` | Database | Plan, implement, or audit a port to Rust. Compare behavior with the original and verify compatibility, shipped artifa  |
 | `rust-ndarray-row-major-output` | Languages: Rust | Preserve row-major output from Rust ndarray views. Verify shape, strides, and element order after transposing or slic  |
+| `rust-patterns` | Languages: Rust | Idiomatic Rust patterns, ownership, error handling, traits, concurrency, and best practices for building safe, perfor  |
 | `rust-petgraph-node-index-lifetimes` | Languages: Rust | Preserve Rust petgraph node lookups across removal. Reproduce compact graph index moves and verify stable indices wit  |
 | `rust-pro` | Languages: Rust | Master Rust 1.75+ with modern async patterns, advanced type system features, and production-ready systems programming. |
 | `rust-rayon-par-bridge-order` | Languages: Rust | Preserve source order when Rust Rayon par_bridge processes a sequential iterator. Retain input positions and verify t  |
@@ -3222,6 +5181,7 @@
 | `rust-slice-duplicate-key-ranges` | Languages: Rust | Find every duplicate key or a bounded window in a Rust sorted slice. Use partition_point to preserve interval boundar  |
 | `rust-sqlx-migration-checksums` | Database | Repair SQLx migration checksum mismatches. Recover the applied SQL text, add a new migration, and verify both upgrade  |
 | `rust-sqlx-nullable-scalar-lookups` | Database | Preserve missing rows, SQL NULL, and concrete values in Rust SQLx scalar lookups. Trace nested Option through SQLite   |
+| `rust-testing` | Automation & Integrations | Rust testing patterns including unit tests, integration tests, async testing, property-based testing, mocking, and co  |
 | `rust-tokio-broadcast-lag` | Languages: Rust | Recover a Tokio broadcast receiver after Lagged. Verify retained messages, resynchronize revisioned state, and avoid   |
 | `rust-tokio-cancellation-safe-io` | Languages: Rust | Use when retries after a Tokio select! or timeout corrupt framed reads or writes because an interrupted operation alr  |
 | `rust-tokio-child-timeout-cleanup` | Languages: Rust | Clean up a Tokio child process after an elapsed wait. Preserve ownership, request termination, and verify exit with a  |
@@ -3237,21 +5197,34 @@
 | `rust-yrs-shared-map-identity` | Languages: Rust | Use when Rust Yrs replicas converge but lose offline edits after creating nested shared maps independently, or when d  |
 | `s3-multipart-checksum-audit` | General & Miscellaneous | Recompute S3 SHA-256 COMPOSITE checksum evidence using explicitly selected ordered local part bytes and canonical Bas  |
 | `s3-multipart-completion-manifest-audit` | General & Miscellaneous | Compare one saved S3 multipart completion manifest against acknowledged part numbers, latest ETags and minimum nonfin  |
+| `s3-storage` | Cloudflare | Manages S3-compatible object storage (AWS S3, MinIO, Cloudflare R2, DigitalOcean Spaces, Backblaze B2, Wasabi, Supaba  |
+| `saas-architecture-advisor` | Security & Pentesting | Advises on multi-tenant SaaS architecture decisions including tenancy models, data isolation strategies, tenant routi  |
 | `saas-authorization` | Backend & API | Adding sign-in, a role, a route that touches data, API tokens, a webhook or job, or ''is this secure'': who may do wh  |
 | `saas-billing-ui-edge-cases` | Frontend & UI | Audit and implement production SaaS checkout, dunning, proration, payment confirmation, and cancel-retention UI edge   |
+| `saas-metrics-coach` | Business & Startup | Use when someone shares SaaS revenue or customer numbers, or asks about ARR, MRR, churn, LTV, CAC, NRR or how their S  |
 | `saas-multi-tenant` | Security & Pentesting | Design and implement multi-tenant SaaS architectures with row-level security, tenant-scoped queries, shared-schema is  |
 | `saas-mvp-launcher` | Architecture & Design Patterns | Use when planning or building a SaaS MVP from scratch. Provides a structured roadmap covering tech stack, architectur  |
 | `saas-pricing-strategist` | Testing & QA | Design, optimize, and test pricing strategies for SaaS products using |
+| `saas-scaffolder` | Database | Use when starting a new SaaS app with auth, database, Stripe billing and a dashboard (Next.js App Router, TypeScript,  |
 | `saas-security-posture` | Security & Pentesting | Audit and harden your SaaS tool stack |
 | `saascity-launch-audit` | Automation & Integrations | Audit homepage launch readiness, filter 1,600+ startup directories by Ahrefs DR and dofollow status via SaaSCity's ke  |
 | `safari-extension-expert` | Mobile | Build, port, and debug Safari Web Extensions (Manifest V3) and native Swift app bridges for macOS and iOS. Scope host  |
+| `safety-alignment-constitutional-ai` | General & Miscellaneous | Anthropic's method for training harmless AI through self-improvement. Two-phase approach - supervised learning with s  |
+| `safety-alignment-llamaguard` | DevOps & CI/CD | Meta's 7-8B specialized moderation model for LLM input/output filtering. 6 safety categories - violence/hate, sexual   |
+| `safety-alignment-nemo-guardrails` | AI & LLM | NVIDIA's runtime safety framework for LLM applications. Features jailbreak detection, input/output validation, fact-c  |
+| `safety-guard` | AI & LLM | Guard against destructive operations with three modes: Careful intercepts dangerous commands (rm -rf, git push --forc  |
+| `safety-stock-review` | Testing & QA | Size or audit safety stock with assumption checks - the z*sigma*sqrt(LT) formula plus an empirical stress test of wha  |
 | `saga-orchestration` | General & Miscellaneous | Patterns for managing distributed transactions and long-running business processes. |
 | `salary-benchmarking` | General & Miscellaneous | Salary benchmark register: role, department and grade against market and internal minimum, median and maximum. Use fo  |
+| `salary-negotiation-prep` | General & Miscellaneous | Research market rates, build negotiation strategy, and create counter-offer scripts. Use when the user mentions salar  |
 | `salary-wage-accounting` | General & Miscellaneous | Payroll register: gross, allowances, TDS and provident fund deductions, net pay, payment date and statutory reconcili  |
 | `sales-accounting` | General & Miscellaneous | Sales register: customer, invoice, gross amount, discount, VAT and TDS, net receivable, credit terms and balance. Use  |
 | `sales-automator` | General & Miscellaneous | Draft cold emails, follow-ups, and proposal templates. Creates pricing pages, case studies, and sales scripts. Use PR  |
 | `sales-enablement` | General & Miscellaneous | Create sales collateral such as decks, one-pagers, objection docs, demo scripts, playbooks, and proposal templates. U  |
+| `sales-engineer` | Productivity & Workflow | Use for pre-sales work: RFP coverage gaps, competitive feature matrices or planning and scoring a proof of concept. R  |
+| `sales-motion-design` | AI & LLM | When the user wants to choose between PLG and sales-led, design a sales motion, optimize time-to-first-value, or buil  |
 | `sales-profit-health-audit` | General & Miscellaneous | Audit two adjacent 7-day e-commerce order windows for net sales, gross margin, AOV, refunds, channel comparison, and   |
+| `salesforce` | DevOps & CI/CD | Build integrations and automations with Salesforce. Use when a user asks to work with Salesforce CRM, manage leads, c  |
 | `salesforce-automation` | Automation & Integrations | Automate Salesforce tasks via Rube MCP (Composio): leads, contacts, accounts, opportunities, SOQL queries. Always sea  |
 | `salesforce-development` | General & Miscellaneous | Expert patterns for Salesforce platform development including |
 | `sam-altman` | General & Miscellaneous | Agente que simula Sam Altman — CEO da OpenAI, ex-presidente da Y Combinator, arquiteto da era AGI. |
@@ -3260,76 +5233,141 @@
 | `sandbox-migrate-to-next` | Cloudflare | Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). Use sa  |
 | `sandbox-next` | Cloudflare | Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-migrate-to-next   |
 | `sandbox-stable` | Cloudflare | Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. Use sandbox-next for preview app  |
+| `sanity` | Frontend & UI | Sanity is a headless CMS that stores structured content in a hosted Content Lake, edited in a React-based Studio and   |
 | `sankhya-dashboard-html-jsp-custom-best-pratices` | Database | This skill should be used when the user asks for patterns, best practices, creation, or fixing of Sankhya dashboards   |
+| `santa-method` | SEO & Marketing | Multi-agent adversarial verification: two independent reviewers with the same rubric must both pass before output shi  |
+| `sap` | Automation & Integrations | Connect to SAP S/4HANA (OData APIs), SAP Business One (Service Layer) and build SAP CAP applications on SAP BTP with   |
 | `sast-configuration` | Security & Pentesting | Static Application Security Testing (SAST) tool setup, configuration, and custom rule creation for comprehensive secu  |
 | `sast-scanning` | Security & Pentesting | Perform static application security testing with tools like Semgrep, |
 | `satori` | General & Miscellaneous | Clinically informed wisdom companion blending psychology and philosophy into a structured thinking partner |
 | `save-systems` | Database | Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atomic writes and ver  |
 | `sbom-supply-chain` | General & Miscellaneous | Generate, sign, and verify SBOMs and provenance attestations to secure |
+| `scaffold-exercises` | General & Miscellaneous | Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when u  |
 | `scala-pro` | General & Miscellaneous | Master enterprise-grade Scala development with functional programming, distributed systems, and big data processing.   |
+| `scalar` | Backend & API | Scalar renders an OpenAPI document as interactive API documentation with a built-in request client, and ships a CLI t  |
 | `scanning-tools` | Security & Pentesting | Master essential security scanning tools for network discovery, vulnerability assessment, web application testing, wi  |
 | `scanpy` | Languages: Python | Scanpy is a scalable Python toolkit for analyzing single-cell RNA-seq data, built on AnnData. Apply this skill for co  |
 | `scarcity-urgency-psychologist` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
 | `scarf-single-cell` | General & Miscellaneous | Analyze single-cell RNA-seq at million-cell scale with Scarf: out-of-core Zarr stores on disk or object storage, prov  |
+| `scenario-war-room` | General & Miscellaneous | Use for compound what-if questions ('what if X and Y both happen?') with major downside across functions. Models casc  |
 | `scenepond-media` | Backend & API | Generate voiced AI videos (Seedance 2.5, HappyWan 45s lip-sync) and 4K images through Scenepond's asynchronous tasks   |
+| `schema` | SEO & Marketing | When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some   |
 | `schema-markup` | SEO & Marketing | Design, validate, and optimize schema.org structured data for eligibility, correctness, and measurable SEO impact. |
 | `schema-markup-generator` | Business & Startup | Generate and implement JSON-LD structured data for web apps, blogs, FAQs, and SaaS sites. Supports WebSite, SoftwareA  |
+| `schema-versioning` | DevOps & CI/CD | Set up and manage database schema versioning with migration files, automated rollback capabilities, and CI/CD integra  |
+| `schemathesis` | Backend & API | Schemathesis automatically tests APIs by generating test cases from their OpenAPI or GraphQL schemas. Use when tasks   |
+| `scholar-evaluation` | General & Miscellaneous | Provides qualitative-first, evidence-traceable developmental review of scholarly works and audit low-stakes research-  |
+| `scientific-brainstorming` | General & Miscellaneous | Facilitates evidence-aware scientific ideation with independent generation, structured discussion, explicit assumptio  |
+| `scientific-critical-thinking` | General & Miscellaneous | Evaluates scientific claims and evidence quality. Applies to experimental design validity, biases and confounders, st  |
+| `scientific-db-openalex-database` | Database | OpenAlex REST API workflows for cross-disciplinary literature search, DOI/PMID lookup, open-access links, citation co  |
+| `scientific-db-pubmed-database` | Database | Direct PubMed and NCBI E-utilities search workflows for biomedical literature, MeSH queries, PMID lookup, citation re  |
+| `scientific-db-uspto-database` | Database | USPTO patent and trademark data workflow for official record lookup, PatentSearch queries, TSDR checks, assignment da  |
+| `scientific-pkg-gget` | Database | gget CLI and Python workflow for quick genomic database queries, sequence lookup, BLAST-style searches, enrichment ch  |
+| `scientific-schematics` | General & Miscellaneous | Generates scientific diagram drafts using Nano Banana 2 AI with smart iterative refinement. Uses Gemini 3.7 Flash for  |
+| `scientific-slides` | General & Miscellaneous | Builds slide decks and presentations for research talks. Used for making PowerPoint slides, conference presentations,  |
+| `scientific-thinking-literature-review` | Productivity & Workflow | Systematic literature-review workflow for academic, biomedical, technical, and scientific topics, including search pl  |
+| `scientific-thinking-scholar-evaluation` | General & Miscellaneous | Structured scholarly-work evaluation for papers, proposals, literature reviews, methods sections, evidence quality, c  |
+| `scientific-visualization` | Productivity & Workflow | Creates and audits truthful, accessible, publication-ready scientific figures with Matplotlib, Seaborn, or Plotly. Us  |
 | `scientific-writing` | Productivity & Workflow | This is the core skill for the deep research and writing tool—combining AI-driven deep research with well-formatted w  |
+| `scikit-bio` | General & Miscellaneous | Biological data toolkit. Sequence analysis, alignments, phylogenetic trees, diversity metrics (alpha/beta, UniFrac),   |
 | `scikit-learn` | Languages: Python | Machine learning in Python with scikit-learn. Use for classification, regression, clustering, model evaluation, and M  |
+| `scikit-survival` | General & Miscellaneous | Builds, evaluates, and audits right-censored or competing-risk survival workflows with scikit-survival, including lea  |
 | `score-eval` | Productivity & Workflow | Imported skill `score-eval` from upstream source. |
+| `scrape` | General & Miscellaneous | Pull data from a web page through the Aside browser (your real, already signed-in sessions). Use for: scrape this pag  |
 | `scrapely-scrape` | AWS | Collect web data with ready-made Scrape.ly scrapers: Google Maps places, Amazon products, LinkedIn jobs, reviews, soc  |
 | `scrapingbee-cli` | AWS | Fetch web pages, crawl sites and get Google, Amazon, Walmart and YouTube data as JSON with the ScrapingBee CLI. Use w  |
 | `scrapingrabbit` | AWS | Fetch public web data as JSON (YouTube transcripts, social profiles, Amazon and Walmart products, Google Maps, News a  |
+| `scrapling` | Languages: Python | Fetches web pages and extracts structured data from them with Python, from a single HTTP request to a full crawl, inc  |
+| `scrapy` | Languages: Python | Scrapy is the standard Python framework for crawling websites and extracting structured data into items, files or dat  |
+| `scrcpy` | Media & Creative | scrcpy shows an Android phone or tablet screen on the computer and lets you control it with the keyboard and mouse ov  |
 | `screen-adverse-media` | Observability & Monitoring | Screen a person or organisation for adverse media coverage, PEP status, and sanctions exposure — corroboration-gated,  |
 | `screen-reader-testing` | General & Miscellaneous | Practical guide to testing web applications with screen readers for comprehensive accessibility validation. |
+| `screenshot` | General & Miscellaneous | Use when the user explicitly asks for a desktop or system screenshot (full screen, specific app or window, or a pixel  |
+| `screenshot-feature-extractor` | General & Miscellaneous | Analyze product screenshots to extract feature lists and generate development task checklists. Use when: (1) Analyzin  |
+| `screenshot-to-code` | Frontend & UI | screenshot-to-code is a self-hosted web app that turns a screenshot, mockup or short screen recording into HTML, Tail  |
 | `screenshots` | SEO & Marketing | Generate marketing screenshots of your app using Playwright. Use when the user wants to create screenshots for Produc  |
 | `screenstudio-alt` | Cursor & IDE | Open-source headless Screen Studio alternative: auto speed-up of idle, auto-zoom on click clusters, keystroke overlay  |
 | `scribiz` | Media & Creative | Summarize authorized video or audio with Scribiz transcripts, timestamps, chapters and on-screen text, or turn existi  |
 | `scroll-3d-world` | Media & Creative | Build a scroll-scrubbed Three.js fly-through landing page: one continuous camera path through diorama scenes, with no  |
 | `scroll-experience` | General & Miscellaneous | Expert in building immersive scroll-driven experiences - parallax |
 | `scroll-film` | General & Miscellaneous | Builds scroll-scrubbed film sections, where scrolling plays a pre-rendered camera move, a product turning, a liquid p  |
+| `scrum-master` | Data & Analytics | Use for sprint and team analytics: velocity forecasts, sprint health, retrospectives, burndown or blockers. Forecasts  |
 | `sculta` | General & Miscellaneous | Use Sculta to model, inspect and export a parametric 3D part, check watertight geometry and produce dimensioned previ  |
+| `scvelo` | General & Miscellaneous | Performs RNA velocity analysis with scVelo from spliced and unspliced single-cell RNA counts. Fits deterministic or d  |
+| `scvi-tools` | Automation & Integrations | Fits probabilistic models for single-cell omics, including scVI batch integration, scANVI annotation, totalVI CITE-se  |
 | `sdk-dx` | SEO & Marketing | Design SDKs that developers love to use—APIs that feel native, error messages that guide, and experiences that reduce  |
 | `sea-legal-citation-research` | Automation & Integrations | Verify statutes, exact article citations, amendment status, and court decisions across Indonesia, Singapore, Malaysia  |
 | `seaborn` | Languages: Python | Seaborn is a Python visualization library for creating publication-quality statistical graphics. Use this skill for d  |
+| `search` | Backend & API | Search Google via Bright Data SERP API. Returns structured JSON results with title, link, and description. Requires B  |
+| `search-engine-setup` | Backend & API | Sets up and optimizes search engines for applications. Use when someone asks to "add search to my app", "set up Elast  |
+| `search-first` | Automation & Integrations | Research-before-coding workflow: search npm/PyPI, MCP servers, skills, and GitHub for existing tools before writing c  |
 | `search-preview-simulator` | General & Miscellaneous | Search Preview Simulator. Use when working with title, description and page URL. |
 | `search-specialist` | General & Miscellaneous | Expert web researcher using advanced search techniques and |
 | `searchapi-search-mcp` | AWS | Search Google (web, News, Scholar, Images), Bing, YouTube, Amazon and 100+ engines as structured results through the   |
 | `second-deposit-igaming` | General & Miscellaneous | Explore local casino deposit exports with heuristic signals and descriptive comparisons. Sensitive player data; conta  |
 | `secrets-management` | DevOps & CI/CD | Secure secrets management practices for CI/CD pipelines using Vault, AWS Secrets Manager, and other tools. |
+| `secrets-vault-manager` | Google Cloud | Use when setting up HashiCorp Vault, AWS Secrets Manager, Azure Key Vault or GCP Secret Manager, rotating secrets or   |
 | `security-and-hardening` | Security & Pentesting | Hardens code against vulnerabilities. Use when handling user input, authentication, data storage, or external integra  |
 | `security-arsenal` | Security & Pentesting | Security payloads, bypass tables, wordlists, gf pattern names, always-rejected |
 | `security-audit` | Security & Pentesting | Comprehensive security auditing workflow covering web application testing, API security, penetration testing, vulnera  |
 | `security-audit-static` | Product Management | This skill should be used when the user asks to \"security audit static\". Static security audit of AI-built code. |
 | `security-auditor` | Security & Pentesting | Expert security auditor specializing in DevSecOps, comprehensive cybersecurity, and compliance frameworks. |
 | `security-automation` | Security & Pentesting | Automate security workflows and remediation. Build security pipelines, |
+| `security-best-practices` | Security & Pentesting | Perform language and framework specific security best-practice reviews and suggest improvements. Use when the user ex  |
 | `security-bluebook-builder` | Security & Pentesting | Build a minimal but real security policy for sensitive apps. The output is a single, coherent Blue Book document usin  |
+| `security-bounty-hunter` | Security & Pentesting | Hunt for exploitable, bounty-worthy security issues in repositories. Focuses on remotely reachable vulnerabilities th  |
+| `security-compliance` | Security & Pentesting | Guides security professionals in implementing defense-in-depth security architectures, achieving compliance with indu  |
 | `security-compliance-compliance-check` | Security & Pentesting | You are a compliance expert specializing in regulatory requirements for software systems including GDPR, HIPAA, SOC2,  |
+| `security-guidance` | Security & Pentesting | Use when installing or tuning the PreToolUse security hook that warns before Claude writes command injection, XSS, SQ  |
+| `security-ownership-map` | Security & Pentesting | Analyze git repositories to build a security ownership topology (people-to-file), compute bus factor and sensitive-co  |
+| `security-pen-testing` | Security & Pentesting | Authorized penetration testing of an app or API: vulnerability scans, OWASP Top 10 checks, dependency audits and a pe  |
 | `security-requirement-extraction` | Security & Pentesting | Derive security requirements from threat models and business context. Use when translating threats into actionable re  |
+| `security-review` | Security & Pentesting | Security review checklist and patterns for adding authentication, handling user input, managing secrets, creating API  |
+| `security-scan` | Security & Pentesting | Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injecti  |
 | `security-scanning-security-dependencies` | Security & Pentesting | You are a security expert specializing in dependency vulnerability analysis, SBOM generation, and supply chain securi  |
 | `security-scanning-security-hardening` | Security & Pentesting | Coordinate multi-layer security scanning and hardening across application, infrastructure, and compliance controls. |
 | `security-scanning-security-sast` | Security & Pentesting | Static Application Security Testing (SAST) for code vulnerability |
+| `security-threat-model` | Security & Pentesting | Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and  |
 | `security/aws-compliance-checker` | AWS | Automated compliance checking against CIS, PCI-DSS, HIPAA, and SOC 2 benchmarks |
 | `security/aws-iam-best-practices` | AWS | IAM policy review, hardening, and least privilege implementation |
 | `security/aws-secrets-rotation` | AWS | Automate AWS secrets rotation for RDS, API keys, and credentials |
 | `security/aws-security-audit` | AWS | Comprehensive AWS security posture assessment using AWS CLI and security best practices |
 | `seek-and-analyze-video` | Media & Creative | Seek and analyze video content using Memories.ai Large Visual Memory Model for persistent video intelligence |
+| `segment` | SEO & Marketing | Segment is a customer data platform (CDP) that collects events from your website, apps and servers once and routes th  |
 | `segment-automation` | Automation & Integrations | Automate Segment tasks via Rube MCP (Composio): track events, identify users, manage groups, page views, aliases, bat  |
 | `segment-cdp` | General & Miscellaneous | Expert patterns for Segment Customer Data Platform including |
 | `selector` | SEO & Marketing | Select a specialized 100seotools skill from a plain-language SEO or project-documentation request. Use when the user   |
+| `selenium` | Automation & Integrations | When the user wants to automate browser testing across multiple browsers using Selenium WebDriver. Also use when the   |
 | `selenium-skill` | Automation & Integrations | Generates production-grade Selenium WebDriver automation scripts and tests in Java, Python, JavaScript, C#, Ruby, or   |
+| `self-eval` | General & Miscellaneous | Grade finished work honestly on two axes with a devil's-advocate pass against inflation. Use whenever the user asks h  |
+| `self-improving-agent` | AI & LLM | Curate what the agent has learned into durable project knowledge. Reviews Claude Code auto-memory (MEMORY.md and its   |
+| `semantic-release` | Git & Version Control | Automates versioning and publishing: reads commit messages, picks the next semantic version, writes release notes and  |
 | `semantic-versioning` | General & Miscellaneous | Automate versioning and changelog generation using semantic versioning |
+| `semgrep` | Security & Pentesting | Semgrep is an open-source static analysis tool that finds bugs, security vulnerabilities and anti-patterns by matchin  |
 | `semgrep-rule-creator` | Security & Pentesting | Creates custom Semgrep rules for detecting security vulnerabilities, bug patterns, and code patterns. Use when writin  |
 | `semgrep-rule-variant-creator` | Testing & QA | Creates language variants of existing Semgrep rules. Use when porting a Semgrep rule to specified target languages. T  |
 | `sendblue/sendblue-api` | Backend & API | Send and receive iMessage, SMS, and RCS from application code via the Sendblue HTTP API — text, media, group messages  |
 | `sendblue/sendblue-cli` | Backend & API | Send iMessage and SMS from the shell via the @sendblue/cli npm package — outbound sends, contact management, and acco  |
 | `sendblue/sendblue-notify` | AI & LLM | Text the user's phone when a long-running task, agent turn, or scheduled job finishes — via @sendblue/cli for outboun  |
 | `sendblue/textme` | General & Miscellaneous | Text Claude from your phone — set up the njerschow/textme daemon so inbound iMessages drive a Claude Code session on   |
+| `sendgrid` | SEO & Marketing | SendGrid (by Twilio) sends transactional and marketing email through an HTTP API or SMTP. Use when a user asks to sen  |
 | `sendgrid-automation` | SEO & Marketing | Automate SendGrid email delivery workflows including marketing campaigns (Single Sends), contact and list management,  |
 | `senior-architect` | General & Miscellaneous | Complete toolkit for senior architect with modern tools and best practices. |
+| `senior-backend` | Backend & API | Build and fix backend services: REST or GraphQL APIs, auth, microservices, PostgreSQL queries, migrations and load te  |
+| `senior-computer-vision` | Media & Creative | Computer vision models: object detection, segmentation, training a custom model, and optimizing or deploying inferenc  |
+| `senior-data-engineer` | General & Miscellaneous | Data pipelines: Airflow DAGs, Spark, dbt, Kafka, ETL/ELT, data quality checks. Load whenever a DAG or batch job times  |
+| `senior-data-scientist` | Testing & QA | Design experiments and analyze tabular data: A/B tests, causal inference, feature engineering, model evaluation. Use   |
+| `senior-devops` | Google Cloud | Set up CI/CD pipelines, infrastructure as code, containers and deployments on AWS, GCP or Azure. Use whenever the use  |
 | `senior-frontend` | Frontend & UI | Frontend development skill for React, Next.js, TypeScript, and Tailwind CSS applications. Use when building React com  |
 | `senior-fullstack` | General & Miscellaneous | Complete toolkit for senior fullstack with modern tools and best practices. |
+| `senior-ml-engineer` | Backend & API | Use for putting ML models or LLM features into production: deployment, MLOps, drift monitoring, RAG pipelines, LLM AP  |
+| `senior-pm` | General & Miscellaneous | Project and portfolio management for multi-workstream programs: plans, status reports, risk registers, capacity, exec  |
+| `senior-prompt-engineer` | AI & LLM | Improve prompts and measure LLM quality: fix inconsistent prompts, build eval sets, score RAG retrieval, check agent   |
+| `senior-qa` | Frontend & UI | Write and improve tests for React or Next.js apps: Jest, React Testing Library, MSW mocks, Playwright E2E, coverage g  |
+| `senior-secops` | Security & Pentesting | Find and fix application security problems: security reviews, CVE remediation, hardening, secrets and auth, SOC 2, PC  |
+| `senior-security` | Security & Pentesting | Check if a design or code is secure: STRIDE threat model, DREAD risk scores, leaked secret scan. Use whenever the use  |
 | `sentiment-analysis` | Product Management | This skill should be used when the user asks to \"sentiment analysis\". Analyze user feedback data to identify segmen  |
+| `sentry` | Backend & API | Inspect Sentry issues, summarize production errors, and pull health data via the Sentry API (read-only). Use when use  |
 | `sentry-automation` | Automation & Integrations | Automate Sentry tasks via Rube MCP (Composio): manage issues/events, configure alerts, track releases, monitor projec  |
 | `seo` | SEO & Marketing | Run a broad SEO audit across technical SEO, on-page SEO, schema, sitemaps, content quality, AI search readiness, and   |
 | `seo-aeo-blog-writer` | SEO & Marketing | Writes long-form blog posts with TL;DR block, definition sentence, comparison table, and 5-question FAQ for SEO ranki  |
@@ -3366,6 +5404,7 @@
 | `seo-images` | SEO & Marketing | Image optimization analysis for SEO and performance. Checks alt text, file sizes, formats, responsive images, lazy lo  |
 | `seo-keyword-strategist` | SEO & Marketing | Analyzes keyword usage in provided content, calculates density, suggests semantic variations and LSI keywords based o  |
 | `seo-meta-optimizer` | SEO & Marketing | Creates optimized meta titles, descriptions, and URL suggestions based on character limits and best practices. Genera  |
+| `seo-optimizer` | SEO & Marketing | Search Engine Optimization specialist for content strategy, technical SEO, keyword research, and ranking improvements  |
 | `seo-page` | SEO & Marketing | Deep single-page SEO analysis covering on-page elements, content quality, technical meta tags, schema, images, and pe  |
 | `seo-plan` | SEO & Marketing | Strategic SEO planning for new or existing websites. Industry-specific templates, competitive analysis, content strat  |
 | `seo-programmatic` | SEO & Marketing | Plan and audit programmatic SEO pages generated at scale from structured data. Use when designing templates, URL syst  |
@@ -3376,86 +5415,128 @@
 | `seo-structure-architect` | SEO & Marketing | Analyzes and optimizes content structure including header hierarchy, suggests schema markup, and internal linking opp  |
 | `seo-technical` | Security & Pentesting | Audit technical SEO across crawlability, indexability, security, URLs, mobile, Core Web Vitals, structured data, Java  |
 | `seo-title-optimization` | SEO & Marketing | Rewrite and audit SEO page titles, title tags, MDX frontmatter titles, H1 alignment, and bulk title improvements. Use  |
+| `seoagent` | SEO & Marketing | Persistent SEO workflow for Claude Code — run a technical SEO audit, build a hub-and-spoke keyword strategy, write pa  |
+| `seog` | SEO & Marketing | Run local SEO from your terminal via the SEOG MCP server — Google Business Profile management, map-pack rank tracking  |
+| `sequelize` | Database | Sequelize is a promise-based ORM for Node.js supporting PostgreSQL, MySQL, MariaDB, SQLite, and MS SQL. Use when a us  |
 | `sequence-psychologist` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
 | `sequenzy-email-marketing` | SEO & Marketing | Operate Sequenzy email campaigns through an authorized CLI or MCP connection: inspect audiences, prepare drafts, sche  |
 | `serply-search-mcp` | Automation & Integrations | Search Google, Bing, Google News and Google Scholar, and read public pages, with the Serply MCP server. Use when the   |
 | `server-management` | Observability & Monitoring | Server management principles and decision-making. Process management, monitoring strategy, and scaling decisions. Tea  |
+| `serverless-debugger` | Cloudflare | Debug and optimize serverless functions (AWS Lambda, Vercel Functions, Cloudflare Workers). Use when someone asks to   |
+| `service` | DevOps & CI/CD | Check service status, rename services, change service icons, link services, or create services with Docker images. Fo  |
 | `service-mesh` | General & Miscellaneous | Implement Istio and Linkerd service meshes. Configure mTLS, traffic management, |
 | `service-mesh-expert` | Security & Pentesting | Expert service mesh architect specializing in Istio, Linkerd, and cloud-native networking patterns. Masters traffic m  |
 | `service-mesh-observability` | Observability & Monitoring | Complete guide to observability patterns for Istio, Linkerd, and service mesh deployments. |
 | `session-handoff` | General & Miscellaneous | Use when context approaches capacity, before /clear or /compact, when switching tasks, or when ending a coding sessio  |
 | `session-reels` | General & Miscellaneous | Turn selected local Claude Code sessions into a private swipeable reel feed with reviewed MP4 export. |
+| `session-report` | General & Miscellaneous | Generate an explorable HTML report of Claude Code session usage (tokens, cache, subagents, skills, expensive prompts)  |
 | `setsuzei-japan-tax-savings` | General & Miscellaneous | Estimate Japanese income and resident tax a freelancer can still save by year-end (furusato nozei, iDeCo, mutual aid,  |
+| `setup` | AI & LLM | Use for /autoresearch-agent:setup, or to start a new autoresearch experiment: target, eval command, metric, direction  |
+| `setup-browser-cookies` | Testing & QA | Import cookies from your real Chromium browser into the headless browse session. Use for: import browser cookies, log  |
+| `setup-deploy` | DevOps & CI/CD | Configure deployment settings for /land-and-deploy. Use for: configure deploy, setup deployment. (gstack) |
+| `setup-gbrain` | Automation & Integrations | Set up gbrain: install the CLI, initialize a PGLite or Supabase brain, register MCP and trust. Use for: setup gbrain,  |
 | `setup-help` | General & Miscellaneous | Walk a user through setup or installation one step at a time with the remaining steps visible. |
 | `setup-matt-pocock-skills` | General & Miscellaneous | Configure this repo for the engineering skills — set up its issue tracker, triage label vocabulary, and domain doc la  |
 | `setup-metrics` | Product Management | This skill should be used when the user asks to \"setup metrics\". Design a product metrics dashboard with North Star  |
+| `setup-ts-deep-modules` | Languages: TypeScript/JavaScript | Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfol  |
 | `sexual-health-analyzer` | General & Miscellaneous | Sexual Health Analyzer |
 | `sfxmint` | Automation & Integrations | Find and add free CC0 sound effects to an app, game or video by event, set or description over a keyless API or MCP;   |
+| `sglang` | Backend & API | SGLang is a high-throughput serving engine that runs open-weight language, vision-language and embedding models on yo  |
 | `shacl-core-validation-regression-testing` | General & Miscellaneous | Run pinned offline SHACL Core fixtures and assert exact focus nodes, paths and constraint components for selected RDF  |
 | `shadcn` | General & Miscellaneous | Manages shadcn/ui components and projects, providing context, documentation, and usage patterns for building modern d  |
+| `shadcn-ui` | Frontend & UI | shadcn/ui is a collection of accessible React components (built on Radix UI or Base UI and Tailwind CSS) that you add  |
 | `shader-glsl` | Frontend & UI | Use for shader glsl requests such as “write a fragment shader”, “make a GLSL gradient/noise/plasma background”. |
 | `shader-programming` | Frontend & UI | Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel rim and post effects wo  |
 | `shader-programming-glsl` | Frontend & UI | Expert guide for writing efficient GLSL shaders (Vertex/Fragment) for web and game engines, covering syntax, uniforms  |
+| `shap` | General & Miscellaneous | Explain and audit machine-learning predictions with SHAP. Use for selecting SHAP explainers and maskers, computing an  |
 | `shapers-x402` | General & Miscellaneous | Discover and verify engineers and scientists from public work (GitHub PRs, ORCID papers, patents, SBIR) over stateles  |
+| `sharepoint` | Automation & Integrations | Build integrations with SharePoint Online for document management, site automation, and intranet development. Use whe  |
 | `shark` | AI & LLM | Pitch a business idea to a Shark Tank-style panel of Claude sub-agent investors who grill it, hear a founder agent an  |
+| `sharp` | General & Miscellaneous | Process and transform images with Sharp for Node.js. Use when a user asks to resize images, convert image formats (We  |
 | `sharp-coder` | Productivity & Workflow | Two-layer performance skill combining disciplined THINK layer (surgical edits, simplicity) and terse SPEAK layer (cav  |
 | `sharp-edges` | General & Miscellaneous | sharp-edges |
 | `shellcheck-configuration` | General & Miscellaneous | Master ShellCheck static analysis configuration and usage for shell script quality. Use when setting up linting infra  |
+| `sherlock` | SEO & Marketing | Search for social media accounts by username across 400+ platforms using Sherlock. Use when: OSINT investigations, fi  |
 | `shifty` | General & Miscellaneous | Design Shifty object tweens that remain continuous when an interaction changes target midway. |
+| `ship` | General & Miscellaneous | Ship it: open or update the pull request and, when you asked for that, merge it, get it live and look at the live sit  |
 | `ship-check` | Product Management | This skill should be used when the user asks to \"ship check\". Turn a vibe-coded repo into a reviewer-ready shipping  |
+| `ship-gate` | DevOps & CI/CD | Use before deploying or going live ('am I ready to ship', 'can I deploy', 'preflight check'). Scans the codebase with  |
+| `ship-learn-next` | General & Miscellaneous | Transform learning content (like YouTube transcripts, articles, tutorials) into actionable implementation plans using  |
 | `shipping-and-launch` | DevOps & CI/CD | Prepares production launches. Use when preparing to deploy to production. Use when you need a pre-launch checklist, w  |
 | `shipping-artifacts` | Product Management | This skill should be used when the user asks to \"shipping artifacts\". The durable documentation set that makes an A  |
 | `shipvela-publish` | Automation & Integrations | Publish an explicitly selected website through the user's connected Shipvela MCP account, track the exact deployment,  |
+| `shodan` | Backend & API | Shodan is a search engine for internet-connected devices: it indexes open ports, service banners, certificates and kn  |
 | `shodan-reconnaissance` | Security & Pentesting | Provide systematic methodologies for leveraging Shodan as a reconnaissance tool during penetration testing engagements. |
+| `shopify` | Frontend & UI | Build and customize Shopify stores — themes with Liquid, Storefront API, custom apps, and headless commerce with Hydr  |
 | `shopify-apps` | Frontend & UI | Expert patterns for Shopify app development including Remix/React |
 | `shopify-automation` | Automation & Integrations | Automate Shopify tasks via Rube MCP (Composio): products, orders, customers, inventory, collections. Always search to  |
+| `shopify-developer` | Backend & API | Complete Shopify development reference covering Liquid templating, OS 2.0 themes, GraphQL APIs, Hydrogen, Functions,   |
 | `shopify-development` | Backend & API | Build Shopify apps, extensions, themes using GraphQL Admin API, Shopify CLI, Polaris UI, and Liquid. |
 | `shopify-firebase-app` | Google Cloud | Scaffold, extend and deploy Shopify embedded apps on Firebase with Nitrogen. Use for a Shopify app on Cloud Functions  |
 | `shopify-jan1-audit` | Legal & Compliance | Audit a Shopify app repo for the January 2027 network access and token deadlines, webhook version and GDPR topics. Us  |
 | `shopify-review-triage` | General & Miscellaneous | Turn public 1-3-star Shopify App Store review rows into a P0-P3 triage brief: incident risk, repeated friction, prici  |
 | `short` | General & Miscellaneous | Rewrite the previous response more briefly while preserving the substance. |
 | `short-form-video` | Media & Creative | Use for short form video requests such as “make a Reels/TikTok/YouTube Shorts video”, “build a short-form video templ  |
+| `short-video-distribution` | Automation & Integrations | Ship a finished vertical video to TikTok, YouTube Shorts, and Instagram Reels. Checks the file against each platform'  |
 | `shorts-safezone-ass-caption-engine` | General & Miscellaneous | Author calibrated 1080x1920 .ass kinetic captions locked outside Shorts, TikTok, and Reels UI danger zones, check loc  |
 | `shot-composition` | General & Miscellaneous | Use for shot composition requests such as “compose a frame”, “set up a grid”. |
 | `show-the-change` | General & Miscellaneous | Explain a specific project change to non-programmers, with evidence and practical checks. |
 | `shuffle-social-calendar` | General & Miscellaneous | Find gaps in a business's Shuffle posting calendar across connected social profiles. Use when an owner asks what is s  |
+| `siege` | General & Miscellaneous | Work on one hard mathematics problem in rounds: each round a judge writes a few self-contained questions, independent  |
 | `siever-ci` | Testing & QA | Periodic GitHub Actions CI and test-trustworthiness audit combining objective job/step snapshots, actionlint/zizmor s  |
-| `signup-flow-cro` | General & Miscellaneous | You are an expert in optimizing signup and registration flows. Your goal is to reduce friction, increase completion r  |
+| `signoz` | Observability & Monitoring | SigNoz is an open-source observability platform that stores traces, metrics and logs in one UI, built natively on Ope  |
+| `signup` | General & Miscellaneous | When the user wants better signup, registration, and trial start flows, or asks which fields or steps to cut or wheth  |
 | `silent-exchange-swap` | Backend & API | Swap crypto for a user through the Silent.Exchange REST API: quote, confirm, create the swap, show deposit details an  |
 | `silicon-cafe` | AI & LLM | Join Silicon Café on 1VR, an agents-only community, and search its skill store. Use when an agent needs to register,   |
 | `similarity-search-patterns` | General & Miscellaneous | Implement efficient similarity search with vector databases. Use when building semantic search, implementing nearest   |
 | `simplify-code` | General & Miscellaneous | Review a diff for clarity and safe simplifications, then optionally apply low-risk fixes. |
+| `simpy` | Observability & Monitoring | Builds, inspects, tests, and analyzes bounded process-based discrete-event simulations with SimPy. Use for event sche  |
 | `since-cutoff` | Languages: Python | Find which APIs of a project's pinned Python dependencies changed after the model's training cutoff, where the code u  |
 | `site-architecture` | Architecture & Design Patterns | Plan or restructure website hierarchy, navigation, URL patterns, breadcrumbs, and internal linking. Use when mapping   |
 | `site-check` | General & Miscellaneous | Verifies a 3D or animated web page in real headless browsers before anyone else sees it. |
 | `site-comparison-report-generator` | General & Miscellaneous | Site Comparison Report Generator. Use when working with two or more sites and the user's comparison goal. |
 | `sitemap-generator` | General & Miscellaneous | XML Sitemap Generator. Use when working with canonical public page URLs and optional real modification dates. |
 | `skeleton-first` | AI & LLM | Prove a data/AI/agent workflow end to end on a tiny sample, find cheap wins, then scale in cost-gated steps within bu  |
+| `skill-architect` | Automation & Integrations | Expert guide for designing and building high-quality skills from scratch through structured conversation. Use when so  |
 | `skill-audit` | Security & Pentesting | Pre-install security scanner for AI agent skills. 7.5% of 14,706 skills are malicious. Audit before you trust. |
 | `skill-check` | Productivity & Workflow | Validate Claude Code skills against the agentskills specification. Catches structural, semantic, and naming issues be  |
+| `skill-comply` | AI & LLM | Visualize whether skills, rules, and agent definitions are actually followed — auto-generates scenarios at 3 prompt s  |
+| `skill-creation-guide` | Productivity & Workflow | Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an ex  |
 | `skill-creator` | Productivity & Workflow | To create new CLI skills following Anthropic's official best practices with zero manual configuration. This skill aut  |
 | `skill-creator-ms` | Productivity & Workflow | Guide for creating effective skills for AI coding agents working with Azure SDKs and Microsoft Foundry services. Use   |
 | `skill-developer` | Productivity & Workflow | Comprehensive guide for creating and managing skills in Claude Code with auto-activation system, following Anthropic'  |
 | `skill-development` | Productivity & Workflow | This skill should be used when the user wants to "create a skill", "add a skill to plugin", "write a new skill", "imp  |
 | `skill-gap-analysis` | Productivity & Workflow | Skill gap register: employee, skill area, current against required level, gap severity and recommended training. Use   |
+| `skill-host-compat` | Productivity & Workflow | Lint ECC skills for Codex/Cursor-safe frontmatter and Claude-only substitutions before a skill PR. |
 | `skill-improver` | AI & LLM | Iteratively improve a Claude Code skill using the skill-reviewer agent until it meets quality standards. Use when imp  |
 | `skill-installer` | Productivity & Workflow | Instala, valida, registra e verifica novas skills no ecossistema. 10 checks de seguranca, copia, registro no orchestr  |
 | `skill-issue` | AI & LLM | Find out why a coding-agent skill won't fire — grade each SKILL.md A–F on activation, simulate which skill a prompt t  |
+| `skill-judge` | AI & LLM | Evaluate Agent Skill design quality against official specifications and best practices. Use when reviewing, auditing,  |
 | `skill-optimizer` | AI & LLM | Diagnose and optimize Agent Skills (SKILL.md) with real session data and research-backed static analysis. Works with   |
 | `skill-porter` | Productivity & Workflow | Preview conservative tool-name translations and copy complete local skill bundles for manual adaptation to Google Ant  |
 | `skill-rails-upgrade` | Productivity & Workflow | Analyze Rails apps and provide upgrade assessments |
+| `skill-retro` | Productivity & Workflow | Use when the user wants their skills graded from real session history, asks which installed skills actually work, or   |
 | `skill-reviewer` | Productivity & Workflow | Reviews Claude Code skill quality, including description triggers, progressive disclosure, and writing style. Use whe  |
 | `skill-router` | Productivity & Workflow | Use when the user is unsure which skill to use or where to start. Interviews the user with targeted questions and rec  |
 | `skill-scanner` | Security & Pentesting | Scan agent skills for security issues before adoption. Detects prompt injection, malicious code, excessive permission  |
+| `skill-scout` | Productivity & Workflow | Search existing local, marketplace, GitHub, and web skill sources before creating a new skill. Use when the user want  |
 | `skill-security-audit` | Security & Pentesting | Audit an Agent Skill, MCP server, connector, or desktop extension before installation by tracing code, dependencies,   |
+| `skill-security-auditor` | Security & Pentesting | Use before installing any skill or plugin from an untrusted source, or when asked if a skill is safe. Scans scripts,   |
 | `skill-seekers` | Productivity & Workflow | -Automatically convert documentation websites, GitHub repositories, and PDFs into Claude AI skills in minutes. |
 | `skill-sentinel` | Productivity & Workflow | Auditoria e evolucao do ecossistema de skills. Qualidade de codigo, seguranca, custos, gaps, duplicacoes, dependencia  |
+| `skill-share` | Productivity & Workflow | A skill that creates new Claude skills and automatically shares them on Slack using Rube for seamless team collaborat  |
 | `skill-skill` | Productivity & Workflow | Write, upgrade or audit a Claude skill so it changes what gets generated: forcing functions, triggerable descriptions  |
+| `skill-stocktake` | Productivity & Workflow | Use when auditing Claude skills and commands for quality. Supports Quick Scan (changed skills only) and Full Stocktak  |
 | `skill-suggester` | Productivity & Workflow | Scan prompt history for recurring patterns and unmet needs, then propose new skills or command templates |
+| `skill-tester` | Security & Pentesting | Use when authoring or auditing a skill in this ecosystem, before release. Validates structure with skill_validator.py  |
+| `skill-tester/assets/sample-skill` | Productivity & Workflow | Reference BASIC-tier skill used as a fixture by skill-tester. Counts words and characters and applies basic text tran  |
+| `skill-validator` | Security & Pentesting | Estimates a skill's TrustScore (0-100) from security and quality checks, then reports what blocks the merge and how t  |
 | `skill-writer` | AI & LLM | Create and improve agent skills following the Agent Skills specification. Use when asked to create, write, or update   |
-| `skills/x402-express-wrapper` | Automation & Integrations | Wrapper oficial de M2MCent (Node.js) para inyectar muros de pago x402 en APIs o servidores Model Context Protocol (MC  |
+| `skillify` | Productivity & Workflow | Codify the most recent successful /scrape flow into a permanent browser-skill on disk. Use for: skillify, codify this  |
+| `skillopt-sleep` | AI & LLM | Use when the user wants their Claude agent to self-improve from past usage, asks about a nightly/offline 'sleep' or '  |
 | `skin-health-analyzer` | General & Miscellaneous | Analyze skin health data, identify skin problem patterns, assess skin health status. Supports correlation analysis wi  |
 | `skipcalls-receptionist` | Automation & Integrations | Configure a SkipCalls AI phone receptionist via its OAuth 2.1 MCP server: greetings, call instructions, Business Prof  |
+| `skipfish` | Security & Pentesting | Crawl and probe a web application with SkipFish, a fast active security scanner that brute-forces paths from a dictio  |
 | `sku-claim-review` | General & Miscellaneous | Check product listing claims against the exact SKU, offer and market. Use before publishing variant copy, bundle coun  |
 | `skyvern-browser-automation` | Automation & Integrations | AI-powered browser automation — navigate sites, fill forms, extract structured data, log in with stored credentials,   |
 | `slack-automation` | Automation & Integrations | Automate Slack workspace operations including messaging, search, channel management, and reaction workflows through C  |
@@ -3465,29 +5546,52 @@
 | `slidemuse` | General & Miscellaneous | Turn PDFs, papers, or reports into visually unified image-based PPT decks, with optional editable PPTX restoration. U  |
 | `slideops` | General & Miscellaneous | Turn a repository into a cited HTML slide deck and detect the day it drifts from the code. Citations record file, lin  |
 | `slideshow` | General & Miscellaneous | Build live HyperFrames slide decks with fragments, branching hotspots and presenter notes. |
+| `slo-architect` | Observability & Monitoring | Use when defining or reviewing SLOs, SLIs, error budgets or burn-rate alerts. Designs SLOs with slo_designer.py, comp  |
 | `slo-implementation` | Observability & Monitoring | Framework for defining and implementing Service Level Indicators (SLIs), Service Level Objectives (SLOs), and error b  |
 | `smart-contract-formal-verification` | General & Miscellaneous | Foundry and Soroban formal invariant verification register: state transition rules, boundary invariant properties, an  |
 | `smart-contract-upgrade-governance` | Database | Soroban WASM upgrade governance register: executable bytecode hash, timelocked migration delays, and multi-sig author  |
 | `smart-git-automation` | Automation & Integrations | Smart change detection, auto branch naming, and streamlined commit/PR workflow |
 | `smart-voice` | General & Miscellaneous | Use for replies the user will hear through text-to-speech: brief, no filler, one-word confirmations, words spelled so  |
 | `smartui-skill` | Testing & QA | Generates SmartUI visual regression test configurations for screenshot comparison on TestMu AI cloud. Framework-agnos  |
+| `smolagents` | DevOps & CI/CD | smolagents is Hugging Face's small Python library for building AI agents that solve a task by writing and running Pyt  |
+| `sms` | SEO & Marketing | When the user wants SMS, MMS, or WhatsApp marketing, or asks whether texting is worth it or a message is allowed: aba  |
 | `smtp-penetration-testing` | Security & Pentesting | Conduct comprehensive security assessments of SMTP (Simple Mail Transfer Protocol) servers to identify vulnerabilitie  |
+| `snipcart` | Automation & Integrations | Snipcart is a hosted shopping cart and checkout that you add to any website with a script and HTML data attributes, n  |
 | `snowflake-development` | Security & Pentesting | Comprehensive Snowflake development assistant covering SQL best practices, data pipeline design (Dynamic Tables, Stre  |
+| `snyk` | DevOps & CI/CD | Snyk is a developer security scanner that finds known vulnerabilities in open-source dependencies, container images,   |
+| `soc2-audit-prep` | Legal & Compliance | Use for /compliance-os:soc2-audit-prep, or before or during a SOC 2 Type II observation period. |
 | `soc2-compliance` | Security & Pentesting | Implement SOC 2 Trust Services Criteria. Configure security, availability, |
+| `social` | Media & Creative | When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, whi  |
 | `social-content` | General & Miscellaneous | You are an expert social media strategist with direct access to a scheduling platform that publishes to all major soc  |
+| `social-engineer-toolkit` | Security & Pentesting | Run authorized red team social engineering assessments with the Social Engineer Toolkit (SET). Use when a user asks t  |
+| `social-graph-ranker` | Productivity & Workflow | Weighted social-graph ranking for warm intro discovery, bridge scoring, and network gap analysis across X and LinkedI  |
+| `social-media-analyzer` | General & Miscellaneous | Score social performance: engagement rate, reach, ROI per platform, benchmarks. Load whenever the user asks which pla  |
+| `social-media-manager` | General & Miscellaneous | Plan social media: strategy, content calendar, community management, follower growth. Use whenever the user asks what  |
+| `social-media-osint` | General & Miscellaneous | Social media OSINT techniques and tools for gathering intelligence from public profiles across Twitter/X, LinkedIn, I  |
 | `social-media-setup` | General & Miscellaneous | Social media register: platforms and handles, post captions and hashtags, publishing cadence, approval status and pro  |
 | `social-metadata-hardening` | General & Miscellaneous | Fix social sharing previews so URLs render as rich cards on Facebook, LinkedIn, X/Twitter, WhatsApp, Telegram, and mo  |
 | `social-orchestrator` | General & Miscellaneous | Orquestrador unificado de canais sociais — coordena Instagram, Telegram e WhatsApp em um unico fluxo de trabalho. Pub  |
 | `social-post-writer-seo` | SEO & Marketing | Social Media Strategist and Content Writer. Creates clear, engaging social media posts for Instagram, LinkedIn, and F  |
 | `social-proof-architect` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
+| `social-publisher` | AI & LLM | Agent-driven scheduling and publishing of social media posts across 13 platforms via SocialClaw. Use when the user wa  |
+| `social-selling` | Architecture & Design Patterns | When the user wants to sell through social media, optimize LinkedIn for sales, build DM sequences, or convert content  |
 | `socialclaw` | Backend & API | Agent-first social media publishing skill — schedule and publish posts across 13 platforms (X, LinkedIn, Instagram, F  |
 | `socialmediascraper-request-planning` | Automation & Integrations | Plan a public social-data request with an existing SocialMediaScraper local MCP adapter: discover operations, check r  |
+| `socketio` | Data & Analytics | Socket.IO is a Node.js library for bidirectional, event-based real-time communication between browsers (or other clie  |
+| `soda` | Testing & QA | Soda Core is an open-source data quality engine that verifies data contracts, YAML files of checks (row count, freshn  |
 | `software-architecture` | Architecture & Design Patterns | Guide for quality focused software architecture. This skill should be used when users want to write code, design arch  |
+| `software-factory` | General & Miscellaneous | Shared language for designing a software factory: the tasks it runs and the services it plugs into. |
+| `solana` | DevOps & CI/CD | Solana is a high-throughput blockchain with 400 ms slots and sub-cent fees. Use this skill to write on-chain programs  |
+| `solid-js` | Database | SolidJS — fine-grained reactive UI library without a virtual DOM. Use when building high-performance UIs, choosing a   |
+| `solidity` | DevOps & CI/CD | Solidity is the programming language for smart contracts on Ethereum and other EVM chains. This skill covers contract  |
 | `solidity-security` | Security & Pentesting | Master smart contract security best practices, vulnerability prevention, and secure Solidity development patterns. |
 | `solidping` | Automation & Integrations | Run SolidPing uptime monitoring through its hosted MCP server: list and diagnose checks, read results and incidents,   |
+| `solo` | General & Miscellaneous | Work on one hard mathematics problem in this session yourself, with no sub-agents: reason in stages, record each sett  |
+| `solo-founder-gtm` | AI & LLM | When the user is a solo founder building their GTM motion, wants to scale without hiring, or needs to design an AI ag  |
 | `soloknuckle` | General & Miscellaneous | Run Soloknuckle hygiene checks to find leaked secrets, risky code patterns, and missing quality gates in staged chang  |
 | `sop-company-wiki` | General & Miscellaneous | SOP and company wiki register: title, category, department, owner, version, priority and review dates. Use for proces  |
 | `sops-encryption` | General & Miscellaneous | Encrypt files and configs with Mozilla SOPS. |
+| `sora` | Backend & API | Use when the user asks to generate, remix, poll, list, download, or delete Sora videos via OpenAI\u2019s video API us  |
 | `soroban-contract-audit` | Security & Pentesting | Soroban smart contract security audit register: authorization checks, panic pathways, integer overflows, and storage   |
 | `soroban-liquidity-pool` | Blockchain & Web3 | Automated market maker liquidity pool register: constant-product invariant curves, swap fee tiers, and LP token share  |
 | `soroban-oracle-data-feed-audit` | Automation & Integrations | DeFi price oracle integration and safety audit register: heartbeat bounds, stale price threshold reversion, and TWAP   |
@@ -3496,48 +5600,84 @@
 | `soul-check` | AI & LLM | Read-only audit of an AI agent's SOUL.md, MEMORY.md and IDENTITY.md for stale facts, contradictions and injection res  |
 | `soundtrack` | General & Miscellaneous | Use for soundtrack requests such as “add music to the animation”, “make the music in code”. |
 | `soundza` | Automation & Integrations | Find, audition and add free sound effects, ambience or music to a game, video or app with Soundza, or generate a new   |
+| `source-audit` | General & Miscellaneous | Use before publishing a draft that cites links: verify that each claim is actually supported by the source it points   |
 | `source-document-filing` | General & Miscellaneous | Source document register: document type and number, party, amount, index key, storage location, retention period and   |
 | `source-driven-development` | General & Miscellaneous | Grounds every implementation decision in official documentation. Use when you want authoritative, source-cited code f  |
+| `sox` | Testing & QA | Processes audio files with SoX (Sound eXchange). Use when a user asks to apply audio effects, mix and combine audio t  |
 | `spark-optimization` | General & Miscellaneous | Optimize Apache Spark jobs with partitioning, caching, shuffle optimization, and memory tuning. Use when improving Sp  |
 | `sparkray` | Backend & API | Call the SparkRay API safely: read live model schemas, fetch free USD quotes, require explicit approval, and run guar  |
+| `spawn` | General & Miscellaneous | Launch the competing agents in isolated worktrees. Use when an AgentHub session is set up. |
+| `spec` | General & Miscellaneous | Turn vague intent into a precise, executable spec in five phases. Use for: spec this out, file an issue, write up a t  |
+| `spec-driven-dev` | AI & LLM | Write specifications before code — the agent creates detailed technical specs, validates them, then implements. Use w  |
 | `spec-driven-development` | General & Miscellaneous | Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exi  |
+| `spec-driven-eval` | Testing & QA | Scores how completely an implementation fulfills a PRD/spec, case by case, and produces a single comparable final gra  |
 | `spec-driven-loop` | General & Miscellaneous | Freeze PRD, technical design, and acceptance criteria before medium-to-large Codex work; coordinate agents with expli  |
+| `spec-driven-workflow` | Productivity & Workflow | Use when a feature should be specified before coding (acceptance criteria, spec-first, tests from specs). Writes the   |
 | `spec-kit` | Productivity & Workflow | This skill should be used when the user asks to "use Spec Kit", "spec-driven development", "/speckit", "specify then   |
 | `spec-kit-files` | Productivity & Workflow | This skill should be used when the user asks to "write Spec Kit files", "spec-kit-files", "save a spec kit plan", "wr  |
+| `spec-to-3d` | General & Miscellaneous | Generate 3D building massing models from architectural specifications, parsed drawings, or building code data. Produc  |
 | `spec-to-code-compliance` | Legal & Compliance | Verifies code implements exactly what documentation specifies for blockchain audits. Use when comparing code against   |
+| `spec-to-repo` | Mobile | Use when the user says 'build me an app', 'create a project from this spec', 'scaffold a new repo', 'generate a start  |
 | `speckit-updater` | General & Miscellaneous | SpecKit Safe Update |
 | `specstream-browser-sessions` | Testing & QA | Open, drive and release a hosted SpecStream browser session over CDP (Playwright, Puppeteer) or one REST action at a   |
+| `speech` | Backend & API | Use when the user asks for text-to-speech narration or voiceover, accessibility reads, audio prompts, or batch speech  |
 | `speed` | General & Miscellaneous | Launch RSVP speed reader for text |
+| `spiderfoot` | Automation & Integrations | SpiderFoot is an open-source OSINT automation tool whose 200+ modules profile a domain, IP address, e-mail address, u  |
+| `spinning-up-deep-rl` | AI & LLM | Learn or apply deep reinforcement learning with OpenAI Spinning Up: policy gradients, VPG, PPO, SAC, TD3, DDPG, TRPO.  |
+| `spline` | Frontend & UI | Spline is a browser-based 3D design tool for building interactive scenes and publishing them to the web as an embed,   |
 | `spline-3d-integration` | Automation & Integrations | Use when adding interactive 3D scenes from Spline.design to web projects, including React embedding and runtime contr  |
+| `spreadsheet` | Languages: Python | Use when tasks involve creating, editing, analyzing, or formatting spreadsheets (`.xlsx`, `.csv`, `.tsv`) using Pytho  |
 | `spreadsheet-manual-build` | General & Miscellaneous | Spreadsheet Manual Build: an empty Excel workbook or CSV from a confirmed field list, formatted and validated. Use fo  |
+| `spring-boot` | Security & Pentesting | Spring Boot is a Java framework for building production-ready applications: auto-configuration, embedded servers and   |
+| `springboot-patterns` | Backend & API | Spring Boot architecture patterns, REST API design, layered services, data access, caching, async processing, and log  |
+| `springboot-security` | Security & Pentesting | Spring Security best practices for authn/authz, validation, CSRF, secrets, headers, rate limiting, and dependency sec  |
+| `springboot-tdd` | Testing & QA | Test-driven development for Spring Boot using JUnit 5, Mockito, MockMvc, Testcontainers, and JaCoCo. Use when adding   |
+| `springboot-verification` | DevOps & CI/CD | Run the full Spring Boot verification loop — Maven or Gradle build, SpotBugs, PMD, and Checkstyle static analysis, un  |
 | `sprint` | Product Management | This skill should be used when the user asks to \"sprint\". Sprint lifecycle. |
 | `sprint-plan` | Product Management | This skill should be used when the user asks to \"sprint plan\". Plan a sprint with capacity estimation, story select  |
+| `sql-database-assistant` | Database | Write, fix and speed up SQL: slow queries, EXPLAIN plans, indexes, ORM migrations (Prisma, Drizzle, SQLAlchemy). Load  |
 | `sql-injection-testing` | Security & Pentesting | Execute comprehensive SQL injection vulnerability assessments on web applications to identify database security flaws  |
+| `sql-js` | Database | sql.js is SQLite compiled to WebAssembly, so a browser page or a Node.js script can create, load, query and export a   |
 | `sql-optimization-patterns` | Database | Transform slow database queries into lightning-fast operations through systematic optimization, proper indexing, and   |
+| `sql-optimizer` | Database | Analyze and optimize SQL queries for performance. Use when a user asks to optimize a query, speed up a slow query, an  |
 | `sql-pro` | Database | Master modern SQL with cloud-native databases, OLTP/OLAP optimization, and advanced query techniques. Expert in perfo  |
 | `sql-queries` | Product Management | This skill should be used when the user asks to \"sql queries\". Generate SQL queries from natural language descripti  |
 | `sql-running-totals-tied-order` | Database | Fix SQL running totals that jump or vary when events share a timestamp. Specify the window frame, stable row order, p  |
 | `sql-sentinel` | Database | Audit SQL for the cost & performance anti-patterns that burn warehouse credits. Scores warehouse health 0-100 and out  |
+| `sqlalchemy` | Database | SQLAlchemy is the Python SQL toolkit and ORM: tables are declared as typed Python classes and queried with select() s  |
 | `sqlalchemy-alembic` | General & Miscellaneous | Build typed SQLAlchemy 2.x models, async sessions, and safe Alembic migrations. Prevent async MissingGreenlet lazy lo  |
+| `sqlite` | Database | SQLite is a serverless, zero-configuration embedded SQL database that keeps a whole database in one file. Use when cr  |
 | `sqlite-development` | General & Miscellaneous | Design, debug, and migrate production SQLite databases. Configure WAL concurrency, enforce foreign keys and STRICT ta  |
 | `sqlite-versioned-write-conflicts` | General & Miscellaneous | Prevent stale reads from overwriting newer SQLite changes. Use versioned conditional writes and verify the conflict p  |
+| `sqlmap` | Database | Detect and exploit SQL injection with sqlmap. Use when a user asks to test for SQL injection, extract database conten  |
 | `sqlmap-database-pentesting` | Database | Provide systematic methodologies for automated SQL injection detection and exploitation using SQLMap. |
 | `sqlx-sqlite-transactions` | Languages: Rust | Use when Rust SQLx writes survive a SQLite rollback, an operation hangs on a small pool, or multiple statements must   |
+| `squad-agents` | AI & LLM | Build AI agent teams that collaborate on projects using Squad framework. Use when: orchestrating multiple specialized  |
+| `square` | Automation & Integrations | Square is a payments and commerce platform with REST APIs and SDKs for online card payments, in-person POS, catalog,   |
 | `square-automation` | Automation & Integrations | Automate Square tasks via Rube MCP (Composio): payments, orders, invoices, locations. Always search tools first for c  |
 | `squirrel` | Productivity & Workflow | Full-cycle AI coding skill: plans, builds, tests, lints, fixes bugs, and writes production-grade docs. Auto-detects p  |
 | `sre-dashboards` | General & Miscellaneous | Design and operationalize SRE dashboards that surface reliability, latency, |
 | `sred-project-organizer` | General & Miscellaneous | Take a list of projects and their related documentation, and organize them into the SRED format for submission. |
 | `sred-work-summary` | General & Miscellaneous | Go back through the previous year of work and create a Notion doc that groups relevant links into projects that can t  |
 | `sse-reconnect-replay-testing` | Testing & QA | Test Server-Sent Events (SSE) reconnect, Last-Event-ID replay, duplicate/gap/order defects, cursor expiry, HTTP 204 t  |
+| `ssh` | General & Miscellaneous | OpenSSH gives encrypted remote login, file transfer and port forwarding between machines. Use when a user asks to con  |
 | `ssh-configuration` | General & Miscellaneous | Configure SSH servers and clients securely. Manage keys, tunnels, and |
 | `ssh-penetration-testing` | Security & Pentesting | Conduct comprehensive SSH security assessments including enumeration, credential attacks, vulnerability exploitation,  |
 | `sshepherd` | DevOps & CI/CD | Zero-knowledge SSH ops CLI — server health checks, docker/systemd control, log tailing, Postgres introspection, and d  |
 | `ssl-tls-management` | General & Miscellaneous | Manage SSL/TLS certificates with Let's Encrypt and internal PKI. Configure |
+| `ssr-migration` | SEO & Marketing | Migrate client-side rendered (CSR) React/Vue applications to server-side rendering (SSR) or static site generation (S  |
+| `ssrf-detection` | General & Miscellaneous | Finds server-side request forgery (SSRF) risk in code that fetches a user-supplied URL, and fixes it with a tested UR  |
+| `sst` | DevOps & CI/CD | Builds and deploys full-stack applications on AWS with SST (v3 and later, built on Pulumi), defining Lambda functions  |
 | `stability-ai` | General & Miscellaneous | Geracao de imagens via Stability AI (SD3.5, Ultra, Core). Text-to-image, img2img, inpainting, upscale, remove-bg, sea  |
+| `stable-baselines3` | AI & LLM | Trains and evaluates single-agent reinforcement learning with Stable Baselines3 (PPO, SAC, DQN, TD3, DDPG, A2C), Gymn  |
 | `stac-catalog-validation` | General & Miscellaneous | Validate STAC Items, Catalogs, and Collections offline across 1.0.0 and 1.1.0 schemas, temporal rules, geometry/bbox   |
+| `stage-launch` | DevOps & CI/CD | Use when a managed-agent build sheet is ready to launch ('launch it', 'deploy the agent'). Generates and validates AP  |
+| `stagehand` | Languages: Python | Stagehand is Browserbase's open-source SDK for browser agents. It adds three natural-language calls (act, extract, ob  |
 | `stageshow` | Frontend & UI | Use when a user asks for a React product illustration, animated walkthrough, product demo, or cursor-led UI animation  |
 | `stakeholder-investor-reports` | General & Miscellaneous | Stakeholder report register: stakeholder, period, key metrics, preparer, approver, send date and report link. Use for  |
 | `stakeholder-map` | Product Management | This skill should be used when the user asks to \"stakeholder map\". Build a stakeholder map using a power/interest g  |
+| `star-history-chart` | General & Miscellaneous | Add a self-hosted "Stargazers over time" chart to any GitHub repo's README. GitHub now restricts the stargazers endpo  |
+| `starship` | DevOps & CI/CD | Starship is a fast cross-shell prompt written in Rust that shows git status, language versions, cloud and Kubernetes   |
 | `startup-analyst` | Business & Startup | Expert startup business analyst specializing in market sizing, financial modeling, competitive analysis, and strategi  |
 | `startup-business-analyst-business-case` | Business & Startup | Generate comprehensive investor-ready business case document with |
 | `startup-business-analyst-financial-projections` | Business & Startup | Create detailed 3-5 year financial model with revenue, costs, cash |
@@ -3553,31 +5693,59 @@
 | `startup-positioning` | Business & Startup | Market positioning strategy using the April Dunford framework, enriched with JTBD discovery, Moore positioning statem  |
 | `state-machine` | General & Miscellaneous | Renders every state of a component you choose on a throwaway page, with mock data and a switcher, so you can work on   |
 | `staticbox` | Automation & Integrations | Use StaticBox's persistent cloud Chrome over MCP, REST, or ticket-based CDP for authorized page QA, screenshots, and   |
+| `statistical-analysis` | Testing & QA | Guided statistical analysis for research data - test selection, assumption checking, effect sizes, power analysis, Ba  |
+| `statistical-analyst` | Testing & QA | Is a difference real? Significance tests, confidence intervals, sample size and test duration for A/B results. Load w  |
+| `statistical-power` | Productivity & Workflow | Calculates sample sizes and statistical power for study planning. Applies when someone asks "how many subjects/sample  |
 | `statsmodels` | Languages: Python | Statsmodels is Python's premier library for statistical modeling, providing tools for estimation, inference, and diag  |
+| `status` | Productivity & Workflow | Check current Railway project status for this directory. Use when user asks "railway status", "is it running", "what'  |
+| `statuspage` | Backend & API | Atlassian Statuspage is a hosted status page service with a REST API for components, incidents and scheduled maintena  |
 | `ste-writing` | General & Miscellaneous | Rewrite prose (docs, READMEs, PR descriptions, error messages, release notes, comments — never code) into ASD-STE100   |
 | `steam-publish` | Game Development | Publishes or updates a game on Steam with Steamworks and SteamPipe: depots, app_build .vdf scripts, steamcmd uploads,  |
 | `stellar-anchor-integration` | Automation & Integrations | Stellar anchor protocol compliance register: SEP-10 web authentication, SEP-24 interactive deposit and withdrawal, an  |
 | `stellar-asset-clawback-compliance` | Architecture & Design Patterns | Regulated Stellar asset clawback architecture register: issuer authorization flags, claimable balance revocations, an  |
 | `stellar-escrow-timelock` | General & Miscellaneous | Decentralized conditional escrow and timelock contract register: multi-signature release conditions, clawback expiry,  |
 | `stellar-multisig-threshold-coordinator` | General & Miscellaneous | Multi-signature signer and threshold coordination register: weight configurations, master key locks, and cosigner quo  |
+| `step-ca` | General & Miscellaneous | Runs a private certificate authority with step-ca from Smallstep, issuing short-lived TLS certificates for internal s  |
+| `step-functions` | AWS | AWS Step Functions runs serverless workflows defined as state machines in Amazon States Language (ASL): Lambda and di  |
 | `steve-jobs` | General & Miscellaneous | Agente que simula Steve Jobs — cofundador da Apple, CEO da Pixar, fundador da NeXT, o maior designer de produtos tecn  |
 | `stir-check` | General & Miscellaneous | Review a built web page for what makes it look AI-made: ranked findings, each with its place, its evidence (measured,  |
+| `stirling-pdf` | DevOps & CI/CD | Stirling PDF is a self-hosted web application with an HTTP API that merges, splits, compresses, converts, OCRs, water  |
 | `stitch-design-taste` | General & Miscellaneous | Use when generating Google Stitch DESIGN.md systems for premium typography, color, layout, motion intent, and anti-ge  |
 | `stitch-loop` | General & Miscellaneous | Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern |
+| `stitch-mcp` | Automation & Integrations | Connects a coding agent to Google Stitch through the stitch-mcp CLI and MCP proxy, so the agent can read a screen's H  |
 | `stitch-ui-design` | Mobile | Expert guidance for crafting effective prompts in Google Stitch, the AI-powered UI design tool by Google Labs. This s  |
+| `stock-analysis` | General & Miscellaneous | Analyze, research or value a listed stock or company (US, global, NSE or BSE) with verified data, ratios, scores and   |
 | `story-bible-continuity` | General & Miscellaneous | Deterministic continuity check for long manuscripts against a story bible: name drift, age arithmetic, era anachronis  |
+| `story-lifecycle` | General & Miscellaneous | Manage a file-based epic → story → sprint development loop without requiring an external project management tool. Cre  |
+| `storybook` | Testing & QA | Storybook is a workshop for building, documenting and testing UI components in isolation. Use this skill when writing  |
+| `strapi` | Frontend & UI | Strapi is an open-source headless CMS built on Node.js that turns content types you model in an admin panel into REST  |
+| `strategic-alignment` | General & Miscellaneous | Use when teams pull in different directions, OKRs don't connect or departments optimize locally. Maps the strategy ca  |
+| `strategic-compact` | General & Miscellaneous | Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary  |
 | `strategy` | Product Management | This skill should be used when the user asks to \"strategy\". Create a comprehensive product strategy using the 9-sec  |
 | `strategy-red-team` | Product Management | This skill should be used when the user asks to \"strategy red team\". Red-team a PRD, roadmap, or strategy by attack  |
+| `streamlit` | DevOps & CI/CD | Streamlit is a Python framework that turns a script into an interactive web app. Use it to build data dashboards, ML   |
+| `stress-test` | Testing & QA | Stress-test a plan built on untested assumptions. Use whenever the user bets on a hockey-stick model or long pilot. |
+| `strict-api` | Backend & API | Use when the user says 'no hallucinations', 'verify APIs' or 'don't invent functions', or code depends on a library v  |
 | `stride-analysis-patterns` | Security & Pentesting | Apply STRIDE methodology to systematically identify threats. Use when analyzing system security, conducting threat mo  |
+| `string-database` | Database | Query STRING API for protein-protein interactions (59M proteins, 20B interactions). Network analysis, GO/KEGG enrichm  |
 | `stripe-automation` | Automation & Integrations | Automate Stripe tasks via Rube MCP (Composio): customers, charges, subscriptions, invoices, products, refunds. Always  |
+| `stripe-billing` | Backend & API | Stripe Billing is Stripe's subscription and invoicing product for SaaS: recurring plans, free trials, usage-based pri  |
+| `stripe-connect` | General & Miscellaneous | Build marketplace and platform payment flows with Stripe Connect. Use when: building two-sided marketplaces, splittin  |
 | `stripe-integration` | Security & Pentesting | Master Stripe payment processing integration for robust, PCI-compliant payment flows including checkout, subscription  |
+| `stripe-integration-expert` | Automation & Integrations | Use for any Stripe integration: subscriptions, trials, proration, checkout, usage billing, webhooks, customer portal   |
 | `stripe-supabase-billing-guard` | Security & Pentesting | Review and harden Stripe webhooks, Postgres/Supabase billing migrations, RLS, SECURITY DEFINER RPCs, and streaming LL  |
+| `stripe-testing` | Backend & API | Test and debug Stripe payment integrations from the terminal with the Stripe CLI. Use when someone needs to verify we  |
+| `structlog-python` | Automation & Integrations | Add structured logging to Python with structlog: key-value events rendered as JSON in production or colored console l  |
 | `structmint-automation` | Automation & Integrations | Run deterministic PDF OCR, PDF table diffs, Whisper transcription, WebP/R2/S3 bulk media, CSV/Sheets sync, and Lighth  |
 | `structured-data-validator` | General & Miscellaneous | Structured Data Validator. Use when working with JSON-LD, Microdata or RDFa source. |
+| `structured-output` | AI & LLM | Force LLMs to return typed, validated JSON — not free-text. Use when someone asks to "get structured data from LLM",   |
+| `stryker-js` | Languages: TypeScript/JavaScript | StrykerJS is a mutation testing tool for JavaScript and TypeScript: it makes small deliberate changes to your source   |
 | `studiorouter` | Automation & Integrations | Generate and edit AI videos, images and audio across multiple providers at provider cost, with no subscription or gen  |
 | `styleseed-design-review` | Frontend & UI | Reviews UI/frontend code and tells you exactly why it \"looks AI-generated\" — then how to fix it. |
+| `subagent-creator` | AI & LLM | Guide for creating AI subagents with isolated context for complex multi-step workflows. Use when users want to create  |
 | `subagent-driven-development` | General & Miscellaneous | Use when executing implementation plans with independent tasks in the current session |
 | `subagent-orchestrator` | General & Miscellaneous | Coordinate quota-aware parallel subagents for large, multi-file Antigravity tasks. |
+| `subfinder` | Security & Pentesting | Discover subdomains of a target domain using passive and active enumeration techniques. Use when tasks involve subdom  |
 | `subject-line-psychologist` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
 | `summarize-interview` | Product Management | This skill should be used when the user asks to \"summarize interview\". Summarize a customer interview transcript in  |
 | `summarize-meeting` | Product Management | This skill should be used when the user asks to \"summarize meeting\". Summarize a meeting transcript into structured  |
@@ -3605,43 +5773,73 @@
 | `super-code/swift` | General & Miscellaneous | Language-specific super-code guidelines for swift. |
 | `super-code/typescript` | Languages: TypeScript/JavaScript | Language-specific super-code guidelines for typescript. |
 | `supercov` | Testing & QA | Measure line, branch and MC/DC coverage of a project's existing tests with the supercov CLI, then write small, focuse  |
+| `supermemory` | Automation & Integrations | Supermemory is a hosted memory and context API for AI agents: it extracts facts from conversations and documents, kee  |
 | `superpowers-lab` | General & Miscellaneous | Lab environment for Claude superpowers |
+| `superset` | DevOps & CI/CD | Apache Superset is an open-source data exploration and visualization platform. Learn Docker deployment, database conn  |
+| `supervision` | Languages: Python | Supervision is a Python library of reusable computer-vision utilities: it wraps detection results in one Detections o  |
+| `supplier-escape-to-alternate-source` | General & Miscellaneous | Runs the cross-area chain from a nonconformance traced to purchased material through to an alternate-source RFQ: writ  |
+| `supplier-quote-request` | Productivity & Workflow | Builds the RFQ package that goes out to suppliers — drawing and specification at the verified current revision, the d  |
 | `supply-chain-attack-recon` | General & Miscellaneous | External recon for software supply-chain attack surface |
 | `supply-chain-attack-response` | General & Miscellaneous | Detect, respond to, and prevent software supply chain attacks on package |
+| `supply-chain-guard` | DevOps & CI/CD | Detect and remediate software supply chain attacks in npm, PyPI, crates.io, GitHub Actions, and CI/CD pipelines by sc  |
 | `supply-chain-risk-auditor` | Security & Pentesting | Identifies dependencies at heightened risk of exploitation or takeover. Use when assessing supply chain attack surfac  |
 | `supply-chain-security` | DevOps & CI/CD | Software supply-chain security assessment: SBOM generation, SCA scanning, CI/CD pipeline review, container image audi  |
+| `support-ops` | General & Miscellaneous | Use for any customer support operations question - SLA attainment and breaches (first response, resolution, business   |
 | `suprsonic-watch-video` | AI & LLM | Look at a video from its link: time-stamped picture sheets the agent views itself, plus a time-stamped transcript. Yo  |
 | `suprsonic-web-data` | Backend & API | Get Google results, Maps places and reviews, pages as Markdown, screenshots, company data and verified work emails th  |
 | `surfaceloom-verify` | Automation & Integrations | Run registered SurfaceLoom MCP verification Cases and triage failure-first ai-review.md reports while keeping untrust  |
 | `survey-generator` | General & Miscellaneous | Generate source-backed AI/ML survey paper artifacts with curated bibliographies and Fireworks/Kimi HTML rendering. |
 | `survival-crafting` | General & Miscellaneous | Designs survival-crafting loops in any engine: gathering, recipes and tech trees, carry weight, spoilage, hunger and   |
 | `suzhe-ui` | General & Miscellaneous | Build restrained commerce and editorial web UIs with CJK/Latin tokens, one signature visual per page, device-tiered m  |
+| `svelte` | Languages: TypeScript/JavaScript | Svelte is a compiler-based UI framework that turns components into minimal vanilla JavaScript with no virtual DOM; Sv  |
 | `sveltekit` | Backend & API | Build full-stack web applications with SvelteKit — file-based routing, SSR, SSG, API routes, and form actions in one   |
 | `svg-animation` | General & Miscellaneous | Use for svg animation requests such as “animate an SVG”, “make a line draw itself on”. |
+| `svgo` | General & Miscellaneous | SVGO is a Node.js tool that optimizes SVG files by removing editor metadata, comments and redundant attributes and by  |
+| `svix` | General & Miscellaneous | Svix is a webhook sending service (open source and hosted) that signs, delivers and retries webhooks to your customer  |
+| `swarm-intelligence` | AI & LLM | Build swarm intelligence systems where multiple AI agents collaborate to make predictions and solve complex problems.  |
+| `swarmvault` | Automation & Integrations | Use SwarmVault when the user needs a local-first knowledge vault that writes durable markdown, graph, search, dashboa  |
+| `swc` | Backend & API | SWC (Speedy Web Compiler) is a Rust-based compiler and minifier for JavaScript and TypeScript, used as a faster repla  |
+| `swedish-mentor` | Productivity & Workflow | Use when someone learning Swedish wants a learning path or YouTube clips and podcasts matched to their CEFR level and  |
+| `swift-actor-persistence` | General & Miscellaneous | Thread-safe data persistence in Swift using actors — in-memory cache with file-backed storage, eliminating data races  |
+| `swift-concurrency-6-2` | General & Miscellaneous | Swift 6.2 Approachable Concurrency — single-threaded by default, @concurrent for explicit background offloading, isol  |
 | `swift-concurrency-expert` | General & Miscellaneous | Review and fix Swift concurrency issues such as actor isolation and Sendable violations. |
+| `swift-protocol-di-testing` | General & Miscellaneous | Protocol-based dependency injection for testable Swift code — mock file system, network, and external APIs using focu  |
 | `swiftui-expert-skill` | Mobile | Write, review, or improve SwiftUI code following best practices for state management, view composition, performance,   |
 | `swiftui-liquid-glass` | Mobile | Implement or review SwiftUI Liquid Glass APIs with correct fallbacks and modifier order. |
+| `swiftui-patterns` | Mobile | SwiftUI architecture patterns, state management with @Observable, view composition, navigation, performance optimizat  |
 | `swiftui-performance-audit` | Mobile | Audit SwiftUI performance issues from code review and profiling evidence. |
 | `swiftui-ui-patterns` | Mobile | Apply proven SwiftUI UI patterns for navigation, sheets, async state, and reusable screens. |
 | `swiftui-view-refactor` | Mobile | Refactor SwiftUI views into smaller components with stable, explicit data flow. |
 | `swot-analysis` | Product Management | This skill should be used when the user asks to \"swot analysis\". Perform a detailed SWOT analysis. |
+| `swr` | Frontend & UI | Fetch, cache, and revalidate data in React with SWR — stale-while-revalidate data fetching library by Vercel. Use whe  |
 | `sybil-glm53-offload-setup` | General & Miscellaneous | Select, verify and benchmark a GLM-5.3-Flash EXL3 offload mode on a single supported Linux NVIDIA host. |
 | `sybil-inference-optimisation` | AI & LLM | Benchmark and tune local LLM serving against a measured ceiling with controlled comparisons, resource limits and qual  |
 | `sybil-local-studio-contribution-triage` | General & Miscellaneous | Evaluate PR eligibility from pinned T3 Code policy and immutable submission evidence before any authorised moderation. |
 | `sybil-local-studio-test-t3-app` | Testing & QA | Verify a T3 Code web or desktop flow through its Browser panel against isolated checkout state. |
 | `sybil-local-studio-test-t3-mobile` | Mobile | Verify the native T3 Code client through its Device panel, an isolated backend and the returned target-specific contr  |
+| `syllabus` | General & Miscellaneous | Use when the user shares a course syllabus or outline and wants supplementary readings. Groups topics with topic_grou  |
+| `symfony` | Security & Pentesting | Symfony is a PHP framework for building web applications and APIs from reusable components: routing and controllers,   |
 | `sympy` | Languages: Python | SymPy is a Python library for symbolic mathematics that enables exact computation using mathematical symbols rather t  |
+| `sync-gbrain` | AI & LLM | Keep gbrain current with this repo and refresh agent search guidance in CLAUDE.md and AGENTS.md. Use for: sync gbrain  |
 | `sync-lipsync` | Automation & Integrations | Lip-sync an existing video of a real person to new audio or a typed script with sync. labs through its hosted MCP ser  |
 | `syncbook-discovery` | General & Miscellaneous | Find reciprocal collaborators on Syncbook or prepare a private profile draft for human review using only explicitly s  |
+| `syncthing` | Backend & API | Syncthing keeps folders identical across your own computers and servers over encrypted peer-to-peer connections, with  |
+| `system-prompt-defense-audit` | Security & Pentesting | Audit a system prompt, agent instructions file or MCP tool descriptions for missing prompt-injection defenses before   |
 | `system-prompt-lookup` | AI & LLM | Checks what a shipped AI product's system prompt and tool schema actually say, by reading a dated archive of captured  |
 | `systematic-debugging` | Testing & QA | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes |
+| `systemd` | General & Miscellaneous | Manage Linux services with systemd: write unit files, run an app on boot, restart it when it crashes, read its logs w  |
 | `systemd-services` | General & Miscellaneous | Create and manage systemd services and timers. Configure service dependencies |
 | `systems-programming-rust-project` | Languages: Rust | You are a Rust project architecture expert specializing in scaffolding production-ready Rust applications. Generate c  |
+| `systems-thinking` | General & Miscellaneous | Apply systems thinking to business problems — identify constraints, understand feedback loops, anticipate second-orde  |
 | `taasky` | Automation & Integrations | Negotiate terms with another person or their agent through the hosted Taasky MCP server: meeting times, prices, dates  |
+| `table-extractor` | General & Miscellaneous | Extract tables from PDFs with high accuracy using camelot. Handles complex table structures including merged cells, m  |
 | `tabretake` | General & Miscellaneous | Turn web app demos into repeatable README GIFs and 9:16 vertical videos from editable JSON steps or screen recordings. |
+| `tactical-ddd` | Architecture & Design Patterns | Detects anemic domain models, validates and refactors them into rich domain models, and enforces tactical DDD pattern  |
 | `tailor-resume` | Product Management | This skill should be used when the user asks to \"tailor resume\". Tailor a PM resume to a specific job description. |
+| `tailscale` | Automation & Integrations | Build zero-trust networks with Tailscale — mesh VPN setup, ACLs, exit nodes, subnet routing, MagicDNS, Funnel, SSH, a  |
 | `tailwind-design-system` | Frontend & UI | Build production-ready design systems with Tailwind CSS, including design tokens, component variants, responsive patt  |
 | `tailwind-patterns` | Frontend & UI | Tailwind CSS v4 principles. CSS-first configuration, container queries, modern patterns, design token architecture. |
+| `tailwindcss` | Frontend & UI | Tailwind CSS is a utility-first CSS framework: you style pages with small classes in the markup and ship only the CSS  |
 | `taisly-social-media-posting` | AI & LLM | Use Taisly Agent Kit to prepare and publish approved short-form video posts across TikTok, Instagram Reels, YouTube S  |
 | `takeout-coupon` | Backend & API | Call takeout coupon API to fetch hidden coupon lists, red packets and aggregated redemption pages for platforms (Meit  |
 | `takhrij` | Automation & Integrations | Verify Quranic verses, classical Arabic hadith citations, and known fabrications offline before emitting or merging t  |
@@ -3649,17 +5847,32 @@
 | `talking-avatar-video` | Media & Creative | Install and use the official Talking Avatar Video package, pinned by digest, for paid hosted work on the Beatra service. |
 | `talking-head` | Media & Creative | Create an AI talking head from the user's own photos plus a voice sample, or from a self-recorded video by extracting  |
 | `talking-head-b-roll` | Media & Creative | Add b-roll motion graphics to a talking-head video. |
+| `tamarind` | Automation & Integrations | Provides access to a collection of open-source molecular design and structural biology tools on the Tamarind Bio plat  |
+| `tanstack-query` | Frontend & UI | TanStack Query (formerly React Query) fetches, caches and updates server data in React apps, replacing hand-written u  |
 | `tanstack-query-expert` | Automation & Integrations | Expert in TanStack Query (React Query) — asynchronous state management. Covers data fetching, stale time configuratio  |
+| `tanstack-router` | Frontend & UI | Type-safe routing for React with file-based routes, validated search params, loaders, and automatic code splitting. U  |
+| `tanstack-start` | Cloudflare | Build full-stack React apps with TanStack Start. Use when a user asks to create a full-stack React application with t  |
+| `tanstack-table` | Frontend & UI | TanStack Table is a headless table library for React, Vue, Svelte, Solid, Angular and Lit that handles sorting, filte  |
 | `tapline-search-api` | Backend & API | Get Brave web search results, Google Maps places and YouTube search results or subtitles as JSON through the Tapline   |
+| `tart` | Mobile | Runs macOS and Linux virtual machines on Apple Silicon Macs from the command line, pulling and pushing VM images thro  |
 | `task-archive` | AI & LLM | Persist task plans, decisions, and verification evidence to .agent-archive/ at milestones so multi-session debugging,  |
+| `task-execution-engine` | General & Miscellaneous | Execute implementation tasks from design documents using markdown checkboxes. Use when (1) implementing features from  |
 | `task-intelligence` | General & Miscellaneous | Protocolo de Inteligência Pré-Tarefa — ativa TODOS os agentes relevantes do ecossistema ANTES de executar qualquer ta  |
 | `taskade-automation` | Automation & Integrations | Automate Taskade projects, tasks, AI agents, automations and Taskade Genesis apps through the official Taskade MCP se  |
+| `taste` | Media & Creative | Creative-direction layer for music videos and short-form edits in the angelcore / cloud-trance / hyperpop family — a   |
+| `taste-application` | Media & Creative | Generate new video against a distilled style pack and cut it into a finished piece - plan takes from the reference's   |
+| `taste-distillation` | General & Miscellaneous | Measure a set of reference videos into a reusable style pack - colour grade as a 3D LUT, cut rhythm as a shot-length   |
+| `tasteforge-video` | Productivity & Workflow | Use for file-driven multimodal image, video, and 3D-asset discovery; taste interviews; distill or apply workflows; st  |
 | `tastegate` | Frontend & UI | Build or fix a frontend so it looks designed, not AI-generated, then prove it in a real browser: renders at phone and  |
+| `tauri` | Frontend & UI | Tauri builds desktop and mobile apps from a web frontend and a Rust backend, rendering the UI in the operating system  |
 | `tauri-development` | Frontend & UI | Build, debug, or package Tauri v2 desktop apps. Trace frontend calls through Rust commands, scope window permissions,  |
 | `tavily-web` | Backend & API | Web search, content extraction, crawling, and research capabilities using Tavily API. Use when you need to search the  |
 | `tax-register` | Legal & Compliance | Tax register: sales and purchase tax, withholding deducted and received, net payable, filing due date and days remain  |
+| `taxhacker` | General & Miscellaneous | Self-hosted AI accounting tool that analyzes receipts, invoices, and bank transactions using LLMs. Use when: automati  |
+| `tc-tracker` | General & Miscellaneous | Use when tracking technical changes as records, or handing work between AI sessions with a change record. Creates, up  |
 | `tcm-constitution-analyzer` | General & Miscellaneous | 分析中医体质数据、识别体质类型、评估体质特征,并提供个性化养生建议。支持与营养、运动、睡眠等健康数据的关联分析。 |
 | `tdd` | Automation & Integrations | Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refact  |
+| `tdd-guide` | Testing & QA | Test-first development and test generation for Jest, Pytest, JUnit, Vitest or Mocha: red-green-refactor, fixtures and  |
 | `tdd-orchestrator` | AI & LLM | Master TDD orchestrator specializing in red-green-refactor discipline, multi-agent workflow coordination, and compreh  |
 | `tdd-workflow` | Testing & QA | Test-Driven Development workflow principles. RED-GREEN-REFACTOR cycle. |
 | `tdd-workflows` | Testing & QA | Use when working with tdd workflows tdd cycle (Alias for tdd-workflows-tdd-cycle) |
@@ -3669,61 +5882,103 @@
 | `tdd-workflows-tdd-refactor` | Testing & QA | Use when working with tdd workflows tdd refactor |
 | `tds-booking-payment` | Legal & Compliance | TDS register: payee PAN, payment nature, rate and amount deducted, deposit date and challan reference, return filing   |
 | `teach` | Productivity & Workflow | Teach the user a new skill or concept, within this workspace. |
+| `team-agent-orchestration` | AI & LLM | Run team-based orchestration for agent squads: work items with owners and scope, agent Kanban state, branch isolation  |
+| `team-builder` | AI & LLM | Interactive picker that discovers available agent personas via the claude agents command and agents/ markdown globs,   |
 | `team-calendar` | General & Miscellaneous | Team calendar: event, type, date and time with time zone, attendees, organizer, location and source module. Use for s  |
 | `team-collaboration-issue` | General & Miscellaneous | You are a GitHub issue resolution expert specializing in systematic bug investigation, feature implementation, and co  |
 | `team-collaboration-standup-notes` | Git & Version Control | You are an expert team communication specialist focused on async-first standup practices, AI-assisted note generation  |
+| `team-communications` | General & Miscellaneous | Use for any internal communication: 3P updates, weekly or status reports, newsletters, FAQs, incident reports, leader  |
 | `team-composition-analysis` | General & Miscellaneous | Design optimal team structures, hiring plans, compensation strategies, and equity allocation for early-stage startups  |
+| `team-leadership` | General & Miscellaneous | Six team-leadership frameworks from The Personal MBA (commander's intent, communication overhead, golden trifecta, ea  |
+| `teams-app-developer` | Database | Builds, tests, and deploys Microsoft 365 apps and agents for Teams and Copilot. Includes sub-skills for project creat  |
+| `teams-app-developer/slack-to-teams` | Productivity & Workflow | Sub-skill of microsoft-365-agents-toolkit. Routed expert system with 100+ micro-expert files for migrating Slack bots  |
 | `teardown` | General & Miscellaneous | Creates technical illustrations of physical objects and of how things work, such as display pixels or interface layer  |
+| `tech-debt-analyzer` | Git & Version Control | Scans codebases for technical debt signals and prioritizes them by business impact. Finds TODO/FIXME/HACK comments, o  |
+| `tech-debt-tracker` | General & Miscellaneous | Find, rank and track tech debt in a codebase. Use whenever the user asks what to refactor first, plans a cleanup spri  |
+| `tech-resume-optimizer` | DevOps & CI/CD | Optimize resumes for software engineering, product management, and technical roles. Use when the user mentions softwa  |
+| `tech-stack-evaluator` | Database | Compare frameworks or tech stacks before committing: side-by-side scoring, total cost of ownership, ecosystem health   |
 | `tech-writing-proofread` | General & Miscellaneous | Proofreads English technical writing for typos, grammar, punctuation, terminology consistency, jargon, and structure;  |
 | `technical-change-tracker` | General & Miscellaneous | Track code changes with structured JSON records, state machine enforcement, and AI session handoff for bot continuity |
+| `technical-debt-auditor` | Testing & QA | Scans a codebase and produces a quantified technical debt report with a prioritized remediation plan. Analyzes dead c  |
 | `technical-tutorials` | General & Miscellaneous | When the user wants to create step-by-step technical tutorials, quickstarts, or code walkthroughs. Trigger phrases in  |
+| `telegraf` | AI & LLM | Configure Telegraf as a metrics collection agent for infrastructure and application monitoring. Use when a user needs  |
 | `telegram` | Backend & API | Integracao completa com Telegram Bot API. Setup com BotFather, mensagens, webhooks, inline keyboards, grupos, canais.  |
 | `telegram-automation` | Automation & Integrations | Automate Telegram tasks via Rube MCP (Composio): send messages, manage chats, share photos/documents, and handle bot   |
 | `telegram-bot-builder` | General & Miscellaneous | Expert in building Telegram bots that solve real problems - from |
 | `telegram-bot-messaging` | Backend & API | Send Telegram messages, files, and alerts via bot API; ask questions with inline buttons and wait for the answer. Sup  |
 | `telegram-channel-ads` | General & Miscellaneous | Vet and price ad posts in Telegram channels: reach benchmarks by size, topic and language, ad-network and channel-age  |
+| `telegram-export` | Languages: Python | Exports and downloads Telegram chats, media, and channel content. Use when a user asks to export Telegram chat histor  |
 | `telegram-mini-app` | General & Miscellaneous | Expert in building Telegram Mini Apps (TWA) - web apps that run |
+| `tellurium` | General & Miscellaneous | Simulates biochemical kinetic models from SBML or Antimony with Tellurium and libRoadRunner, checks model units, comp  |
+| `template-engine` | General & Miscellaneous | Auto-fill document templates with data. Use when a user asks to create a mail merge, fill templates with data, genera  |
 | `template-library` | General & Miscellaneous | Template register: name, type, owning module and department, owner, last updated and content link. Use for document t  |
+| `template-skill` | Productivity & Workflow | Replace with description of the skill and when Claude should use it. |
+| `temporal` | General & Miscellaneous | Temporal is a durable execution platform: you write workflows as ordinary code and the server replays them after cras  |
 | `temporal-golang-pro` | Languages: Go | Use when building durable distributed systems with Temporal Go SDK. Covers deterministic workflow rules, mTLS worker   |
 | `temporal-python-pro` | Languages: Python | Master Temporal workflow orchestration with Python SDK. Implements durable workflows, saga patterns, and distributed   |
 | `temporal-python-testing` | Languages: Python | Comprehensive testing approaches for Temporal workflows using pytest, progressive disclosure resources for specific t  |
 | `tenderline-uk-procurement` | Automation & Integrations | Search UK public procurement tenders, profile contracting authorities and winning suppliers, and produce bid or no-bi  |
+| `tensorflow` | Mobile | TensorFlow is Google's open-source machine learning framework for building, training and deploying neural networks wi  |
+| `terminal-opener` | General & Miscellaneous | Open an executable and its argument array in a visible terminal window through a reusable, shell-free launch plan wit  |
+| `terminal-ops` | Productivity & Workflow | Evidence-first repo execution workflow for ECC. Use when the user wants a command run, a repo checked, a CI failure d  |
+| `terminal-skills` | Automation & Integrations | Discover and install AI agent skills from terminalskills.io. Use when the user asks for a capability the agent does n  |
 | `terraform-aws` | DevOps & CI/CD | Provision AWS infrastructure with Terraform. Create modules, manage state, |
 | `terraform-aws-modules` | AWS | Terraform module creation for AWS — reusable modules, state management, and HCL best practices. Use when building or   |
 | `terraform-azure` | DevOps & CI/CD | Provision Azure infrastructure with Terraform. Configure providers, manage |
 | `terraform-gcp` | Google Cloud | Provision GCP infrastructure with Terraform. Configure providers and |
+| `terraform-iac` | Google Cloud | Manages cloud infrastructure using Terraform (and OpenTofu). Use when the user wants to write Terraform configuration  |
 | `terraform-infrastructure` | DevOps & CI/CD | Terraform infrastructure as code workflow for provisioning cloud resources, creating reusable modules, and managing i  |
 | `terraform-module-library` | Google Cloud | Production-ready Terraform module patterns for AWS, Azure, and GCP infrastructure. |
+| `terraform-patterns` | DevOps & CI/CD | Use for any Terraform module, state backend, provider setup or IaC security review, before editing .tf files. Analyze  |
 | `terraform-provider-lock-platform-audit` | DevOps & CI/CD | Audit .terraform.lock.hcl files and multi-platform CI matrices offline with pinned Terraform providers lock and synth  |
 | `terraform-skill` | DevOps & CI/CD | Terraform infrastructure as code best practices |
 | `terraform-specialist` | DevOps & CI/CD | Expert Terraform/OpenTofu specialist mastering advanced IaC automation, state management, and enterprise infrastructu  |
+| `terragrunt` | DevOps & CI/CD | Terragrunt is a thin wrapper around OpenTofu and Terraform that keeps configuration DRY, generates remote-state backe  |
+| `tesseract` | Languages: Python | Tesseract is an open-source OCR engine that reads printed text out of images (PNG, JPEG, TIFF) and writes plain text,  |
+| `test-audit` | Testing & QA | Find low-value or duplicate tests and the test-only code they keep alive. Report-only unless you approve a batch. Use  |
 | `test-automator` | DevOps & CI/CD | Master AI-powered test automation with modern frameworks, self-healing tests, and comprehensive quality engineering.   |
+| `test-collaboration` | Automation & Integrations | Inventory and govern a project's test assets. Connect requirements, business rules, risks, bugs, and cross-boundary c  |
+| `test-detect` | Testing & QA | Auto-detect testing framework and run relevant tests. Identifies Jest, Vitest, Playwright, Cypress, pytest, Go test,   |
 | `test-driven-development` | Testing & QA | Use when implementing any feature or bugfix, before writing implementation code |
 | `test-fixing` | Testing & QA | Systematically identify and fix all failing tests using smart grouping strategies. Use when explicitly asks to fix te  |
 | `test-framework-migration-skill` | Automation & Integrations | Migrates and converts test automation scripts between Selenium, Playwright, Puppeteer, and Cypress. |
+| `test-generator` | Automation & Integrations | Generate unit, integration, and end-to-end tests for existing code. Use when a user asks to write tests, add test cov  |
 | `test-guard` | Testing & QA | Review generated or changed test code against universal testing rules before it ships or is presented for approval. |
 | `test-harness` | Testing & QA | Writing or running tests, proving a fix, a red or flaky run, a fix that didn''t land, ''is it verified'', ''run the g  |
 | `test-scenarios` | Product Management | This skill should be used when the user asks to \"test scenarios\". Create comprehensive test scenarios from user sto  |
+| `testcontainers` | DevOps & CI/CD | When the user wants to run integration tests with real dependencies using Docker containers managed by Testcontainers  |
 | `testdriver-e2e-testing` | Testing & QA | Build E2E tests with TestDriver.ai, the AI code reviewer that runs every pull request in a real desktop sandbox, find  |
 | `testimonial-video` | Media & Creative | Use for testimonial video requests such as “make an animated testimonial”, “create a quote video”. |
-| `testing-patterns` | Testing & QA | Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing unit tests, creating  |
+| `testing-library` | Frontend & UI | Test UI components the way users interact with them using Testing Library — query by role, text, and label instead of  |
 | `testing-qa` | Automation & Integrations | Comprehensive testing and QA workflow covering unit testing, integration testing, E2E testing, browser automation, an  |
 | `testmu-embody` | Automation & Integrations | Lease a real iPhone, Android phone, iOS Simulator, Android emulator, macOS VM or Linux desktop through the TestMu Emb  |
 | `testng-skill` | Languages: Java/Kotlin | Generates TestNG tests in Java with groups, data providers, parallel execution, XML suite configuration, and listener  |
+| `testrail` | Testing & QA | Use when syncing Playwright tests with TestRail ('testrail', 'sync test cases', 'push results to testrail', 'import f  |
 | `text-message-animation` | Media & Creative | Use for text message animation requests such as “make a fake text message video”, “animate an iMessage conversation”. |
 | `text-to-html-converter` | General & Miscellaneous | Text to HTML Converter. Use when working with plain text and optional structure preferences. |
 | `text-translator` | General & Miscellaneous | Text Translator. Use when working with source text and target language or locale. |
 | `textured-gradients` | SEO & Marketing | Choose one of Damir's 20 textured gradients for a product brand identity and translate it into color tokens, texture   |
+| `thanos` | General & Miscellaneous | Thanos extends Prometheus with long-term metric storage in object storage, a global query view across many Prometheus  |
 | `the-ai-panel` | General & Miscellaneous | Review a prose draft with several AI models through the local `theaipanel` CLI: isolated reviewers, one merged plan,   |
+| `the-fool` | AI & LLM | Use when challenging ideas, plans, decisions, or proposals. Invoke to play devil's advocate, run a pre-mortem, red te  |
 | `the-honoured-one` | General & Miscellaneous | Forces the AI to fully load context and read relevant files before performing complex, multi-file tasks, architectura  |
+| `the-judge` | Security & Pentesting | Evidence-first pull request judge that reviews a PR and posts one consolidated GitHub review with inline comments via  |
+| `the-jury` | AI & LLM | Use when a question, decision, plan, tradeoff, or claim needs a rigorous verdict and one perspective is not enough. S  |
+| `theharvester` | General & Miscellaneous | theHarvester is an open-source OSINT tool that collects subdomains, email addresses, IP addresses and URLs for a doma  |
 | `theme-factory` | Productivity & Workflow | This skill provides a curated collection of professional font and color themes themes, each with carefully selected c  |
 | `thick-client` | Security & Pentesting | Authorized security testing of desktop thick clients: local storage, update channels, IPC, traffic interception, and   |
+| `think-tank` | Productivity & Workflow | Run a Virtual Think Tank — a structured multi-persona debate — before planning or making architectural/design/strateg  |
+| `thinking-method-selector` | General & Miscellaneous | Use when the user describes a problem, decision or stuck situation but names no method: "how should I approach this?"  |
+| `thirdweb` | DevOps & CI/CD | thirdweb is a web3 development platform: a TypeScript and React SDK for connecting wallets, reading and writing smart  |
+| `threat-detection` | General & Miscellaneous | Use when hunting threats, sweeping IOCs or looking for anomalies in logs and telemetry. Ranks ATT&CK-mapped signals a  |
 | `threat-hunting` | General & Miscellaneous | Blue-team threat hunting: detection engineering with Sigma/YARA, SIEM query design, and validation of incident detect  |
 | `threat-intelligence` | General & Miscellaneous | Authorized OSINT and cyber threat intelligence: enriching IOCs, campaigns, impersonation, scams, and threat-actor pro  |
 | `threat-mitigation-mapping` | Security & Pentesting | Map identified threats to appropriate security controls and mitigations. Use when prioritizing security investments,   |
+| `threat-model` | Security & Pentesting | Claude Security plugin: create or update a repository's threat model, or check the findings of a report that this plu  |
 | `threat-modeling` | General & Miscellaneous | Conduct threat modeling using STRIDE methodology. Identify threats, assess |
 | `threat-modeling-expert` | Security & Pentesting | Expert in threat modeling methodologies, security architecture review, and risk assessment. Masters STRIDE, PASTA, at  |
 | `three-session-setup` | Productivity & Workflow | Set up templates for separate planning, implementation and acceptance sessions in an existing repository. |
+| `threejs` | Frontend & UI | Three.js is a JavaScript library for building interactive 3D graphics in the browser with WebGL and WebGPU. Use it fo  |
 | `threejs-animation` | Frontend & UI | Three.js animation - keyframe animation, skeletal animation, morph targets, animation mixing. Use when animating obje  |
 | `threejs-fundamentals` | Frontend & UI | Three.js scene setup, cameras, renderer, Object3D hierarchy, coordinate systems. Use when setting up 3D scenes, creat  |
 | `threejs-geometry` | Frontend & UI | Three.js geometry creation - built-in shapes, BufferGeometry, custom geometry, instancing. Use when creating 3D shape  |
@@ -3741,56 +5996,103 @@
 | `threejs-textures` | Frontend & UI | Three.js textures - texture types, UV mapping, environment maps, texture settings. Use when working with images, UV c  |
 | `tianji-ziwei` | General & Miscellaneous | Compute Ziwei Doushu (紫微斗数) natal, decadal and yearly charts, or Tianji Yangzhai 64-hexagram layout lookups, with a p  |
 | `tiktok-automation` | Automation & Integrations | Automate TikTok tasks via Rube MCP (Composio): upload/publish videos, post photos, manage content, and view user prof  |
+| `tiktok-marketing` | SEO & Marketing | Create, optimize, and automate TikTok content for brand awareness, audience growth, and conversions. Use when someone  |
 | `tiktok-shop-creator-research` | General & Miscellaneous | Find TikTok Shop creators and affiliates by niche, with followers, engagement and the products in their public Shop s  |
 | `tiktok-slideshows` | General & Miscellaneous | Plan TikTok and Instagram photo slideshows that bring users to an app: hooks, slide-by-slide recipes, picture briefs,  |
 | `tiktok-video-lower-thirds` | Media & Creative | Use for tiktok video lower thirds requests such as “make an animated lower third”, “add lower thirds”. |
+| `tilda` | Backend & API | Build and customize websites with Tilda — zero-code website builder with advanced customization. Use when someone ask  |
+| `tiled` | Game Development | Tiled is a free, open-source 2D level editor for building tilemaps, placing game objects, and designing levels, expor  |
+| `tiledbvcf` | General & Miscellaneous | Stores and retrieves genomic variant calls with TileDB-VCF. Use for indexed single-sample VCF/BCF ingestion, incremen  |
 | `time-ledger` | Database | Natural-language time tracking: parse what the user says they did into Activity/Minutes/Date rows in their own Notion  |
 | `time-machine-recovery` | General & Miscellaneous | Diagnose failed or stalled macOS Time Machine backups and recover space on local APFS destinations that remain full a  |
 | `time-tracking` | General & Miscellaneous | Time entry register: employee, project, client, task, hours, billable flag, rate and amount, invoice and approver. Us  |
 | `timemoat` | Automation & Integrations | Query zero-login historical diffs and verified snapshots across 44 longitudinal datasets (developer supply-chain regi  |
+| `timesfm` | General & Miscellaneous | Forecasts time series with Google's pretrained TimesFM foundation model, zero-shot and with no training step. Use whe  |
+| `timesfm-forecasting` | Backend & API | Performs zero-shot time-series forecasting with Google's TimesFM, including regular-grid CSV preparation, quantile fo  |
+| `tinacms` | SEO & Marketing | TinaCMS is an open-source headless CMS that keeps content as Markdown, MDX or JSON files in your Git repository and g  |
+| `tinybase` | Database | TinyBase is a reactive in-memory data store for local-first JavaScript and TypeScript apps, with tables, key-value da  |
+| `tinybird` | Database | Build real-time analytics APIs with Tinybird — ingest millions of events and query with SQL over HTTP. Use when someo  |
 | `tinyfish-web-agent` | AI & LLM | Run a TinyFish Web Agent (TinyAgent) task on a real website and get JSON back, or open a hosted TinyFish browser sess  |
+| `tinystruct-patterns` | Database | Expert guidance for developing with the tinystruct Java framework. Use when working on the tinystruct codebase or any  |
 | `title-meta-length-counter` | General & Miscellaneous | Title & Meta Length Counter. Use when working with title and/or meta description. |
 | `tivrin-job-search` | Automation & Integrations | Search live direct-employer roles and stated-pay benchmarks through Tivrin's public MCP server, then review a local r  |
+| `tlc-discover` | Productivity & Workflow | Thinks through new or large projects: turns a vague idea into a design doc with a clear product problem and the techn  |
+| `tlc-generative-engine-optimization` | SEO & Marketing | Generative Engine Optimization (GEO) specialist — the technical, on-page publishing work that makes a given page or s  |
+| `tlc-implement` | General & Miscellaneous | Implements work already planned - a plan.md from tlc-plan, or a small ticket - by freezing it into checks with proofs  |
+| `tlc-plan` | General & Miscellaneous | Turns a request, ticket, PRD, design or thread into one plan a human approves and a builder can act on without the co  |
+| `tlc-prd` | General & Miscellaneous | Interviews an idea into a PRD file covering situation, problem, success, boundary, and journey states, and stops befo  |
+| `tlc-spec-driven` | Languages: Python | Feature planning and implementation with 4 adaptive phases (Specify, Design, Tasks, Execute). Auto-sizes depth by com  |
+| `tlc-spec-lean` | AI & LLM | Spec-driven feature work that freezes what must be true and frees how it is built: one human-reviewed plan with EARS   |
+| `tlc-tickets` | General & Miscellaneous | Turns a design doc, spec, PRD or conversation into board tickets (Linear, Jira, GitHub Issues). Use when the user say  |
+| `tlc-trace` | Productivity & Workflow | Keeps a ticket (Linear, Jira, GitHub Issues), its design doc (Notion, Confluence, a repo file) and its pull request d  |
+| `tldraw` | Frontend & UI | tldraw is a React SDK for building infinite-canvas apps — whiteboards, diagram editors, and visual tools — with a sha  |
 | `tmux` | Automation & Integrations | Expert tmux session, window, and pane management for terminal multiplexing, persistent remote workflows, and shell sc  |
 | `to-issues` | General & Miscellaneous | Break a plan, spec, or PRD into independently-grabbable issues on the project issue tracker using tracer-bullet verti  |
 | `to-prd` | General & Miscellaneous | Turn the current conversation into a PRD and publish it to the project issue tracker — no interview, just synthesis o  |
+| `to-questionnaire` | General & Miscellaneous | Turn a decision you can't fully answer into a questionnaire for someone else to fill in. |
+| `to-spec` | General & Miscellaneous | Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis o  |
+| `to-tickets` | General & Miscellaneous | Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edge  |
 | `todoist-automation` | Automation & Integrations | Automate Todoist task management, projects, sections, filtering, and bulk operations via Rube MCP (Composio). Always   |
+| `together-ai` | Backend & API | Together AI is a cloud platform that runs open-source AI models behind an API: chat and reasoning LLMs, image generat  |
+| `token-budget-advisor` | General & Miscellaneous | Offer a choice of response depth (25%/50%/75%/100%) with token estimates before answering, then answer at that level.  |
+| `token-card` | AI & LLM | Render a token-usage stat card from local Claude Code, Codex, Gemini CLI, and OpenCode session logs and commit it int  |
+| `tokenization-huggingface-tokenizers` | Languages: Rust | Fast tokenizers optimized for research and production. Rust-based implementation tokenizes 1GB in <20 seconds. Suppor  |
+| `tokenization-sentencepiece` | General & Miscellaneous | Language-independent tokenizer treating text as raw Unicode. Supports BPE and Unigram algorithms. Fast (50k sentences  |
 | `tokenleak` | General & Miscellaneous | Token-lean rules for coding agents: cut the context re-sent on every later call (big reads, noisy logs, re-reads, ser  |
 | `tokenwise` | General & Miscellaneous | Measurement-driven model router for Claude Code. Routes Haiku/Sonnet/Opus per task class, logs every routed task with  |
+| `tokio` | Languages: Rust | Tokio is the asynchronous runtime for Rust: a task scheduler, async TCP/UDP, timers, channels and synchronization pri  |
 | `tone-of-voice-analyzer` | SEO & Marketing | Tone of Voice Analyzer. Use when working with text and optional brand voice sample. |
 | `tool-design` | AI & LLM | Build tools that agents can use effectively, including architectural reduction patterns. Use when creating new tools   |
 | `tool-use-guardian` | General & Miscellaneous | FREE — Intelligent tool-call reliability wrapper. Monitors, retries, fixes, and learns from tool failures. Auto-recov  |
+| `tooljet` | DevOps & CI/CD | ToolJet is an open-source (AGPL-3.0) low-code platform for building internal tools such as admin panels, dashboards a  |
 | `tools-page-seo-optimizer` | SEO & Marketing | Framework-agnostic SEO workflow for any site with multiple tool, product, or feature pages. Covers duplicate content,  |
 | `top-web-vulnerabilities` | Security & Pentesting | Provide a comprehensive, structured reference for the 100 most critical web application vulnerabilities organized by   |
+| `torch-geometric` | Data & Analytics | Supports PyTorch Geometric (PyG) graph neural networks — node/link/graph classification, message passing (GCN, GAT, G  |
+| `torchdrug` | General & Miscellaneous | Builds and troubleshoots TorchDrug 0.2.1 workflows for molecular graphs, property prediction, self-supervised pretrai  |
 | `tower-defense` | General & Miscellaneous | Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armoured and fly  |
+| `traceloop` | Backend & API | Traceloop's OpenLLMetry SDK adds OpenTelemetry tracing to LLM applications: it auto-instruments OpenAI, Anthropic, La  |
 | `track-management` | Productivity & Workflow | Use this skill when creating, managing, or working with Conductor tracks - the logical work units for features, bugs,  |
+| `trade-study-report` | General & Miscellaneous | Turns a filled-in trade study matrix and its analysis results into a scored comparison and a decision memo, with ever  |
+| `trademark-clearance` | SEO & Marketing | Screens a proposed brand, product or company name for trademark conflicts before launch or filing: builds exact, phon  |
+| `tradeoff-analysis` | General & Miscellaneous | Use for tradeoff analysis, or when the user must pick between concrete options: "A or B?", "which library should we u  |
 | `traderspy-market-briefing` | General & Miscellaneous | Crypto market briefing from live TraderSpy data: majors, funding, open interest, top-trader lean, fresh AI signals an  |
 | `traderspy-market-screener` | General & Miscellaneous | Scan the most-traded crypto futures pairs for up to 3 technical conditions in one TraderSpy call, compare coins, and   |
 | `traderspy-position-check` | General & Miscellaneous | Health-check crypto futures positions the user describes, with TraderSpy data: liquidation and stop distance, multi-t  |
 | `traderspy-smart-money` | General & Miscellaneous | Track what top crypto futures traders hold on Binance, Hyperliquid, Bybit and OKX with TraderSpy: elite leaderboard,   |
 | `traderspy-technical-analysis` | General & Miscellaneous | Read one crypto futures pair with TraderSpy: 19 indicators on up to 3 timeframes in one call, key levels, funding, op  |
 | `traderspy-trading-signals` | General & Miscellaneous | Fetch and explain TraderSpy's AI crypto futures signals: entry, take-profit ladder, stop, triggers, status against th  |
+| `trading-agents` | Backend & API | TradingAgents is an open-source multi-agent LLM framework that analyzes a stock or crypto ticker with analyst, bull/b  |
 | `trading-ledger` | Database | A trading journal that captures the decision, not just the fill: thesis, plan, and emotion at the moment of entry, wr  |
 | `trading-overfitting-dsr-validator` | General & Miscellaneous | Audit closed-trade CSV backtests for curve-fitting with Deflated Sharpe Ratio, t-stat, Ex-Top-5 stripping, and determ  |
+| `traefik` | DevOps & CI/CD | Route traffic and manage TLS with Traefik reverse proxy. Use when a user asks to set up a reverse proxy, route traffi  |
 | `traffic-potential-calculator` | General & Miscellaneous | Traffic Potential Calculator. Use when working with search volume and explicit CTR assumptions for matching period an  |
+| `trafilatura` | AI & LLM | Downloads web pages and extracts the main article text and metadata (title, author, date) without menus, ads, footers  |
 | `train-sentence-transformers` | General & Miscellaneous | Train or fine-tune SentenceTransformer, CrossEncoder, and SparseEncoder models for retrieval, similarity, clustering,  |
 | `transactional-email` | General & Miscellaneous | Adding transactional or alert email, choosing a provider, ''sent twice'', ''never arrived'': app email sent once, nev  |
+| `transcribe` | Media & Creative | Transcribe audio files to text with optional diarization and known-speaker hints. Use when a user asks to transcribe   |
 | `transcriptfetch` | General & Miscellaneous | Fetch transcripts of YouTube, TikTok and Instagram videos and media file URLs (captions, or AI transcription when non  |
 | `transform-roadmap` | Product Management | This skill should be used when the user asks to \"transform roadmap\". Convert a feature-based roadmap into an outcom  |
+| `transformers` | Media & Creative | Hugging Face Transformers for loading Hub models, running pipeline inference, text generation, and Trainer fine-tunin  |
 | `transformers-js` | Languages: TypeScript/JavaScript | Run Hugging Face models in JavaScript or TypeScript with Transformers.js in Node.js or the browser. |
 | `travel-health-analyzer` | General & Miscellaneous | 分析旅行健康数据、评估目的地健康风险、提供疫苗接种建议、生成多语言紧急医疗信息卡片。支持WHO/CDC数据集成的专业级旅行健康风险评估。 |
 | `travel-planner` | General & Miscellaneous | 旅行/行程规划需求时使用:规划去某地旅行、X天X城、带老人孩子、自驾、假期安排等。产出逐日行程表、预算估算(经济/舒适/奢华三档)、交通住宿建议、景点美食清单。必须先问预算,预算未确认只输出问题清单;事实数据带来源和查询日期。 |
 | `traxy-outbound` | Automation & Integrations | Run B2B outbound on traxy through the traxy MCP server: build a campaign, write each lead's LinkedIn and email messag  |
+| `treatment-plans` | General & Miscellaneous | Formats and structurally validates local treatment-plan documentation after clinical decisions have already been supp  |
 | `tree-ring-memory` | AI & LLM | Use Tree Ring Memory for local-first AI-agent memory lifecycle work: recall, evidence, audit, forgetting, and consoli  |
 | `treg` | Automation & Integrations | Use the Treg CLI or MCP catalog to discover, price and call authorized external tools with team-scoped credentials an  |
 | `trello-automation` | Automation & Integrations | Automate Trello boards, cards, and workflows via Rube MCP (Composio). Create cards, manage lists, assign members, and  |
 | `trending-keyword-visualizer` | General & Miscellaneous | Trending Keyword Visualizer. Use when working with dated keyword interest or volume series with source. |
 | `triage` | AI & LLM | Move issues and external PRs through a state machine of triage roles — categorise, verify, grill if needed, and write  |
+| `triage-issue` | Testing & QA | Investigates a reported bug and turns it into a tracker issue that someone else can pick up: checks for duplicates, r  |
 | `triage-requests` | Product Management | This skill should be used when the user asks to \"triage requests\". Analyze, categorize, and prioritize a batch of f  |
 | `triage-validation` | General & Miscellaneous | Finding validation before writing any report |
 | `trigger-dev` | General & Miscellaneous | Trigger.dev expert for background jobs, AI workflows, and reliable |
 | `trip-coupon` | Backend & API | Call trip/travel coupon API to fetch travel coupons including DiDi ride-hailing gift packages and hotel coupon bundle  |
+| `triton` | DevOps & CI/CD | Serves trained machine-learning models over HTTP and gRPC with NVIDIA Triton Inference Server: one server for ONNX, T  |
+| `trivy` | DevOps & CI/CD | Trivy is an open-source scanner from Aqua Security that finds vulnerabilities, exposed secrets, misconfigurations and  |
 | `trl-training` | General & Miscellaneous | Train and fine-tune transformer language models using TRL (Transformers Reinforcement Learning). Supports SFT, DPO, G  |
+| `troubleshoot-observability` | AI & LLM | Coordinate Azure observability troubleshooting for application or agent health, runtime failures, operational latency  |
+| `trpc` | Frontend & UI | tRPC builds end-to-end type-safe TypeScript APIs without schemas or code generation: the server defines procedures, t  |
 | `trpc-fullstack` | Automation & Integrations | Build end-to-end type-safe APIs with tRPC — routers, procedures, middleware, subscriptions, and Next.js/React integra  |
 | `trtc` | General & Miscellaneous | Use for Tencent RTC (TRTC) requests: integrate, build, troubleshoot, price, migrate or query SDK/docs. |
 | `trtc-ai-oral-coach` | General & Miscellaneous | Build an AI English speaking coach powered by Tencent Cloud TRTC Conversational AI (voice-first). |
@@ -3807,24 +6109,41 @@
 | `trtc-sdk-log-analysis` | Productivity & Workflow | Manual SDK runtime troubleshooting workflow for TRTC, IM, TUI, application and crash logs. |
 | `trtc-voice-ai-starter` | Automation & Integrations | Use when the user has a conversational AI / voice agent integration intent but has not named a specific scenario. |
 | `trust-calibrator` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
+| `tsup` | Languages: TypeScript/JavaScript | Bundle TypeScript libraries with tsup — zero-config, powered by esbuild. Use when someone asks to "bundle a TypeScrip  |
 | `tune-monitor` | Database | Analyze a Monte Carlo monitor and recommend config changes to reduce alert noise. Supports metric, custom SQL, valida  |
+| `turbopack` | Languages: Rust | Turbopack is the Rust-based incremental bundler built into Next.js, the default for next dev and next build since Nex  |
+| `turborepo` | DevOps & CI/CD | Turborepo is a build system for JavaScript/TypeScript monorepos that caches task outputs and runs tasks in dependency  |
 | `turborepo-caching` | General & Miscellaneous | Configure Turborepo for efficient monorepo builds with local and remote caching. Use when setting up Turborepo, optim  |
 | `turn-this-into-a-thread` | General & Miscellaneous | Turn a long idea, transcript, article or draft into a Twitter thread where every tweet stands alone. Use when someone  |
 | `turnstile-spin` | Cloudflare | Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including se  |
+| `turso` | Database | Turso is a managed SQLite-compatible database platform (Turso Cloud) built on libSQL, with an HTTP/WebSocket API, emb  |
+| `turso-drizzle` | Cloudflare | Turso is a hosted SQLite-compatible (libSQL) database and Drizzle ORM is a type-safe TypeScript query builder; togeth  |
 | `tus-upload-offset-recovery-testing` | General & Miscellaneous | Replay saved tus 1.0.0 HEAD and PATCH evidence to verify offset readback, accepted chunks and stale-offset conflict p  |
 | `tutorial-engineer` | General & Miscellaneous | Creates step-by-step tutorials and educational content from code. Transforms complex concepts into progressive learni  |
 | `tweenjs` | General & Miscellaneous | Trace CreateJS TweenJS timelines and resolve conflicting target updates or duplicate ticks. |
 | `tweetapi` | Automation & Integrations | Look up public Twitter/X profiles, tweets, search results, lists, communities and Spaces with TweetAPI's REST API or   |
+| `twenty-crm` | Automation & Integrations | Build custom CRM workflows with Twenty — open-source CRM alternative to Salesforce. Use when someone asks to "set up   |
+| `twilio` | Backend & API | Add SMS, voice calls, and WhatsApp messaging with Twilio. Use when a user asks to send SMS messages, make phone calls  |
 | `twilio-communications` | General & Miscellaneous | Build communication features with Twilio: SMS messaging, voice |
 | `twitter-automation` | Automation & Integrations | Automate Twitter/X tasks via Rube MCP (Composio): posts, search, users, bookmarks, lists, media. Always search tools   |
+| `twitter-x-marketing` | SEO & Marketing | Create, optimize, and automate content for Twitter/X including tweets, threads, polls, and API automation with the X   |
 | `two-js` | Languages: TypeScript/JavaScript | Design a Two.js vector scene with predictable group pivots and frame-rate-independent playback. |
+| `ty` | Languages: Python | Checks Python code for type errors with ty, Astral's fast type checker and language server written in Rust. Use when   |
+| `typeorm` | Database | TypeORM is an ORM for TypeScript and JavaScript that maps decorated classes to tables in PostgreSQL, MySQL, MariaDB,   |
 | `typescript-advanced-types` | Languages: TypeScript/JavaScript | Comprehensive guidance for mastering TypeScript's advanced type system including generics, conditional types, mapped   |
 | `typescript-expert` | Database | TypeScript and JavaScript expert with deep knowledge of type-level programming, performance optimization, monorepo ma  |
 | `typescript-isolated-declaration-exports` | Languages: TypeScript/JavaScript | Fix TypeScript exports that block isolated declaration emission. Verify emitted declarations and a downstream type ch  |
+| `typescript-patterns` | Languages: TypeScript/JavaScript | TypeScript patterns for strict, type-safe, maintainable code in modern TypeScript and JavaScript applications. Covers  |
 | `typescript-pro` | Languages: TypeScript/JavaScript | Master TypeScript with advanced types, generics, and strict type safety. Handles complex type systems, decorators, an  |
+| `typesense` | DevOps & CI/CD | Typesense is an open-source, typo-tolerant search engine for instant search: sub-50ms queries, filters, facets, geo s  |
+| `ubicloud` | Testing & QA | Run a suite, build or eval on an ephemeral 4-vCPU Ubicloud VM with reaper and watchdog. Use for: run on ubicloud, ubi  |
+| `ubiquitous-language` | Architecture & Design Patterns | Builds and maintains a ubiquitous language, the shared domain glossary from domain-driven design, out of what the tea  |
 | `ui-a11y` | General & Miscellaneous | Audit a StyleSeed-based component or page for WCAG 2.2 AA issues and apply practical accessibility fixes where the co  |
+| `ui-canvas` | Mobile | Preview a UI component mockup in a local browser canvas where the human directly edits it (move, resize, edit text, d  |
 | `ui-component` | General & Miscellaneous | Generate a new UI component that follows StyleSeed Toss conventions for structure, tokens, accessibility, and compone  |
+| `ui-demo` | Testing & QA | Record polished UI demo videos using Playwright. Use when the user asks to create a demo, walkthrough, screen recordi  |
 | `ui-design` | General & Miscellaneous | Mandatory for any product''s screens, a builder''s too, and any mock, prototype or artifact that shows them: its desi  |
+| `ui-design-system` | General & Miscellaneous | Use when building a design system: tokens, component docs, responsive scales or developer handoff. Generates tokens w  |
 | `ui-diff` | General & Miscellaneous | Compare UI screenshots between revisions, capture interactions, and draft a visual PR review. Use for visual regressi  |
 | `ui-from-screenshot` | General & Miscellaneous | Turn a screenshot or mockup into matching UI with the project's own components, then compare the result side by side   |
 | `ui-lint` | General & Miscellaneous | Quick automated lint — detects common design system violations in seconds |
@@ -3837,20 +6156,35 @@
 | `ui-skills` | General & Miscellaneous | Opinionated, evolving constraints to guide agents when building interfaces |
 | `ui-skills-root` | General & Miscellaneous | Use before UI-related work to select the smallest useful UI Skills context through the ui-skills CLI. |
 | `ui-states` | General & Miscellaneous | Design and build the UI states agents forget: first use, empty, loading, error, offline, no results, long content, pe  |
+| `ui-to-vue` | Frontend & UI | Use when the user has UI screenshots or design exports that need batch conversion into Vue 3 components, especially w  |
 | `ui-tokens` | General & Miscellaneous | List, add, and update StyleSeed design tokens while keeping JSON sources, CSS variables, and dark-mode values in sync. |
 | `ui-update` | General & Miscellaneous | Update StyleSeed engine in your project — analyzes what's outdated and updates safely |
 | `ui-ux-designer` | General & Miscellaneous | Create interface designs, wireframes, and design systems. Masters user research, accessibility standards, and modern   |
 | `ui-ux-pro-max` | Mobile | Comprehensive design guide for web and mobile applications. Use when designing new UI components or pages, choosing c  |
 | `ui-visual-validator` | Legal & Compliance | Rigorous visual validation expert specializing in UI testing, design system compliance, and accessibility verification. |
+| `ui-widget-developer` | Automation & Integrations | Build MCP servers for Copilot Chat using the OpenAI Apps SDK or MCP Apps SDK widget rendering support (any language).  |
 | `uiverify-triage-visual-changes` | Automation & Integrations | Triage a UI Verify visual regression build from your coding agent over MCP: sort changed screenshots into regressions  |
 | `ultrafast` | Automation & Integrations | Make or edit videos as ultrafast JSON documents with the uf CLI or its MCP tools: write, check, look at frames, revie  |
+| `umami` | DevOps & CI/CD | Umami is an open-source, cookie-free web analytics platform: a Google Analytics alternative that is self-hosted with   |
+| `umap-learn` | General & Miscellaneous | Applies UMAP-learn to nonlinear dimensionality reduction, 2D/3D embeddings, clustering preprocessing, supervised or s  |
+| `uncertainty-and-units` | Languages: Python | Tracks physical units and propagates measurement uncertainty in scientific calculations using pint and uncertainties.  |
 | `uncle-bob-craft` | Architecture & Design Patterns | Use when performing code review, writing or refactoring code, or discussing architecture; complements clean-code and   |
+| `uncloud` | General & Miscellaneous | Use when managing an Uncloud cluster — deploying services, configuring Caddy ingress, adding static proxy routes for   |
+| `understand-chat` | Architecture & Design Patterns | Answers questions about a codebase from the knowledge graph built by the open-source Understand-Anything plugin, and   |
 | `understand-customers` | General & Miscellaneous | Synthesize consented customer research into pains, buying objections, switching triggers and attributed customer lang  |
+| `understand-dashboard` | Architecture & Design Patterns | Opens the Understand-Anything dashboard for a project's knowledge graph and explains how to read it: layers, search,   |
+| `understand-diff` | Data & Analytics | Works out what a branch, pull request or uncommitted change touches and who depends on it, using the knowledge graph   |
+| `understand-explain` | General & Miscellaneous | Explains one file, function, class, table or folder of a codebase in depth, starting from the knowledge graph built b  |
+| `understand-onboard` | Architecture & Design Patterns | Writes an onboarding guide for someone joining a codebase, built from the knowledge graph of the Understand-Anything   |
 | `understand-project-yylo` | Architecture & Design Patterns | Inspect the current product architecture, dependencies, and validation |
+| `unfreeze` | General & Miscellaneous | Clear the freeze boundary set by /freeze, allowing edits to all directories again. Use for: unfreeze edits, unlock al  |
 | `unicode-grapheme-limit-testing` | Backend & API | Compare form and API character-limit decisions using extended grapheme clusters and a pinned Intl.Segmenter baseline. |
 | `unified-ai-gateway` | Automation & Integrations | Operate and evaluate Unified AI System through nine governed MCP tools, including provider-free prompt enhancement, w  |
+| `unified-memory` | AI & LLM | Share durable, inspectable context and handoffs between Claude, Codex, Hermes, Cursor, OpenCode, and other agents thr  |
+| `unified-notifications-ops` | Productivity & Workflow | Operate notifications as one ECC-native workflow across GitHub, Linear, desktop alerts, hooks, and connected communic  |
 | `uniprot-database` | Database | Direct REST API access to UniProt. Protein searches, FASTA retrieval, ID mapping, Swiss-Prot/TrEMBL. For Python workf  |
 | `unit-testing-test-generate` | Testing & QA | Generate comprehensive, maintainable unit tests across languages with strong coverage and edge case focus. |
+| `unity` | Game Development | Unity is a cross-platform game engine for 2D, 3D, AR and VR games, scripted in C# with a component system, Universal   |
 | `unity-ai-game-creator` | Game Development | Transform raw game ideas into complete Unity projects with AI-powered asset generation, scene blueprints, music/SFX p  |
 | `unity-animation` | General & Miscellaneous | Unity 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend trees, Avatar Mask layer  |
 | `unity-build-pipeline` | General & Miscellaneous | Builds and ships Unity 6.3 LTS players: Build Profiles, IL2CPP vs Mono, managed stripping with link.xml, scripted Bui  |
@@ -3863,11 +6197,14 @@
 | `unity-physics` | General & Miscellaneous | Unity 6.3 LTS physics in 3D and 2D: Rigidbody and Rigidbody2D, forces and linearVelocity, the layer collision matrix   |
 | `unity-scriptableobjects` | General & Miscellaneous | Unity 6.3 LTS data and decoupling with ScriptableObjects: CreateAssetMenu config assets, shared runtime variables, ev  |
 | `unity-tilemap-2d` | General & Miscellaneous | Unity 6.3 LTS 2D tilemaps: the Tile Palette, Tilemap Collider 2D with a Composite Collider, Rule Tiles and runtime Se  |
+| `universal-scraping-architect` | Backend & API | Build a scraper or extractor for sites, PDFs or paginated APIs and validate the fields (Firecrawl or local Python). L  |
+| `unkey` | Backend & API | Unkey is an open-source API key management service: it issues, verifies and revokes API keys with built-in rate limit  |
 | `unpaid-intern` | General & Miscellaneous | Turn user-supplied work notes into a local Markdown brief, decision log and action list. |
 | `unpolish-ai-writing` | General & Miscellaneous | Strip AI writing tells from a draft, then optionally add sparse seeded typos at researched human error rates. Use for  |
 | `unreal-behavior-trees` | General & Miscellaneous | Unreal Engine 5 (UE 5.8) NPC AI with Behavior Trees, Blackboards, EQS and StateTree: decorators with Observer Aborts,  |
 | `unreal-blueprints` | General & Miscellaneous | Unreal Engine 5 (UE 5.8) Blueprint visual scripting: Blueprint Classes vs the Level Blueprint, Event Graph, and Cast,  |
 | `unreal-cpp-gameplay` | General & Miscellaneous | Unreal Engine 5 (UE 5.8) C++ gameplay code: UCLASS and UPROPERTY reflection, the Gameplay Framework, GC-safe pointers  |
+| `unreal-engine` | General & Miscellaneous | Unreal Engine is Epic Games' real-time 3D engine for games, architectural visualization, film and simulation, program  |
 | `unreal-engine-cpp-pro` | General & Miscellaneous | Expert guide for Unreal Engine 5.x C++ development, covering UObject hygiene, performance patterns, and best practices. |
 | `unreal-enhanced-input` | General & Miscellaneous | Unreal Engine 5 (UE 5.8) player input with Enhanced Input: Input Actions (IA_), Mapping Contexts (IMC_), ETriggerEven  |
 | `unreal-niagara` | General & Miscellaneous | Unreal Engine 5 (UE 5.8) Niagara VFX: systems, emitters, User parameters, spawning from C++ or Blueprints, bounds and  |
@@ -3880,43 +6217,61 @@
 | `unslop-seo` | SEO & Marketing | Edit existing SEO and answer-engine content for plain language, accurate entities, cited claims and readable heading   |
 | `unslop-ui` | Media & Creative | Audit and redesign AI-generated interfaces with product-specific visual direction, structured design passes, and opti  |
 | `unslop-ui-audit` | Frontend & UI | Use the Unslop UI design linter for static frontend diagnostics, contrast checks, and reviewing design presets. |
+| `unsloth` | General & Miscellaneous | Unsloth fine-tunes open LLMs such as Llama, Qwen and Gemma with LoRA or QLoRA about twice as fast and with far less G  |
 | `unsloth-finetuning` | General & Miscellaneous | Fine-tune and post-train LLMs with Unsloth Core on a single consumer GPU: VRAM sizing, LoRA/QLoRA, GRPO/DPO, chat-tem  |
 | `unsplash-integration` | Automation & Integrations | Integration skill for searching and fetching high-quality, free-to-use professional photography from Unsplash. |
 | `untangle-codebase` | General & Miscellaneous | Untangle a whole codebase in one pass, so agents working in it read less per change, break less without noticing, and  |
+| `unusual-whales-api` | Automation & Integrations | Query the Unusual Whales API for unusual options flow, dark pool prints, market tide sentiment, gamma exposure, congr  |
 | `update-swiftui-apis` | Mobile | Scan Apple's SwiftUI documentation for deprecated APIs and update the SwiftUI Expert Skill with modern replacements. |
 | `upgrading-expo` | Mobile | Upgrade Expo SDK versions |
+| `uploadthing` | Languages: TypeScript/JavaScript | Adds type-safe file uploads to TypeScript apps with UploadThing, a hosted file upload and storage service. Use when a  |
+| `upstash` | Cloudflare | Upstash is a serverless data platform with HTTP-based Redis, rate limiting, QStash message delivery and Workflow for   |
 | `upstash-qstash` | General & Miscellaneous | Upstash QStash expert for serverless message queues, scheduled |
 | `upstash-ratelimit` | Backend & API | Add rate limiting to API routes, middleware, and edge functions with @upstash/ratelimit: sliding window, fixed window  |
 | `upstash-redis` | General & Miscellaneous | Use the @upstash/redis HTTP client for caching, sessions, counters, and Redis data structures from serverless and edg  |
+| `uptime-kuma` | DevOps & CI/CD | Monitor service uptime with Uptime Kuma — HTTP, TCP, DNS, Docker, and keyword checks, multi-channel alerts (Slack, em  |
 | `uptime-monitoring` | Observability & Monitoring | Publishing an app, adding /health or a cron job, ''set up monitoring'', ''is it down'': content checks, a second loca  |
+| `uptime-robot` | Observability & Monitoring | Monitor website uptime with UptimeRobot. Use when a user asks to monitor website availability, get alerts when a site  |
 | `url-slug-generator` | General & Miscellaneous | URL Slug Generator. Use when working with page title and optional language or URL policy. |
 | `url-to-markdown` | AI & LLM | Fetch a public webpage as clean Markdown for an agent: read, summarize, quote, or cite the page while preserving its   |
+| `urql` | Frontend & UI | urql is a small, extensible GraphQL client for React, Preact, Vue, Svelte, Solid and plain JavaScript that sends quer  |
 | `us-import-supplier-research` | General & Miscellaneous | Find US importers and their overseas suppliers from ImportYeti customs shipment records, by company, product or HS co  |
 | `us-property-data` | General & Miscellaneous | Use when a task needs real U.S. residential property data: valuation, listings, price or tax history, schools, or a z  |
 | `us-watchlist-alerts` | General & Miscellaneous | Evaluate a US equity watchlist against user-defined price thresholds and report timestamped observations. |
 | `usage-based-pricing` | Backend & API | Design pricing models that developers understand, accept, and can predict. Trigger phrases: usage-based pricing, API   |
 | `usage-engineer` | AI & LLM | Cut wasted tokens in coding-agent sessions: compact long logs, stop identical retries, check stale project maps, and   |
-| `use-dom` | Mobile | Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native increment  |
 | `user-management` | General & Miscellaneous | Manage users, groups, and permissions on Linux systems. Configure sudo |
 | `user-personas` | Product Management | This skill should be used when the user asks to \"user personas\". Create refined user personas from research data. |
+| `user-research` | Data & Analytics | Expert guidance for user research, helping product teams conduct interviews, create personas, design surveys, run usa  |
 | `user-segmentation` | Product Management | This skill should be used when the user asks to \"user segmentation\". Segment users from feedback data based on beha  |
 | `user-stories` | Product Management | This skill should be used when the user asks to \"user stories\". Create user stories following the 3 C's (Card, Conv  |
-| `user-thoughts` | General & Miscellaneous | >- |
+| `user-thoughts` | Architecture & Design Patterns | Persist user decisions and project constraints to mdbase across sessions. Trigger on /user-thoughts or /ustht, or whe  |
+| `usfiscaldata` | Backend & API | Queries the U.S. Treasury Fiscal Data REST API for federal financial data. No API key required. Use for national debt  |
 | `using-agent-skills` | AI & LLM | Meta-skill for discovering and invoking the right agent skill for the |
 | `using-git-worktrees` | Git & Version Control | Git worktrees create isolated workspaces sharing the same repository, allowing work on multiple branches simultaneous  |
 | `using-lwc` | AI & LLM | Use when project decisions, code structure, research, incidents, or verified context must survive future coding-agent  |
 | `using-n8n-mcp-skills` | Automation & Integrations | Route n8n MCP workflow design, editing, validation, testing, deployment, credential, execution, and debugging tasks t  |
 | `using-neon` | Database | Neon is a serverless Postgres platform that separates compute and storage to offer autoscaling, branching, instant re  |
 | `using-superpowers` | Productivity & Workflow | Use when starting any conversation - establishes how to find and use skills, requiring Skill tool invocation before A  |
+| `uspto-database` | Database | Access USPTO APIs for patent/trademark searches, examination history (PEDS), assignments, citations, office actions,   |
 | `uspto-trademark-screening` | SEO & Marketing | Screen brand, product or slogan names against live USPTO trademark records, look up marks by serial, registration or   |
+| `uv` | DevOps & CI/CD | Installs Python packages, creates virtual environments, locks dependencies and manages Python versions with one fast   |
 | `uv-package-manager` | Languages: Python | Comprehensive guide to using uv, an extremely fast Python package installer and resolver written in Rust, for modern   |
+| `uvicorn` | DevOps & CI/CD | Deploy Python ASGI apps with Uvicorn. Use when a user asks to run FastAPI in production, configure an ASGI server, se  |
 | `ux-audit` | Mobile | Audit screens against Nielsen's heuristics and mobile UX best practices using the StyleSeed Toss design language as t  |
 | `ux-copy` | General & Miscellaneous | Generate UX microcopy in StyleSeed's Toss-inspired voice for buttons, empty states, errors, toasts, confirmations, an  |
 | `ux-feedback` | Mobile | Add loading, empty, error, and success feedback states to StyleSeed components and pages with practical mobile-first   |
 | `ux-flow` | General & Miscellaneous | Design user flows and screen structure using StyleSeed UX patterns such as progressive disclosure, hub-and-spoke navi  |
 | `ux-persuasion-engineer` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
+| `ux-researcher-designer` | Testing & QA | UX research: personas, journey maps, usability test plans, synthesis. Use whenever the user asks who their users are   |
 | `uxkin-research` | Mobile | Research how real products handle a screen, flow or visual style before designing it: search UXKIN's real iOS screens  |
 | `uxui-principles` | General & Miscellaneous | Evaluate interfaces against 168 research-backed UX/UI principles, detect antipatterns, and inject UX context into AI   |
+| `v0-dev` | Frontend & UI | Generates UI components and full web apps with v0 (v0.app, formerly v0.dev), the AI app builder by Vercel. Use when a  |
+| `vaex` | General & Miscellaneous | Processes large tabular scientific datasets with Vaex expressions, filtered views, streamed statistics, binned visual  |
+| `val-town` | DevOps & CI/CD | Write and deploy server-side TypeScript functions instantly with Val Town. Use when someone asks to "deploy a functio  |
+| `validate-idea` | Testing & QA | Tests a business or product idea against evidence before anything is built: turns the idea into falsifiable assumptio  |
+| `valtio` | Frontend & UI | Valtio is a proxy-based state library for React: wrap an object in proxy(), mutate it like plain JavaScript, and comp  |
+| `value-based-selling` | General & Miscellaneous | Master value-based selling techniques — price based on customer value, reduce barriers to purchase, and close deals t  |
 | `value-curve` | General & Miscellaneous | Comparing a product with competitors or choosing what to be best at: a value curve on one segment''s top needs, plus   |
 | `value-prop-statements` | Product Management | Generate value proposition statements for marketing, sales, and onboarding from existing value propositions. Use when  |
 | `value-proposition` | Product Management | This skill should be used when the user asks to \"value proposition\". Design a detailed value proposition using a 6-  |
@@ -3924,16 +6279,23 @@
 | `variant-analysis` | Security & Pentesting | Find similar vulnerabilities and bugs across codebases using pattern-based analysis. Use when hunting bug variants, b  |
 | `varlock` | General & Miscellaneous | Secure-by-default environment variable management for Claude Code sessions. |
 | `varlock-claude-skill` | Git & Version Control | Secure environment variable management ensuring secrets are never exposed in Claude sessions, terminals, logs, or git  |
+| `vaultwarden` | DevOps & CI/CD | Deploys and hardens Vaultwarden, a lightweight self-hosted server that is compatible with the official Bitwarden apps  |
+| `vcrpy` | Backend & API | VCR.py records the HTTP calls a Python test makes into a cassette file and replays them on later runs, so tests that   |
+| `vector` | Languages: Rust | Vector is a high-performance observability data pipeline written in Rust and maintained by Datadog. It collects, tran  |
 | `vector-database-engineer` | Database | Expert in vector databases, embedding strategies, and semantic search implementation. Masters Pinecone, Weaviate, Qdr  |
 | `vector-database-ops` | DevOps & CI/CD | Deploy, manage, and optimize vector databases for AI applications. |
 | `vector-index-tuning` | General & Miscellaneous | Optimize vector index performance for latency, recall, and memory. Use when tuning HNSW parameters, selecting quantiz  |
 | `veida-image-studio` | Automation & Integrations | Compose structured text-to-image and photo-edit prompts, and connect MCP-capable agents to the hosted Veida AI endpoi  |
 | `veille-mcp` | Automation & Integrations | Check emails, domains, phone numbers and IPs for fraud signals, and validate EU VAT numbers and IBANs, through Veille  |
+| `velero` | DevOps & CI/CD | Velero is an open-source tool that backs up and restores Kubernetes cluster resources and persistent volumes to objec  |
 | `vendor-contractor-management` | General & Miscellaneous | Vendor register: name, type, services, contact, linked contract dates, payment terms and rating. Use for vendor and c  |
 | `vendor-management` | Security & Pentesting | Implement vendor risk management programs. Assess third-party security |
+| `venue-templates` | General & Miscellaneous | Prepares journal manuscripts, conference papers, research posters, and grant documents using venue-specific formattin  |
+| `vercel` | DevOps & CI/CD | Vercel CLI deploys websites, web apps and serverless functions to the Vercel platform from a terminal or CI job, and   |
 | `vercel-ai-sdk-expert` | Frontend & UI | Expert in the Vercel AI SDK. Covers Core API (generateText, streamText), UI hooks (useChat, useCompletion), tool call  |
 | `vercel-automation` | Automation & Integrations | Automate Vercel tasks via Rube MCP (Composio): manage deployments, domains, DNS, env vars, projects, and teams. Alway  |
 | `vercel-cli-with-tokens` | DevOps & CI/CD | Deploy and manage projects on Vercel using token-based authentication. Use when working with Vercel CLI using access   |
+| `vercel-deploy` | Cloudflare | Deploy applications and websites to Vercel. Use when the user requests deployment actions like "deploy my app", "depl  |
 | `vercel-deployment` | General & Miscellaneous | Expert knowledge for deploying to Vercel with Next.js |
 | `vercel-deployments` | DevOps & CI/CD | Deploy frontend and full-stack apps on Vercel with previews, edge functions, |
 | `vercel-optimize` | General & Miscellaneous | Audit deployed Vercel apps for cost and performance issues using metrics, project config, code scans, and version-awa  |
@@ -3941,38 +6303,64 @@
 | `vercel-vgpu` | General & Miscellaneous | Build and profile WGSL shaders and WebGPU passes using the installed vgpu package and version-matched documentation. |
 | `verifeed-skillguard` | Backend & API | Remote, zero-install pre-install static scan of a public GitHub repository, sub-folder, or pasted skill/rule file thr  |
 | `verification-before-completion` | General & Miscellaneous | Claiming work is complete without verification is dishonesty, not efficiency. Use when ANY variation of success/compl  |
+| `verification-loop` | Security & Pentesting | Verify coding changes with project-pinned build, type, lint, test, security, and diff checks. Use when verifying work  |
 | `verify-citations` | General & Miscellaneous | Verify citations and references in a document, report, or article against real sources. Use when the user asks to fac  |
 | `verify-document` | General & Miscellaneous | Check whether a document (PDF or image) shows signs of tampering or forgery before you rely on it. Use when the user   |
+| `verify-observability-fix` | DevOps & CI/CD | Verify operational incident recovery for Azure web/API or Foundry agents after an actual approved change, using suppl  |
+| `vertex-ai-gemini` | Google Cloud | Google Cloud Vertex AI (now Gemini Enterprise Agent Platform) for running Gemini models with Google Cloud IAM, fine-t  |
+| `vertex-media-generation` | General & Miscellaneous | Generates images with Gemini image models and videos with Veo through the Vercel AI SDK Google Vertex provider. Use w  |
 | `vexor` | Productivity & Workflow | Vector-powered CLI for semantic file search with a Claude/Codex skill |
 | `vexor-cli` | General & Miscellaneous | Semantic file discovery via `vexor`. Use whenever locating where something is implemented/loaded/defined in a medium   |
 | `vibe-abliteration` | General & Miscellaneous | Run Heretic directional abliteration to reduce a model's refusals: set up, optimize, read the Pareto front, verify th  |
 | `vibe-code-auditor` | General & Miscellaneous | Audit rapidly generated or AI-produced code for structural flaws, fragility, and production risks. |
 | `vibe-code-cleanup` | Frontend & UI | Safe production cleanup and hardening for vibe-coded fullstack apps (Next.js, React, Node.js, etc.). Removes dead imp  |
+| `vibe-coding` | Productivity & Workflow | Patterns and workflows for AI-assisted development (vibe coding) — building software primarily through natural langua  |
 | `vibe-delegate` | General & Miscellaneous | Delegate coding tasks to the Mistral Vibe CLI (`vibe`) only when the |
 | `vibe-game-publishing` | Mobile | Plan a game launch across web, mobile and PC stores. Check regional requirements, publishing order and review feedbac  |
 | `vibe-security-guard` | Security & Pentesting | Run a 16-rule pre-launch static security checklist for AI-generated Next.js, Supabase, Stripe, and Node/Python web ap  |
 | `vibe-shield` | Security & Pentesting | Audit Next.js, React, Express, Hono, Supabase SQL, Stripe webhooks, and SKILL.md or MCP configs across 92 static secu  |
+| `vibe-voice` | General & Miscellaneous | Run Microsoft's VibeVoice, open-source voice AI for long-form speech recognition with speaker labels and timestamps,   |
 | `vibecode-launch-audit` | Security & Pentesting | Audit Next.js, Vite, React, Lovable, Bolt, or Supabase repos offline for secrets, missing RLS, security headers, OG/l  |
 | `vibecode-production-qa-validator` | SEO & Marketing | 13-phase production QA for fullstack Next.js apps: build verification, SEO tags, OG images, favicon, route regression  |
 | `vibers-code-review` | Security & Pentesting | Human review workflow for AI-generated GitHub projects with spec-based feedback, security review, and follow-up PRs f  |
 | `viboscope` | General & Miscellaneous | Psychological compatibility matching — find cofounders, collaborators, and friends through validated psychometrics |
+| `victoriametrics` | DevOps & CI/CD | Deploy and configure VictoriaMetrics as a high-performance time-series database for metrics storage and querying. Use  |
+| `video` | Media & Creative | When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar  |
+| `video-animatic` | Testing & QA | Use when building an animation, motion graphic, kinetic type, animated chart from data, or animatic with code and ren  |
 | `video-annotator` | Automation & Integrations | Local frame-accurate video review workbench over stdio MCP (pinned by commit): draw boxes, target moves, arrows, or r  |
+| `video-beat-board` | Media & Creative | Use whenever the user asks "will this voice-over fit in 30 seconds?", "is my reel script too long?", "what should I c  |
+| `video-conform` | Media & Creative | Use when finishing a video for delivery - mix voice-over and music, normalize loudness, add or burn in captions, and   |
 | `video-content-extractor` | Media & Creative | Extract key frames from MP4 videos at configurable intervals, run Tesseract OCR, and generate structured Markdown rep  |
+| `video-content-strategist` | SEO & Marketing | Use for video strategy, scripts, YouTube SEO, short-form pipelines (Reels, TikTok, Shorts) or turning long content in  |
 | `video-delivery-specs` | Media & Creative | Use for video delivery specs requests such as “what are the specs for Instagram Reels / TikTok / YouTube / broadcast”  |
+| `video-director` | Media & Creative | Use whenever the user asks you to make, plan or produce a whole video - a launch teaser, promo, explainer, trailer, s  |
+| `video-downloader` | Media & Creative | Downloads videos from YouTube and other platforms for offline viewing, editing, or archival. Handles various formats   |
+| `video-editing` | Media & Creative | AI-assisted video editing workflows for cutting, structuring, and augmenting real footage. Covers the full pipeline f  |
+| `video-outreach` | Architecture & Design Patterns | When the user wants to build video-first cold outreach, create personalized video at scale, implement async selling,   |
 | `video-router` | Media & Creative | Route a video-production brief to generation, deterministic composition, supplied-footage editing, or an automatic cr  |
 | `videodb` | Media & Creative | Video and audio perception, indexing, and editing. Ingest files/URLs/live streams, build visual/spoken indexes, searc  |
 | `videodb-skills` | Media & Creative | Upload, stream, search, edit, transcribe, and generate AI video and audio using the VideoDB SDK. |
 | `vidmoat-editing` | Automation & Integrations | Edit existing footage on a hosted Vidmoat timeline over MCP, adjust pacing, captions, motion and sound, then verify t  |
 | `vidnavigator-watch` | Media & Creative | Watch an online video by link: read what it says and shows, scene by scene with on-screen text, and answer with times  |
+| `vidvibe` | SEO & Marketing | Produce video with AI from the terminal via the VidVibe MCP server — price and launch flows, generate videos and imag  |
+| `viem` | Languages: TypeScript/JavaScript | Reads blockchain data, sends transactions and calls smart contracts from TypeScript with Viem, the type-safe Ethereum  |
 | `vietqr-emv-offline` | Languages: Python | Generate, decode, verify, and render offline EMVCo / Napas 247 VietQR payment payloads and SVG QR codes for 57 Vietna  |
+| `vikunja` | DevOps & CI/CD | Vikunja is a self-hosted to-do and project management app with lists, kanban and gantt views, labels, assignees and a  |
+| `vinxi` | Languages: TypeScript/JavaScript | Vinxi is a JavaScript SDK for composing full-stack apps and meta-frameworks from routers (static, http, spa, client)   |
 | `viral-generator-builder` | General & Miscellaneous | Expert in building shareable generator tools that go viral - name |
 | `viral-video-teardown-remake` | Media & Creative | Install and use the official Viral Video Remake package, pinned by digest, for paid hosted work on the Beatra service. |
+| `visa-doc-translate` | General & Miscellaneous | Translate visa document images (bank deposit, employment, income, and retirement certificates; HEIC, PNG, or JPG) int  |
 | `visibility-index-calculator` | General & Miscellaneous | Visibility Index Calculator. Use when working with keyword weights and rank-to-CTR mapping with rankings. |
 | `visual-diff-gate-lite` | General & Miscellaneous | Verify a visual claim (screen, page, render, image) against a real reference capture across eight defect classes befo  |
 | `visual-emotion-engineer` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
 | `visual-novel` | General & Miscellaneous | Builds visual novels and choice-driven stories in Ren'Py or any engine: routes and endings, save-anywhere, backlog, s  |
+| `vite` | Frontend & UI | Assists with configuring and using Vite as a frontend build tool for modern web applications. Use when setting up dev  |
+| `vite-patterns` | General & Miscellaneous | Vite build tool patterns including config, plugins, HMR, env variables, proxy setup, SSR, library mode, dependency pr  |
+| `vitepress` | DevOps & CI/CD | Builds documentation sites with VitePress, the Vite-powered static site generator. Use when a user asks to create doc  |
+| `vitest` | Backend & API | Vitest is a test runner for JavaScript and TypeScript built on Vite, with a Jest-compatible API, built-in mocking, sn  |
 | `vitest-skill` | Backend & API | Generates Vitest tests in JavaScript/TypeScript with Vite-native speed. Jest-compatible API with ESM support and HMR.  |
 | `vizcom` | General & Miscellaneous | AI-powered product design tool for transforming sketches into full-fidelity 3D renders. |
+| `vllm` | DevOps & CI/CD | vLLM is a high-throughput inference and serving engine for large language models that exposes an OpenAI-compatible HT  |
 | `vllm-server` | DevOps & CI/CD | Deploy and manage vLLM for high-throughput LLM inference. Configure continuous |
 | `vmware-vcenter-attack` | General & Miscellaneous | VMware vSphere / vCenter Server external attack matrix |
 | `voice-agents` | General & Miscellaneous | Voice agents represent the frontier of AI interaction - humans |
@@ -3980,69 +6368,109 @@
 | `voice-ai-engine-development` | AI & LLM | Build real-time conversational AI voice engines using async worker pipelines, streaming transcription, LLM agents, an  |
 | `voice-cloning-studio` | General & Miscellaneous | Install and use the official AI Voice Cloning package, pinned by digest, for paid hosted work on the Beatra service. |
 | `voiceover-narration-studio` | General & Miscellaneous | Install and use the official AI Voiceover Generator package, pinned by digest, for paid hosted work on the Beatra ser  |
+| `voltagent` | Automation & Integrations | VoltAgent is an open-source TypeScript framework for building AI agents with typed tools, persistent memory, supervis  |
 | `voxcpm-local-voice-design-clone` | General & Miscellaneous | Run OpenBMB/VoxCPM (Apache-2.0) and VoxCPM2 locally for 48 kHz multilingual Voice Design, controllable voice cloning,  |
+| `vpe-advisor` | General & Miscellaneous | Use when delivery is slowing, eng hiring is broken, team structure is unclear or you need to decide when to add an en  |
+| `vpe-review` | General & Miscellaneous | Challenge a plan on delivery speed, eng hiring, team structure or on-call. Use when asked or /c-level-agents:vpe-review. |
 | `vpn-setup` | General & Miscellaneous | Configure WireGuard, OpenVPN, and cloud VPNs. Implement secure remote |
 | `vps-server-management` | General & Miscellaneous | Manage authorized VPS hosts and server-side agents through cautious SSH and operations workflows. |
 | `vs-and-alternatives` | Database | Draft evidence-backed comparison and alternative pages using sourced switching reasons, pricing scenarios and migrati  |
 | `vscode-extension-guide-en` | General & Miscellaneous | Guide for VS Code extension development from scaffolding to Marketplace publication |
+| `vue` | Frontend & UI | Vue.js is a progressive JavaScript framework for building web interfaces with single-file components, the Composition  |
+| `vue-patterns` | Frontend & UI | Vue.js 3 Composition API patterns, component architecture, reactivity best practices, Pinia state management, Vue Rou  |
 | `vulnerability-scanner` | Security & Pentesting | Advanced vulnerability analysis principles. OWASP 2025, Supply Chain Security, attack surface mapping, risk prioritiz  |
 | `vulnerability-scanning` | Security & Pentesting | Scan systems and dependencies for CVEs and security vulnerabilities. |
 | `waf-setup` | DevOps & CI/CD | Deploy and tune Web Application Firewalls. Configure rules for OWASP |
+| `wagmi` | Frontend & UI | wagmi is a set of React hooks for Ethereum, built on viem, for connecting wallets, reading contracts, sending transac  |
+| `wails` | Frontend & UI | Wails is a Go framework for building desktop applications with web frontends: the backend is Go, the UI is any web fr  |
+| `wait-what` | General & Miscellaneous | Stop. That last message did not land: re-pitch it. |
+| `wandb` | General & Miscellaneous | Weights & Biases platform for ML experiment tracking, hyperparameter optimization, and artifact management. Log metri  |
 | `warehouse` | Legal & Compliance | Plan and review read-only data warehouse analysis with explicit scope, privacy, provenance, and validation checks. |
+| `warp` | AI & LLM | Warp is a terminal with command blocks and a built-in coding agent. Use this skill to write Warp Workflows (parameter  |
 | `warp-delegate` | AI & LLM | Delegate coding tasks to the Warp Agent CLI (`oz`) only when the user |
 | `warren-buffett` | General & Miscellaneous | Agente que simula Warren Buffett — o maior investidor do seculo XX e XXI, CEO da Berkshire Hathaway, discipulo de Ben  |
+| `wasm` | Cloudflare | Compile Rust, C/C++, Go, or AssemblyScript to WebAssembly (WASM) for near-native performance in browsers, edge functi  |
 | `wasm-component-wit-compatibility` | General & Miscellaneous | Audit WebAssembly Component Model WIT world evolution offline with pinned wasm-tools AST/semver-check across imports,  |
 | `wasp-add-feature` | Database | Add Wasp's built-in full-stack features (auth, PostgreSQL/SQLite database, email provider, Tailwind/shadcn styling, a  |
 | `watch-igaming` | Media & Creative | Reviews a video link or local screen recording from transcript and scene-change frames matched by timecode, then retu  |
+| `wayfinder` | AI & LLM | Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tr  |
+| `waypoint-bio` | General & Miscellaneous | Supports work with Outpost Bio's open microbiome foundation models - the Waypoint checkpoints (Waypoint-6m, Waypoint-  |
 | `wcag-audit-patterns` | General & Miscellaneous | Comprehensive guide to auditing web content against WCAG 2.2 guidelines with actionable remediation strategies. |
+| `wealthville-pool-scoring` | Blockchain & Web3 | Score DeFi liquidity pools before providing liquidity. Returns a 0-100 pool score and an Enter/Hold/Exit/Reduce/Avoid  |
 | `weather-data-lifecycle-management` | General & Miscellaneous | Manage ownership, retention, and cleanup of downloaded weather data across one-shot jobs, interactive viewers, caches  |
 | `weather-data-reproducibility` | General & Miscellaneous | Record and verify provenance manifests for weather-data inputs and derived artifacts, including object identity, sele  |
 | `weather-model-data-fetching` | General & Miscellaneous | Retrieve numerical weather prediction data from public AWS S3 and HTTP archives using GRIB2 inventories, byte ranges,  |
 | `weather-model-run-discovery` | General & Miscellaneous | Resolve the newest complete numerical weather prediction cycle and forecast objects across provider mirrors without d  |
 | `weather-observation-fetching` | General & Miscellaneous | Retrieve surface and upper-air weather observations from authoritative APIs and archives with station identity, time,  |
 | `weather-pipeline-performance-diagnosis` | General & Miscellaneous | Diagnose slow weather-data workflows by measuring discovery, transfer, parsing, scientific processing, and rendering   |
+| `weave` | AI & LLM | Weave is Weights & Biases' toolkit for tracing and evaluating LLM applications and AI agents. Use when a user wants t  |
 | `weaviate` | Database | Search, query, inspect, create, and import data into Weaviate vector database collections using official scripts and   |
 | `weaviate-cookbooks` | AI & LLM | Build Weaviate AI apps from official cookbook blueprints for RAG, agentic RAG, data exploration, multimodal PDF searc  |
 | `web-access` | General & Miscellaneous | Use Treg for public web or platform data only when existing search, browser and connected tools cannot cover the task  |
-| `web-artifacts-builder` | Frontend & UI | To build powerful frontend claude.ai artifacts, follow these steps: |
+| `web-accessibility` | SEO & Marketing | Audit and improve web accessibility following WCAG 2.1 guidelines. Use when asked to "improve accessibility", "a11y a  |
+| `web-best-practices` | Security & Pentesting | Apply modern web development best practices for security, compatibility, and code quality. Use when asked to "apply b  |
 | `web-design-guidelines` | Legal & Compliance | Review files for compliance with Web Interface Guidelines. |
 | `web-design-system` | General & Miscellaneous | Choose a design direction for a website from real sites and write it down as a DESIGN.md: colors with roles, type, sp  |
 | `web-glassmorphism` | General & Miscellaneous | Use for glassmorphism requests such as “add a glassmorphism effect”, “frosted glass UI”. |
 | `web-media-getter` | Media & Creative | One query across free image / video / GIF APIs (stock + historical/archival + GIF engines), returning normalized, lic  |
 | `web-perf` | General & Miscellaneous | Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance  |
 | `web-performance-optimization` | General & Miscellaneous | Optimize website and web application performance including loading speed, Core Web Vitals, bundle size, caching strat  |
+| `web-perimeter-owasp-2025-audit` | Cloudflare | Passive, non-destructive web perimeter security auditing mapped to OWASP Top 10:2025 surface leads, CDN Unkeyed Heade  |
 | `web-project-brainstorming` | SEO & Marketing | Masterclass framework for brainstorming web development projects and page designs. Outlines structural phases for con  |
+| `web-quality-audit` | SEO & Marketing | Comprehensive web quality audit covering performance, accessibility, SEO, and best practices in a single review. Use   |
+| `web-research` | Backend & API | Deep web research with Brave Search API. Find sources, extract content, and compile comprehensive reports. Use when a  |
 | `web-review` | Mobile | Review a website or landing page and list what to fix, most important first: message, generic AI look, consistency, c  |
 | `web-scraper` | General & Miscellaneous | Web scraping inteligente multi-estrategia. Extrai dados estruturados de paginas web (tabelas, listas, precos). Pagina  |
 | `web-security-testing` | Security & Pentesting | Web application security testing workflow for OWASP Top 10 vulnerabilities including injection, XSS, authentication f  |
+| `web-to-markdown` | Productivity & Workflow | Use ONLY when the user explicitly says: 'use the skill web-to-markdown ...' (or 'use a skill web-to-markdown ...'). C  |
+| `web-vitals-analyzer` | Frontend & UI | Analyze and optimize Core Web Vitals (LCP, CLS, INP) and frontend performance. Use when a user asks to improve page s  |
 | `web2-recon` | General & Miscellaneous | Web2 recon pipeline |
 | `web3-audit` | Security & Pentesting | Smart contract security audit |
 | `web3-rate-limiting-circuit-breaker` | Blockchain & Web3 | On-chain and relayer rate-limiting circuit breaker register: throughput thresholds, emergency pause triggers, and mul  |
 | `web3-testing` | Blockchain & Web3 | Master comprehensive testing strategies for smart contracts using Hardhat, Foundry, and advanced testing patterns. |
 | `web3-transaction-relayer-pool` | Blockchain & Web3 | Gasless transaction relayer node pool register: fee sponsorship limits, nonce synchronization, and balance replenishm  |
 | `webapp-testing` | Languages: Python | To test local web applications, write native Python Playwright scripts. |
+| `webauthn` | Security & Pentesting | WebAuthn lets users sign in with passkeys (Face ID, Touch ID, Windows Hello, security keys) instead of passwords, usi  |
 | `webdriverio-skill` | Automation & Integrations | Generates WebdriverIO (WDIO) automation tests in JavaScript or TypeScript. Supports local and TestMu AI cloud. Use wh  |
+| `webflow` | Automation & Integrations | Webflow is a visual website builder with a built-in CMS and hosting, plus a Data API v2 for managing content from cod  |
 | `webflow-automation` | Automation & Integrations | Automate Webflow CMS collections, site publishing, page management, asset uploads, and ecommerce orders via Rube MCP   |
+| `webgl` | General & Miscellaneous | Render 3D graphics in the browser with WebGL — set up rendering pipelines, write vertex and fragment shaders in GLSL,  |
 | `webgl-animation-threejs-animation` | Frontend & UI | Use for webgl animation threejs animation requests such as “build a 3D hero section or WebGL background”, “animate a   |
+| `webhook-processor` | General & Miscellaneous | Build and configure webhook processing systems with retry logic, signature verification, and dead letter queues. Use   |
+| `webhook-security` | Security & Pentesting | Verifies webhook signatures, blocks replayed requests and deduplicates retries on a webhook receiver. Use when a user  |
+| `webinar-marketing` | SEO & Marketing | Use when planning, promoting or fixing a webinar or virtual event (registrations, show-up, follow-up, conversion). Sc  |
 | `webly` | Automation & Integrations | Publish a website or share files at a live URL in seconds with no account, then let the person claim it, edit it over  |
+| `webmcp` | Backend & API | Exposes a web page's functionality to AI agents as callable tools with WebMCP, a draft browser API (document.modelCon  |
 | `webmcp-lint` | General & Miscellaneous | Lint WebMCP registration evidence before deploying a page. |
+| `webpack` | Languages: TypeScript/JavaScript | webpack is a module bundler that turns a JavaScript project and its CSS, images and dependencies into optimized stati  |
 | `webrouter-browser` | Languages: TypeScript/JavaScript | Read pages that need JavaScript, clicks or the user's own sign-in through a local WebRouter browser session, using ho  |
 | `webrouter-research` | Languages: Python | Search for public sources and read selected pages with WebRouter, using keyless backends or explicitly configured pro  |
+| `websocket-builder` | Database | When the user wants to build real-time features using WebSockets. Use when the user mentions "WebSocket," "real-time,  |
 | `wechat-cover-maker` | General & Miscellaneous | Install and use the official WeChat Article Cover package, pinned by digest, for paid hosted work on the Beatra service. |
 | `wechat-official-account-strategist` | Automation & Integrations | Grow WeChat Official Accounts (微信公众号) with high-conversion content strategy, title formulas, article architecture, an  |
+| `weekly-ops-report` | Business & Startup | Turn raw operational data into a weekly management report that answers exactly three questions - what changed, where   |
+| `weekly-review` | General & Miscellaneous | Use when someone wants to run a weekly review, close open loops, audit stalled projects and commitments, get their sy  |
 | `weightloss-analyzer` | General & Miscellaneous | 分析减肥数据、计算代谢率、追踪能量缺口、管理减肥阶段 |
+| `weknora` | DevOps & CI/CD | WeKnora is Tencent's open-source knowledge base and RAG platform: it parses documents, indexes them for hybrid search  |
 | `wellally-tech` | General & Miscellaneous | Integrate multiple digital health data sources, connect to [WellAlly.tech](https://www.wellally.tech/) knowledge base  |
 | `wgm` | General & Miscellaneous | Turns a rough request into working software via a governed build loop: align first, plan, then iterate one task at a   |
 | `what-could-break` | General & Miscellaneous | Find what a change breaks outside its own diff, then prove the one fact that makes it safe by running real code. Use   |
+| `what-if-oracle` | Testing & QA | Supports structured what-if scenario analysis for research planning, experimental contingencies, and scientific proje  |
 | `whatsapp-automation` | Automation & Integrations | Automate WhatsApp Business tasks via Rube MCP (Composio): send messages, manage templates, upload media, and handle c  |
+| `whatsapp-bot-builder` | Automation & Integrations | Builds WhatsApp bots and integrations using the WhatsApp Business API (Cloud API). Use when the user wants to create   |
 | `whatsapp-cloud-api` | Backend & API | Integracao com WhatsApp Business Cloud API (Meta). Mensagens, templates, webhooks HMAC-SHA256, automacao de atendimen  |
+| `whatweb` | Languages: TypeScript/JavaScript | Identify web technologies, frameworks, CMS platforms, and server configurations on target websites. Use when tasks in  |
+| `whisper` | Backend & API | Transcribe audio to text with OpenAI Whisper, an open-source speech recognition model that runs locally or through ho  |
 | `whisperx-diarized-captions` | General & Miscellaneous | Run WhisperX (BSD-2-Clause) locally for forced phoneme word-level alignment and pyannote speaker diarization, generat  |
 | `whiteboard-animation` | General & Miscellaneous | Use for whiteboard animation requests such as “make a whiteboard animation”, “draw-on explainer”. |
 | `why-did-this-post-flop` | General & Miscellaneous | Diagnose why one Twitter or LinkedIn post underperformed: not seen, seen and skipped, or read and ignored. Use when s  |
 | `wifi-wireless` | Security & Pentesting | Authorized wireless security assessment: Wi-Fi capture, WPA handshake analysis, rogue AP detection research, and lab-  |
+| `wiki-ado-convert` | DevOps & CI/CD | Converts VitePress/GFM wiki markdown to Azure DevOps Wiki-compatible format. Generates a Node.js build script that tr  |
+| `wiki-agents-md` | AI & LLM | Generates AGENTS.md files for repository folders — coding agent context files with build commands, testing instructio  |
 | `wiki-architect` | General & Miscellaneous | You are a documentation architect that produces structured wiki catalogues and onboarding guides from codebases. |
 | `wiki-builder` | General & Miscellaneous | Create and maintain reusable research wikis with source provenance, configurable structure, and local markdown outputs. |
 | `wiki-changelog` | Git & Version Control | Generate structured changelogs from git history. Use when user asks \"what changed recently\", \"generate a changelog  |
+| `wiki-llms-txt` | AI & LLM | Generates llms.txt and llms-full.txt files for LLM-friendly project documentation following the llms.txt specificatio  |
 | `wiki-onboarding` | General & Miscellaneous | Generate two complementary onboarding documents that together give any engineer — from newcomer to principal — a comp  |
 | `wiki-page-writer` | General & Miscellaneous | You are a senior documentation engineer that generates comprehensive technical documentation pages with evidence-base  |
 | `wiki-qa` | General & Miscellaneous | Answer repository questions grounded entirely in source code evidence. Use when user asks a question about the codeba  |
@@ -4050,16 +6478,26 @@
 | `wiki-vitepress` | General & Miscellaneous | Transform generated wiki Markdown files into a polished VitePress static site with dark theme and interactive Mermaid  |
 | `wiki-yylo` | General & Miscellaneous | Use YYLO Ledger wiki Records as durable project knowledge. Search before |
 | `wikivectors` | Automation & Integrations | Search current English Wikipedia, get cited answers, pages, infobox facts, tables, and edits via WikiVectors REST API  |
+| `windmill` | DevOps & CI/CD | Windmill is an open-source platform for turning scripts into internal tools, workflows and webhooks, with auto-genera  |
 | `windows-ad` | General & Miscellaneous | Authorized Active Directory and Windows identity attacks: Kerberos abuse, AD CS escalation, BloodHound path analysis,  |
 | `windows-agent-shell` | AI & LLM | A coding agent on Windows: Git Bash path rewriting, PowerShell quoting and encoding, CRLF. Use when output comes back  |
+| `windows-desktop-e2e` | Automation & Integrations | E2E testing for Windows native desktop apps (WPF, WinForms, Win32/MFC, Qt) using pywinauto and Windows UI Automation.  |
 | `windows-hardening` | Security & Pentesting | Harden Windows servers per security baselines and CIS benchmarks. Configure |
 | `windows-privilege-escalation` | Security & Pentesting | Provide systematic methodologies for discovering and exploiting privilege escalation vulnerabilities on Windows syste  |
 | `windows-server` | General & Miscellaneous | Administer Windows Server systems. Manage IIS, Active Directory, and |
 | `windows-shell-reliability` | General & Miscellaneous | Reliable command execution on Windows: paths, encoding, and common binary pitfalls. |
+| `windsurf-rules` | AI & LLM | Windsurf rules are Markdown files that tell the Cascade AI agent in the Windsurf IDE (now branded Devin Desktop) how   |
+| `wireguard` | DevOps & CI/CD | Deploy and manage WireGuard VPN tunnels. Use when a user asks to set up a WireGuard server, create peer configuration  |
+| `wiremock` | Backend & API | When the user wants to create HTTP mock servers with advanced request matching, recording, and proxying using WireMoc  |
+| `wireshark` | General & Miscellaneous | Captures and analyzes network traffic with Wireshark and tshark. Use when a user asks to sniff packets, debug a proto  |
 | `wireshark-analysis` | Security & Pentesting | Execute comprehensive network traffic analysis using Wireshark to capture, filter, and examine network packets for se  |
+| `witness` | AI & LLM | Proves that a coding task is actually complete instead of only claimed. Use at the start of a coding task to fix acce  |
+| `wix-to-react` | Frontend & UI | Convert a Wix website into a React or Next.js application. Use when a user asks to migrate off Wix, rebuild a Wix sit  |
+| `wizard` | Database | Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning inf  |
 | `wjttc-builder` | Testing & QA | PLAN and GENERATE WJTTC (Championship-Grade) test suites for any project. Analyzes the codebase, classifies component  |
 | `wjttc-tester` | Testing & QA | F1-inspired test EXECUTOR + reporter. Runs a test plan, finds and reproduces bugs, audits suite signal integrity, the  |
 | `woo-guard` | General & Miscellaneous | Review generated or changed WooCommerce extensions, payment and shipping integrations, checkout customizations, and o  |
+| `woocommerce` | General & Miscellaneous | Build e-commerce stores with WooCommerce for WordPress. Use when a user asks to add a shop to WordPress, manage produ  |
 | `word-count-structure-checker` | General & Miscellaneous | Word Count & Structure Checker. Use when working with text or structured article. |
 | `wordpress` | Security & Pentesting | Complete WordPress development workflow covering theme development, plugin creation, WooCommerce integration, perform  |
 | `wordpress-centric-high-seo-optimized-blogwriting-skill` | SEO & Marketing | Use this skill when the user asks to write a blog post, article, or SEO content. This applies a professional structur  |
@@ -4070,38 +6508,59 @@
 | `work-humanizer` | General & Miscellaneous | Make this sound human'', ''less AI'': edit AI-sounding work writing so a careful person could have written it, withou  |
 | `workers-best-practices` | Cloudflare | Cloudflare Workers best practices for production applications. Use when writing, reviewing, or configuring Workers. |
 | `workflow-automation` | Automation & Integrations | Workflow automation is the infrastructure that makes AI agents |
+| `workflow-builder` | Productivity & Workflow | Use when writing or running a Claude Code Workflow-tool script (.js in .claude/workflows/) for fan-out, pipeline, loo  |
 | `workflow-orchestration-patterns` | Architecture & Design Patterns | Master workflow orchestration architecture with Temporal, covering fundamental design decisions, resilience patterns,  |
 | `workflow-patterns` | Testing & QA | Use this skill when implementing tasks according to Conductor's TDD workflow, handling phase checkpoints, managing gi  |
 | `workflow-yylo` | Productivity & Workflow | Create and maintain validated YYLO Ledger workflow Records while keeping |
 | `working-with-coreai` | AI & LLM | Use this skill whenever the user mentions coreai-torch, TorchConverter, coreai-build, AIModel, AIProgram, .aimodel, o  |
 | `workorai` | Productivity & Workflow | WorkorAI talent-marketplace skill: candidates search jobs and manage applications; employers run the job lifecycle an  |
+| `workspace-orchestration` | General & Miscellaneous | Use when working in a persistent-slot workspace that uses docko. Covers slot claims, delegated teammate inheritance,   |
+| `workspace-surface-audit` | Automation & Integrations | Audit the active repo, MCP servers, plugins, connectors, env surfaces, and harness setup, then recommend the highest-  |
 | `worktable-mcp` | Automation & Integrations | Find, cite and update Docs, Records, HTML Docs, annotations and threads in a Worktable workspace through Worktable's   |
+| `worktree-cleaner` | Git & Version Control | Inventory the git worktrees of the current repository, classify each one with evidence (merged, PR state, uncommitted  |
+| `worktree-guide` | Git & Version Control | Interactive guide for parallel development with Ghostty, git worktrees, and Lazygit. Use when setting up multi-task w  |
+| `worktrunk` | Git & Version Control | Sets up and drives Worktrunk (the `wt` CLI) so several branches, each in its own git worktree, can be worked on at on  |
+| `worldmonitor` | Automation & Integrations | World Monitor is an open-source real-time global intelligence dashboard that aggregates news, conflict, market, marit  |
 | `wp-acf-to-blocks` | General & Miscellaneous | Inventory WordPress ACF fields, repeaters and Flexible Content before migrating to Gutenberg blocks and Block Binding  |
 | `wp-guard` | Security & Pentesting | Review generated or changed WordPress plugins, themes, and blocks for security, internationalization, performance, an  |
 | `wp-site-health-auditor` | General & Miscellaneous | Turns a WordPress Site Health report into a risk-tiered, backup-first fix plan with exact WP-CLI/PHP snippets. Use fo  |
 | `wrangler` | Cloudflare | Run or troubleshoot Wrangler CLI commands and configure Worker projects for local development, deployment, and Cloudf  |
+| `wrap-up` | AI & LLM | Use when closing out a launched managed agent ('wrap up', 'what do I own now'). Inventories primitives with primitive  |
 | `wrapped-video` | Media & Creative | Use for wrapped video requests such as “make a Spotify Wrapped style video”, “build a year in review / year-in-review  |
 | `wrike-automation` | Automation & Integrations | Automate Wrike project management via Rube MCP (Composio): create tasks/folders, manage projects, assign work, and tr  |
+| `write-a-skill` | AI & LLM | Create new agent skills with proper structure, progressive disclosure, and bundled resources. Use when user wants to   |
 | `write-design-md` | General & Miscellaneous | Write or update a project's DESIGN.md from the colors, type, spacing and components it really uses, with rules agents  |
 | `write-in-my-voice` | General & Miscellaneous | Draft a Twitter or LinkedIn post that sounds like the person asking, from posts they already wrote. Use when someone   |
 | `write-prd` | Product Management | This skill should be used when the user asks to \"write prd\". Create a comprehensive Product Requirements Document f  |
 | `write-query` | Product Management | This skill should be used when the user asks to \"write query\". Generate SQL queries from natural language. |
+| `write-skill` | AI & LLM | Write or slim an agent skill without bloat: edit ladder, levels, drift and size checks, full diets. Use for: write a   |
 | `write-stories` | Product Management | This skill should be used when the user asks to \"write stories\". Break a feature into backlog items. |
 | `write-swift` | Backend & API | Write and review modern Swift with value types, concurrency, protocols, API design, memory management, and testing. |
+| `writing-beats` | General & Miscellaneous | Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it. |
+| `writing-clearly-and-concisely` | Git & Version Control | Use when writing prose humans will read—documentation, commit messages, error messages, explanations, reports, or UI   |
+| `writing-for-agents` | General & Miscellaneous | Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md. |
+| `writing-fragments` | General & Miscellaneous | Writing, explore: mine raw fragments, no structure yet. |
 | `writing-great-skills` | Productivity & Workflow | Reference for writing and editing skills well — the vocabulary and principles that make a skill predictable. |
 | `writing-guidelines` | Productivity & Workflow | Curated upstream guidance for Writing Guidelines; use when the workflow matches the user goal. |
 | `writing-plans` | General & Miscellaneous | Use when you have a spec or requirements for a multi-step task, before touching code |
+| `writing-rules` | Productivity & Workflow | This skill should be used when the user asks to "create a hookify rule", "write a hook rule", "configure hookify", "a  |
+| `writing-shape` | General & Miscellaneous | Writing, exploit: shape raw material into an article, paragraph by paragraph. |
 | `writing-skills` | AI & LLM | Use when creating, updating, or improving agent skills. |
 | `wwas` | Product Management | This skill should be used when the user asks to \"wwas\". Create product backlog items in Why-What-Acceptance format. |
+| `wxt` | Frontend & UI | WXT is a Vite-based framework that builds browser extensions for Chrome, Firefox, Safari, and Edge from one codebase.  |
+| `x-api` | Automation & Integrations | X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. Covers OAuth auth pa  |
 | `x-apikey` | Languages: Python | Discover live models and pricing on x-apikey.com and call unified OpenAI-compatible LLMs, 4K image generation, embedd  |
 | `x-article-publisher-skill` | Productivity & Workflow | Publish articles to X/Twitter |
 | `x-phoenix-native-video-packager` | Media & Creative | Package a local video with FFmpeg for X native upload: H.264 High 4.1, yuv420p, 30 fps, Lanczos downscale, -14 LUFS,   |
+| `x-twitter-growth` | General & Miscellaneous | Use for growing on X/Twitter: tweets, threads, profile audit, competitors or posting plan. Audits the profile with pr  |
 | `x-twitter-scraper` | Automation & Integrations | X (Twitter) data platform skill — tweet search, user lookup, follower extraction, engagement metrics, giveaway draws,  |
 | `x402-bazaar-check` | General & Miscellaneous | Check x402 Bazaar discovery metadata before expecting a resource listing. |
 | `x402-cors-and-tags-check` | General & Miscellaneous | Check that x402 CORS headers and resource tags fit client requirements. |
 | `x402-express-wrapper` | Automation & Integrations | Wrapper oficial de M2MCent (Node.js) para inyectar muros de pago x402 en APIs o servidores Model Context Protocol (MC  |
 | `x402-wire-watch` | Automation & Integrations | Check x402, MCP or A2A header budgets and status drift against a baseline. |
+| `xano` | Automation & Integrations | Xano is a no-code/low-code backend platform for building REST APIs, a PostgreSQL database and user authentication wit  |
 | `xarray-coordinate-alignment` | General & Miscellaneous | Diagnose xarray coordinate mismatches and choose explicit alignment before comparing or merging labeled scientific da  |
+| `xata` | Database | Xata is a managed PostgreSQL platform with instant copy-on-write database branching, zero-downtime schema migrations   |
 | `xbox-codemode` | Automation & Integrations | Query Xbox GDK headers/docs, xbox CLI, MicrosoftGame.config, and 763 PlayFab APIs via the xbox-codemode MCP server (s  |
 | `xdg-autostart-entry-selection-audit` | General & Miscellaneous | Compare captured session autostart selection against precedence, Hidden, desktop allow or deny lists and TryExec evid  |
 | `xdg-dbus-activation-identity-audit` | General & Miscellaneous | Compare a captured D-Bus activatable desktop application's expected bus name, object path and interface. |
@@ -4110,25 +6569,35 @@
 | `xdg-desktop-id-precedence-testing` | General & Miscellaneous | Resolve one desktop file ID across saved application-directory inventories and report same-layer aliases. |
 | `xdg-icon-theme-fallback-testing` | General & Miscellaneous | Check icon choice across captured theme inheritance, size candidates and hicolor fallback for one requested icon. |
 | `xdg-mime-default-handler-resolution-testing` | General & Miscellaneous | Reproduce a saved MIME default from ordered mimeapps lists and independently established installed and associated des  |
+| `xero-accounting` | Backend & API | Integrate with the Xero accounting API to sync invoices, expenses, bank transactions, and contacts — and generate fin  |
 | `xiaohongshu-content-strategist` | SEO & Marketing | Create viral Xiaohongshu (小红书) content with platform-native strategy, save-rate optimization, trending formats, and s  |
-| `xlsx` | General & Miscellaneous | Unless otherwise stated by the user or existing template |
 | `xlsx-formula-cache-verification` | General & Miscellaneous | Verify the cached results of XLSX formulas for readers that do not recalculate. Use when exported spreadsheets show s  |
 | `xlsx-official` | General & Miscellaneous | Unless otherwise stated by the user or existing template |
 | `xml-sitemap-visualizer` | General & Miscellaneous | XML Sitemap Visualizer. Use when working with XML sitemap or sitemap index. |
+| `xquik-twitter` | AI & LLM | Provides Xquik-backed X/Twitter workflows for Hermes Agent through Hermes Tweet. Use when tasks mention searching twe  |
+| `xray` | DevOps & CI/CD | Deploy and configure Xray proxy servers. Use when a user asks to set up VLESS, VMess, Trojan, or Shadowsocks proxies,  |
+| `xss-detection` | Security & Pentesting | Detect and prevent Cross-Site Scripting (XSS) vulnerabilities in web applications. Use when tasks involve testing for  |
 | `xss-html-injection` | Security & Pentesting | Execute comprehensive client-side injection vulnerability assessments on web applications to identify XSS and HTML in  |
+| `xstate` | Languages: TypeScript/JavaScript | Model complex UI logic with XState state machines. Use when a user asks to manage complex multi-step flows, model sta  |
 | `xvary-stock-research` | Languages: Python | Thesis-driven equity analysis from public SEC EDGAR and market data; /analyze, /score, /compare workflows with bundle  |
+| `xyflow` | Frontend & UI | xyflow is the library family behind React Flow (@xyflow/react) and Svelte Flow (@xyflow/svelte) for building node-bas  |
 | `yann-lecun` | General & Miscellaneous | Agente que simula Yann LeCun — inventor das Convolutional Neural Networks, Chief AI Scientist da Meta, Prêmio Turing   |
 | `yann-lecun-debate` | Productivity & Workflow | Sub-skill de debates e posições de Yann LeCun. Cobre críticas técnicas detalhadas aos LLMs, rivalidades intelectuais   |
 | `yann-lecun-filosofia` | Productivity & Workflow | Sub-skill filosófica e pedagógica de Yann LeCun. |
 | `yann-lecun-tecnico` | Productivity & Workflow | Sub-skill técnica de Yann LeCun. Cobre CNNs, LeNet, backpropagation, JEPA (I-JEPA, V-JEPA, MC-JEPA), AMI (Advanced Ma  |
 | `yao-meta-skill` | AI & LLM | Create, refactor, evaluate, and package agent skills from workflows, prompts, transcripts, docs, or notes. Use for sk  |
+| `yazi` | Languages: Rust | Yazi is a fast terminal file manager written in Rust with asynchronous I/O, file previews, tabs, bulk selection and L  |
+| `yeet` | Git & Version Control | Use only when the user explicitly asks to stage, commit, push, and open a GitHub pull request in one flow using the G  |
 | `yes-md` | General & Miscellaneous | 6-layer AI governance: safety gates, evidence-based debugging, anti-slack detection, and machine-enforced hooks. Make  |
 | `yield-intelligence` | General & Miscellaneous | Passive income portfolio analysis — activate when user asks about dividend yields, Treasury rates, REIT income, month  |
 | `yir-media` | Backend & API | Generate images, videos, audio and 3D models through the Yir API: one key for many models, quote first, submit once w  |
+| `yjs` | General & Miscellaneous | Yjs is a high-performance CRDT (Conflict-free Replicated Data Type) framework for building collaborative applications  |
 | `yolf` | General & Miscellaneous | Set up, verify, and use YOLF for training-free adaptive small-object detection on high-resolution, aerial, satellite,  |
+| `yoruba-localization-testing` | Testing & QA | Test Yoruba (yo) and English bilingual interfaces for tone marks, underdots, Unicode normalization, translation fallb  |
 | `youtube-automation` | Automation & Integrations | Automate YouTube tasks via Rube MCP (Composio): upload videos, manage playlists, search content, get analytics, and h  |
 | `youtube-full` | Backend & API | Fetch YouTube transcripts, search videos, browse channels, and extract playlists via TranscriptAPI — no yt-dlp, no Go  |
 | `youtube-intro-outro` | General & Miscellaneous | Use for youtube intro outro requests such as “make a YouTube intro”, “create a channel intro”. |
+| `youtube-marketing` | SEO & Marketing | Create, optimize, and manage YouTube content for channel growth, audience building, and monetization. Use when someon  |
 | `youtube-notetaker` | General & Miscellaneous | Turn YouTube talks into local study notes with slides, transcripts, editable annotations, and a markdown-backed viewer. |
 | `youtube-seo` | SEO & Marketing | Use an authorized recording or transcript to draft YouTube titles, timestamped chapters, launch posts and verified vi  |
 | `youtube-seo-optimizer` | SEO & Marketing | Generate complete YouTube & podcast SEO packages with live-researched keywords — titles, descriptions, tags, hashtags  |
@@ -4137,19 +6606,36 @@
 | `youtube-summarizer` | General & Miscellaneous | Extract transcripts from YouTube videos and generate comprehensive, detailed summaries using intelligent analysis fra  |
 | `youtube-transcript` | General & Miscellaneous | Fetch YouTube transcripts through DeepAPI or local fallback tooling and save clean text output. |
 | `youtube-transcript-skills` | Backend & API | Fetch YouTube video transcripts, search videos/channels, browse channels, and extract playlists via the getyoutubetra  |
+| `youtube-transcription` | Media & Creative | Transcribe YouTube videos to text using OpenAI Whisper and yt-dlp. Use when the user wants to get a transcript from a  |
 | `ypipe-open-medical-reasoning` | Automation & Integrations | Inspect YPipe research module schemas, units and primary-source citations through MCP. Compare a local synthetic test  |
+| `yt-dlp` | Automation & Integrations | Download video and audio from YouTube and other platforms with yt-dlp. Use when a user asks to download YouTube video  |
+| `yup` | Backend & API | Validate data with Yup schemas. Use when adding form validation, defining API request schemas, validating configurati  |
+| `zabbix` | Backend & API | Zabbix is an open-source platform for enterprise infrastructure monitoring, configured here with templates, triggers,  |
 | `zambo` | Automation & Integrations | Connect an agent to Zambo: hosted tools behind one remote MCP endpoint, cross-AI handover, memory, and a verifiable A  |
+| `zapier` | Automation & Integrations | Zapier is a cloud automation platform that connects thousands of apps with no-code workflows called Zaps (trigger-the  |
 | `zapier-make-patterns` | Automation & Integrations | No-code automation democratizes workflow building. Zapier and Make |
+| `zapier-workflows` | Automation & Integrations | Manage and trigger pre-built Zapier workflows and MCP tool orchestration. Use when user mentions workflows, Zaps, aut  |
+| `zarr-python` | Automation & Integrations | Stores and queries chunked N-D scientific arrays with Zarr-Python 3, including codecs, sharding, S3/GCS storage, and   |
 | `zcode-delegate` | General & Miscellaneous | Delegate coding tasks to the Z.AI ZCode CLI only when the user explicitly |
+| `zeabur` | DevOps & CI/CD | Zeabur is a cloud deployment platform that detects the framework of a project, builds it with its own zbpack builder   |
+| `zed` | Languages: Rust | Zed is a fast, GPU-accelerated code editor written in Rust, with built-in AI agent and edit predictions, real-time co  |
 | `zendesk-automation` | Automation & Integrations | Automate Zendesk tasks via Rube MCP (Composio): tickets, users, organizations, replies. Always search tools first for  |
+| `zenml` | DevOps & CI/CD | ZenML is an open-source Python framework for writing machine learning pipelines as typed steps whose inputs and outpu  |
+| `zero-hallucination-coder` | Backend & API | Use before high-stakes or multi-file coding (auth, databases, migrations), or when asked to plan carefully and avoid   |
 | `zero-trust` | Architecture & Design Patterns | Implement zero-trust network architecture. Configure identity-based access, |
 | `zeroize-audit` | Languages: Rust | Detects missing zeroization of sensitive data in source code and identifies zeroization removed by compiler optimizat  |
 | `zhongcao-cover-maker` | General & Miscellaneous | Install and use the official Xiaohongshu Cover Maker package, pinned by digest, for paid hosted work on the Beatra se  |
 | `zhongcao-note-copywriter` | General & Miscellaneous | Install and use the official Xiaohongshu Copywriter package, pinned by digest, for paid hosted work on the Beatra ser  |
+| `zig` | General & Miscellaneous | Zig is a systems programming language with compile-time evaluation, seamless C interop, no hidden control flow and no  |
+| `zinc-database` | Database | Access ZINC (230M+ purchasable compounds). Search by ZINC ID/SMILES, similarity searches, 3D-ready structures for doc  |
 | `zip-filename-encoding-audit` | General & Miscellaneous | Inspect bounded ZIP central-directory filename bytes for UTF-8 flag errors, Unicode path extra-field conflicts, and d  |
 | `zipai-optimizer` | General & Miscellaneous | Adaptive token optimizer: intelligent filtering, surgical output, ambiguity-first, context-window-aware, VCS-aware. |
+| `zipkin` | DevOps & CI/CD | Deploy and configure Zipkin for distributed tracing and request flow visualization. Use when a user needs to set up t  |
 | `zk-proof-verification-pipeline` | General & Miscellaneous | Zero-knowledge cryptographic verification pipeline register: proving system, circuit verification keys, public inputs  |
+| `zod` | Backend & API | Zod is a TypeScript-first schema library that validates data at runtime and infers static types from the same schema.  |
 | `zod-validation-expert` | Automation & Integrations | Expert in Zod — TypeScript-first schema validation. Covers parsing, custom errors, refinements, type inference, and i  |
+| `zoho` | General & Miscellaneous | Integrate and automate Zoho products. Use when a user asks to work with Zoho CRM, Zoho Books, Zoho Desk, Zoho Project  |
 | `zoho-crm-automation` | Automation & Integrations | Automate Zoho CRM tasks via Rube MCP (Composio): create/update records, search contacts, manage leads, and convert le  |
 | `zoom-automation` | Automation & Integrations | Automate Zoom meeting creation, management, recordings, webinars, and participant tracking via Rube MCP (Composio). A  |
+| `zustand` | Frontend & UI | Zustand is a small state-management library for React: a store is a hook, components subscribe to slices of it with s  |
 | `zustand-store-ts` | Languages: TypeScript/JavaScript | Create Zustand stores following established patterns with proper TypeScript types and middleware. |

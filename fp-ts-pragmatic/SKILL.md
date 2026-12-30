@@ -5,6 +5,16 @@ description: "A practical, jargon-free guide to fp-ts functional programming - t
 risk: safe
 source: "https://github.com/whatiskadudoing/fp-ts-skills"
 date_added: "2026-02-27"
+version: "1.0.0"
+author: kadu
+tags:
+  - fp-ts
+  - functional-programming
+  - typescript
+  - pragmatic
+  - beginner-friendly
+  - best-practices
+source_repo: whatiskadudoing/fp-ts-skills
 ---
 
 # Pragmatic Functional Programming
