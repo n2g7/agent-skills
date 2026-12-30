@@ -113,5 +113,38 @@
       "license": "MIT",
       "skills_imported": 1
     }
+  },
+  "legacy_sources": {
+    "sickn33/agentic-awesome-skills": {
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "license": "MIT",
+      "note": "upstream snapshot base; 4,148 skills after PR #10"
+    },
+    "phuryn/pm-skills": {
+      "url": "https://github.com/phuryn/pm-skills",
+      "license": "MIT",
+      "note": "PM workflows (~103 skills)"
+    },
+    "ferdinandobons/startup-skill": {
+      "url": "https://github.com/ferdinandobons/startup-skill",
+      "license": "MIT",
+      "note": "startup-design/competitors/positioning/pitch"
+    },
+    "apple/coreai-models": {
+      "url": "https://github.com/apple/coreai-models",
+      "license": "BSD-3-Clause",
+      "note": "coreai skills"
+    },
+    "anthropics/claude-code plugin-dev": {
+      "url": "https://github.com/anthropics/claude-code/tree/main/plugins/plugin-dev",
+      "license": "MIT (per plugin README)",
+      "note": "plugin-dev toolkit skills"
+    },
+    "aicodeking/leanrea": {
+      "url": "https://github.com/aicodeking/leanrea",
+      "license": "MIT",
+      "commit": "09ba4aa0217f82cd880f855a60b877f59f39b22b",
+      "note": "leanrea skill (PR #10)"
+    }
   }
 }

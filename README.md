@@ -126,7 +126,10 @@ Use the `e2e-testing-patterns` skill to ...   # any agent
 | `_catalog/README.md` | Category overview |
 | `_catalog/skills-index.json` | Machine-readable index |
 | `_catalog/keyword-index.json` | Keyword → skill ID |
-| `_catalog/sources.json` | Directly imported source collections (repo, commit, license, count) |
+| `_catalog/sources.json` | Source collections (repo, commit, license, count) + legacy sources |
+| `_catalog/CHANGES.md` | Change ledger — every import, merge, edit and deletion after import |
+| `_catalog/license-audit.md` | License counts + non-standard/missing licenses to review |
+| `ATTRIBUTION.md` | Human-readable attribution and provenance policy |
 | `skill-recommender/SKILL.md` | Recommends skills without executing them |
 
 Regenerate after adding skills:

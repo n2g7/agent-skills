@@ -1,0 +1,29 @@
+# Change ledger
+
+Every change made after import is recorded here (newest first). Format: date — action — ids — source(s) — reason.
+
+## 2026-12-30 — provenance layer added
+- Added `ATTRIBUTION.md`, `_catalog/CHANGES.md`, `_catalog/license-audit.md`; extended `_catalog/sources.json` with legacy sources; README links.
+
+## 2026-12-30 — fuzzy dedupe D (PR #11, expanded branch)
+- **D1 merge:** `torch_geometric` (davila7/claude-code-templates) → `torch-geometric` (K-Dense-AI/scientific-agent-skills kept as body; added davila7's layers/transforms/datasets references + 3 scripts; provenance note added to `torch-geometric/SOURCE.md`).
+- **D2 merge:** `deploy` (davila7/claude-code-templates) → `railway-deploy` (TerminalSkills/skills kept; 2 notes — rootDirectory linking, `--ci` log gotcha — merged; provenance note added to `railway-deploy/SOURCE.md`).
+- **D3 delete:** `postgres-best-practices` (older v1.0 snapshot) removed in favour of `supabase-postgres-best-practices` (official supabase/agent-skills v1.3.0, MIT).
+
+## 2026-12-30 — exact dedupe (PR #11)
+Removed 8 duplicate skill folders whose `SKILL.md` was byte-identical (kept copy in brackets):
+- `docx-official` → `docx`; `pptx-official` → `pptx` (same SKILL.md; the kept copies carry hardened ooxml scripts)
+- `pdf` → `pdf-official`; `xlsx` → `xlsx-official` (folder identical)
+- root `deploy-model/` (SKILL.md + preset + capacity + customize) → `microsoft-foundry/models/deploy-model/…` (identical trees; Foundry bundle links to nested paths)
+
+## 2026-12-30 — expand import (PR #11)
+- Imported 2,532 new skills from 16 community collections (`_catalog/sources.json`). Every imported skill got a `SOURCE.md`; collisions skipped (164 cross-source + 57 within-source); skipped `vercel-labs/agent-skills` (no licence), `nexu-io/open-design` (design templates/huge repo), cloudflare bench variant.
+- Fixed `_catalog/regenerate.py` YAML block-scalar description parsing (961 skills previously had empty descriptions).
+
+## 2026-12-29 — upstream sync + imports (PR #10)
+- Synced 1,523 root + 5 nested skills from `sickn33/agentic-awesome-skills` (`main` @ `fced7db`).
+- Imported `leanrea` from `aicodeking/leanrea` @ `09ba4aa` (MIT); description extended with REA trigger wording.
+- Wired `reverse-engineer-anything` (REA, morluto/rea; came in via sync) and `leanrea` into `skill-recommender` (quick-reference row, counts).
+
+## 2026-12-30 — code-taste (PR #12, other branch)
+- Added `code-taste` skill (own work, no third-party source); `skill-recommender` row + `search.py` term splitting tweak.
