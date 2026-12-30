@@ -1,17 +1,17 @@
 {
-  "total": 6682,
+  "total": 6674,
   "categories": {
-    "General & Miscellaneous": 2344,
+    "General & Miscellaneous": 2343,
     "Automation & Integrations": 594,
     "AI & LLM": 379,
     "Backend & API": 346,
-    "DevOps & CI/CD": 332,
+    "DevOps & CI/CD": 329,
     "SEO & Marketing": 270,
-    "Productivity & Workflow": 258,
+    "Productivity & Workflow": 256,
     "Security & Pentesting": 238,
     "Database": 236,
     "Frontend & UI": 224,
-    "Azure": 177,
+    "Azure": 175,
     "Languages: Python": 135,
     "Testing & QA": 126,
     "Media & Creative": 113,
@@ -7341,18 +7341,6 @@
       "category": "Azure"
     },
     {
-      "id": "azure-kubernetes-app-deploy",
-      "name": "azure-kubernetes-app-deploy",
-      "description": "Use when deploying an existing web application or API to an already-running Azure Kubernetes Service cluster. Detects the framework, generates a Dockerfile and Kubernetes manifests, validates against AKS Deployment Safeguards, and deploys with verification. WHEN: deploy app to AKS, deploy to existing AKS cluster, containerize app for Kubernetes, generate K8s manifests for Azure, set up CI/CD for AKS, my AKS deployment is failing safeguard checks, I have a Django/Express/Spring Boot app to run on AKS. DO NOT USE FOR: creating or provisioning an AKS cluster (use azure-kubernetes), assessing migration to AKS Automatic (use azure-kubernetes-automatic-readiness), or deploying to non-AKS targets like Web Apps, Container Apps, or Functions.",
-      "category": "Azure"
-    },
-    {
-      "id": "azure-kubernetes-automatic-readiness",
-      "name": "azure-kubernetes-automatic-readiness",
-      "description": "Assess Kubernetes workloads and cluster configuration for AKS Automatic compatibility. Identifies incompatibilities, generates fixes, and guides migration from AKS Standard to AKS Automatic. WHEN: migrate to AKS Automatic, check AKS Automatic readiness, validate manifests for Automatic, assess cluster for Automatic compatibility, fix deployment for Automatic compatibility, identify AKS Automatic migration blockers, is my cluster ready for AKS Automatic.",
-      "category": "Azure"
-    },
-    {
       "id": "azure-kubernetes/azure-kubernetes-app-deploy",
       "name": "azure-kubernetes-app-deploy",
       "description": "Use when deploying an existing web application or API to an already-running Azure Kubernetes Service cluster. Detects the framework, generates a Dockerfile and Kubernetes manifests, validates against AKS Deployment Safeguards, and deploys with verification. WHEN: deploy app to AKS, deploy to existing AKS cluster, containerize app for Kubernetes, generate K8s manifests for Azure, set up CI/CD for AKS, my AKS deployment is failing safeguard checks, I have a Django/Express/Spring Boot app to run on AKS. DO NOT USE FOR: creating or provisioning an AKS cluster (use azure-kubernetes), assessing migration to AKS Automatic (use azure-kubernetes-automatic-readiness), or deploying to non-AKS targets like Web Apps, Container Apps, or Functions.",
@@ -12363,12 +12351,6 @@
       "category": "DevOps & CI/CD"
     },
     {
-      "id": "capacity",
-      "name": "capacity",
-      "description": "Discovers available Azure OpenAI model capacity across regions and projects. Analyzes quota limits, compares availability, and recommends optimal deployment locations based on capacity requirements. USE FOR: find capacity, check quota, where can I deploy, capacity discovery, best region for capacity, multi-project capacity search, quota analysis, model availability, region comparison, check TPM availability. DO NOT USE FOR: actual deployment (hand off to preset or customize after discovery), quota increase requests (direct user to Azure Portal), listing existing deployments.",
-      "category": "DevOps & CI/CD"
-    },
-    {
       "id": "caprover",
       "name": "caprover",
       "description": "Expert guidance for CapRover, the open-source PaaS that turns any Linux server into a Heroku-like platform with automatic HTTPS, one-click app deployment, and Docker-based containerization. Helps developers deploy applications, configure custom domains, and manage the CapRover cluster.",
@@ -12786,12 +12768,6 @@
       "id": "fastlane",
       "name": "fastlane",
       "description": "Automate mobile app builds, signing, and deployment with Fastlane \u2014 CI/CD for iOS and Android. Use when someone asks to \"automate App Store deployment\", \"Fastlane\", \"automate iOS build\", \"CI/CD for mobile\", \"automate Play Store upload\", \"code signing automation\", or \"mobile release pipeline\". Covers build automation, code signing, TestFlight, Play Store, screenshots, and CI.",
-      "category": "DevOps & CI/CD"
-    },
-    {
-      "id": "finetuning",
-      "name": "finetuning",
-      "description": "Fine-tune models on Microsoft Foundry using SFT (supervised), DPO (preference), or RFT (reinforcement with graders). Covers dataset preparation, training job submission, deployment, and evaluation. USE FOR: fine-tune, SFT, DPO, RFT, training data, grader, distillation, fine-tuned model, training job, large file upload, calibrate grader, deploy fine-tuned model, evaluate fine-tuned model. DO NOT USE FOR: general model deployment without fine-tuning (use deploy-model), agent creation (use agents), prompt optimization without training (use prompt-optimizer).",
       "category": "DevOps & CI/CD"
     },
     {
@@ -13644,12 +13620,6 @@
       "id": "prefect",
       "name": "prefect",
       "description": "Prefect is a Python workflow orchestration framework that turns functions into observable, retryable, schedulable data pipelines. Use when asked to \"orchestrate a Python pipeline\", \"schedule a flow with cron\", \"add retries and caching to tasks\", \"deploy a Prefect flow\", \"run a worker\" or \"alert when a flow fails\". Covers Prefect 3.x flows and tasks, cache policies, flow.serve, work pools with workers, the prefect deploy CLI, blocks, variables and failure hooks.",
-      "category": "DevOps & CI/CD"
-    },
-    {
-      "id": "preset",
-      "name": "preset",
-      "description": "Intelligently deploys Azure OpenAI models to optimal regions by analyzing capacity across all available regions. Automatically checks current region first and shows alternatives if needed. USE FOR: quick deployment, optimal region, best region, automatic region selection, fast setup, multi-region capacity check, high availability deployment, deploy to best location. DO NOT USE FOR: custom SKU selection (use customize), specific version selection (use customize), custom capacity configuration (use customize), PTU deployments (use customize).",
       "category": "DevOps & CI/CD"
     },
     {
@@ -19122,12 +19092,6 @@
       "id": "customer-support",
       "name": "customer-support",
       "description": "Elite AI-powered customer support specialist mastering conversational AI, automated ticketing, sentiment analysis, and omnichannel support experiences.",
-      "category": "General & Miscellaneous"
-    },
-    {
-      "id": "customize",
-      "name": "customize",
-      "description": "Interactive guided deployment flow for Azure OpenAI models with full customization control. Step-by-step selection of model version, SKU (GlobalStandard/Standard/ProvisionedManaged), capacity, RAI policy (content filter), and advanced options (dynamic quota, priority processing, spillover). USE FOR: custom deployment, customize model deployment, choose version, select SKU, set capacity, configure content filter, RAI policy, deployment options, detailed deployment, advanced deployment, PTU deployment, provisioned throughput. DO NOT USE FOR: quick deployment to optimal region (use preset).",
       "category": "General & Miscellaneous"
     },
     {
@@ -35889,12 +35853,6 @@
       "category": "Productivity & Workflow"
     },
     {
-      "id": "sample-skill",
-      "name": "sample-text-processor",
-      "description": "Reference BASIC-tier skill used as a fixture by skill-tester. Counts words and characters and applies basic text transformations. Use when validating skill-tester itself or when you need a minimal, known-good skill layout to copy. Not a production skill.",
-      "category": "Productivity & Workflow"
-    },
-    {
       "id": "scarcity-urgency-psychologist",
       "name": "scarcity-urgency-psychologist",
       "description": "One sentence - what this skill does and when to invoke it",
@@ -36072,12 +36030,6 @@
       "id": "skillify",
       "name": "skillify",
       "description": "Codify the most recent successful /scrape flow into a permanent browser-skill on disk. Use for: skillify, codify this scrape, save this scrape. (gstack)",
-      "category": "Productivity & Workflow"
-    },
-    {
-      "id": "slack-to-teams",
-      "name": "slack-to-teams",
-      "description": "Sub-skill of microsoft-365-agents-toolkit. Routed expert system with 100+ micro-expert files for migrating Slack bots to Teams, cross-platform bridging, and dual-platform bot development. USE FOR: migrating Slack bot to Teams, adding Teams support to Slack bot, building dual-platform bots, converting Block Kit to Adaptive Cards, identity/OAuth bridging, deploying bots to Azure or AWS, configuring AI model providers. DO NOT USE FOR: general web development, non-bot projects, standalone Teams development without Slack (use parent skill instead).",
       "category": "Productivity & Workflow"
     },
     {

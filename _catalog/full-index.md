@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-6682 skills.
+6674 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -659,8 +659,6 @@
 | `azure-keyvault-secrets-rust` | Azure | Azure Key Vault Secrets SDK for Rust. Use for storing and retrieving secrets, passwords, and API keys. Triggers: "key  |
 | `azure-keyvault-secrets-ts` | Azure | Manage secrets using Azure Key Vault Secrets SDK for JavaScript (@azure/keyvault-secrets). Use when storing and retri  |
 | `azure-kubernetes` | Azure | Plan, create, and configure production-ready Azure Kubernetes Service (AKS) clusters. Covers Day-0 checklist, SKU sel  |
-| `azure-kubernetes-app-deploy` | Azure | Use when deploying an existing web application or API to an already-running Azure Kubernetes Service cluster. Detects  |
-| `azure-kubernetes-automatic-readiness` | Azure | Assess Kubernetes workloads and cluster configuration for AKS Automatic compatibility. Identifies incompatibilities,   |
 | `azure-kubernetes/azure-kubernetes-app-deploy` | Azure | Use when deploying an existing web application or API to an already-running Azure Kubernetes Service cluster. Detects  |
 | `azure-kubernetes/azure-kubernetes-automatic-readiness` | Azure | Assess Kubernetes workloads and cluster configuration for AKS Automatic compatibility. Identifies incompatibilities,   |
 | `azure-kusto` | Azure | Query and analyze data in Azure Data Explorer (Kusto/ADX) using KQL for log analytics, telemetry, and time series ana  |
@@ -1130,7 +1128,6 @@
 | `canvas-design` | General & Miscellaneous | These are instructions for creating design philosophies - aesthetic movements that are then EXPRESSED VISUALLY. Outpu  |
 | `capa-officer` | General & Miscellaneous | Use for CAPA work in a medical device QMS: root cause analysis (5-Why, fishbone), corrective action plans, effectiven  |
 | `capacitor` | DevOps & CI/CD | Capacitor is a runtime that packages a web app as a native iOS and Android app and exposes native device APIs to Java  |
-| `capacity` | DevOps & CI/CD | Discovers available Azure OpenAI model capacity across regions and projects. Analyzes quota limits, compares availabi  |
 | `capacity-planner` | General & Miscellaneous | Size an ops or support team and plan headcount: Erlang C queue models, utilization risk, hiring order. Use whenever t  |
 | `capacity-workload-planner` | Productivity & Workflow | Weekly capacity and workload register: available and allocated hours, utilisation percentage, over-allocation check a  |
 | `caprover` | DevOps & CI/CD | Expert guidance for CapRover, the open-source PaaS that turns any Linux server into a Heroku-like platform with autom  |
@@ -1672,7 +1669,6 @@
 | `customer-research` | General & Miscellaneous | When the user wants to conduct, analyze, or synthesize customer research. |
 | `customer-success-manager` | General & Miscellaneous | Use when reviewing customer accounts for health, churn risk or expansion. Scores health with health_score_calculator.  |
 | `customer-support` | General & Miscellaneous | Elite AI-powered customer support specialist mastering conversational AI, automated ticketing, sentiment analysis, an  |
-| `customize` | General & Miscellaneous | Interactive guided deployment flow for Azure OpenAI models with full customization control. Step-by-step selection of  |
 | `customs-trade-compliance` | Legal & Compliance | Codified expertise for customs documentation, tariff classification, duty optimisation, restricted party screening, a  |
 | `cutline-drops` | Automation & Integrations | Check public short-video metrics, flag unusual engagement and estimate clipping payouts with Cutline MCP. Paid x402 v  |
 | `cv-builder` | General & Miscellaneous | Generate professional CVs and resumes from structured YAML data using rendercv. Use when a user asks to create a CV,   |
@@ -2417,7 +2413,6 @@
 | `fine-tuning-peft` | General & Miscellaneous | Parameter-efficient fine-tuning for LLMs using LoRA, QLoRA, and 25+ methods. Use when fine-tuning large models (7B-70  |
 | `fine-tuning-unsloth` | General & Miscellaneous | Expert guidance for fast fine-tuning with Unsloth - 2-5x faster training, 50-80% less memory, LoRA/QLoRA optimization |
 | `finetune-llm` | AI & LLM | Fine-tune or post-train an LLM against measured VRAM budgets: probe the GPU, pick the engine, hash the data, smoke te  |
-| `finetuning` | DevOps & CI/CD | Fine-tune models on Microsoft Foundry using SFT (supervised), DPO (preference), or RFT (reinforcement with graders).   |
 | `finishing-a-development-branch` | General & Miscellaneous | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides comple  |
 | `finite-batch-job` | General & Miscellaneous | Turn a long list of identical items into a scheduled job that processes a quota per run, logs each run and switches i  |
 | `firebase` | Google Cloud | Firebase gives you a complete backend in minutes - auth, database, |
@@ -4688,7 +4683,6 @@
 | `premium-web-design` | SEO & Marketing | Create premium, Awwwards-quality website designs as React (.jsx) components that look like they were built by a top-t  |
 | `presentation-deck` | General & Miscellaneous | Build an evidence-linked slide register after context-first intake. Use when an SME needs a presentation deck, speake  |
 | `presentation-video` | Media & Creative | Use for presentation video requests such as “make an animated presentation”, “turn a pitch deck into a video”. |
-| `preset` | DevOps & CI/CD | Intelligently deploys Azure OpenAI models to optimal regions by analyzing capacity across all available regions. Auto  |
 | `pressplot` | Automation & Integrations | Create deterministic SVG charts and multi-chart HTML reports (17 chart types x 9 themes) with the zero-dependency Pre  |
 | `prettier` | Languages: TypeScript/JavaScript | Prettier is an opinionated code formatter that enforces a consistent style across your entire codebase. Unlike linter  |
 | `price-psychology-strategist` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
@@ -5269,7 +5263,6 @@
 | `salesforce-development` | General & Miscellaneous | Expert patterns for Salesforce platform development including |
 | `sam-altman` | General & Miscellaneous | Agente que simula Sam Altman — CEO da OpenAI, ex-presidente da Y Combinator, arquiteto da era AGI. |
 | `same-idea-both-platforms` | General & Miscellaneous | Write one idea as a Twitter post and a LinkedIn post that read as written separately, not pasted twice. Use when some  |
-| `sample-skill` | Productivity & Workflow | Reference BASIC-tier skill used as a fixture by skill-tester. Counts words and characters and applies basic text tran  |
 | `sandbase-mcp` | Automation & Integrations | Discover, inspect, and invoke 2,000+ AI models and APIs through SandBase's local MCP bridge with explicit schema and   |
 | `sandbox-migrate-to-next` | Cloudflare | Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). Use sa  |
 | `sandbox-next` | Cloudflare | Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-migrate-to-next   |
@@ -5585,7 +5578,6 @@
 | `slack-automation` | Automation & Integrations | Automate Slack workspace operations including messaging, search, channel management, and reaction workflows through C  |
 | `slack-bot-builder` | Languages: Python | Build Slack apps using the Bolt framework across Python, |
 | `slack-gif-creator` | General & Miscellaneous | A toolkit providing utilities and knowledge for creating animated GIFs optimized for Slack. |
-| `slack-to-teams` | Productivity & Workflow | Sub-skill of microsoft-365-agents-toolkit. Routed expert system with 100+ micro-expert files for migrating Slack bots  |
 | `sleep-analyzer` | General & Miscellaneous | 分析睡眠数据、识别睡眠模式、评估睡眠质量，并提供个性化睡眠改善建议。支持与其他健康数据的关联分析。 |
 | `slidemuse` | General & Miscellaneous | Turn PDFs, papers, or reports into visually unified image-based PPT decks, with optional editable PPTX restoration. U  |
 | `slideops` | General & Miscellaneous | Turn a repository into a cited HTML slide deck and detect the day it drifts from the code. Citations record file, lin  |
