@@ -1,11 +1,11 @@
 {
-  "total": 6684,
+  "total": 6683,
   "categories": {
     "General & Miscellaneous": 2344,
     "Automation & Integrations": 594,
     "AI & LLM": 379,
     "Backend & API": 346,
-    "DevOps & CI/CD": 333,
+    "DevOps & CI/CD": 332,
     "SEO & Marketing": 270,
     "Productivity & Workflow": 258,
     "Security & Pentesting": 238,
@@ -12576,12 +12576,6 @@
       "id": "deno-deploy",
       "name": "deno-deploy",
       "description": "Deno Deploy is a serverless platform that runs JavaScript and TypeScript apps on Deno, with integrated builds, Deno KV databases, cron jobs and preview URLs. Use when deploying a Deno, Node or framework app to console.deno.com, using the `deno deploy` command, setting environment variables per context, attaching Deno KV, or migrating off Deploy Classic and `deployctl`.",
-      "category": "DevOps & CI/CD"
-    },
-    {
-      "id": "deploy",
-      "name": "railway-deploy",
-      "description": "Deploy code to Railway using \"railway up\". Use when user wants to push code, says \"railway up\", \"deploy\", \"ship\", or \"push\". For initial setup or creating services, use railway-new skill. For Docker images, use railway-environment skill.",
       "category": "DevOps & CI/CD"
     },
     {

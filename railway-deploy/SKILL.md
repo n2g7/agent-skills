@@ -53,7 +53,9 @@ railway link                     # or link an existing project
 railway login --browserless      # device-code sign-in on SSH or headless machines
 ```
 
-Confirm project, service and environment with `railway status`. For CI, skip login and export a token (create it in the dashboard, store it as a CI secret):
+Confirm project, service and environment with `railway status`. Railway CLI walks up the directory tree to find a linked project, so a subdirectory of a linked project needs no relink; for subdirectory deploys set `rootDirectory` in the service settings instead, then run `railway up`.
+
+For CI, skip login and export a token (create it in the dashboard, store it as a CI secret):
 
 ```bash
 RAILWAY_TOKEN="$RAILWAY_TOKEN" railway up --ci --service orders-api   # project token: deploys
@@ -75,6 +77,8 @@ railway deployment list --limit 5  # IDs and statuses of recent deployments
 ```
 
 `railway deploy` is not the code-deploy command: it provisions a template (`railway deploy --template postgres`).
+
+After `railway up --ci`, the build logs already streamed to the terminal — do not rerun `railway logs --build`; use `railway logs -n <lines>` if you need more context.
 
 ### Task C: Services & Resources
 

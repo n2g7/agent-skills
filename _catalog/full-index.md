@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-6684 skills.
+6683 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -1818,7 +1818,6 @@
 | `dependency-scanning` | General & Miscellaneous | Scan package dependencies for known vulnerabilities using Snyk, Dependabot, |
 | `dependency-updater` | Security & Pentesting | Audit project dependencies for outdated packages, security vulnerabilities, and breaking changes. Use when someone as  |
 | `dependency-upgrade` | General & Miscellaneous | Master major dependency version upgrades, compatibility analysis, staged upgrade strategies, and comprehensive testin  |
-| `deploy` | DevOps & CI/CD | Deploy code to Railway using "railway up". Use when user wants to push code, says "railway up", "deploy", "ship", or   |
 | `deploy-to-vercel` | DevOps & CI/CD | Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"d  |
 | `deployment` | Productivity & Workflow | Manage Railway deployments - view logs, redeploy, restart, or remove deployments. Use for deployment lifecycle (remov  |
 | `deployment-engineer` | DevOps & CI/CD | Expert deployment engineer specializing in modern CI/CD pipelines, GitOps workflows, and advanced deployment automation. |

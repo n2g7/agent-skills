@@ -1,6 +1,6 @@
 # Skills Catalog Overview
 
-**Total skills:** 6684  
+**Total skills:** 6683  
 **Location:** repo root, `~/.agents/skills/`, or `.agents/skills/` submodule
 
 ## How to use this catalog
@@ -22,7 +22,7 @@ Refresh: `python3 _catalog/regenerate.py`
 | Automation & Integrations | 594 | `3dstudio-ai-render`, `a4a`, `academy-guide` |
 | AI & LLM | 379 | `a2a-protocol`, `aas-compose-stack`, `adhx` |
 | Backend & API | 346 | `2slides-ppt-generator`, `ably`, `adaptyv` |
-| DevOps & CI/CD | 333 | `3proxy`, `3x-ui`, `act` |
+| DevOps & CI/CD | 332 | `3proxy`, `3x-ui`, `act` |
 | SEO & Marketing | 270 | `ai-content-detection`, `ai-content-monetization`, `ai-decision-authority` |
 | Productivity & Workflow | 258 | `10-andruia-skill-smith`, `abc-xyz-segmentation`, `accounting-audit-system-builder` |
 | Security & Pentesting | 238 | `007`, `access-lifecycle`, `active-directory-attacks` |
