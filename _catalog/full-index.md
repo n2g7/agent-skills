@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-6693 skills.
+6685 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -1819,10 +1819,6 @@
 | `dependency-updater` | Security & Pentesting | Audit project dependencies for outdated packages, security vulnerabilities, and breaking changes. Use when someone as  |
 | `dependency-upgrade` | General & Miscellaneous | Master major dependency version upgrades, compatibility analysis, staged upgrade strategies, and comprehensive testin  |
 | `deploy` | DevOps & CI/CD | Deploy code to Railway using "railway up". Use when user wants to push code, says "railway up", "deploy", "ship", or   |
-| `deploy-model` | DevOps & CI/CD | Unified Azure OpenAI model deployment skill with intelligent intent-based routing. Handles quick preset deployments,   |
-| `deploy-model/capacity` | DevOps & CI/CD | Discovers available Azure OpenAI model capacity across regions and projects. Analyzes quota limits, compares availabi  |
-| `deploy-model/customize` | DevOps & CI/CD | Interactive guided deployment flow for Azure OpenAI models with full customization control. Step-by-step selection of  |
-| `deploy-model/preset` | DevOps & CI/CD | Intelligently deploys Azure OpenAI models to optimal regions by analyzing capacity across all available regions. Auto  |
 | `deploy-to-vercel` | DevOps & CI/CD | Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"d  |
 | `deployment` | Productivity & Workflow | Manage Railway deployments - view logs, redeploy, restart, or remove deployments. Use for deployment lifecycle (remov  |
 | `deployment-engineer` | DevOps & CI/CD | Expert deployment engineer specializing in modern CI/CD pipelines, GitOps workflows, and advanced deployment automation. |
@@ -2042,7 +2038,6 @@
 | `docusaurus` | Backend & API | Build documentation websites with Docusaurus. Use when a user asks to create a documentation site, build a developer   |
 | `docusign-automation` | Automation & Integrations | Automate DocuSign tasks via Rube MCP (Composio): templates, envelopes, signatures, document management. Always search  |
 | `docx` | General & Miscellaneous | A user may ask you to create, edit, or analyze the contents of a .docx file. A .docx file is essentially a ZIP archiv  |
-| `docx-official` | General & Miscellaneous | A user may ask you to create, edit, or analyze the contents of a .docx file. A .docx file is essentially a ZIP archiv  |
 | `doi-bibtex-retraction-audit` | General & Miscellaneous | Verify academic DOIs, detect retracted papers, and audit BibTeX, LaTeX, Markdown, or Quarto citations against live Cr  |
 | `dokku` | DevOps & CI/CD | Dokku is an open-source, single-server platform-as-a-service: it builds an app from a git push (buildpacks or a Docke  |
 | `dokploy` | DevOps & CI/CD | Dokploy is an open-source, self-hosted platform (an alternative to Heroku, Vercel and Netlify) that deploys applicati  |
@@ -4462,7 +4457,6 @@
 | `pci-compliance` | Security & Pentesting | Master PCI DSS (Payment Card Industry Data Security Standard) compliance for secure payment processing and handling o  |
 | `pci-dss-compliance` | Security & Pentesting | Implement PCI DSS requirements for payment card data. Configure cardholder |
 | `pdb-database` | Database | Access RCSB PDB for 3D protein/nucleic acid structures. Search by text/sequence/structure, download coordinates (PDB/  |
-| `pdf` | Languages: Python | This guide covers essential PDF processing operations using Python libraries and command-line tools. For advanced fea  |
 | `pdf-analyzer` | General & Miscellaneous | Extract text, tables, metadata, and structured data from PDF files. Use when a user asks to read a PDF, parse a PDF,   |
 | `pdf-anthropic` | Productivity & Workflow | Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables  |
 | `pdf-conversion-router` | AI & LLM | Use when converting a PDF into another format such as Markdown, HTML, text, JSON, DOCX, or structured notes and the a  |
@@ -4674,7 +4668,6 @@
 | `ppt-master` | AI & LLM | PPT Master turns a PDF, Word file, web page or pasted text into a natively editable PowerPoint (.pptx) deck, with rea  |
 | `pptx` | General & Miscellaneous | A user may ask you to create, edit, or analyze the contents of a .pptx file. A .pptx file is essentially a ZIP archiv  |
 | `pptx-deck-creation` | Productivity & Workflow | Create editable, production-ready PPTX decks with narrative planning, explicit layout specs, asset guidance, and qual  |
-| `pptx-official` | General & Miscellaneous | A user may ask you to create, edit, or analyze the contents of a .pptx file. A .pptx file is essentially a ZIP archiv  |
 | `pptx-posters` | Security & Pentesting | Creates and audits editable scientific posters in macro-free PowerPoint (.pptx) from author-approved local content an  |
 | `pqc-radar` | DevOps & CI/CD | Audit live Post-Quantum TLS 1.3 (5 NIST ML-KEM & CNSA 2.0 groups via RFC 8446 HRR), SSH :22 KEXINIT, cert expiry, and  |
 | `pr` | General & Miscellaneous | Use when writing a PR body. |
@@ -6628,7 +6621,6 @@
 | `xdg-mime-default-handler-resolution-testing` | General & Miscellaneous | Reproduce a saved MIME default from ordered mimeapps lists and independently established installed and associated des  |
 | `xero-accounting` | Backend & API | Integrate with the Xero accounting API to sync invoices, expenses, bank transactions, and contacts — and generate fin  |
 | `xiaohongshu-content-strategist` | SEO & Marketing | Create viral Xiaohongshu (小红书) content with platform-native strategy, save-rate optimization, trending formats, and s  |
-| `xlsx` | General & Miscellaneous | Unless otherwise stated by the user or existing template |
 | `xlsx-formula-cache-verification` | General & Miscellaneous | Verify the cached results of XLSX formulas for readers that do not recalculate. Use when exported spreadsheets show s  |
 | `xlsx-official` | General & Miscellaneous | Unless otherwise stated by the user or existing template |
 | `xml-sitemap-visualizer` | General & Miscellaneous | XML Sitemap Visualizer. Use when working with XML sitemap or sitemap index. |

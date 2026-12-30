@@ -37,15 +37,6 @@
       "path": "azure-kubernetes/azure-kubernetes-automatic-readiness"
     },
     {
-      "path": "deploy-model/capacity"
-    },
-    {
-      "path": "deploy-model/customize"
-    },
-    {
-      "path": "deploy-model/preset"
-    },
-    {
       "path": "design-it/3d-ui"
     },
     {

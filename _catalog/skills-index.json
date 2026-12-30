@@ -1,18 +1,18 @@
 {
-  "total": 6693,
+  "total": 6685,
   "categories": {
-    "General & Miscellaneous": 2348,
+    "General & Miscellaneous": 2345,
     "Automation & Integrations": 594,
     "AI & LLM": 379,
     "Backend & API": 346,
-    "DevOps & CI/CD": 337,
+    "DevOps & CI/CD": 333,
     "SEO & Marketing": 270,
     "Productivity & Workflow": 258,
     "Security & Pentesting": 238,
     "Database": 237,
     "Frontend & UI": 224,
     "Azure": 177,
-    "Languages: Python": 136,
+    "Languages: Python": 135,
     "Testing & QA": 126,
     "Media & Creative": 113,
     "Product Management": 103,
@@ -12585,30 +12585,6 @@
       "category": "DevOps & CI/CD"
     },
     {
-      "id": "deploy-model",
-      "name": "deploy-model",
-      "description": "Unified Azure OpenAI model deployment skill with intelligent intent-based routing. Handles quick preset deployments, fully customized deployments (version/SKU/capacity/RAI policy), and capacity discovery across regions and projects. USE FOR: deploy model, deploy gpt, create deployment, model deployment, deploy openai model, set up model, provision model, find capacity, check model availability, where can I deploy, best region for model, capacity analysis. DO NOT USE FOR: listing existing deployments (use foundry_models_deployments_list MCP tool), deleting deployments, agent creation (use agent/create), project creation (use project/create).",
-      "category": "DevOps & CI/CD"
-    },
-    {
-      "id": "deploy-model/capacity",
-      "name": "capacity",
-      "description": "Discovers available Azure OpenAI model capacity across regions and projects. Analyzes quota limits, compares availability, and recommends optimal deployment locations based on capacity requirements. USE FOR: find capacity, check quota, where can I deploy, capacity discovery, best region for capacity, multi-project capacity search, quota analysis, model availability, region comparison, check TPM availability. DO NOT USE FOR: actual deployment (hand off to preset or customize after discovery), quota increase requests (direct user to Azure Portal), listing existing deployments.",
-      "category": "DevOps & CI/CD"
-    },
-    {
-      "id": "deploy-model/customize",
-      "name": "customize",
-      "description": "Interactive guided deployment flow for Azure OpenAI models with full customization control. Step-by-step selection of model version, SKU (GlobalStandard/Standard/ProvisionedManaged), capacity, RAI policy (content filter), and advanced options (dynamic quota, priority processing, spillover). USE FOR: custom deployment, customize model deployment, choose version, select SKU, set capacity, configure content filter, RAI policy, deployment options, detailed deployment, advanced deployment, PTU deployment, provisioned throughput. DO NOT USE FOR: quick deployment to optimal region (use preset).",
-      "category": "DevOps & CI/CD"
-    },
-    {
-      "id": "deploy-model/preset",
-      "name": "preset",
-      "description": "Intelligently deploys Azure OpenAI models to optimal regions by analyzing capacity across all available regions. Automatically checks current region first and shows alternatives if needed. USE FOR: quick deployment, optimal region, best region, automatic region selection, fast setup, multi-region capacity check, high availability deployment, deploy to best location. DO NOT USE FOR: custom SKU selection (use customize), specific version selection (use customize), custom capacity configuration (use customize), PTU deployments (use customize).",
-      "category": "DevOps & CI/CD"
-    },
-    {
       "id": "deploy-to-vercel",
       "name": "deploy-to-vercel",
       "description": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \\\"deploy my app\\\", \\\"deploy and give me the link\\\", \\\"push this live\\\", or \\\"create a preview deployment\\\".",
@@ -20229,12 +20205,6 @@
       "category": "General & Miscellaneous"
     },
     {
-      "id": "docx-official",
-      "name": "docx-official",
-      "description": "A user may ask you to create, edit, or analyze the contents of a .docx file. A .docx file is essentially a ZIP archive containing XML files and other resources that you can read or edit. You have different tools and workflows available for different tasks.",
-      "category": "General & Miscellaneous"
-    },
-    {
       "id": "doi-bibtex-retraction-audit",
       "name": "doi-bibtex-retraction-audit",
       "description": "Verify academic DOIs, detect retracted papers, and audit BibTeX, LaTeX, Markdown, or Quarto citations against live Crossref and OpenAlex registries.",
@@ -25827,12 +25797,6 @@
       "category": "General & Miscellaneous"
     },
     {
-      "id": "pptx-official",
-      "name": "pptx-official",
-      "description": "A user may ask you to create, edit, or analyze the contents of a .pptx file. A .pptx file is essentially a ZIP archive containing XML files and other resources that you can read or edit. You have different tools and workflows available for different tasks.",
-      "category": "General & Miscellaneous"
-    },
-    {
       "id": "pr",
       "name": "pr",
       "description": "Use when writing a PR body.",
@@ -29721,12 +29685,6 @@
       "category": "General & Miscellaneous"
     },
     {
-      "id": "xlsx",
-      "name": "xlsx-official",
-      "description": "Unless otherwise stated by the user or existing template",
-      "category": "General & Miscellaneous"
-    },
-    {
       "id": "xlsx-formula-cache-verification",
       "name": "xlsx-formula-cache-verification",
       "description": "Verify the cached results of XLSX formulas for readers that do not recalculate. Use when exported spreadsheets show stale values, zeros, or blanks.",
@@ -31158,12 +31116,6 @@
       "id": "papers-skill",
       "name": "papers-skill",
       "description": "Skill for academic research workflows: search Semantic Scholar (200M+ papers), inspect citations, download arXiv PDFs, and extract PDF text. Bundles a self-contained Python CLI.",
-      "category": "Languages: Python"
-    },
-    {
-      "id": "pdf",
-      "name": "pdf-official",
-      "description": "This guide covers essential PDF processing operations using Python libraries and command-line tools. For advanced features, JavaScript libraries, and detailed examples, see reference.md. If you need to fill out a PDF form, read forms.md and follow its instructions.",
       "category": "Languages: Python"
     },
     {
