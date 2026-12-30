@@ -27,7 +27,7 @@ def parse_frontmatter(content):
             in_desc = False
         elif line.startswith("description:"):
             val = line.split(":", 1)[1].strip()
-            if val in (">", "|"):
+            if val in (">", "|", ">-", "|-", ">+", "|+"):
                 in_desc, desc_lines = True, []
             elif val:
                 desc, in_desc = val.strip('"').strip("'"), False

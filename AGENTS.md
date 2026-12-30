@@ -1,6 +1,6 @@
 # Agent instructions for this skills library
 
-Agent-neutral library of 4,100+ skills in the standard [Agent Skills](https://agentskills.io/specification) format (`<skill-id>/SKILL.md`). Works with Cursor, Antigravity (agy), Claude Code, Codex and any agent that reads `SKILL.md`.
+Agent-neutral library of 6,600+ skills in the standard [Agent Skills](https://agentskills.io/specification) format (`<skill-id>/SKILL.md`). Works with Cursor, Antigravity (agy), Claude Code, Codex and any agent that reads `SKILL.md`.
 
 ## On-demand loading only
 

@@ -1,0 +1,117 @@
+{
+  "imported_at": "2026-12-30",
+  "sources": {
+    "mattpocock/skills": {
+      "url": "https://github.com/mattpocock/skills",
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "date": "2026-12-30",
+      "license": "MIT",
+      "skills_imported": 22
+    },
+    "anthropics/skills": {
+      "url": "https://github.com/anthropics/skills",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "date": "2026-12-30",
+      "license": "See LICENSE.txt in each skill",
+      "skills_imported": 2
+    },
+    "garrytan/gstack": {
+      "url": "https://github.com/garrytan/gstack",
+      "commit": "31a43f67d7315a49919bb3896ba84ff6ba866775",
+      "date": "2026-12-30",
+      "license": "MIT",
+      "skills_imported": 62
+    },
+    "coreyhaines31/marketingskills": {
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "date": "2026-12-30",
+      "license": "MIT",
+      "skills_imported": 25
+    },
+    "K-Dense-AI/scientific-agent-skills": {
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+      "date": "2026-12-30",
+      "license": "MIT",
+      "skills_imported": 161
+    },
+    "tech-leads-club/agent-skills": {
+      "url": "https://github.com/tech-leads-club/agent-skills",
+      "commit": "5f4930b79f6b9f2e7df76d4dc21376a88e95b5e0",
+      "date": "2026-12-30",
+      "license": "MIT",
+      "skills_imported": 90
+    },
+    "microsoft/skills": {
+      "url": "https://github.com/microsoft/skills",
+      "commit": "a50fc3f32c922763fef923d8ce4623fd5badbf73",
+      "date": "2026-12-30",
+      "license": "MIT",
+      "skills_imported": 73
+    },
+    "alirezarezvani/claude-skills": {
+      "url": "https://github.com/alirezarezvani/claude-skills",
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "date": "2026-12-30",
+      "license": "MIT",
+      "skills_imported": 345
+    },
+    "TerminalSkills/skills": {
+      "url": "https://github.com/TerminalSkills/skills",
+      "commit": "7e76370418c652bea0e656b351cdc1644b446fee",
+      "date": "2026-12-30",
+      "license": "Apache-2.0",
+      "skills_imported": 1021
+    },
+    "davila7/claude-code-templates": {
+      "url": "https://github.com/davila7/claude-code-templates",
+      "commit": "eddb3e287e83e2bf26e9675e9cc7d918b1475003",
+      "date": "2026-12-30",
+      "license": "MIT",
+      "skills_imported": 366
+    },
+    "affaan-m/ECC": {
+      "url": "https://github.com/affaan-m/ECC",
+      "commit": "b5aa19e15c8fd370319ea22f8d1104d42aa0af34",
+      "date": "2026-12-30",
+      "license": "MIT",
+      "skills_imported": 295
+    },
+    "anthropics/claude-plugins-official": {
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "commit": "c9308d8f85c0dd11919e9c9620743e5246980241",
+      "date": "2026-12-30",
+      "license": "Apache-2.0",
+      "skills_imported": 44
+    },
+    "huggingface/skills": {
+      "url": "https://github.com/huggingface/skills",
+      "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
+      "date": "2026-12-30",
+      "license": "Apache-2.0",
+      "skills_imported": 11
+    },
+    "expo/skills": {
+      "url": "https://github.com/expo/skills",
+      "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+      "date": "2026-12-30",
+      "license": "MIT",
+      "skills_imported": 13
+    },
+    "addyosmani/agent-skills": {
+      "url": "https://github.com/addyosmani/agent-skills",
+      "commit": "0930287affe0b676917c4d23d3d20ea160c3a2a5",
+      "date": "2026-12-30",
+      "license": "MIT",
+      "skills_imported": 1
+    },
+    "obra/superpowers": {
+      "url": "https://github.com/obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "date": "2026-12-30",
+      "license": "MIT",
+      "skills_imported": 1
+    }
+  }
+}

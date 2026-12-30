@@ -31,6 +31,21 @@
       "path": "app-builder/templates"
     },
     {
+      "path": "azure-kubernetes/azure-kubernetes-app-deploy"
+    },
+    {
+      "path": "azure-kubernetes/azure-kubernetes-automatic-readiness"
+    },
+    {
+      "path": "deploy-model/capacity"
+    },
+    {
+      "path": "deploy-model/customize"
+    },
+    {
+      "path": "deploy-model/preset"
+    },
+    {
       "path": "design-it/3d-ui"
     },
     {
@@ -217,6 +232,9 @@
       "path": "libreoffice"
     },
     {
+      "path": "microsoft-foundry/finetuning"
+    },
+    {
       "path": "monopoly/patterns"
     },
     {
@@ -290,6 +308,9 @@
     },
     {
       "path": "super-code/typescript"
+    },
+    {
+      "path": "teams-app-developer/slack-to-teams"
     }
   ]
 }

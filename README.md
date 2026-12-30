@@ -1,12 +1,12 @@
 # Agent Skills: an agent-neutral skills library
 
-My curated, **agent-neutral**, **recommendation-enhanced** snapshot of the [Antigravity Awesome Skills](https://github.com/sickn33/antigravity-awesome-skills) library, plus my own additions. Every skill is a standard [Agent Skills](https://agentskills.io/specification) `SKILL.md` folder, so the same library works in Cursor, Antigravity CLI (agy), Claude Code, Codex and other agents.
+My curated, **agent-neutral**, **recommendation-enhanced** snapshot of the [Antigravity Awesome Skills](https://github.com/sickn33/antigravity-awesome-skills) library plus direct imports from other community skill collections, plus my own additions. Every skill is a standard [Agent Skills](https://agentskills.io/specification) `SKILL.md` folder, so the same library works in Cursor, Antigravity CLI (agy), Claude Code, Codex and other agents.
 
 **Huge thanks** to [sickn33](https://github.com/sickn33) and everyone behind Antigravity Awesome Skills — this repo would not exist without that project. I sync from upstream periodically and add my own catalog, recommender, and per-agent wiring on top.
 
 | | |
 |---|---|
-| **Skills** | 4,100+ `SKILL.md` playbooks (4,000+ at the root, ~100 nested) |
+| **Skills** | 6,600+ `SKILL.md` playbooks (6,500+ at the root, ~100 nested) |
 | **Upstream** | [antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills) (MIT) |
 | **License** | [MIT](LICENSE) (includes upstream attribution) |
 | **On-demand loading** | Every skill except `skill-recommender` uses `disable-model-invocation: true`: listed as a slash command, loaded only when you invoke it |
@@ -15,7 +15,7 @@ My curated, **agent-neutral**, **recommendation-enhanced** snapshot of the [Anti
 
 - **Any agent:** plain `SKILL.md` folders. Agent-specific wiring lives in `adapters/` and `.agents/`.
 - **Submodule-friendly:** drop into any project at `.agents/skills/`.
-- **Find skills without loading 2,600 files:** `skill-recommender` + `_catalog/` index search by keyword/category.
+- **Find skills without loading 6,600 files:** `skill-recommender` + `_catalog/` index search by keyword/category.
 - **Lazy by design:** skills show up as slash commands but stay out of context until you call one.
 
 See [AGENTS.md](AGENTS.md) for agent behavior in this repo.
@@ -126,6 +126,7 @@ Use the `e2e-testing-patterns` skill to ...   # any agent
 | `_catalog/README.md` | Category overview |
 | `_catalog/skills-index.json` | Machine-readable index |
 | `_catalog/keyword-index.json` | Keyword → skill ID |
+| `_catalog/sources.json` | Directly imported source collections (repo, commit, license, count) |
 | `skill-recommender/SKILL.md` | Recommends skills without executing them |
 
 Regenerate after adding skills:
@@ -161,6 +162,23 @@ Reports land in `_security/skillspector/` (`static-summary.md`, `high-critical.t
 - **[Anthropic plugin-dev](https://github.com/anthropics/claude-code/tree/main/plugins/plugin-dev)** — Claude Code plugin toolkit (`agent-development`, `command-development`, `hook-development`, `mcp-integration`, `plugin-settings`, `plugin-structure`, `skill-development`, `create-plugin`, `plugin-validator`, `skill-reviewer`, `plugin-dev-agent-creator`). Plugin README claims MIT; see `SOURCE.md` in each skill folder.
 - **[PM Skills Marketplace](https://github.com/phuryn/pm-skills)** — Pawel Huryn's product-management workflows (MIT). Imported as on-demand skills with `source_repo: phuryn/pm-skills`. Folder clashes are prefixed `pm-` (`pm-competitor-analysis`, `pm-marketing-ideas`, `pm-pricing-strategy`, `pm-pricing`). See `SOURCE.md` in each imported folder.
 - **[Startup Skill](https://github.com/ferdinandobons/startup-skill)** — Ferdinando Bons's startup workflows (MIT): `startup-design`, `startup-competitors`, `startup-positioning`, `startup-pitch`. Imported as on-demand skills with `source_repo: ferdinandobons/startup-skill`. See `SOURCE.md` in each imported folder.
+Directly imported collections (see `SOURCE.md` in each imported folder; `source_repo` in frontmatter; counts are the new skills from the Dec 2026 import):
+- **[mattpocock/skills](https://github.com/mattpocock/skills)** — Matt Pocock's engineering, planning and productivity skills (MIT); 22 skills imported.
+- **[anthropics/skills](https://github.com/anthropics/skills)** — Anthropic's official Agent Skills examples (per-skill LICENSE.txt); 2 skills imported.
+- **[garrytan/gstack](https://github.com/garrytan/gstack)** — Garry Tan's gstack review/QA/planning skills (MIT); 62 skills imported.
+- **[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)** — Corey Haines's marketing skills (MIT); 25 skills imported.
+- **[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** — K-Dense's scientific research skills (MIT); 161 skills imported.
+- **[tech-leads-club/agent-skills](https://github.com/tech-leads-club/agent-skills)** — Tech Leads Club validated skill registry (MIT); 90 skills imported.
+- **[microsoft/skills](https://github.com/microsoft/skills)** — Microsoft SDK/AKS/Azure skills (MIT); 73 skills imported.
+- **[alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)** — Alireza Rezvani's 410+ Claude Code skills (MIT); 345 skills imported.
+- **[TerminalSkills/skills](https://github.com/TerminalSkills/skills)** — TerminalSkills open agent skill library (Apache-2.0); 1,021 skills imported.
+- **[davila7/claude-code-templates](https://github.com/davila7/claude-code-templates)** — davila7's claude-code-templates skill registry (MIT); 366 skills imported.
+- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** — Affaan Mustafa's ECC skills library (MIT); 295 skills imported.
+- **[anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)** — Anthropic official Claude Code plugins (Apache-2.0); 44 skills imported.
+- **[huggingface/skills](https://github.com/huggingface/skills)** — Hugging Face skills (Apache-2.0); 11 skills imported.
+- **[expo/skills](https://github.com/expo/skills)** — Expo's official agent skills (MIT); 13 skills imported.
+- **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** — Addy Osmani's engineering skills (MIT); 1 skills imported.
+- **[obra/superpowers](https://github.com/obra/superpowers)** — obra's superpowers skills framework (MIT); 1 skills imported.
 - **This repo** — snapshot + `_catalog/`, `skill-recommender`, lazy-load enforcement, per-agent adapters (Cursor, Antigravity).
 
 Thank you to the Antigravity community for building and maintaining an incredible open skill library.
