@@ -1,7 +1,7 @@
 {
-  "total": 6685,
+  "total": 6684,
   "categories": {
-    "General & Miscellaneous": 2345,
+    "General & Miscellaneous": 2344,
     "Automation & Integrations": 594,
     "AI & LLM": 379,
     "Backend & API": 346,
@@ -10703,7 +10703,7 @@
     {
       "id": "torch-geometric",
       "name": "torch-geometric",
-      "description": "Supports PyTorch Geometric (PyG) graph neural networks \u2014 node/link/graph classification, message passing (GCN, GAT, GraphSAGE, GIN), heterogeneous graphs, neighbor sampling, and custom datasets. Use when working with torch_geometric, not for general NetworkX analytics or non-graph PyTorch models.",
+      "description": "Supports PyTorch Geometric (PyG) graph neural networks \u2014 node/link/graph classification, message passing (GCN, GAT, GraphSAGE, GIN), heterogeneous graphs, neighbor sampling, custom datasets, and molecular property prediction / geometric deep learning. Use when working with torch_geometric or torch-geometric, not for general NetworkX analytics or non-graph PyTorch models.",
       "category": "Data & Analytics"
     },
     {
@@ -28500,12 +28500,6 @@
       "id": "tool-use-guardian",
       "name": "tool-use-guardian",
       "description": "FREE \u2014 Intelligent tool-call reliability wrapper. Monitors, retries, fixes, and learns from tool failures. Auto-recovers from truncated JSON, timeouts, rate limits, and mid-chain failures.",
-      "category": "General & Miscellaneous"
-    },
-    {
-      "id": "torch_geometric",
-      "name": "torch-geometric",
-      "description": "Graph Neural Networks (PyG). Node/graph classification, link prediction, GCN, GAT, GraphSAGE, heterogeneous graphs, molecular property prediction, for geometric deep learning.",
       "category": "General & Miscellaneous"
     },
     {

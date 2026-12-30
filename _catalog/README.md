@@ -1,6 +1,6 @@
 # Skills Catalog Overview
 
-**Total skills:** 6685  
+**Total skills:** 6684  
 **Location:** repo root, `~/.agents/skills/`, or `.agents/skills/` submodule
 
 ## How to use this catalog
@@ -18,7 +18,7 @@ Refresh: `python3 _catalog/regenerate.py`
 
 | Category | Count | Top examples |
 |----------|------:|--------------|
-| General & Miscellaneous | 2345 | `00-andruia-consultant`, `100-looks`, `13c-metabolic-flux` |
+| General & Miscellaneous | 2344 | `00-andruia-consultant`, `100-looks`, `13c-metabolic-flux` |
 | Automation & Integrations | 594 | `3dstudio-ai-render`, `a4a`, `academy-guide` |
 | AI & LLM | 379 | `a2a-protocol`, `aas-compose-stack`, `adhx` |
 | Backend & API | 346 | `2slides-ppt-generator`, `ably`, `adaptyv` |

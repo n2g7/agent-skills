@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-6685 skills.
+6684 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -6095,7 +6095,6 @@
 | `tools-page-seo-optimizer` | SEO & Marketing | Framework-agnostic SEO workflow for any site with multiple tool, product, or feature pages. Covers duplicate content,  |
 | `top-web-vulnerabilities` | Security & Pentesting | Provide a comprehensive, structured reference for the 100 most critical web application vulnerabilities organized by   |
 | `torch-geometric` | Data & Analytics | Supports PyTorch Geometric (PyG) graph neural networks — node/link/graph classification, message passing (GCN, GAT, G  |
-| `torch_geometric` | General & Miscellaneous | Graph Neural Networks (PyG). Node/graph classification, link prediction, GCN, GAT, GraphSAGE, heterogeneous graphs, m  |
 | `torchdrug` | General & Miscellaneous | Builds and troubleshoots TorchDrug 0.2.1 workflows for molecular graphs, property prediction, self-supervised pretrai  |
 | `tower-defense` | General & Miscellaneous | Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armoured and fly  |
 | `traceloop` | Backend & API | Traceloop's OpenLLMetry SDK adds OpenTelemetry tracing to LLM applications: it auto-instruments OpenAI, Anthropic, La  |

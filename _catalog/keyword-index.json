@@ -31154,7 +31154,6 @@
     "scikit-learn",
     "test-collaboration",
     "torch-geometric",
-    "torch_geometric",
     "train-sentence-transformers"
   ],
   "classifications": [
@@ -48582,7 +48581,7 @@
     "spinning-up-deep-rl",
     "startup-competitors",
     "subagent-creator",
-    "torch_geometric",
+    "torch-geometric",
     "typescript-expert",
     "understand-explain",
     "user-research",
@@ -71420,8 +71419,7 @@
     "web3-transaction-relayer-pool"
   ],
   "gat": [
-    "torch-geometric",
-    "torch_geometric"
+    "torch-geometric"
   ],
   "gate": [
     "agy-auto",
@@ -71642,8 +71640,7 @@
     "gcloud"
   ],
   "gcn": [
-    "torch-geometric",
-    "torch_geometric"
+    "torch-geometric"
   ],
   "gcp": [
     "cloud-architect",
@@ -72955,8 +72952,7 @@
     "geomaster"
   ],
   "geometric": [
-    "torch-geometric",
-    "torch_geometric"
+    "torch-geometric"
   ],
   "geometries": [
     "geospatial-python"
@@ -75103,7 +75099,6 @@
     "sharepoint",
     "swarmvault",
     "torch-geometric",
-    "torch_geometric",
     "torchdrug",
     "understand-chat",
     "understand-dashboard",
@@ -75259,12 +75254,10 @@
     "pathml",
     "scvelo",
     "torch-geometric",
-    "torch_geometric",
     "torchdrug"
   ],
   "graphsage": [
-    "torch-geometric",
-    "torch_geometric"
+    "torch-geometric"
   ],
   "grass": [
     "blender-vegetation-artist"
@@ -78094,8 +78087,7 @@
   ],
   "heterogeneous": [
     "markitdown",
-    "torch-geometric",
-    "torch_geometric"
+    "torch-geometric"
   ],
   "hetzner": [
     "coolify",
@@ -92265,7 +92257,7 @@
     "stable-baselines3",
     "swedish-mentor",
     "tensorflow",
-    "torch_geometric",
+    "torch-geometric",
     "torchdrug",
     "trl-training",
     "tutorial-engineer",
@@ -93758,7 +93750,6 @@
     "suprsonic-watch-video",
     "template-library",
     "torch-geometric",
-    "torch_geometric",
     "unity-build-pipeline",
     "vercel-deploy",
     "vidnavigator-watch",
@@ -105204,7 +105195,7 @@
     "reactome-database",
     "rowan",
     "tamarind",
-    "torch_geometric",
+    "torch-geometric",
     "torchdrug"
   ],
   "molecular-dynamics": [
@@ -108777,7 +108768,6 @@
     "tailscale",
     "tensorflow",
     "torch-geometric",
-    "torch_geometric",
     "wireguard",
     "yann-lecun"
   ],
@@ -108804,7 +108794,6 @@
     "scientific-schematics",
     "tensorflow",
     "torch-geometric",
-    "torch_geometric",
     "yann-lecun"
   ],
   "neurips": [
@@ -109808,7 +109797,6 @@
     "tanstack-start",
     "telegram",
     "torch-geometric",
-    "torch_geometric",
     "transformers-js",
     "typesense",
     "vibe-code-cleanup",
@@ -125286,7 +125274,7 @@
     "swarm-intelligence",
     "tamarind",
     "timesfm",
-    "torch_geometric",
+    "torch-geometric",
     "torchdrug",
     "vertex-ai-gemini",
     "weather-model-data-fetching",
@@ -129151,7 +129139,7 @@
     "notion-manual-import",
     "pricewin-travel-search",
     "rust-serde-partial-updates",
-    "torch_geometric",
+    "torch-geometric",
     "torchdrug",
     "us-property-data"
   ],
@@ -130917,8 +130905,7 @@
   ],
   "pyg": [
     "city2graph",
-    "torch-geometric",
-    "torch_geometric"
+    "torch-geometric"
   ],
   "pygame": [
     "gamedev-router",
@@ -172881,8 +172868,7 @@
     "torch-geometric"
   ],
   "torch_geometric": [
-    "torch-geometric",
-    "torch_geometric"
+    "torch-geometric"
   ],
   "torchconverter": [
     "working-with-coreai"
