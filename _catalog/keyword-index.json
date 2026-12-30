@@ -2247,6 +2247,7 @@
     "claude-api",
     "cmux",
     "code-review-and-quality",
+    "code-taste",
     "compile-knowledge",
     "context-compression",
     "context-engineering",
@@ -2588,6 +2589,7 @@
     "azure-ai-projects-ts",
     "buywhere-product-catalog",
     "cloudflare",
+    "code-taste",
     "cohesivity",
     "computer-use-agents",
     "conductor-setup",
@@ -6534,6 +6536,7 @@
     "check-identity-pack",
     "claude-api",
     "code-review",
+    "code-taste",
     "cohort-analysis",
     "command-development",
     "competitive-analysis",
@@ -10113,6 +10116,7 @@
     "code-documentation-doc-generate",
     "code-refactoring-refactor-clean",
     "code-simplifier",
+    "code-taste",
     "codebase-cleanup-refactor-clean",
     "command-development",
     "docker-expert",
@@ -10970,6 +10974,7 @@
     "block-storage",
     "business-website-setup",
     "changelog-entry",
+    "code-taste",
     "directory-listing-liveness-audit",
     "hook-development",
     "nano-settlement-verify",
@@ -14420,6 +14425,7 @@
     "brooks-sweep",
     "changelog-entry",
     "claude-code-breaking-changes",
+    "code-taste",
     "commit",
     "comprehensive-review-pr-enhance",
     "court",
@@ -15563,6 +15569,7 @@
     "claude-settings-audit",
     "claude-speed-reader",
     "cocomem",
+    "code-taste",
     "codebase-aware-ui-prompts",
     "codex-fable5",
     "command-development",
@@ -16870,6 +16877,9 @@
   "code-simplifier": [
     "code-simplifier"
   ],
+  "code-taste": [
+    "code-taste"
+  ],
   "code-to-video-cpp": [
     "code-to-video-cpp"
   ],
@@ -17043,6 +17053,7 @@
     "cline-delegate",
     "closed-loop-delivery",
     "cockney",
+    "code-taste",
     "codex-delegate",
     "codex-subagent",
     "commandcode-delegate",
@@ -17420,6 +17431,7 @@
     "blender-indie-horror-aesthetics"
   ],
   "come": [
+    "code-taste",
     "pronounce-word"
   ],
   "comentarios": [
@@ -17623,6 +17635,7 @@
   "commits": [
     "ax-extract-workflow",
     "changelog-automation",
+    "code-taste",
     "codex-review",
     "commit",
     "devlog-poster",
@@ -18840,6 +18853,7 @@
     "blender-materials",
     "blitz-copy",
     "brooks-review",
+    "code-taste",
     "decision-navigator",
     "gha-security-review",
     "rust-sqlx-nullable-scalar-lookups",
@@ -18956,6 +18970,7 @@
     "ab-test-analysis",
     "agent-qa-result-triage",
     "agents-generator",
+    "code-taste",
     "e2e-testing-patterns",
     "git-advanced-workflows",
     "multi-source-search"
@@ -20212,6 +20227,7 @@
   "conventions": [
     "avalonia-zafiro-development",
     "changelog-automation",
+    "code-taste",
     "commit",
     "create-branch",
     "design-it/brutalism",
@@ -20606,6 +20622,7 @@
   "corrections": [
     "agent-memory-discipline",
     "boring-marketing-google-ads-tracking",
+    "code-taste",
     "deja-reflect"
   ],
   "corrective": [
@@ -24627,6 +24644,7 @@
     "longbridge-derivatives"
   ],
   "derive": [
+    "code-taste",
     "derive-tests",
     "security-requirement-extraction"
   ],
@@ -30292,6 +30310,7 @@
   "evidence-backed": [
     "accounting-software-selection",
     "brendangregg-use-tsa",
+    "code-taste",
     "compilative-thesis-supreme",
     "ditto",
     "docs-generator",
@@ -35989,6 +36008,7 @@
     "anti-ui-slop",
     "avalonia-layout-zafiro",
     "blender-unity-export",
+    "code-taste",
     "creative-psychology-hooks",
     "design-research-check",
     "lore",
@@ -36337,6 +36357,7 @@
   "git": [
     "agy-powerline",
     "app-store-changelog",
+    "code-taste",
     "commit",
     "create-branch",
     "devlog-poster",
@@ -38667,6 +38688,7 @@
     "vibe-abliteration"
   ],
   "hermes": [
+    "code-taste",
     "hermes-blind",
     "hermes-rubric-assessment-gate"
   ],
@@ -38999,6 +39021,7 @@
     "audit-log",
     "burpsuite-project-parser",
     "busabase",
+    "code-taste",
     "context-compression",
     "context-fundamentals",
     "dora-metrics",
@@ -42346,6 +42369,7 @@
     "azure-communication-callingserver-java",
     "brave-man",
     "cli-for-agents",
+    "code-taste",
     "compile-knowledge",
     "creative-psychology-hooks",
     "defuddle",
@@ -42386,6 +42410,7 @@
     "assembly-instructions",
     "canvas-design",
     "cocomem",
+    "code-taste",
     "context-fundamentals",
     "gmail-privacy-shield",
     "instructree",
@@ -43057,6 +43082,7 @@
     "clean-code",
     "code-documentation-code-explain",
     "code-polish",
+    "code-taste",
     "codebase-aware-ui-prompts",
     "codebase-to-wordpress-converter",
     "compile-knowledge",
@@ -43800,6 +43826,7 @@
     "claude-code-guide",
     "code-refactoring-refactor-clean",
     "code-refactoring-tech-debt",
+    "code-taste",
     "codebase-cleanup-refactor-clean",
     "codebase-cleanup-tech-debt",
     "cooper-email",
@@ -45894,6 +45921,7 @@
     "cron-doctor"
   ],
   "learn": [
+    "code-taste",
     "design-ux",
     "learn",
     "make-me-an-expert",
@@ -51444,7 +51472,8 @@
     "reel-minecraft"
   ],
   "mines": [
-    "chatexport-need-miner"
+    "chatexport-need-miner",
+    "code-taste"
   ],
   "minhash": [
     "mathguard"
@@ -57664,6 +57693,7 @@
   "own": [
     "anyapp-to-personalagents",
     "apple-notes-search",
+    "code-taste",
     "cooper-email",
     "cowork-to-code-bridge",
     "dev-session",
@@ -61919,6 +61949,7 @@
     "code-refactoring-refactor-clean",
     "code-review-ai-ai-review",
     "code-simplifier",
+    "code-taste",
     "codebase-cleanup-refactor-clean",
     "command-development",
     "distributed-debugging-debug-trace",
@@ -63647,6 +63678,7 @@
     "cinetic",
     "claude-settings-audit",
     "clickup-automation",
+    "code-taste",
     "codebase-cleanup-deps-audit",
     "component-canvas",
     "compose-migration-preflight",
@@ -66611,6 +66643,7 @@
     "browser-bridge",
     "browser-extension-builder",
     "chatcut-video-editor",
+    "code-taste",
     "computer-use-mini",
     "css-custom-property-invalid-values",
     "design-how-component-docs",
@@ -67464,6 +67497,7 @@
     "uncle-bob-craft"
   ],
   "refactors": [
+    "code-taste",
     "orchestrate-batch-refactor",
     "track-management"
   ],
@@ -68549,6 +68583,7 @@
     "ask-matt",
     "ccc",
     "claude-ready",
+    "code-taste",
     "data-structure-protocol",
     "dora-metrics",
     "expo-examples",
@@ -68728,6 +68763,7 @@
     "backlinks",
     "c4-architecture-c4-architecture",
     "claude-settings-audit",
+    "code-taste",
     "codebase-onboarding",
     "create-design-md",
     "ecl-harness-engineer",
@@ -71269,6 +71305,7 @@
     "brand-templates",
     "chatgpt-plugin",
     "claude-ready",
+    "code-taste",
     "connection-auth-rules",
     "context-engineering",
     "copywriting",
@@ -72918,6 +72955,7 @@
   "scores": [
     "accounting-software-selection",
     "akf-trust-metadata",
+    "code-taste",
     "culture-retention",
     "faf-wizard",
     "footval-follow-matches-and-tables",
@@ -80743,6 +80781,7 @@
     "brand-guidelines-anthropic",
     "brand-guidelines-community",
     "bugs-are-annoying",
+    "code-taste",
     "create-game-assets",
     "de-ai-writer",
     "design-it/bento-ui",
@@ -82734,6 +82773,7 @@
     "zoho-crm-automation"
   ],
   "taste": [
+    "code-taste",
     "design-taste-frontend"
   ],
   "taste-first": [
@@ -88173,6 +88213,7 @@
     "agents-md",
     "blog-refresher",
     "ccc",
+    "code-taste",
     "content-freshness-checker",
     "create-design-md",
     "developer-audience-context",
@@ -88738,6 +88779,7 @@
     "co-marketing",
     "code-documentation-doc-generate",
     "code-review",
+    "code-taste",
     "codebase-design",
     "codex-delegate",
     "cohesivity",
@@ -91791,6 +91833,7 @@
     "blog-refresher",
     "chat-widget",
     "co-marketing",
+    "code-taste",
     "codebase-design",
     "community-building",
     "competitor-profiling",
@@ -94222,6 +94265,7 @@
     "brand-motion-guidelines",
     "brand-templates",
     "c-pro",
+    "code-taste",
     "cold-email",
     "command-development",
     "comprehensive-review-pr-enhance",

@@ -1,6 +1,6 @@
 # Skills Catalog Overview
 
-**Total skills:** 4148  
+**Total skills:** 4149  
 **Location:** repo root, `~/.agents/skills/`, or `.agents/skills/` submodule
 
 ## How to use this catalog
@@ -23,8 +23,8 @@ Refresh: `python3 _catalog/regenerate.py`
 | AI & LLM | 203 | `aas-compose-stack`, `adhx`, `advanced-evaluation` |
 | SEO & Marketing | 188 | `ai-search-visibility-check`, `ai-seo`, `ai-seo-report` |
 | Backend & API | 155 | `2slides-ppt-generator`, `agent-memory-discipline`, `agent-squad/aria` |
+| Productivity & Workflow | 154 | `10-andruia-skill-smith`, `accounting-audit-system-builder`, `agentfolio` |
 | Security & Pentesting | 154 | `007`, `active-directory-attacks`, `agent-skill-guard` |
-| Productivity & Workflow | 153 | `10-andruia-skill-smith`, `accounting-audit-system-builder`, `agentfolio` |
 | Azure | 129 | `agent-framework-azure-ai-py`, `azure-ai-agents-persistent-dotnet`, `azure-ai-agents-persistent-java` |
 | DevOps & CI/CD | 110 | `aegisops-ai`, `agent-squad/dep`, `agentic-actions-auditor` |
 | Frontend & UI | 108 | `3d-web-experience`, `affectui`, `animate-expo` |

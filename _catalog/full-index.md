@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-4148 skills.
+4149 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -940,6 +940,7 @@
 | `code-showcase-testing-patterns` | Testing & QA | Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing unit tests, creating  |
 | `code-simplification` | General & Miscellaneous | Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but  |
 | `code-simplifier` | General & Miscellaneous | Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality. Use whe  |
+| `code-taste` | Productivity & Workflow | Learn a repository's coding taste from its own git history and write it as a block in the project's agent instruction  |
 | `code-to-video-cpp` | Media & Creative | Find a C++ 3D Styles recipe or working example. Direct, animate, render and review original C++ films, including perf  |
 | `codebase-audit-pre-push` | Security & Pentesting | Deep audit before GitHub push: removes junk files, dead code, security holes, and optimization issues. Checks every f  |
 | `codebase-aware-ui-prompts` | Architecture & Design Patterns | Transform product requirements into precise, architecture-preserving UI implementation prompts for Cursor, Claude Cod  |
