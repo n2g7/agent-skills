@@ -5,6 +5,17 @@ description: "Handle errors as values using fp-ts Either and TaskEither for clea
 risk: safe
 source: "https://github.com/whatiskadudoing/fp-ts-skills"
 date_added: "2026-02-27"
+version: "1.0.0"
+author: kadu
+tags:
+  - fp-ts
+  - error-handling
+  - either
+  - task-either
+  - typescript
+  - validation
+  - practical
+source_repo: whatiskadudoing/fp-ts-skills
 ---
 
 # Practical Error Handling with fp-ts

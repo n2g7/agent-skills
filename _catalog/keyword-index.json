@@ -1533,7 +1533,6 @@
     "doi-bibtex-retraction-audit",
     "editorial-academic-slides",
     "evaluation-lm-evaluation-harness",
-    "fp-pragmatic",
     "fp-ts-pragmatic",
     "gptzero",
     "humanize-chinese",
@@ -11376,7 +11375,6 @@
     "debugging-and-error-recovery",
     "difficult-workplace-conversations",
     "expo-brownfield",
-    "fp-pragmatic",
     "fp-ts-pragmatic",
     "hybrid-search-implementation",
     "image",
@@ -31554,7 +31552,6 @@
     "clean-code-guard"
   ],
   "cleaner": [
-    "fp-errors",
     "fp-ts-errors"
   ],
   "cleaning": [
@@ -33390,7 +33387,6 @@
     "five-axis-code-review",
     "flutter-dart-code-review",
     "flux-model",
-    "fp-errors",
     "fp-refactor",
     "fp-ts-errors",
     "framework-migration-code-migrate",
@@ -46183,7 +46179,6 @@
     "fp-data-transforms",
     "fp-option-ref",
     "fp-pipe-ref",
-    "fp-react",
     "fp-ts-react",
     "frontend-dev-guidelines",
     "frontend-to-backend-requirements",
@@ -57390,7 +57385,6 @@
   ],
   "either": [
     "fp-either-ref",
-    "fp-errors",
     "fp-ts-errors",
     "fp-types-ref",
     "hackathon",
@@ -59891,7 +59885,6 @@
     "figmamcp",
     "fixing-accessibility",
     "fp-either-ref",
-    "fp-errors",
     "fp-ts-errors",
     "geospatial-python",
     "gobuster",
@@ -61005,7 +60998,6 @@
   ],
   "everywhere": [
     "faf-wizard",
-    "fp-errors",
     "impeccable",
     "video-conform"
   ],
@@ -65355,7 +65347,6 @@
     "efficient-web-research",
     "expo-data-fetching",
     "figma-implement-design",
-    "fp-react",
     "fp-ts-react",
     "frontend-dev-guidelines",
     "git-lfs-pointer-payload-audit",
@@ -69202,7 +69193,6 @@
     "form-cro",
     "formik",
     "formik-patterns",
-    "fp-react",
     "fp-ts-react",
     "frontend-a11y",
     "frontend-blueprint",
@@ -69456,20 +69446,11 @@
   "fp-either-ref": [
     "fp-either-ref"
   ],
-  "fp-errors": [
-    "fp-errors"
-  ],
   "fp-option-ref": [
     "fp-option-ref"
   ],
   "fp-pipe-ref": [
     "fp-pipe-ref"
-  ],
-  "fp-pragmatic": [
-    "fp-pragmatic"
-  ],
-  "fp-react": [
-    "fp-react"
   ],
   "fp-refactor": [
     "fp-refactor"
@@ -69480,7 +69461,6 @@
   "fp-ts": [
     "fp-backend",
     "fp-pipe-ref",
-    "fp-react",
     "fp-refactor",
     "fp-ts-errors",
     "fp-ts-pragmatic",
@@ -70606,7 +70586,6 @@
     "agent-squad/mason",
     "fp-backend",
     "fp-data-transforms",
-    "fp-pragmatic",
     "fp-refactor",
     "fp-ts-pragmatic",
     "fp-ts-react",
@@ -72945,7 +72924,6 @@
     "compile-knowledge",
     "custom-connector",
     "first-customers",
-    "fp-pragmatic",
     "fp-ts-pragmatic",
     "mac-storage-cleaner",
     "short-video-distribution",
@@ -75938,7 +75916,6 @@
     "expo-module",
     "expo-web-to-native",
     "fastmcp-server",
-    "fp-pragmatic",
     "fp-refactor",
     "fp-ts-pragmatic",
     "gdpr-data-handling",
@@ -76405,7 +76382,6 @@
     "error-handling-patterns",
     "excalibur",
     "express",
-    "fp-errors",
     "fp-option-ref",
     "fp-ts-errors",
     "frontend-developer",
@@ -78782,7 +78758,6 @@
     "ecc-guide",
     "expo-module",
     "fastify",
-    "fp-react",
     "fp-ts-react",
     "git-guardrails-claude-code",
     "git-hooks-automation",
@@ -87870,7 +87845,6 @@
     "tech-writing-proofread"
   ],
   "jargon-free": [
-    "fp-pragmatic",
     "fp-ts-pragmatic"
   ],
   "java": [
@@ -105381,7 +105355,6 @@
     "explorable-labs",
     "expo-examples",
     "fact-check-x-complete",
-    "fp-errors",
     "fp-ts-errors",
     "glance",
     "graphql",
@@ -108855,7 +108828,6 @@
     "footballbin-predictions",
     "footval-follow-matches-and-tables",
     "footval-value-and-compare-players",
-    "fp-react",
     "fp-ts-react",
     "frontend-a11y",
     "frontend-developer",
@@ -115726,7 +115698,6 @@
   ],
   "overhead": [
     "context-budget",
-    "fp-pragmatic",
     "fp-ts-pragmatic",
     "gin",
     "super-code",
@@ -118370,7 +118341,6 @@
     "fp-async",
     "fp-backend",
     "fp-data-transforms",
-    "fp-react",
     "fp-refactor",
     "fp-ts-errors",
     "fp-ts-react",
@@ -124416,8 +124386,6 @@
   "practical": [
     "docker-expert",
     "fp-async",
-    "fp-pragmatic",
-    "fp-react",
     "fp-ts-pragmatic",
     "fp-ts-react",
     "gdpr-data-handling",
@@ -124879,7 +124847,6 @@
   ],
   "predictable": [
     "context-degradation",
-    "fp-errors",
     "fp-ts-errors",
     "two-js",
     "writing-great-skills"
@@ -127660,7 +127627,6 @@
     "bash-defensive-patterns",
     "claude-api",
     "fp-backend",
-    "fp-pragmatic",
     "fp-ts-pragmatic",
     "fp-ts-react",
     "golang",
@@ -133359,7 +133325,6 @@
     "expo-web-to-native",
     "figma-to-code",
     "formik",
-    "fp-react",
     "fp-ts-react",
     "frontend-a11y",
     "frontend-architecture",
@@ -140114,7 +140079,6 @@
     "experiment-designer",
     "experimental-design",
     "footval-follow-matches-and-tables",
-    "fp-pragmatic",
     "fp-ts-pragmatic",
     "function-calling",
     "git-context-controller",
@@ -160328,7 +160292,6 @@
     "flutter",
     "flutter-dart-code-review",
     "foundry",
-    "fp-react",
     "fp-ts-react",
     "frontend-api-integration-patterns",
     "frontend-developer",
@@ -161228,7 +161191,6 @@
     "dspy",
     "ecc-recipes",
     "enterprise-agent-ops",
-    "fp-errors",
     "goal-loop",
     "hook-development",
     "hookify-rules",
@@ -166197,7 +166159,6 @@
   ],
   "taskeither": [
     "fp-async",
-    "fp-errors",
     "fp-taskeither-ref",
     "fp-ts-errors"
   ],
@@ -170388,8 +170349,7 @@
     "state-machine"
   ],
   "throwing": [
-    "diagnosing-bugs",
-    "fp-errors"
+    "diagnosing-bugs"
   ],
   "throws": [
     "typeorm"
@@ -180070,8 +180030,6 @@
     "fp-async",
     "fp-backend",
     "fp-data-transforms",
-    "fp-errors",
-    "fp-react",
     "fp-ts-errors",
     "fp-ts-react",
     "framework-migration-legacy-modernize",
@@ -181051,7 +181009,6 @@
     "design-theme-guide",
     "dockurr-windows",
     "extract-document-data",
-    "fp-errors",
     "fp-option-ref",
     "fp-ts-errors",
     "gltf-primitive-topology-index-audit",
@@ -188044,7 +188001,6 @@
     "flox-environments",
     "folklore-variant-evidence",
     "foundry-iq",
-    "fp-pragmatic",
     "fp-ts-pragmatic",
     "free-tier-strategy",
     "frontend-design-review",
@@ -189508,7 +189464,6 @@
     "figure-view",
     "film-crew",
     "flox-environments",
-    "fp-react",
     "fp-ts-react",
     "grow-sustainably",
     "hf-cloud-sagemaker-deployment-planner",

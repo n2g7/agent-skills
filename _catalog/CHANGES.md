@@ -5,6 +5,12 @@ Every change made after import is recorded here (newest first). Format: date —
 ## 2026-12-30 — provenance layer added
 - Added `ATTRIBUTION.md`, `_catalog/CHANGES.md`, `_catalog/license-audit.md`; extended `_catalog/sources.json` with legacy sources; README links.
 
+## 2026-12-30 — fuzzy dedupe B1, fp-ts family (PR #11)
+- `fp-react` → kept `fp-ts-react` (ported `version 2.0.0`, `author: fp-ts-skills`, tags)
+- `fp-errors` → kept `fp-ts-errors` (ported `version 1.0.0`, `author: kadu`, tags)
+- `fp-pragmatic` → kept `fp-ts-pragmatic` (ported `version 1.0.0`, `author: kadu`, tags)
+- All three: same upstream `whatiskadudoing/fp-ts-skills` (no licence declared upstream); kept copy carries the added "When to Use This Skill" section + trigger description. Both ids credited in each kept skill's `SOURCE.md`.
+
 ## 2026-12-30 — fuzzy dedupe A (PR #11)
 **A1 — kept nested bundle skills, removed 8 top-level duplicates (identical SKILL.md):**
 - `preset`, `capacity`, `customize` → kept `microsoft-foundry/models/deploy-model/{preset,capacity,customize}`

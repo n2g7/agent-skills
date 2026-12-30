@@ -1,7 +1,7 @@
 {
-  "total": 6664,
+  "total": 6661,
   "categories": {
-    "General & Miscellaneous": 2340,
+    "General & Miscellaneous": 2338,
     "Automation & Integrations": 594,
     "AI & LLM": 378,
     "Backend & API": 345,
@@ -10,7 +10,7 @@
     "Productivity & Workflow": 254,
     "Security & Pentesting": 238,
     "Database": 236,
-    "Frontend & UI": 224,
+    "Frontend & UI": 223,
     "Azure": 175,
     "Languages: Python": 134,
     "Testing & QA": 126,
@@ -14421,12 +14421,6 @@
       "category": "Frontend & UI"
     },
     {
-      "id": "fp-react",
-      "name": "fp-react",
-      "description": "Practical patterns for using fp-ts with React - hooks, state, forms, data fetching. Works with React 18/19, Next.js 14/15.",
-      "category": "Frontend & UI"
-    },
-    {
       "id": "fp-ts-react",
       "name": "fp-ts-react",
       "description": "Practical patterns for using fp-ts with React - hooks, state, forms, data fetching. Use when building React apps with functional programming patterns. Works with React 18/19, Next.js 14/15.",
@@ -21213,21 +21207,9 @@
       "category": "General & Miscellaneous"
     },
     {
-      "id": "fp-errors",
-      "name": "fp-errors",
-      "description": "Stop throwing everywhere - handle errors as values using Either and TaskEither for cleaner, more predictable code",
-      "category": "General & Miscellaneous"
-    },
-    {
       "id": "fp-option-ref",
       "name": "fp-option-ref",
       "description": "Quick reference for Option type. Use when user needs to handle nullable values, optional data, or wants to avoid null checks.",
-      "category": "General & Miscellaneous"
-    },
-    {
-      "id": "fp-pragmatic",
-      "name": "fp-pragmatic",
-      "description": "A practical, jargon-free guide to functional programming - the 80/20 approach that gets results without the academic overhead",
       "category": "General & Miscellaneous"
     },
     {

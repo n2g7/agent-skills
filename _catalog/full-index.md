@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-6664 skills.
+6661 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -2473,11 +2473,8 @@
 | `fp-backend` | Backend & API | Functional programming patterns for Node.js/Deno backend development using fp-ts, ReaderTaskEither, and functional de  |
 | `fp-data-transforms` | General & Miscellaneous | Everyday data transformations using functional patterns - arrays, objects, grouping, aggregation, and null-safe access |
 | `fp-either-ref` | General & Miscellaneous | Quick reference for Either type. Use when user needs error handling, validation, or operations that can fail with typ  |
-| `fp-errors` | General & Miscellaneous | Stop throwing everywhere - handle errors as values using Either and TaskEither for cleaner, more predictable code |
 | `fp-option-ref` | General & Miscellaneous | Quick reference for Option type. Use when user needs to handle nullable values, optional data, or wants to avoid null  |
 | `fp-pipe-ref` | Languages: TypeScript/JavaScript | Quick reference for pipe and flow. Use when user needs to chain functions, compose operations, or build data pipeline  |
-| `fp-pragmatic` | General & Miscellaneous | A practical, jargon-free guide to functional programming - the 80/20 approach that gets results without the academic   |
-| `fp-react` | Frontend & UI | Practical patterns for using fp-ts with React - hooks, state, forms, data fetching. Works with React 18/19, Next.js 1  |
 | `fp-refactor` | Languages: TypeScript/JavaScript | Comprehensive guide for refactoring imperative TypeScript code to fp-ts functional patterns |
 | `fp-taskeither-ref` | Backend & API | Quick reference for TaskEither. Use when user needs async error handling, API calls, or Promise-based operations that  |
 | `fp-ts-errors` | Languages: TypeScript/JavaScript | Handle errors as values using fp-ts Either and TaskEither for cleaner, more predictable TypeScript code. Use when imp  |
