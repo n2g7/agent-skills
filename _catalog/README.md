@@ -1,6 +1,6 @@
 # Skills Catalog Overview
 
-**Total skills:** 6654  
+**Total skills:** 6651  
 **Location:** repo root, `~/.agents/skills/`, or `.agents/skills/` submodule
 
 ## How to use this catalog
@@ -18,7 +18,7 @@ Refresh: `python3 _catalog/regenerate.py`
 
 | Category | Count | Top examples |
 |----------|------:|--------------|
-| General & Miscellaneous | 2339 | `00-andruia-consultant`, `100-looks`, `13c-metabolic-flux` |
+| General & Miscellaneous | 2338 | `00-andruia-consultant`, `100-looks`, `13c-metabolic-flux` |
 | Automation & Integrations | 594 | `3dstudio-ai-render`, `a4a`, `academy-guide` |
 | AI & LLM | 376 | `a2a-protocol`, `aas-compose-stack`, `adhx` |
 | Backend & API | 344 | `2slides-ppt-generator`, `ably`, `adaptyv` |
@@ -27,10 +27,10 @@ Refresh: `python3 _catalog/regenerate.py`
 | Productivity & Workflow | 253 | `10-andruia-skill-smith`, `abc-xyz-segmentation`, `accounting-audit-system-builder` |
 | Security & Pentesting | 238 | `007`, `access-lifecycle`, `active-directory-attacks` |
 | Database | 236 | `360-feedback-system`, `access-matrix`, `accounting-software-selection` |
-| Frontend & UI | 223 | `3d-web-experience`, `a11y-audit`, `a2ui` |
+| Frontend & UI | 222 | `3d-web-experience`, `a11y-audit`, `a2ui` |
 | Azure | 175 | `agent-framework-azure-ai-py`, `aks-cost-optimization`, `aks-gpu-inference` |
 | Languages: Python | 133 | `3dsmax-scripting`, `ag2`, `agentic-verify` |
-| Testing & QA | 126 | `ab-test-setup`, `ab-testing`, `agentic-test-audit` |
+| Testing & QA | 125 | `ab-test-setup`, `ab-testing`, `agentic-test-audit` |
 | Media & Creative | 113 | `ad-creative-video`, `ai-video-generator`, `animated-infographic` |
 | Product Management | 103 | `ab-test-analysis`, `analyze-cohorts`, `analyze-feature-requests` |
 | Mobile | 84 | `android-dev`, `app-store-optimization`, `apple-hig-expert` |

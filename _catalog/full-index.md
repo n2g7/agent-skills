@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-6654 skills.
+6651 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -1544,7 +1544,6 @@
 | `copy-editing` | SEO & Marketing | You are an expert copy editor specializing in marketing and conversion copy. Your goal is to systematically improve e  |
 | `copywriting` | SEO & Marketing | Write rigorous, conversion-focused marketing copy for landing pages and emails. Enforces brief confirmation and stric  |
 | `copywriting-psychologist` | SEO & Marketing | One sentence - what this skill does and when to invoke it |
-| `core-components` | General & Miscellaneous | Core component library and design system patterns. Use when building UI, using design tokens, or working with the com  |
 | `core-web-vitals` | General & Miscellaneous | Optimize Core Web Vitals (LCP, INP, CLS) for better page experience and search ranking. Use when asked to "improve Co  |
 | `cors` | Backend & API | Configure CORS for web APIs. Use when a user asks to fix CORS errors, allow cross-origin requests, configure CORS hea  |
 | `cosign` | DevOps & CI/CD | Sign, verify and attest container images and other OCI artifacts with Cosign, the Sigstore tool. Use when a user asks  |
@@ -4929,7 +4928,6 @@
 | `react-state-management` | Frontend & UI | Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when setting up global   |
 | `react-testing` | Frontend & UI | React component testing with React Testing Library, Vitest/Jest, MSW for network mocking, accessibility assertions wi  |
 | `react-three-fiber` | Frontend & UI | Builds 3D scenes in React with React Three Fiber (R3F), a React renderer for Three.js where meshes, lights and camera  |
-| `react-ui-patterns` | Frontend & UI | Modern React UI patterns for loading states, error handling, and data fetching. Use when building UI components, hand  |
 | `react-useeffect` | Frontend & UI | React useEffect best practices from official docs. Use when writing/reviewing useEffect, useState for derived values,  |
 | `reactome-database` | Database | Query Reactome REST API for pathway analysis, enrichment, gene-pathway mapping, disease pathways, molecular interacti  |
 | `read-all-adrs` | General & Miscellaneous | Read every ADR in a project before summarizing architectural context or decisions. |
@@ -5967,7 +5965,6 @@
 | `testdriver-e2e-testing` | Testing & QA | Build E2E tests with TestDriver.ai, the AI code reviewer that runs every pull request in a real desktop sandbox, find  |
 | `testimonial-video` | Media & Creative | Use for testimonial video requests such as “make an animated testimonial”, “create a quote video”. |
 | `testing-library` | Frontend & UI | Test UI components the way users interact with them using Testing Library — query by role, text, and label instead of  |
-| `testing-patterns` | Testing & QA | Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing unit tests, creating  |
 | `testing-qa` | Automation & Integrations | Comprehensive testing and QA workflow covering unit testing, integration testing, E2E testing, browser automation, an  |
 | `testmu-embody` | Automation & Integrations | Lease a real iPhone, Android phone, iOS Simulator, Android emulator, macOS VM or Linux desktop through the TestMu Emb  |
 | `testng-skill` | Languages: Java/Kotlin | Generates TestNG tests in Java with groups, data providers, parallel execution, XML suite configuration, and listener  |

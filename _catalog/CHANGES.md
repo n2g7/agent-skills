@@ -5,6 +5,12 @@ Every change made after import is recorded here (newest first). Format: date —
 ## 2026-12-30 — provenance layer added
 - Added `ATTRIBUTION.md`, `_catalog/CHANGES.md`, `_catalog/license-audit.md`; extended `_catalog/sources.json` with legacy sources; README links.
 
+## 2026-12-30 — fuzzy dedupe B4, claude-code-showcase family (PR #11)
+- `react-ui-patterns` → kept `code-showcase-react-ui-patterns`
+- `testing-patterns` → kept `code-showcase-testing-patterns`
+- `core-components` → kept `code-showcase-core-components`
+- All three: direct ChrisWiles/claude-code-showcase copies (MIT) kept over the older 2026-02-27 aggregator snapshots; both ids credited in each kept skill's `SOURCE.md`.
+
 ## 2026-12-30 — fuzzy dedupe B3, Expo family (PR #11)
 - `use-dom` → kept `expo-dom` (current expo/skills name; older renamed path dropped); both credited
 - `animate-expo` → kept `expo-animation` (official expo/skills copy with newer Reanimated fixes; description restored from current upstream); credits expo/skills + emilkowalski/skills

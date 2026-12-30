@@ -14536,7 +14536,6 @@
     "python-patterns",
     "python-pro",
     "quarkus-patterns",
-    "react-ui-patterns",
     "robius-app-architecture",
     "runware-media",
     "rust-async-patterns",
@@ -24858,7 +24857,6 @@
     "commercial-forecaster",
     "compose-multiplatform-patterns",
     "confluence-expert",
-    "core-components",
     "cqrs-implementation",
     "crypto-bd-agent",
     "custom-connector",
@@ -25032,7 +25030,6 @@
     "react-native",
     "react-native-expert",
     "react-native-patterns",
-    "react-ui-patterns",
     "regex-vs-llm-structured-text",
     "remix",
     "remotion-video-creation",
@@ -36719,7 +36716,6 @@
     "component-common-domain-detection",
     "component-flattening-analysis",
     "context-budget",
-    "core-components",
     "coupling-analysis",
     "create-plugin",
     "cypress",
@@ -36932,7 +36928,6 @@
     "react-nextjs-development",
     "react-testing",
     "react-three-fiber",
-    "react-ui-patterns",
     "recommerce-kits",
     "remotion-elements",
     "salesforce",
@@ -41079,7 +41074,6 @@
     "business-website-setup",
     "code-showcase-core-components",
     "copy-editing",
-    "core-components",
     "core-web-vitals",
     "cpp-coding-standards",
     "dotnet-architect",
@@ -41126,9 +41120,6 @@
     "web-performance-optimization",
     "web-vitals-analyzer",
     "working-with-coreai"
-  ],
-  "core-components": [
-    "core-components"
   ],
   "core-hours": [
     "remote-work-tracker"
@@ -43404,7 +43395,6 @@
     "swarm-intelligence",
     "tauri",
     "terraform-infrastructure",
-    "testing-patterns",
     "threat-mitigation-mapping",
     "threejs-animation",
     "threejs-fundamentals",
@@ -45522,7 +45512,6 @@
     "tdd-workflow",
     "tdd-workflows",
     "tdd-workflows-tdd-cycle",
-    "testing-patterns",
     "weather-model-run-discovery"
   ],
   "cycle_time_analyzer": [
@@ -46351,7 +46340,6 @@
     "react",
     "react-best-practices",
     "react-native-patterns",
-    "react-ui-patterns",
     "react-useeffect",
     "realtime-database",
     "redis",
@@ -50324,7 +50312,6 @@
     "contrast-check",
     "convex",
     "coo-advisor",
-    "core-components",
     "coupling-analysis",
     "cpo-advisor",
     "create-design-md",
@@ -59771,7 +59758,6 @@
     "powershell-windows",
     "python-sqlite-transaction-control",
     "react",
-    "react-ui-patterns",
     "rest-api",
     "rust-async-patterns",
     "rust-cli-builder",
@@ -63947,8 +63933,7 @@
     "faker",
     "laravel-tdd",
     "lightning-channel-factories",
-    "lightning-factory-explainer",
-    "testing-patterns"
+    "lightning-factory-explainer"
   ],
   "factors": [
     "experimental-design",
@@ -63966,8 +63951,7 @@
     "hf-share-trace",
     "lightning-architecture-review",
     "platform-factory",
-    "software-factory",
-    "testing-patterns"
+    "software-factory"
   ],
   "factory_boy": [
     "django-tdd"
@@ -65336,7 +65320,6 @@
     "react-best-practices",
     "react-native-patterns",
     "react-performance",
-    "react-ui-patterns",
     "react-useeffect",
     "ssr-migration",
     "swr",
@@ -68586,7 +68569,6 @@
     "skill-developer",
     "skill-writer",
     "swiftui-expert-skill",
-    "testing-patterns",
     "user-stories",
     "web-accessibility",
     "wiki-llms-txt",
@@ -70647,7 +70629,6 @@
     "supabase-automation",
     "tanstack-start",
     "team-leadership",
-    "testing-patterns",
     "upstash",
     "upstash-ratelimit",
     "val-town",
@@ -76560,7 +76541,6 @@
     "rate-limiter",
     "react-dev",
     "react-native-expert",
-    "react-ui-patterns",
     "recommerce-collect",
     "rest-api",
     "robius-event-action",
@@ -88068,7 +88048,6 @@
     "tdd-guide",
     "test-detect",
     "test-generator",
-    "testing-patterns",
     "vitest"
   ],
   "jest-compatible": [
@@ -92508,7 +92487,6 @@
     "conform",
     "context7",
     "context7-auto-research",
-    "core-components",
     "deer-flow",
     "design-an-interface",
     "dlt",
@@ -94836,7 +94814,6 @@
     "pyhealth",
     "pytorch-patterns",
     "react",
-    "react-ui-patterns",
     "seo-images",
     "sequelize",
     "tanstack-router",
@@ -98187,7 +98164,6 @@
     "quarkus-security",
     "ralphinho-rfc-pipeline",
     "react-state-management",
-    "react-ui-patterns",
     "recursive-context-pruning-token-budgeting",
     "redis-cli",
     "resume-version-manager",
@@ -103635,7 +103611,6 @@
     "react-testing",
     "rust-testing",
     "testcontainers",
-    "testing-patterns",
     "vitest",
     "wiremock"
   ],
@@ -104490,7 +104465,6 @@
     "react-nextjs-development",
     "react-patterns",
     "react-state-management",
-    "react-ui-patterns",
     "reverse-engineer",
     "rust-pro",
     "senior-architect",
@@ -118233,7 +118207,6 @@
     "context-degradation",
     "continual-learning",
     "continuous-agent-loop",
-    "core-components",
     "cost-aware-llm-pipeline",
     "cost-optimization",
     "crosspost",
@@ -118418,7 +118391,6 @@
     "react-nextjs-development",
     "react-patterns",
     "react-performance",
-    "react-ui-patterns",
     "redesign-existing-projects",
     "redis-patterns",
     "remix",
@@ -118471,7 +118443,6 @@
     "temporal-python-pro",
     "terraform-module-library",
     "terraform-specialist",
-    "testing-patterns",
     "threat-hunting",
     "threejs-loaders",
     "tool-design",
@@ -133355,7 +133326,6 @@
     "react-state-management",
     "react-testing",
     "react-three-fiber",
-    "react-ui-patterns",
     "react-useeffect",
     "recharts",
     "recoil",
@@ -133503,9 +133473,6 @@
   ],
   "react-three-fiber": [
     "react-three-fiber"
-  ],
-  "react-ui-patterns": [
-    "react-ui-patterns"
   ],
   "react-useeffect": [
     "react-useeffect"
@@ -135224,8 +135191,7 @@
     "tdd",
     "tdd-guide",
     "tdd-orchestrator",
-    "tdd-workflow",
-    "testing-patterns"
+    "tdd-workflow"
   ],
   "red-team": [
     "apk-redteam-pipeline",
@@ -160448,7 +160414,6 @@
     "mvp",
     "prd-writing",
     "prometheus-alert-rule-testing",
-    "react-ui-patterns",
     "remove-animations",
     "rive",
     "scientific-db-uspto-database",
@@ -161658,7 +161623,6 @@
     "temporal-python-pro",
     "test-automator",
     "test-fixing",
-    "testing-patterns",
     "typescript-expert",
     "vector-database-engineer",
     "vector-index-tuning",
@@ -164829,7 +164793,6 @@
     "context-architecture",
     "context-fundamentals",
     "continuous-learning-v2",
-    "core-components",
     "custom-connector",
     "dagger",
     "denario",
@@ -166514,7 +166477,6 @@
     "tdd-workflows-tdd-green",
     "tdd-workflows-tdd-red",
     "tdd-workflows-tdd-refactor",
-    "testing-patterns",
     "workflow-patterns"
   ],
   "tdd-guide": [
@@ -167880,7 +167842,6 @@
     "test-scenarios",
     "testcontainers",
     "testing-library",
-    "testing-patterns",
     "testrail",
     "the-fool",
     "tlc-spec-driven",
@@ -168198,7 +168159,6 @@
     "test-guard",
     "testcontainers",
     "testing-library",
-    "testing-patterns",
     "testing-qa",
     "thick-client",
     "typescript-patterns",
@@ -168216,9 +168176,6 @@
   ],
   "testing-library": [
     "testing-library"
-  ],
-  "testing-patterns": [
-    "testing-patterns"
   ],
   "testing-qa": [
     "testing-qa"
@@ -168420,7 +168377,6 @@
     "testcontainers",
     "testdriver-e2e-testing",
     "testing-library",
-    "testing-patterns",
     "testng-skill",
     "testrail",
     "tinystruct-patterns",
@@ -171376,7 +171332,6 @@
     "codebase-aware-ui-prompts",
     "context-compression",
     "contrast-check",
-    "core-components",
     "cost-tracking",
     "create-design-md",
     "defuddle",
@@ -176641,7 +176596,6 @@
     "systemd",
     "test-collaboration",
     "test-generator",
-    "testing-patterns",
     "testing-qa",
     "tinystruct-patterns",
     "uncertainty-and-units",
@@ -179900,7 +179854,6 @@
     "container-scanning",
     "content-hash-cache-pattern",
     "context7",
-    "core-components",
     "coupling-analysis",
     "create-prd",
     "crossplane",
@@ -188790,7 +188743,6 @@
     "temporal-python-pro",
     "terminal-ops",
     "terraform-infrastructure",
-    "testing-patterns",
     "testing-qa",
     "tools-page-seo-optimizer",
     "trtc-sdk-log-analysis",
@@ -189134,7 +189086,6 @@
     "context-management-context-save",
     "context-restore",
     "context-save",
-    "core-components",
     "ctr-predictor",
     "curviate-engage",
     "curviate-premium",
@@ -190408,7 +190359,6 @@
     "tech-writing-proofread",
     "test-driven-development",
     "test-harness",
-    "testing-patterns",
     "the-judge",
     "thirdweb",
     "threejs-shaders",

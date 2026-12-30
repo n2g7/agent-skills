@@ -1,7 +1,7 @@
 {
-  "total": 6654,
+  "total": 6651,
   "categories": {
-    "General & Miscellaneous": 2339,
+    "General & Miscellaneous": 2338,
     "Automation & Integrations": 594,
     "AI & LLM": 376,
     "Backend & API": 344,
@@ -10,10 +10,10 @@
     "Productivity & Workflow": 253,
     "Security & Pentesting": 238,
     "Database": 236,
-    "Frontend & UI": 223,
+    "Frontend & UI": 222,
     "Azure": 175,
     "Languages: Python": 133,
-    "Testing & QA": 126,
+    "Testing & QA": 125,
     "Media & Creative": 113,
     "Product Management": 103,
     "Mobile": 84,
@@ -14955,12 +14955,6 @@
       "category": "Frontend & UI"
     },
     {
-      "id": "react-ui-patterns",
-      "name": "react-ui-patterns",
-      "description": "Modern React UI patterns for loading states, error handling, and data fetching. Use when building UI components, handling async data, or managing UI states.",
-      "category": "Frontend & UI"
-    },
-    {
       "id": "react-useeffect",
       "name": "react-useeffect",
       "description": "React useEffect best practices from official docs. Use when writing/reviewing useEffect, useState for derived values, data fetching, or state synchronization. Teaches when NOT to use Effect and better alternatives.",
@@ -18648,12 +18642,6 @@
       "id": "copilot-delegate",
       "name": "copilot-delegate",
       "description": "Delegate coding tasks to the GitHub Copilot CLI (`copilot`) only when",
-      "category": "General & Miscellaneous"
-    },
-    {
-      "id": "core-components",
-      "name": "core-components",
-      "description": "Core component library and design system patterns. Use when building UI, using design tokens, or working with the component library.",
       "category": "General & Miscellaneous"
     },
     {
@@ -39876,12 +39864,6 @@
       "id": "testdriver-e2e-testing",
       "name": "testdriver-e2e-testing",
       "description": "Build E2E tests with TestDriver.ai, the AI code reviewer that runs every pull request in a real desktop sandbox, finds bugs, and builds regression tests",
-      "category": "Testing & QA"
-    },
-    {
-      "id": "testing-patterns",
-      "name": "testing-patterns",
-      "description": "Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing unit tests, creating test factories, or following TDD red-green-refactor cycle.",
       "category": "Testing & QA"
     },
     {
