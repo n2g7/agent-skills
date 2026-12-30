@@ -1,18 +1,18 @@
 {
-  "total": 6642,
+  "total": 6635,
   "categories": {
-    "General & Miscellaneous": 2336,
+    "General & Miscellaneous": 2335,
     "Automation & Integrations": 593,
     "AI & LLM": 376,
     "Backend & API": 344,
-    "DevOps & CI/CD": 329,
+    "DevOps & CI/CD": 328,
     "SEO & Marketing": 268,
     "Productivity & Workflow": 253,
-    "Security & Pentesting": 238,
-    "Database": 234,
+    "Security & Pentesting": 236,
+    "Database": 233,
     "Frontend & UI": 219,
     "Azure": 175,
-    "Languages: Python": 133,
+    "Languages: Python": 132,
     "Testing & QA": 125,
     "Media & Creative": 113,
     "Product Management": 103,
@@ -22,7 +22,7 @@
     "Git & Version Control": 65,
     "Languages: Rust": 61,
     "AWS": 57,
-    "Legal & Compliance": 52,
+    "Legal & Compliance": 51,
     "Google Cloud": 50,
     "Cloudflare": 48,
     "Observability & Monitoring": 44,
@@ -11637,12 +11637,6 @@
       "category": "Database"
     },
     {
-      "id": "postgres-schema-design",
-      "name": "postgres-schema-design",
-      "description": "Comprehensive PostgreSQL-specific table design reference covering data types, indexing, constraints, performance patterns, and advanced features",
-      "category": "Database"
-    },
-    {
       "id": "postgresql-optimization",
       "name": "postgresql-optimization",
       "description": "PostgreSQL database optimization workflow for query tuning, indexing strategies, performance analysis, and production database management.",
@@ -13494,12 +13488,6 @@
       "id": "pentagi",
       "name": "pentagi",
       "description": "PentAGI is a self-hosted, autonomous AI penetration-testing system: LLM agents plan and run security tools such as nmap and sqlmap inside sandboxed Docker containers and write a vulnerability report. Use when a user asks to automate security testing, set up autonomous pentesting, deploy an AI-driven vulnerability scanner, build a self-hosted security testing platform, or drive pentests through the PentAGI API. Only for systems the user is authorized to test.",
-      "category": "DevOps & CI/CD"
-    },
-    {
-      "id": "performance-testing-review-ai-review",
-      "name": "performance-testing-review-ai-review",
-      "description": "You are an expert AI-powered code review specialist combining automated static analysis, intelligent pattern recognition, and modern DevOps practices. Leverage AI tools (GitHub Copilot, Qodo, GPT-5, C",
       "category": "DevOps & CI/CD"
     },
     {
@@ -19188,12 +19176,6 @@
       "id": "debugging-toolkit",
       "name": "debugging-toolkit",
       "description": "Use when working with debugging toolkit smart debug (Alias for debugging-toolkit-smart-debug)",
-      "category": "General & Miscellaneous"
-    },
-    {
-      "id": "debugging-toolkit-smart-debug",
-      "name": "debugging-toolkit-smart-debug",
-      "description": "Use when working with debugging toolkit smart debug",
       "category": "General & Miscellaneous"
     },
     {
@@ -30933,12 +30915,6 @@
       "category": "Languages: Python"
     },
     {
-      "id": "pdf-official",
-      "name": "pdf-official",
-      "description": "This guide covers essential PDF processing operations using Python libraries and command-line tools. For advanced features, JavaScript libraries, and detailed examples, see reference.md. If you need to fill out a PDF form, read forms.md and follow its instructions.",
-      "category": "Languages: Python"
-    },
-    {
       "id": "performance-profiler",
       "name": "performance-profiler",
       "description": "Use for a slow endpoint, memory leak, CPU spike, large bundle or performance budget in Node.js, Python or Go, before optimizing. Measures before and after with performance_profiler.py, flamegraphs and k6 load tests.",
@@ -32131,12 +32107,6 @@
       "name": "zustand-store-ts",
       "description": "Create Zustand stores following established patterns with proper TypeScript types and middleware.",
       "category": "Languages: TypeScript/JavaScript"
-    },
-    {
-      "id": "accessibility",
-      "name": "accessibility",
-      "description": "Audit and improve web accessibility following WCAG 2.1 guidelines. Use when asked to \"improve accessibility\", \"a11y audit\", \"WCAG compliance\", \"screen reader support\", \"keyboard navigation\", or \"make accessible\".",
-      "category": "Legal & Compliance"
     },
     {
       "id": "accessibility-auditor",
@@ -37893,12 +37863,6 @@
       "category": "Security & Pentesting"
     },
     {
-      "id": "best-practices",
-      "name": "best-practices",
-      "description": "Apply modern web development best practices for security, compatibility, and code quality. Use when asked to \"apply best practices\", \"security audit\", \"modernize code\", \"code quality review\", or \"check for vulnerabilities\".",
-      "category": "Security & Pentesting"
-    },
-    {
       "id": "broken-authentication",
       "name": "broken-authentication",
       "description": "Identify and exploit authentication and session management vulnerabilities in web applications. Broken authentication consistently ranks in the OWASP Top 10 and can lead to account takeover, identity theft, and unauthorized access to sensitive systems.",
@@ -38028,12 +37992,6 @@
       "id": "defi-amm-security",
       "name": "defi-amm-security",
       "description": "Security checklist for Solidity AMM contracts, liquidity pools, and swap flows. Covers reentrancy, CEI ordering, donation or inflation attacks, oracle manipulation, slippage, admin controls, and integer math. Use when auditing or writing Solidity AMM, liquidity pool, or swap code.",
-      "category": "Security & Pentesting"
-    },
-    {
-      "id": "dependency-management-deps-audit",
-      "name": "dependency-management-deps-audit",
-      "description": "You are a dependency security expert specializing in vulnerability scanning, license compliance, and supply chain security. Analyze project dependencies for known vulnerabilities, licensing issues, outdated packages, and provide actionable remediation strategies.",
       "category": "Security & Pentesting"
     },
     {

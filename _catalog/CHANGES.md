@@ -5,6 +5,16 @@ Every change made after import is recorded here (newest first). Format: date —
 ## 2026-12-30 — provenance layer added
 - Added `ATTRIBUTION.md`, `_catalog/CHANGES.md`, `_catalog/license-audit.md`; extended `_catalog/sources.json` with legacy sources; README links.
 
+## 2026-12-30 — fuzzy dedupe B6, practices / analysis updates (PR #11)
+- kept `web-accessibility` (tech-leads-club, MIT) ← `accessibility` (davila7, MIT; formatting-only diff)
+- kept `code-review-ai-ai-review` (GPT-5 wording) ← `performance-testing-review-ai-review` (GPT-4.5)
+- kept `postgresql` (superset with usage/instructions/safety sections) ← `postgres-schema-design` (davila7, MIT)
+- kept `web-best-practices` (tech-leads-club) ← `best-practices` (davila7; formatting-only)
+- kept `error-diagnostics-smart-debug` ← `debugging-toolkit-smart-debug` (name only)
+- kept `codebase-cleanup-deps-audit` (superset, has Output Format) ← `dependency-management-deps-audit`
+- kept `pdf-anthropic` ← `pdf-official` (both Anthropic LICENSE.txt terms)
+- Both sides credited in each kept skill's `SOURCE.md`. B fuzzy dedupe now complete.
+
 ## 2026-12-30 — fuzzy dedupe B5, ECC / community updates (PR #11)
 - kept `frontend-patterns`, `backend-patterns`, `clickhouse-io`, `remotion-video-creation` (affaan-m/ECC, MIT) ← their `cc-skill-*` / `remotion-best-practices` older snapshots
 - kept `artifacts-builder` (davila7 copy, Anthropic LICENSE terms) ← `web-artifacts-builder`

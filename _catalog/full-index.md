@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-6642 skills.
+6635 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -43,7 +43,6 @@
 | `access-lifecycle` | Security & Pentesting | Use when preparing or running a user access review, checking that leavers lost their access, finding orphaned or owne  |
 | `access-matrix` | Database | Access matrix of role-by-module permissions, with per-role scope, confidentiality level and SME tier, as CSV, SQL, JS  |
 | `access-review` | General & Miscellaneous | Conduct periodic access reviews and certifications. Implement access |
-| `accessibility` | Legal & Compliance | Audit and improve web accessibility following WCAG 2.1 guidelines. Use when asked to "improve accessibility", "a11y a  |
 | `accessibility-auditor` | Legal & Compliance | Audit web pages and components for WCAG 2.2 accessibility compliance. Use when a user asks to check accessibility, fi  |
 | `accessibility-compliance-accessibility-audit` | Legal & Compliance | You are an accessibility expert specializing in WCAG compliance, inclusive design, and assistive technology compatibi  |
 | `accessibility-engineering` | General & Miscellaneous | Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page   |
@@ -789,7 +788,6 @@
 | `benchmark-models` | General & Miscellaneous | Cross-model benchmark for gstack skills. Use for: cross model benchmark, compare claude gpt gemini. (gstack) |
 | `benchmark-optimization-loop` | Testing & QA | Turn a user's improvement goal into a bounded benchmark-guided loop: define success and hard constraints, establish a  |
 | `bengali-nlp` | General & Miscellaneous | Bengali (Bangla) text processing patterns including Unicode normalization, script detection, tokenization, conjunct h  |
-| `best-practices` | Security & Pentesting | Apply modern web development best practices for security, compatibility, and code quality. Use when asked to "apply b  |
 | `better-accessibility` | General & Miscellaneous | Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and  |
 | `better-auth` | Languages: TypeScript/JavaScript | Add authentication to any framework with Better Auth. Use when a user asks to implement auth, set up login/signup, ad  |
 | `better-colors` | General & Miscellaneous | Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measur  |
@@ -1751,7 +1749,6 @@
 | `debugging-code` | General & Miscellaneous | Interactively debug source code — set breakpoints, step through execution line by line, inspect live variable state,   |
 | `debugging-strategies` | General & Miscellaneous | Transform debugging from frustrating guesswork into systematic problem-solving with proven strategies, powerful tools  |
 | `debugging-toolkit` | General & Miscellaneous | Use when working with debugging toolkit smart debug (Alias for debugging-toolkit-smart-debug) |
-| `debugging-toolkit-smart-debug` | General & Miscellaneous | Use when working with debugging toolkit smart debug |
 | `debugview` | Observability & Monitoring | Sysinternals DebugView CLI (DbgViewCli) for capturing and analyzing usermode and kernel-mode Windows debug output fro  |
 | `decide` | General & Miscellaneous | Use for /c-level-agents:decide, or right after the founder approves a boardroom memo, to log it as a durable decision. |
 | `decision-logger` | General & Miscellaneous | Use when logging a decision after a board meeting, reviewing past decisions or checking overdue actions. Keeps raw tr  |
@@ -1798,7 +1795,6 @@
 | `dependabot-review` | General & Miscellaneous | Review and manage Dependabot PRs. Categorizes by risk, checks CI status, auto-merges safe updates, and reports issues  |
 | `dependency-analysis` | General & Miscellaneous | Analyze internal and package dependencies using Ontoly graph traversal. |
 | `dependency-auditor` | General & Miscellaneous | Audit project dependencies for CVEs and licenses and plan safe upgrades. Use whenever the user asks if their packages  |
-| `dependency-management-deps-audit` | Security & Pentesting | You are a dependency security expert specializing in vulnerability scanning, license compliance, and supply chain sec  |
 | `dependency-scanning` | General & Miscellaneous | Scan package dependencies for known vulnerabilities using Snyk, Dependabot, |
 | `dependency-updater` | Security & Pentesting | Audit project dependencies for outdated packages, security vulnerabilities, and breaking changes. Use when someone as  |
 | `dependency-upgrade` | General & Miscellaneous | Master major dependency version upgrades, compatibility analysis, staged upgrade strategies, and comprehensive testin  |
@@ -4435,7 +4431,6 @@
 | `pdf-fill-studio` | General & Miscellaneous | Fill any PDF locally and place each value precisely in a visual editor. Use when the user wants to fill out a PDF for  |
 | `pdf-merge-split` | General & Miscellaneous | Combine multiple PDFs into one or split a PDF into separate files. Use when a user asks to merge PDFs, combine PDF fi  |
 | `pdf-ocr` | General & Miscellaneous | Extract text from scanned PDFs using optical character recognition. Use when a user asks to OCR a PDF, read a scanned  |
-| `pdf-official` | Languages: Python | This guide covers essential PDF processing operations using Python libraries and command-line tools. For advanced fea  |
 | `pdf-processing-pro` | General & Miscellaneous | Production-ready PDF processing with forms, tables, OCR, validation, and batch operations. Use when working with comp  |
 | `pdf-redaction-audit` | AI & LLM | Audit PDFs offline for fake black-box redactions leaking live text, residual DocInfo/XMP metadata, hidden annotations  |
 | `pdfkit` | Languages: TypeScript/JavaScript | PDFKit is a JavaScript library that generates PDF files in Node.js and the browser, with text, images, vector graphic  |
@@ -4465,7 +4460,6 @@
 | `performance-profiler` | Languages: Python | Use for a slow endpoint, memory leak, CPU spike, large bundle or performance budget in Node.js, Python or Go, before   |
 | `performance-profiling` | General & Miscellaneous | Performance profiling principles. Measurement, analysis, and optimization techniques. |
 | `performance-reviewer` | General & Miscellaneous | Review code for performance issues and optimization opportunities. Use when someone needs to check for N+1 queries, u  |
-| `performance-testing-review-ai-review` | DevOps & CI/CD | You are an expert AI-powered code review specialist combining automated static analysis, intelligent pattern recognit  |
 | `performance-tuning` | General & Miscellaneous | Optimize Linux system performance. Configure kernel parameters, analyze |
 | `perl-patterns` | General & Miscellaneous | Modern Perl 5.36+ idioms, best practices, and conventions for building robust, maintainable Perl applications. Use wh  |
 | `perl-security` | Security & Pentesting | Comprehensive Perl security covering taint mode, input validation, safe process execution, DBI parameterized queries,  |
@@ -4609,7 +4603,6 @@
 | `postgres-js` | Database | Postgres.js is a PostgreSQL client for Node.js, Bun and Deno that builds safe parameterized queries from tagged templ  |
 | `postgres-patterns` | Security & Pentesting | PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best pr  |
 | `postgres-readonly-queries` | Database | Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth wr  |
-| `postgres-schema-design` | Database | Comprehensive PostgreSQL-specific table design reference covering data types, indexing, constraints, performance patt  |
 | `postgresql` | General & Miscellaneous | Design a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, performance patterns,   |
 | `postgresql-cli` | General & Miscellaneous | PostgreSQL interactive terminal (psql) reference and usage guide. |
 | `postgresql-devsec` | General & Miscellaneous | Administer PostgreSQL databases. Configure replication, backups, and |

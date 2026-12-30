@@ -1,6 +1,6 @@
 # Skills Catalog Overview
 
-**Total skills:** 6642  
+**Total skills:** 6635  
 **Location:** repo root, `~/.agents/skills/`, or `.agents/skills/` submodule
 
 ## How to use this catalog
@@ -18,18 +18,18 @@ Refresh: `python3 _catalog/regenerate.py`
 
 | Category | Count | Top examples |
 |----------|------:|--------------|
-| General & Miscellaneous | 2336 | `00-andruia-consultant`, `100-looks`, `13c-metabolic-flux` |
+| General & Miscellaneous | 2335 | `00-andruia-consultant`, `100-looks`, `13c-metabolic-flux` |
 | Automation & Integrations | 593 | `3dstudio-ai-render`, `a4a`, `academy-guide` |
 | AI & LLM | 376 | `a2a-protocol`, `aas-compose-stack`, `adhx` |
 | Backend & API | 344 | `2slides-ppt-generator`, `ably`, `adaptyv` |
-| DevOps & CI/CD | 329 | `3proxy`, `3x-ui`, `act` |
+| DevOps & CI/CD | 328 | `3proxy`, `3x-ui`, `act` |
 | SEO & Marketing | 268 | `ai-content-detection`, `ai-content-monetization`, `ai-decision-authority` |
 | Productivity & Workflow | 253 | `10-andruia-skill-smith`, `abc-xyz-segmentation`, `accounting-audit-system-builder` |
-| Security & Pentesting | 238 | `007`, `access-lifecycle`, `active-directory-attacks` |
-| Database | 234 | `360-feedback-system`, `access-matrix`, `accounting-software-selection` |
+| Security & Pentesting | 236 | `007`, `access-lifecycle`, `active-directory-attacks` |
+| Database | 233 | `360-feedback-system`, `access-matrix`, `accounting-software-selection` |
 | Frontend & UI | 219 | `3d-web-experience`, `a11y-audit`, `a2ui` |
 | Azure | 175 | `agent-framework-azure-ai-py`, `aks-cost-optimization`, `aks-gpu-inference` |
-| Languages: Python | 133 | `3dsmax-scripting`, `ag2`, `agentic-verify` |
+| Languages: Python | 132 | `3dsmax-scripting`, `ag2`, `agentic-verify` |
 | Testing & QA | 125 | `ab-test-setup`, `ab-testing`, `agentic-test-audit` |
 | Media & Creative | 113 | `ad-creative-video`, `ai-video-generator`, `animated-infographic` |
 | Product Management | 103 | `ab-test-analysis`, `analyze-cohorts`, `analyze-feature-requests` |
@@ -39,7 +39,7 @@ Refresh: `python3 _catalog/regenerate.py`
 | Git & Version Control | 65 | `agenthub`, `agy-powerline`, `ai-travel-booking-safety` |
 | Languages: Rust | 61 | `axum-development`, `bevy`, `bevy-ecs` |
 | AWS | 57 | `amazon-alexa`, `asin-mcp`, `aws-advisor` |
-| Legal & Compliance | 52 | `accessibility`, `accessibility-auditor`, `accessibility-compliance-accessibility-audit` |
+| Legal & Compliance | 51 | `accessibility-auditor`, `accessibility-compliance-accessibility-audit`, `ai-md` |
 | Google Cloud | 50 | `appwrite`, `cloud-architect`, `cloud-devops` |
 | Cloudflare | 48 | `a7s-analytics`, `agents-sdk`, `cdn-setup` |
 | Observability & Monitoring | 44 | `alert-optimizer`, `censys`, `config-health` |

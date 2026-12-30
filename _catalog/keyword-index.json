@@ -1187,7 +1187,6 @@
   ],
   "a11y": [
     "a11y-audit",
-    "accessibility",
     "accessibility-auditor",
     "accessibility-engineering",
     "epub-accessibility-audit",
@@ -1822,7 +1821,6 @@
   ],
   "accessibility": [
     "a11y-audit",
-    "accessibility",
     "accessibility-auditor",
     "accessibility-compliance-accessibility-audit",
     "accessibility-engineering",
@@ -1895,7 +1893,6 @@
     "design-it/high-contrast"
   ],
   "accessible": [
-    "accessibility",
     "accessible-animation",
     "affectui",
     "better-accessibility",
@@ -2656,7 +2653,6 @@
     "codebase-cleanup-deps-audit",
     "concise-planning",
     "contract-review",
-    "dependency-management-deps-audit",
     "feedback-analysis",
     "five-axis-code-review",
     "google-cloud-waf-cost-optimization",
@@ -3851,9 +3847,7 @@
     "microsoft-foundry/models/deploy-model/customize",
     "motion-advanced",
     "nft-standards",
-    "pdf-official",
     "perplexity-search",
-    "postgres-schema-design",
     "postgresql",
     "prompt-engineering-patterns",
     "pubmed-database",
@@ -5999,7 +5993,6 @@
     "magic-animator",
     "nanobanana-ppt-skills",
     "paid-creative-ai",
-    "performance-testing-review-ai-review",
     "perplexity-search",
     "skyvern-browser-automation",
     "stitch-ui-design",
@@ -7592,7 +7585,6 @@
     "parallel-agents",
     "pathway-enrichment",
     "performance-profiling",
-    "performance-testing-review-ai-review",
     "pestle-analysis",
     "pkpd-modeling",
     "plotly",
@@ -7826,7 +7818,6 @@
     "database-cloud-optimization-cost-optimize",
     "defuddle",
     "dependency-analysis",
-    "dependency-management-deps-audit",
     "design-md",
     "dexter-finance",
     "docx",
@@ -11277,7 +11268,6 @@
     "aws-dynamodb",
     "azure-deploy",
     "azure-kusto-irql-graph",
-    "best-practices",
     "blender-grease-pencil",
     "blender-scripting",
     "blender-vse-pipeline",
@@ -12802,7 +12792,6 @@
   ],
   "asked": [
     "3x-ui",
-    "accessibility",
     "agent-run-forensics",
     "agent-workflow-packager",
     "ai-sdk",
@@ -12811,7 +12800,6 @@
     "ar-status",
     "ax-extract-workflow",
     "axios",
-    "best-practices",
     "bevy",
     "bolt",
     "c4-architecture",
@@ -15104,7 +15092,6 @@
     "007",
     "a11y-audit",
     "a7s-analytics",
-    "accessibility",
     "accessibility-auditor",
     "accesslint-audit",
     "accesslint-diff",
@@ -15139,7 +15126,6 @@
     "avro-schema-evolution-audit",
     "aws-cloudtrail",
     "azure-compliance",
-    "best-practices",
     "blog-refresher",
     "boring-marketing-ai-search",
     "boring-marketing-first-screen-check",
@@ -16449,7 +16435,6 @@
     "odoo-edi-connector",
     "owasp-zap",
     "percy",
-    "performance-testing-review-ai-review",
     "react-modernization",
     "restic",
     "schema-versioning",
@@ -20167,7 +20152,6 @@
     "backend-patterns",
     "benchmark-optimization-loop",
     "bengali-nlp",
-    "best-practices",
     "bright-data-best-practices",
     "cc-skill-coding-standards",
     "cc-skill-security-review",
@@ -20300,7 +20284,6 @@
     "security-best-practices"
   ],
   "best-practices": [
-    "best-practices",
     "postgresql"
   ],
   "best-route": [
@@ -28417,7 +28400,6 @@
     "chord-token-holders",
     "cloud-iam-deep",
     "codebase-cleanup-deps-audit",
-    "dependency-management-deps-audit",
     "fabric",
     "folklore-variant-evidence",
     "foundry",
@@ -29374,7 +29356,6 @@
     "bagit-fetch-completeness-review",
     "bagit-tagmanifest-coverage-audit",
     "benchmark",
-    "best-practices",
     "blender-supreme",
     "boring-marketing-site-audit",
     "brand-templates",
@@ -33147,7 +33128,6 @@
     "azure-upgrade",
     "backend-security-coder",
     "behuman",
-    "best-practices",
     "bifrost",
     "binary-analysis-patterns",
     "biome",
@@ -33519,7 +33499,6 @@
     "performance-audit-static",
     "performance-optimizer",
     "performance-reviewer",
-    "performance-testing-review-ai-review",
     "perl-patterns",
     "perl-security",
     "phase-gated-debugging",
@@ -34902,7 +34881,6 @@
     "geo-report",
     "huggingface-tool-builder",
     "pdf-anthropic",
-    "performance-testing-review-ai-review",
     "relsa-severity-assessment",
     "scientific-writing",
     "sharp-coder",
@@ -35084,7 +35062,6 @@
     "node",
     "openspec",
     "ora",
-    "pdf-official",
     "postiz",
     "rclone",
     "rclone-cli",
@@ -36008,7 +35985,6 @@
     "avro-schema-evolution-audit",
     "azure-app-onboard-prereq",
     "azure-kubernetes/azure-kubernetes-automatic-readiness",
-    "best-practices",
     "browserstack",
     "code-migration",
     "creative-portfolio-resume",
@@ -36563,7 +36539,6 @@
   ],
   "compliance": [
     "a11y-audit",
-    "accessibility",
     "accessibility-auditor",
     "accessibility-compliance-accessibility-audit",
     "aegisops-ai",
@@ -36586,7 +36561,6 @@
     "customs-trade-compliance",
     "data-privacy-compliance",
     "data-privacy-controls",
-    "dependency-management-deps-audit",
     "email-marketing-bible",
     "eu-ai-act-specialist",
     "event-staffing-compliance",
@@ -37257,7 +37231,6 @@
     "pentest-commands",
     "perl-security",
     "playwright-e2e-builder",
-    "postgres-schema-design",
     "postmortem-writing",
     "pr-merge-champion",
     "privilege-escalation-methods",
@@ -39061,7 +39034,6 @@
     "neo4j",
     "pandera",
     "postcapy",
-    "postgres-schema-design",
     "postgresql",
     "product-capability",
     "pymoo",
@@ -40931,7 +40903,6 @@
     "m365-agents-py",
     "manage-skills",
     "microsoft-foundry",
-    "performance-testing-review-ai-review",
     "teams-app-developer",
     "tlc-generative-engine-optimization",
     "ui-widget-developer"
@@ -41897,7 +41868,6 @@
     "office-productivity",
     "perl-security",
     "pestle-analysis",
-    "postgres-schema-design",
     "privacy-policy",
     "rag-implementation",
     "remotion-video-creation",
@@ -42178,7 +42148,6 @@
     "pb-hooks",
     "pb-migrations",
     "pb-sdk",
-    "pdf-official",
     "peft-fine-tuning",
     "perf-astro",
     "pglite",
@@ -46265,7 +46234,6 @@
     "polars",
     "polars-bio",
     "post-training-slime",
-    "postgres-schema-design",
     "postgresql",
     "posthog",
     "powerpoint",
@@ -47560,7 +47528,6 @@
     "chrome-devtools-mcp",
     "debugging-code",
     "debugging-toolkit",
-    "debugging-toolkit-smart-debug",
     "debugview",
     "deer-flow",
     "detox",
@@ -47652,7 +47619,6 @@
     "debugging-and-error-recovery",
     "debugging-strategies",
     "debugging-toolkit",
-    "debugging-toolkit-smart-debug",
     "deepseek-harness-setup",
     "deja-history",
     "demo",
@@ -47729,8 +47695,7 @@
     "debugging-toolkit"
   ],
   "debugging-toolkit-smart-debug": [
-    "debugging-toolkit",
-    "debugging-toolkit-smart-debug"
+    "debugging-toolkit"
   ],
   "debugs": [
     "bevy-ecs",
@@ -49324,7 +49289,6 @@
     "dependabot-review",
     "dependency-analysis",
     "dependency-auditor",
-    "dependency-management-deps-audit",
     "dependency-scanning",
     "dependency-updater",
     "dispatching-parallel-agents",
@@ -49380,7 +49344,6 @@
     "component-common-domain-detection",
     "component-flattening-analysis",
     "dask",
-    "dependency-management-deps-audit",
     "dependency-updater",
     "dependency-upgrade",
     "depmap",
@@ -49457,9 +49420,6 @@
   ],
   "dependency-cruiser": [
     "setup-ts-deep-modules"
-  ],
-  "dependency-management-deps-audit": [
-    "dependency-management-deps-audit"
   ],
   "dependency-scanning": [
     "dependency-scanning"
@@ -50447,7 +50407,6 @@
     "pm-pricing",
     "pm-pricing-strategy",
     "postgres-patterns",
-    "postgres-schema-design",
     "postgresql",
     "premium-web-design",
     "pricing-strategy",
@@ -51023,7 +50982,6 @@
     "job-stories",
     "microsoft-foundry/models/deploy-model/customize",
     "observability-phoenix",
-    "pdf-official",
     "portfolio-case-study-writer",
     "privacy-policy",
     "spec-driven-dev",
@@ -51545,7 +51503,6 @@
     "azure-functions",
     "backend-development-feature-development",
     "bats-testing-patterns",
-    "best-practices",
     "blender-lighting",
     "blender-lookdev",
     "blender-materials",
@@ -51787,7 +51744,6 @@
     "engineering-skills",
     "frontend-design-review",
     "github-workflow-automation",
-    "performance-testing-review-ai-review",
     "salesforce",
     "tech-resume-optimizer",
     "wiki-ado-convert",
@@ -60028,7 +59984,6 @@
     "ethical-hacking-methodology",
     "javascript-mastery",
     "nis2-readiness",
-    "pdf-official",
     "privilege-escalation-methods",
     "product-manager-toolkit",
     "scanning-tools"
@@ -61327,7 +61282,6 @@
     "ldraw-find-constructions-and-parts",
     "link-toxicity-checker",
     "odoo-rpc-api",
-    "pdf-official",
     "prompts-chat",
     "seo-content-refresher",
     "tutorial-engineer",
@@ -62238,7 +62192,6 @@
     "database-architect",
     "database-cloud-optimization-cost-optimize",
     "database-optimizer",
-    "dependency-management-deps-audit",
     "deployment-engineer",
     "deployment-validation-config-validate",
     "design-it/data-dense-design",
@@ -62340,7 +62293,6 @@
     "paid-ads",
     "paywall-upgrade-cro",
     "performance-engineer",
-    "performance-testing-review-ai-review",
     "personal-tool-builder",
     "plaid-fintech",
     "posix-shell-pro",
@@ -64957,10 +64909,8 @@
     "nft-standards",
     "nx-generate",
     "payment-integration",
-    "pdf-official",
     "phoenix",
     "plan-writing",
-    "postgres-schema-design",
     "postgresql",
     "prioritize-features",
     "product-description-generator",
@@ -66165,7 +66115,6 @@
     "microsoft-word",
     "nutrient-document-processing",
     "pdf-fill-studio",
-    "pdf-official",
     "playwright-mcp",
     "ppt-master",
     "puppeteer",
@@ -68440,7 +68389,6 @@
     "git-commit-pro",
     "jaeger",
     "nextjs-on-cloudflare",
-    "pdf-official",
     "scrapling",
     "scrapy",
     "seo-directory-backlinks",
@@ -68493,7 +68441,6 @@
     "xquik-twitter"
   ],
   "following": [
-    "accessibility",
     "azure-cosmos-db-py",
     "brand-guidelines",
     "changelog-automation",
@@ -68843,7 +68790,6 @@
     "north-star-metric",
     "odoo-xml-views-builder",
     "pdf-fill-studio",
-    "pdf-official",
     "plan-orchestrate",
     "playwright",
     "playwright-mcp",
@@ -69116,7 +69062,6 @@
     "nocodb",
     "openui",
     "pdf-anthropic",
-    "pdf-official",
     "pdf-processing-pro",
     "pi-agent",
     "playwright-mcp",
@@ -73243,7 +73188,6 @@
     "openclaw-github-repo-commander",
     "owasp-zap",
     "passport-js",
-    "performance-testing-review-ai-review",
     "prd-to-issues",
     "project-flow-ops",
     "prompt-library",
@@ -74352,8 +74296,7 @@
     "openai-realtime"
   ],
   "gpt-5": [
-    "code-review-ai-ai-review",
-    "performance-testing-review-ai-review"
+    "code-review-ai-ai-review"
   ],
   "gpt-6": [
     "astra-edl-to-resolve-premiere",
@@ -75852,7 +75795,6 @@
     "odoo-purchase-workflow",
     "odoo-sales-crm-expert",
     "optim-agent",
-    "pdf-official",
     "portable-writing-profile",
     "postgresql-cli",
     "postmortem-writing",
@@ -75903,7 +75845,6 @@
     "ios-appstore-preflight"
   ],
   "guidelines": [
-    "accessibility",
     "apple-hig-expert",
     "avalonia-layout-zafiro",
     "brand-guidelines",
@@ -82174,7 +82115,6 @@
     "hunt-shadow-api"
   ],
   "improve": [
-    "accessibility",
     "ai-cold-outreach",
     "analytics",
     "analytics-tracking",
@@ -83042,7 +82982,6 @@
     "mysql-patterns",
     "nextjs-seo-indexing",
     "postgres-patterns",
-    "postgres-schema-design",
     "postgresql",
     "postgresql-optimization",
     "pysam",
@@ -84633,7 +84572,6 @@
     "mcp-security-check",
     "microsoft-foundry",
     "module-governance",
-    "pdf-official",
     "prompt-tester",
     "resume-ats-review",
     "seo-aeo-internal-linking",
@@ -85115,7 +85053,6 @@
     "context-manager",
     "llm-application-dev-ai-assistant",
     "microsoft-foundry/models/deploy-model",
-    "performance-testing-review-ai-review",
     "tool-use-guardian",
     "youtube-summarizer",
     "zipai-optimizer"
@@ -87207,7 +87144,6 @@
     "curviate-quickstart",
     "datadog-cli",
     "dependabot-review",
-    "dependency-management-deps-audit",
     "django-perf-review",
     "dns-record-analyzer",
     "docker-helper",
@@ -87560,7 +87496,6 @@
     "parallel-search-mcp",
     "partykit",
     "pascal-editor",
-    "pdf-official",
     "pipedream",
     "platform-factory",
     "portable-writing-profile",
@@ -87883,7 +87818,6 @@
     "oxlint",
     "pb-hooks",
     "pb-sdk",
-    "pdf-official",
     "pdfkit",
     "phaser",
     "phoenix",
@@ -89307,7 +89241,6 @@
     "yazi"
   ],
   "keyboard": [
-    "accessibility",
     "accessibility-auditor",
     "accessible-list-reordering",
     "better-accessibility",
@@ -89892,7 +89825,6 @@
     "claude-opus-4-5-migration",
     "codebase-cleanup-deps-audit",
     "content-freshness-checker",
-    "dependency-management-deps-audit",
     "dependency-scanning",
     "grype",
     "hf-cloud-sagemaker-production-defaults",
@@ -92316,7 +92248,6 @@
     "infrastructure-skypilot",
     "marketing-psychology",
     "monetize",
-    "performance-testing-review-ai-review",
     "unslop-commit"
   ],
   "leverages": [
@@ -92393,7 +92324,6 @@
     "nx-generate",
     "partykit",
     "pathway-enrichment",
-    "pdf-official",
     "pyzotero",
     "radix-ui-design-system",
     "react-composition-patterns",
@@ -92585,7 +92515,6 @@
   "license": [
     "codebase-cleanup-deps-audit",
     "dependency-auditor",
-    "dependency-management-deps-audit",
     "lemon-squeezy",
     "polar",
     "research-dataset-discovery",
@@ -92610,7 +92539,6 @@
   ],
   "licensing": [
     "codebase-cleanup-deps-audit",
-    "dependency-management-deps-audit",
     "dockurr-windows",
     "flux-model",
     "imaging-data-commons",
@@ -97120,7 +97048,6 @@
   "make": [
     "2slides-ppt-generator",
     "60fps-animation",
-    "accessibility",
     "ad-creative-video",
     "after-effects",
     "agent-instructions",
@@ -104347,7 +104274,6 @@
     "auth-implementation-patterns",
     "avalonia-layout-zafiro",
     "beautiful-prose",
-    "best-practices",
     "blender-historical-worlds",
     "bun-development",
     "business-analyst",
@@ -104391,7 +104317,6 @@
     "nextjs-app-router-patterns",
     "nodejs-backend-patterns",
     "performance-engineer",
-    "performance-testing-review-ai-review",
     "perl-patterns",
     "preact",
     "product-manager-toolkit",
@@ -104438,7 +104363,6 @@
   "modernize": [
     "azure-prepare",
     "azure-upgrade",
-    "best-practices",
     "code-migration",
     "modernize",
     "web-best-practices"
@@ -107321,7 +107245,6 @@
     "difficult-workplace-conversations"
   ],
   "navigation": [
-    "accessibility",
     "accessibility-auditor",
     "android-jetpack-compose-expert",
     "building-native-ui",
@@ -107574,7 +107497,6 @@
     "optimization-flash-attention",
     "optimization-gptq",
     "parallel-web",
-    "pdf-official",
     "performance-optimization",
     "perplexity-api",
     "planning-and-task-breakdown",
@@ -113404,7 +113326,6 @@
     "parallel-execution-optimizer",
     "pb-hooks",
     "pb-sdk",
-    "pdf-official",
     "pdf-processing-pro",
     "pipedrive-automation",
     "prisma-expert",
@@ -114955,7 +114876,6 @@
     "move-my-stack-to-cloudflare",
     "outdated-advice-check",
     "pdf-fill-studio",
-    "pdf-official",
     "petty-cash-management",
     "pg-incident",
     "playground",
@@ -115058,7 +114978,6 @@
   "outdated": [
     "codebase-cleanup-deps-audit",
     "competitors",
-    "dependency-management-deps-audit",
     "dependency-updater",
     "framework-migration-legacy-modernize",
     "legacy-modernizer",
@@ -116115,7 +116034,6 @@
     "codebase-aware-ui-prompts",
     "codebase-cleanup-deps-audit",
     "dependency-auditor",
-    "dependency-management-deps-audit",
     "dependency-updater",
     "e2b",
     "ebitengine-game",
@@ -118037,7 +117955,6 @@
     "legacy-migration-planner",
     "linkedin-analytics",
     "multi-agent-patterns",
-    "performance-testing-review-ai-review",
     "plugin-settings",
     "promote",
     "pydantic-models-py",
@@ -118285,7 +118202,6 @@
     "permission-manager",
     "plaid-fintech",
     "postgres-patterns",
-    "postgres-schema-design",
     "postgresql",
     "powershell-windows",
     "prediction-market-oracle-research",
@@ -118781,7 +118697,6 @@
     "pdf-fill-studio",
     "pdf-merge-split",
     "pdf-ocr",
-    "pdf-official",
     "pdf-processing-pro",
     "pdfkit",
     "ppt-master",
@@ -118824,9 +118739,6 @@
   "pdf-ocr": [
     "image-to-text",
     "pdf-ocr"
-  ],
-  "pdf-official": [
-    "pdf-official"
   ],
   "pdf-processing-pro": [
     "pdf-processing-pro"
@@ -119512,7 +119424,6 @@
     "post-quantum-crypto-audit",
     "post-training-simpo",
     "postcapy",
-    "postgres-schema-design",
     "postgresql",
     "postgresql-optimization",
     "project-based-performance",
@@ -119612,9 +119523,6 @@
   ],
   "performance-safe": [
     "odoo-orm-expert"
-  ],
-  "performance-testing-review-ai-review": [
-    "performance-testing-review-ai-review"
   ],
   "performance-tuning": [
     "performance-tuning"
@@ -123814,9 +123722,6 @@
   "postgres-readonly-queries": [
     "postgres-readonly-queries"
   ],
-  "postgres-schema-design": [
-    "postgres-schema-design"
-  ],
   "postgresql": [
     "alloydb-basics",
     "azure-postgres-ts",
@@ -123881,7 +123786,6 @@
     "postgresql-optimization"
   ],
   "postgresql-specific": [
-    "postgres-schema-design",
     "postgresql"
   ],
   "posthog": [
@@ -124264,7 +124168,6 @@
     "backend-patterns",
     "backend-security-coder",
     "bengali-nlp",
-    "best-practices",
     "bright-data-best-practices",
     "cc-skill-coding-standards",
     "cc-skill-security-review",
@@ -124325,7 +124228,6 @@
     "odoo-module-developer",
     "okr-planning",
     "pagespeed-enhancer",
-    "performance-testing-review-ai-review",
     "perl-patterns",
     "plugin-structure",
     "postgres-patterns",
@@ -126380,7 +126282,6 @@
     "odoo-edi-connector",
     "opencv",
     "pci-compliance",
-    "pdf-official",
     "pdf-processing-pro",
     "powertools-lambda",
     "project-development",
@@ -127623,7 +127524,6 @@
     "declarative-agent-developer",
     "deja-reflect",
     "dependency-auditor",
-    "dependency-management-deps-audit",
     "dependency-updater",
     "devcontainer-setup",
     "didyouread",
@@ -129036,7 +128936,6 @@
     "competitor-alternatives",
     "contract-review",
     "d3",
-    "dependency-management-deps-audit",
     "e2e-testing-patterns",
     "error-handling-patterns",
     "google-cloud-waf-cost-optimization",
@@ -130609,7 +130508,6 @@
     "pandera",
     "paperclip",
     "papers-skill",
-    "pdf-official",
     "performance-profiler",
     "pinecone",
     "pipedream",
@@ -130910,8 +130808,7 @@
     "qoder-delegate"
   ],
   "qodo": [
-    "code-review-ai-ai-review",
-    "performance-testing-review-ai-review"
+    "code-review-ai-ai-review"
   ],
   "qpcr": [
     "analytical-method-validation"
@@ -131003,7 +130900,6 @@
     "anti-slop-design",
     "apify-audience-analysis",
     "benchmark-optimization-loop",
-    "best-practices",
     "brooks-sweep",
     "brooks-test",
     "ci-cd-and-automation",
@@ -133536,7 +133432,6 @@
     "outlook-email",
     "pdf-analyzer",
     "pdf-ocr",
-    "pdf-official",
     "pinnfeed-pinnacle-odds",
     "placecall",
     "plan-orchestrate",
@@ -133705,7 +133600,6 @@
     "latency-critical-systems"
   ],
   "reader": [
-    "accessibility",
     "accessibility-auditor",
     "accessibility-engineering",
     "ai-content-outline-generator",
@@ -134564,7 +134458,6 @@
     "go-rust-reverse",
     "multimodal-whisper",
     "pdf-ocr",
-    "performance-testing-review-ai-review",
     "recognition-rewards",
     "vibe-voice",
     "whisper"
@@ -135599,12 +135492,10 @@
     "netcdf-cf-time-audit",
     "pathogen-variant-surveillance",
     "payments-received",
-    "pdf-official",
     "pentest-commands",
     "perfect-docs",
     "playwright-mcp",
     "post-training-simpo",
-    "postgres-schema-design",
     "postgresql-cli",
     "prioritization-frameworks",
     "pymoo",
@@ -136680,7 +136571,6 @@
     "azure-reliability",
     "codebase-cleanup-deps-audit",
     "data-quality-auditor",
-    "dependency-management-deps-audit",
     "fsi-compliance-checker",
     "pentest-checklist",
     "security-automation",
@@ -140685,7 +140575,6 @@
     "bagit-fetch-completeness-review",
     "before-you-build",
     "behavioral-modes",
-    "best-practices",
     "bitbucket",
     "bmad-method",
     "board-meeting",
@@ -140880,7 +140769,6 @@
     "peer-review",
     "performance-management",
     "performance-reviewer",
-    "performance-testing-review-ai-review",
     "permission-manager",
     "plan-canvas",
     "plan-ceo-review",
@@ -145996,7 +145884,6 @@
     "codebase-cleanup-deps-audit",
     "container-security-hardening",
     "context-budget",
-    "dependency-management-deps-audit",
     "ffuf",
     "gcp-waf-security",
     "gdpr-dsgvo-expert",
@@ -147161,7 +147048,6 @@
     "scrcpy"
   ],
   "screen": [
-    "accessibility",
     "accessibility-auditor",
     "accessibility-engineering",
     "alphasift",
@@ -148725,7 +148611,6 @@
     "azure-local",
     "azure-sql",
     "backend-security-coder",
-    "best-practices",
     "bugs-are-annoying",
     "burp-suite",
     "burp-suite-testing",
@@ -148752,7 +148637,6 @@
     "dast-scanning",
     "database-security",
     "defi-amm-security",
-    "dependency-management-deps-audit",
     "dependency-updater",
     "django-security",
     "django-verification",
@@ -149068,7 +148952,6 @@
     "mockoon",
     "n8n-self-host",
     "paywalls",
-    "pdf-official",
     "percy",
     "playground",
     "popups",
@@ -156200,7 +156083,6 @@
     "blockchain-developer",
     "cpp-pro",
     "debugging-toolkit",
-    "debugging-toolkit-smart-debug",
     "defi-protocol-templates",
     "error-diagnostics-smart-debug",
     "ethers-js",
@@ -158014,7 +157896,6 @@
     "mermaid-diagram-specialist",
     "nestjs-modular-monolith",
     "outdated-advice-check",
-    "performance-testing-review-ai-review",
     "seo-optimizer",
     "team-builder",
     "team-collaboration-standup-notes",
@@ -158083,7 +157964,6 @@
     "database-architect",
     "database-cloud-optimization-cost-optimize",
     "database-optimizer",
-    "dependency-management-deps-audit",
     "deployment-engineer",
     "deployment-validation-config-validate",
     "devops-troubleshooter",
@@ -160347,7 +160227,6 @@
     "nginx",
     "pake",
     "performance-audit-static",
-    "performance-testing-review-ai-review",
     "pkg-config-static-link-closure-testing",
     "plotly",
     "quarkus-verification",
@@ -161438,7 +161317,6 @@
     "database-migrations-sql-migrations",
     "dbt-transformation-patterns",
     "debugging-strategies",
-    "dependency-management-deps-audit",
     "dependency-upgrade",
     "deployment-patterns",
     "deployment-pipeline-design",
@@ -163597,7 +163475,6 @@
   ],
   "supply": [
     "codebase-cleanup-deps-audit",
-    "dependency-management-deps-audit",
     "literature-review",
     "model-supply-chain-security",
     "security-scanning-security-dependencies",
@@ -163633,7 +163510,6 @@
     "supply-chain-security"
   ],
   "support": [
-    "accessibility",
     "agents-llamaindex",
     "animate",
     "astro",
@@ -165106,7 +164982,6 @@
     "pb-migrations",
     "pdfkit",
     "peer-review",
-    "postgres-schema-design",
     "rails-dev",
     "realtime-analytics",
     "responsive-table-scroll-boundaries",
@@ -171645,7 +171520,6 @@
     "brevo-automation",
     "cocoindex",
     "debugging-toolkit",
-    "debugging-toolkit-smart-debug",
     "deeptools",
     "ecc",
     "fff-nvim",
@@ -171864,11 +171738,9 @@
     "pagerduty-automation",
     "paid-creative-ai",
     "parallel-search-mcp",
-    "pdf-official",
     "pentagi",
     "pentest-commands",
     "pentest-tools",
-    "performance-testing-review-ai-review",
     "perq",
     "personal-tool-builder",
     "pipedrive-automation",
@@ -175390,7 +175262,6 @@
     "pb-api-rules",
     "pb-collections",
     "playwright-mcp",
-    "postgres-schema-design",
     "postgresql",
     "powershell-json-timestamp-roundtrip",
     "pressplot",
@@ -179926,7 +179797,6 @@
     "party-planning",
     "pb-migrations",
     "pdf-ocr",
-    "pdf-official",
     "peft-fine-tuning",
     "percy",
     "perl-testing",
@@ -183925,14 +183795,12 @@
     "agentic-actions-auditor",
     "api-security-best-practices",
     "attack-surface-analysis",
-    "best-practices",
     "broken-authentication",
     "burp-suite",
     "cc-skill-security-review",
     "cloudflare-security-audit",
     "codebase-cleanup-deps-audit",
     "container-scanning",
-    "dependency-management-deps-audit",
     "dependency-scanning",
     "dependency-updater",
     "file-path-traversal",
@@ -183997,7 +183865,6 @@
     "codebase-cleanup-deps-audit",
     "cra-readiness",
     "cra-vulnerability-obligations",
-    "dependency-management-deps-audit",
     "frontend-mobile-security-xss-scan",
     "ghidra",
     "grype",
@@ -184962,7 +184829,6 @@
   ],
   "wcag": [
     "a11y-audit",
-    "accessibility",
     "accessibility-auditor",
     "accessibility-compliance-accessibility-audit",
     "accessibility-engineering",
@@ -185067,7 +184933,6 @@
     "3d-web-experience",
     "3x-ui",
     "a7s-analytics",
-    "accessibility",
     "accessibility-auditor",
     "actix-web",
     "adonisjs",
@@ -185101,7 +184966,6 @@
     "azure-messaging-webpubsubservice-py",
     "azure-resource-lookup",
     "benchmark",
-    "best-practices",
     "bleu",
     "block-ai-scrapers",
     "bolt",
@@ -188961,7 +188825,6 @@
     "datacommons-client",
     "datadog-cli",
     "debugging-toolkit",
-    "debugging-toolkit-smart-debug",
     "design-shotgun",
     "domain-authority-simulator",
     "domain-comparison-report-tool",
