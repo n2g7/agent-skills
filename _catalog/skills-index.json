@@ -1,16 +1,16 @@
 {
-  "total": 6651,
+  "total": 6642,
   "categories": {
-    "General & Miscellaneous": 2338,
-    "Automation & Integrations": 594,
+    "General & Miscellaneous": 2336,
+    "Automation & Integrations": 593,
     "AI & LLM": 376,
     "Backend & API": 344,
     "DevOps & CI/CD": 329,
-    "SEO & Marketing": 269,
+    "SEO & Marketing": 268,
     "Productivity & Workflow": 253,
     "Security & Pentesting": 238,
-    "Database": 236,
-    "Frontend & UI": 222,
+    "Database": 234,
+    "Frontend & UI": 219,
     "Azure": 175,
     "Languages: Python": 133,
     "Testing & QA": 125,
@@ -6129,12 +6129,6 @@
       "category": "Automation & Integrations"
     },
     {
-      "id": "skills/x402-express-wrapper",
-      "name": "x402-express-wrapper",
-      "description": "Wrapper oficial de M2MCent (Node.js) para inyectar muros de pago x402 en APIs o servidores Model Context Protocol (MCP). Usar al construir nuevos servicios que requieran monetizaci\u00f3n m\u00e1quina a m\u00e1quina.",
-      "category": "Automation & Integrations"
-    },
-    {
       "id": "skipcalls-receptionist",
       "name": "skipcalls-receptionist",
       "description": "Configure a SkipCalls AI phone receptionist via its OAuth 2.1 MCP server: greetings, call instructions, Business Profile Q&A, Knowledge Base, scenarios, transfers, Lead Alerts, and bookings.",
@@ -10863,18 +10857,6 @@
       "category": "Database"
     },
     {
-      "id": "cc-skill-backend-patterns",
-      "name": "cc-skill-backend-patterns",
-      "description": "Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes.",
-      "category": "Database"
-    },
-    {
-      "id": "cc-skill-clickhouse-io",
-      "name": "cc-skill-clickhouse-io",
-      "description": "ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads.",
-      "category": "Database"
-    },
-    {
       "id": "change-impact",
       "name": "change-impact",
       "description": "Perform evidence-backed impact analysis before changing code, data, interfaces, or governance documents, then compare the planned impact with the actual diff after implementation. Covers call paths, data and schema, API contracts, tests, documentation, ADRs, deployment, migration, and rollback. Use for cross-module or high-risk changes, database migrations, authentication, public interfaces, blast-radius questions, pre-change checks, and post-implementation alignment.",
@@ -14181,12 +14163,6 @@
       "category": "Frontend & UI"
     },
     {
-      "id": "cc-skill-frontend-patterns",
-      "name": "cc-skill-frontend-patterns",
-      "description": "Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices.",
-      "category": "Frontend & UI"
-    },
-    {
       "id": "chartjs",
       "name": "chartjs",
       "description": "Chart.js draws bar, line, pie, doughnut, radar, scatter and bubble charts on an HTML canvas from a plain JavaScript config object. Use when a user asks to \"add a chart to the page\", \"plot this data with Chart.js\", \"update a chart live\", \"make the chart responsive\", \"register Chart.js components for a smaller bundle\", or \"use Chart.js in React\". Covers v4 ESM registration, config shape, updating data, plugins, responsive sizing, time scales and export to PNG.",
@@ -14979,12 +14955,6 @@
       "category": "Frontend & UI"
     },
     {
-      "id": "remotion-best-practices",
-      "name": "remotion-best-practices",
-      "description": "Best practices for Remotion - Video creation in React",
-      "category": "Frontend & UI"
-    },
-    {
       "id": "remotion-markup",
       "name": "remotion-markup",
       "description": "Review frame-driven React composition markup for deterministic timing, layering and clipping in Remotion.",
@@ -15354,12 +15324,6 @@
       "id": "wails",
       "name": "wails",
       "description": "Wails is a Go framework for building desktop applications with web frontends: the backend is Go, the UI is any web framework (React, Vue, Svelte) rendered in the operating system's webview, and Go methods are called from JavaScript through auto-generated TypeScript bindings. Use when a user asks to build a desktop app in Go, scaffold a Wails project, bind Go methods to the frontend, add native menus, dialogs or events, cross-compile for Windows, or choose between Wails v2 and the v3 beta. Covers Wails v2, the stable release.",
-      "category": "Frontend & UI"
-    },
-    {
-      "id": "web-artifacts-builder",
-      "name": "web-artifacts-builder",
-      "description": "To build powerful frontend claude.ai artifacts, follow these steps:",
       "category": "Frontend & UI"
     },
     {
@@ -18360,12 +18324,6 @@
       "id": "compose-multiplatform-patterns",
       "name": "compose-multiplatform-patterns",
       "description": "Compose Multiplatform and Jetpack Compose patterns for KMP projects \u2014 state management, navigation, theming, performance, and platform-specific UI. Use when building Compose or Jetpack Compose UI, state, navigation, or theming in a KMP project.",
-      "category": "General & Miscellaneous"
-    },
-    {
-      "id": "composition-patterns",
-      "name": "composition-patterns",
-      "description": "Use when working with composition-patterns tasks or workflows",
       "category": "General & Miscellaneous"
     },
     {
@@ -27384,12 +27342,6 @@
       "id": "signup",
       "name": "signup",
       "description": "When the user wants better signup, registration, and trial start flows, or asks which fields or steps to cut or whether to require a card: SSO and drop-off before an account exists. For what happens after signup, see onboarding. For lead forms that don't create an account, see cro.",
-      "category": "General & Miscellaneous"
-    },
-    {
-      "id": "signup-flow-cro",
-      "name": "signup-flow-cro",
-      "description": "You are an expert in optimizing signup and registration flows. Your goal is to reduce friction, increase completion rates, and set users up for successful activation.",
       "category": "General & Miscellaneous"
     },
     {
@@ -37182,12 +37134,6 @@
       "id": "product-marketing",
       "name": "product-marketing",
       "description": "When the user wants to create or update their product marketing context document.",
-      "category": "SEO & Marketing"
-    },
-    {
-      "id": "product-marketing-context",
-      "name": "product-marketing-context",
-      "description": "Create or update a reusable product marketing context document with positioning, audience, ICP, use cases, and messaging. Use at the start of a project to avoid repeating core marketing context across tasks.",
       "category": "SEO & Marketing"
     },
     {

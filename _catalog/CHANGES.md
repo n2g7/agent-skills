@@ -5,6 +5,14 @@ Every change made after import is recorded here (newest first). Format: date —
 ## 2026-12-30 — provenance layer added
 - Added `ATTRIBUTION.md`, `_catalog/CHANGES.md`, `_catalog/license-audit.md`; extended `_catalog/sources.json` with legacy sources; README links.
 
+## 2026-12-30 — fuzzy dedupe B5, ECC / community updates (PR #11)
+- kept `frontend-patterns`, `backend-patterns`, `clickhouse-io`, `remotion-video-creation` (affaan-m/ECC, MIT) ← their `cc-skill-*` / `remotion-best-practices` older snapshots
+- kept `artifacts-builder` (davila7 copy, Anthropic LICENSE terms) ← `web-artifacts-builder`
+- kept `product-marketing`, `signup` (coreyhaines31/marketingskills, MIT) ← `product-marketing-context`, `signup-flow-cro`
+- kept `react-composition-patterns` (vercel-authored, via tech-leads-club, MIT) ← `composition-patterns` (older vercel-labs snapshot)
+- kept root `x402-express-wrapper` ← `skills/x402-express-wrapper`
+- Both sides credited in each kept skill's `SOURCE.md`; `skills/` wrapper dir empty and gone.
+
 ## 2026-12-30 — fuzzy dedupe B4, claude-code-showcase family (PR #11)
 - `react-ui-patterns` → kept `code-showcase-react-ui-patterns`
 - `testing-patterns` → kept `code-showcase-testing-patterns`

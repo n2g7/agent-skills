@@ -2461,7 +2461,6 @@
     "posttab-mcp",
     "prettier",
     "prisma-expert",
-    "product-marketing-context",
     "product-skills",
     "production-audit",
     "production-runtime-certification",
@@ -2784,7 +2783,6 @@
     "model-authoring",
     "onboarding",
     "onboarding-cro",
-    "signup-flow-cro",
     "skill-issue"
   ],
   "activation-aware": [
@@ -7700,7 +7698,6 @@
   ],
   "analytical": [
     "analytical-method-validation",
-    "cc-skill-clickhouse-io",
     "clickhouse",
     "clickhouse-io",
     "duckdb",
@@ -7725,7 +7722,6 @@
     "azure-storage-file-datalake-py",
     "bigquery-basics",
     "business-analyst",
-    "cc-skill-clickhouse-io",
     "clickhouse",
     "clickhouse-io",
     "conversion-tracking",
@@ -9476,7 +9472,6 @@
     "capacitor",
     "carbium-solana-api",
     "carbonmark-carbon-retirement",
-    "cc-skill-backend-patterns",
     "cc-skill-security-review",
     "centrifugo",
     "cerebras",
@@ -10287,7 +10282,6 @@
     "shopify-developer",
     "short-video-distribution",
     "since-cutoff",
-    "skills/x402-express-wrapper",
     "spring-boot",
     "square",
     "statistical-analysis",
@@ -11936,7 +11930,6 @@
     "c4-architecture",
     "c4-architecture-c4-architecture",
     "c4-component",
-    "cc-skill-backend-patterns",
     "cdo-review",
     "cloud-solution-architect",
     "cloudflare",
@@ -12647,7 +12640,6 @@
     "survey-generator",
     "swarmvault",
     "weather-data-reproducibility",
-    "web-artifacts-builder",
     "zenml"
   ],
   "artifacts-builder": [
@@ -14997,7 +14989,6 @@
     "monetization-strategy",
     "nitrosend-mailchimp-migration",
     "online-community-research",
-    "product-marketing-context",
     "product-name",
     "reports-analytics",
     "social-content",
@@ -16970,7 +16961,6 @@
     "meeting-insights-analyzer",
     "ollama",
     "planning",
-    "product-marketing-context",
     "property-based-testing",
     "rust-tokio-broadcast-lag",
     "wealthville-pool-scoring",
@@ -18232,7 +18222,6 @@
     "backend-security-coder",
     "backend-to-frontend-handoff-docs",
     "caddy",
-    "cc-skill-backend-patterns",
     "centrifugo",
     "coding-standards",
     "cohesivity",
@@ -20180,10 +20169,7 @@
     "bengali-nlp",
     "best-practices",
     "bright-data-best-practices",
-    "cc-skill-backend-patterns",
-    "cc-skill-clickhouse-io",
     "cc-skill-coding-standards",
-    "cc-skill-frontend-patterns",
     "cc-skill-security-review",
     "channel-economics",
     "claude-code-guide",
@@ -20262,7 +20248,6 @@
     "react-patterns",
     "react-performance",
     "react-useeffect",
-    "remotion-best-practices",
     "remotion-video-creation",
     "review-resume",
     "rust-patterns",
@@ -24673,7 +24658,6 @@
     "wagmi",
     "wails",
     "weaviate-cookbooks",
-    "web-artifacts-builder",
     "webflow",
     "webgl",
     "webgl-animation-threejs-animation",
@@ -27787,7 +27771,6 @@
     "hypothesis",
     "invariant-guard",
     "prd-writing",
-    "product-marketing-context",
     "prompt-engineer-toolkit",
     "prompt-tester",
     "promptfoo",
@@ -28081,20 +28064,11 @@
   "cc-connect": [
     "cc-connect"
   ],
-  "cc-skill-backend-patterns": [
-    "cc-skill-backend-patterns"
-  ],
-  "cc-skill-clickhouse-io": [
-    "cc-skill-clickhouse-io"
-  ],
   "cc-skill-coding-standards": [
     "cc-skill-coding-standards"
   ],
   "cc-skill-continuous-learning": [
     "cc-skill-continuous-learning"
-  ],
-  "cc-skill-frontend-patterns": [
-    "cc-skill-frontend-patterns"
   ],
   "cc-skill-project-guidelines-example": [
     "cc-skill-project-guidelines-example"
@@ -31298,7 +31272,6 @@
     "varlock-claude-skill",
     "vexor",
     "vibe-coding",
-    "web-artifacts-builder",
     "webflow",
     "workflow-builder",
     "workspace-surface-audit",
@@ -31992,7 +31965,6 @@
     "pywinauto"
   ],
   "clickhouse": [
-    "cc-skill-clickhouse-io",
     "clickhouse",
     "clickhouse-io",
     "grafana",
@@ -36500,7 +36472,6 @@
     "rust-bufwriter-finalization",
     "rust-rayon-par-bridge-order",
     "s3-multipart-completion-manifest-audit",
-    "signup-flow-cro",
     "verification-before-completion"
   ],
   "completion-spec": [
@@ -37176,9 +37147,6 @@
     "video-router",
     "vue",
     "vue-patterns"
-  ],
-  "composition-patterns": [
-    "composition-patterns"
   ],
   "compositions": [
     "davinci-resolve",
@@ -39129,7 +39097,6 @@
     "cdk-patterns"
   ],
   "construir": [
-    "skills/x402-express-wrapper",
     "x402-express-wrapper"
   ],
   "consul": [
@@ -39850,7 +39817,6 @@
     "portfolio-case-study-writer",
     "primekg",
     "product-marketing",
-    "product-marketing-context",
     "prompt-optimizer",
     "rag-architect",
     "ragas",
@@ -39868,7 +39834,6 @@
     "security-requirement-extraction",
     "session-handoff",
     "shadcn",
-    "skills/x402-express-wrapper",
     "starship",
     "strategic-compact",
     "structlog-python",
@@ -41100,7 +41065,6 @@
     "parrotrank",
     "perf-web-optimization",
     "performance-optimization",
-    "product-marketing-context",
     "ray",
     "requirements-clarity",
     "roier-seo",
@@ -42959,7 +42923,6 @@
     "pressplot",
     "product-demo-video",
     "product-marketing",
-    "product-marketing-context",
     "product-strategy",
     "promo-video",
     "prompt-engineering-dspy",
@@ -43458,7 +43421,6 @@
     "office-productivity",
     "onnx-opset-compatibility-audit",
     "powerpoint",
-    "remotion-best-practices",
     "remotion-video-creation",
     "remotion-video-toolkit",
     "sankhya-dashboard-html-jsp-custom-best-pratices",
@@ -46026,7 +45988,6 @@
     "carbium-solana-api",
     "card-game",
     "cassandra",
-    "cc-skill-clickhouse-io",
     "ccpa-compliance",
     "cdo-review",
     "cellxgene-census",
@@ -46662,8 +46623,6 @@
     "brenda-database",
     "cache-strategy",
     "cassandra",
-    "cc-skill-backend-patterns",
-    "cc-skill-clickhouse-io",
     "change-impact",
     "chromadb",
     "clickhouse",
@@ -50293,7 +50252,6 @@
     "building-spec",
     "cache-strategy",
     "canvas-design",
-    "cc-skill-backend-patterns",
     "cicd-automation-workflow-automate",
     "ckw-design",
     "clickhouse",
@@ -51595,7 +51553,6 @@
     "bun-development",
     "cc-skill-coding-standards",
     "cc-skill-continuous-learning",
-    "cc-skill-frontend-patterns",
     "cc-skill-strategic-compact",
     "cicd-automation-workflow-automate",
     "cloud-devops",
@@ -54151,7 +54108,6 @@
     "prd-to-plan",
     "prd-writing",
     "product-marketing",
-    "product-marketing-context",
     "professional-proofreader",
     "project-memory-log",
     "proposal-writer",
@@ -58800,7 +58756,6 @@
     "brooks-review",
     "brownfield-retrospective",
     "browser-extension-reverse",
-    "cc-skill-clickhouse-io",
     "cli-for-agents",
     "clickhouse-io",
     "cobrapy",
@@ -62411,7 +62366,6 @@
     "service-mesh-expert",
     "shader-programming-glsl",
     "shopify-apps",
-    "signup-flow-cro",
     "skill-architect",
     "social-content",
     "sql-pro",
@@ -63249,7 +63203,6 @@
     "azure-kubernetes/azure-kubernetes-app-deploy",
     "backend-dev-guidelines",
     "backend-patterns",
-    "cc-skill-backend-patterns",
     "code-migration",
     "express",
     "go-fiber",
@@ -68195,7 +68148,6 @@
     "salesforce",
     "screen-adverse-media",
     "signup",
-    "signup-flow-cro",
     "stripe-connect",
     "stripe-integration",
     "stripe-testing",
@@ -68494,7 +68446,6 @@
     "seo-directory-backlinks",
     "skill-comply",
     "tactical-ddd",
-    "web-artifacts-builder",
     "write-design-md"
   ],
   "follow-invite": [
@@ -70063,8 +70014,7 @@
     "product-engineering-retro",
     "quant-backtest-guard",
     "sdk-dx",
-    "shopify-review-triage",
-    "signup-flow-cro"
+    "shopify-review-triage"
   ],
   "frictionless": [
     "developer-signup-flow",
@@ -70106,7 +70056,6 @@
     "azd-deployment",
     "backend-to-frontend-handoff-docs",
     "browser-qa",
-    "cc-skill-frontend-patterns",
     "ckw-design",
     "coding-standards",
     "contract-first",
@@ -70159,7 +70108,6 @@
     "vite",
     "wagmi",
     "wails",
-    "web-artifacts-builder",
     "web-vitals-analyzer",
     "wix-to-react",
     "xano"
@@ -73830,7 +73778,6 @@
     "readme",
     "referral-program",
     "seo-checklist-generator",
-    "signup-flow-cro",
     "site-comparison-report-generator",
     "skill-router",
     "social-content",
@@ -78086,7 +78033,6 @@
     "animejs-animation",
     "apache-arrow",
     "async-python-patterns",
-    "cc-skill-clickhouse-io",
     "cinematic-ui-ux",
     "clickhouse-io",
     "envoy",
@@ -80579,8 +80525,7 @@
     "lead-enrichment",
     "marketing-context",
     "marketing-strategy-pmm",
-    "positioning-icp",
-    "product-marketing-context"
+    "positioning-icp"
   ],
   "icp-ms": [
     "analytical-method-validation"
@@ -82887,8 +82832,7 @@
     "cro",
     "emerging-techniques-moe-training",
     "microsoft-foundry/models/deploy-model/capacity",
-    "popup-cro",
-    "signup-flow-cro"
+    "popup-cro"
   ],
   "increases": [
     "context-degradation"
@@ -86795,7 +86739,6 @@
   ],
   "inyectar": [
     "20-andruia-niche-intelligence",
-    "skills/x402-express-wrapper",
     "x402-express-wrapper"
   ],
   "io_context": [
@@ -96585,7 +96528,6 @@
     "pkpd-modeling"
   ],
   "m2mcent": [
-    "skills/x402-express-wrapper",
     "x402-express-wrapper"
   ],
   "m365": [
@@ -97873,7 +97815,6 @@
     "caddy",
     "calendar-integration",
     "calendly-automation",
-    "cc-skill-frontend-patterns",
     "change-management",
     "claude-win11-speckit-update-skill",
     "clickup-automation",
@@ -99001,7 +98942,6 @@
     "plunk",
     "pm-marketing-ideas",
     "product-marketing",
-    "product-marketing-context",
     "prompt-engineer-toolkit",
     "referral-program",
     "resend",
@@ -100179,7 +100119,6 @@
     "shopify-automation",
     "short-video-distribution",
     "skill-security-audit",
-    "skills/x402-express-wrapper",
     "skipcalls-receptionist",
     "smolagents",
     "snipcart",
@@ -101663,7 +101602,6 @@
     "plasmo",
     "pm-marketing-ideas",
     "positioning-icp",
-    "product-marketing-context",
     "professional-communication",
     "pusher",
     "quarkus-patterns",
@@ -103977,7 +103915,6 @@
     "senior-security",
     "sglang",
     "since-cutoff",
-    "skills/x402-express-wrapper",
     "smolagents",
     "sparkray",
     "stagehand",
@@ -104852,7 +104789,6 @@
     "monetization"
   ],
   "monetizaci": [
-    "skills/x402-express-wrapper",
     "x402-express-wrapper"
   ],
   "monetization": [
@@ -106550,7 +106486,6 @@
     "warren-buffett"
   ],
   "muros": [
-    "skills/x402-express-wrapper",
     "x402-express-wrapper"
   ],
   "muscle": [
@@ -108725,8 +108660,6 @@
     "breakdown-diagnosis",
     "breakdown-to-next-report",
     "building-blog",
-    "cc-skill-backend-patterns",
-    "cc-skill-frontend-patterns",
     "changelog-generator",
     "ck",
     "clerk-production",
@@ -109249,7 +109182,6 @@
     "bun",
     "bun-runtime",
     "cassandra",
-    "cc-skill-backend-patterns",
     "cc-skill-coding-standards",
     "chalk-advanced",
     "ck",
@@ -109354,7 +109286,6 @@
     "sequelize",
     "sharp",
     "signoz",
-    "skills/x402-express-wrapper",
     "socketio",
     "sql-js",
     "sqlite",
@@ -110318,7 +110249,6 @@
     "10-andruia-skill-smith"
   ],
   "nuevos": [
-    "skills/x402-express-wrapper",
     "x402-express-wrapper"
   ],
   "nuggets": [
@@ -111510,7 +111440,6 @@
     "junta-leiloeiros"
   ],
   "oficial": [
-    "skills/x402-express-wrapper",
     "x402-express-wrapper"
   ],
   "often": [
@@ -113707,9 +113636,6 @@
     "blender-realistic-style",
     "blender-rendering",
     "blender-texture-workflow",
-    "cc-skill-backend-patterns",
-    "cc-skill-clickhouse-io",
-    "cc-skill-frontend-patterns",
     "clarvia-aeo-check",
     "claude-md-improver",
     "clearml",
@@ -114014,7 +113940,6 @@
     "senior-computer-vision",
     "senior-frontend",
     "seo-optimizer",
-    "signup-flow-cro",
     "similarity-search-patterns",
     "startup-metrics-framework",
     "supabase-postgres-best-practices",
@@ -116706,7 +116631,6 @@
     "tanstack-table"
   ],
   "pago": [
-    "skills/x402-express-wrapper",
     "x402-express-wrapper"
   ],
   "pai": [
@@ -117114,7 +117038,6 @@
     "monetization",
     "multi-advisor",
     "nerdzao-elite-gemini-high",
-    "skills/x402-express-wrapper",
     "the-jury",
     "tlc-generative-engine-optimization",
     "x402-express-wrapper"
@@ -118183,10 +118106,7 @@
     "building-native-ui",
     "burpsuite-project-parser",
     "cache-strategy",
-    "cc-skill-backend-patterns",
-    "cc-skill-clickhouse-io",
     "cc-skill-coding-standards",
-    "cc-skill-frontend-patterns",
     "cdk-patterns",
     "cisco-ios-patterns",
     "claude-code-guide",
@@ -119507,7 +119427,6 @@
     "campaign-analytics",
     "canary-watch",
     "carrier-relationship-management",
-    "cc-skill-frontend-patterns",
     "chro-advisor",
     "chrome-devtools",
     "chrome-devtools-mcp",
@@ -123596,7 +123515,6 @@
     "marketing-strategy-pmm",
     "positioning-icp",
     "positioning-ideas",
-    "product-marketing-context",
     "startup-design",
     "startup-positioning",
     "traderspy-technical-analysis"
@@ -124176,8 +124094,7 @@
   ],
   "powerful": [
     "debugging-strategies",
-    "docs-as-marketing",
-    "web-artifacts-builder"
+    "docs-as-marketing"
   ],
   "powerpoint": [
     "azure-ai-translation-document-py",
@@ -124349,10 +124266,7 @@
     "bengali-nlp",
     "best-practices",
     "bright-data-best-practices",
-    "cc-skill-backend-patterns",
-    "cc-skill-clickhouse-io",
     "cc-skill-coding-standards",
-    "cc-skill-frontend-patterns",
     "cc-skill-security-review",
     "claude-code-guide",
     "clickhouse-io",
@@ -124427,7 +124341,6 @@
     "react-patterns",
     "react-performance",
     "react-useeffect",
-    "remotion-best-practices",
     "remotion-video-creation",
     "review-resume",
     "rust-patterns",
@@ -126762,7 +126675,6 @@
     "product-lens",
     "product-manager-toolkit",
     "product-marketing",
-    "product-marketing-context",
     "product-name",
     "product-photo-studio",
     "product-skills",
@@ -126907,9 +126819,6 @@
   ],
   "product-marketing": [
     "product-marketing"
-  ],
-  "product-marketing-context": [
-    "product-marketing-context"
   ],
   "product-name": [
     "product-name"
@@ -127835,7 +127744,6 @@
     "portfolio-case-study-writer",
     "post-quantum-cryptography-check",
     "premium-web-design",
-    "product-marketing-context",
     "project-artifact",
     "project-based-performance",
     "project-brief",
@@ -128966,7 +128874,6 @@
     "protocol-reverse",
     "protocolsio-integration",
     "radio-sdr",
-    "skills/x402-express-wrapper",
     "smtp-penetration-testing",
     "spec-to-code-compliance",
     "statistical-power",
@@ -131396,7 +131303,6 @@
     "ilya-sutskever",
     "sam-altman",
     "skill-validator",
-    "skills/x402-express-wrapper",
     "steve-jobs",
     "warren-buffett",
     "x402-express-wrapper",
@@ -131552,7 +131458,6 @@
     "bevy-ecs",
     "brightdata-local-search",
     "cassandra",
-    "cc-skill-clickhouse-io",
     "chembl-database",
     "clickhouse-io",
     "clinicaltrials-database",
@@ -132025,7 +131930,6 @@
     "community-marketing"
   ],
   "quina": [
-    "skills/x402-express-wrapper",
     "x402-express-wrapper"
   ],
   "quinn": [
@@ -132829,7 +132733,6 @@
     "longbridge-market-data",
     "lookdev-auto",
     "salary-negotiation-prep",
-    "signup-flow-cro",
     "skill-comply",
     "timemoat",
     "trademark-clearance",
@@ -133212,7 +133115,6 @@
     "baseline-ui",
     "cal-com",
     "cc-skill-coding-standards",
-    "cc-skill-frontend-patterns",
     "chartjs",
     "ckw-design",
     "code-migration",
@@ -133331,7 +133233,6 @@
     "recoil",
     "refine",
     "remix",
-    "remotion-best-practices",
     "remotion-markup",
     "remotion-video",
     "remotion-video-creation",
@@ -135426,7 +135327,6 @@
     "prompt-caching-strategy",
     "sdk-dx",
     "serverless-debugger",
-    "signup-flow-cro",
     "sql-optimizer",
     "ssr-migration",
     "svgo",
@@ -136191,7 +136091,6 @@
     "nomad",
     "passkey-webauthn-implementation",
     "signup",
-    "signup-flow-cro",
     "uspto-trademark-screening",
     "webmcp-lint",
     "zabbix"
@@ -136909,7 +136808,6 @@
   "remotion": [
     "cinetic",
     "remotion",
-    "remotion-best-practices",
     "remotion-create",
     "remotion-docs",
     "remotion-elements",
@@ -136928,9 +136826,6 @@
     "remotion-video-toolkit",
     "video",
     "video-editing"
-  ],
-  "remotion-best-practices": [
-    "remotion-best-practices"
   ],
   "remotion-captions": [
     "remotion-captions"
@@ -137432,7 +137327,6 @@
   ],
   "repeating": [
     "agent-workflow-packager",
-    "product-marketing-context",
     "remember",
     "self-improving-agent"
   ],
@@ -138617,7 +138511,6 @@
     "robot-framework-skill"
   ],
   "requieran": [
-    "skills/x402-express-wrapper",
     "x402-express-wrapper"
   ],
   "require": [
@@ -140551,7 +140444,6 @@
     "manim-video",
     "n8n-subworkflows",
     "portable-writing-profile",
-    "product-marketing-context",
     "react-composition-patterns",
     "remotion-elements",
     "robius-widget-patterns",
@@ -142824,7 +142716,6 @@
     "blender-genre-survival",
     "block-ai-scrapers",
     "c-level-agents",
-    "cc-skill-backend-patterns",
     "chi",
     "code-to-prd",
     "commercial-policy",
@@ -151129,7 +151020,6 @@
     "azure-communication-callautomation-java",
     "backend-patterns",
     "canvas-api",
-    "cc-skill-backend-patterns",
     "cloudish",
     "happy-dom",
     "hunt-ssti",
@@ -151660,11 +151550,9 @@
     "zipkin"
   ],
   "servicios": [
-    "skills/x402-express-wrapper",
     "x402-express-wrapper"
   ],
   "servidores": [
-    "skills/x402-express-wrapper",
     "x402-express-wrapper"
   ],
   "serving": [
@@ -152204,7 +152092,6 @@
     "shipping-artifacts",
     "shot-composition",
     "signoz",
-    "signup-flow-cro",
     "smolagents",
     "social-engineer-toolkit",
     "spawn",
@@ -154241,12 +154128,8 @@
     "form-cro",
     "react-hook-form",
     "signup",
-    "signup-flow-cro",
     "validate-idea",
     "xano"
-  ],
-  "signup-flow-cro": [
-    "signup-flow-cro"
   ],
   "signups": [
     "developer-sandbox",
@@ -155828,7 +155711,6 @@
     "skill-stocktake",
     "skill-suggester",
     "skill-writer",
-    "skills/x402-express-wrapper",
     "statistical-analysis",
     "taste",
     "terminal-skills",
@@ -159999,7 +159881,6 @@
     "privacy-by-design",
     "probation-tracker",
     "product-engineering-start-here",
-    "product-marketing-context",
     "pywinauto",
     "referrals",
     "remote-work-tracker",
@@ -160176,7 +160057,6 @@
     "bdi-mental-states",
     "bleu",
     "brownfield-retrospective",
-    "cc-skill-frontend-patterns",
     "chaos-engineering",
     "chief-ai-officer-advisor",
     "ck",
@@ -160930,7 +160810,6 @@
     "step-functions",
     "tabretake",
     "trademark-clearance",
-    "web-artifacts-builder",
     "wizard",
     "zapier",
     "zenml"
@@ -163198,7 +163077,6 @@
   ],
   "successful": [
     "antigravity-skill-orchestrator",
-    "signup-flow-cro",
     "skillify"
   ],
   "succession": [
@@ -166134,7 +166012,6 @@
     "coding-agent",
     "coding-guidelines",
     "commandcode-delegate",
-    "composition-patterns",
     "conductor-implement",
     "context-engineering",
     "convertkit-automation",
@@ -166236,7 +166113,6 @@
     "pptx",
     "prediction-markets",
     "prefect",
-    "product-marketing-context",
     "project-development",
     "prompts-chat",
     "protocolsio-integration",
@@ -169345,8 +169221,7 @@
     "trade-study-report",
     "tradeoff-analysis",
     "uncertainty-and-units",
-    "vaex",
-    "web-artifacts-builder"
+    "vaex"
   ],
   "thesis": [
     "compilative-thesis-supreme",
@@ -177152,7 +177027,6 @@
     "orch-change-feature",
     "plane",
     "product-marketing",
-    "product-marketing-context",
     "project-artifact",
     "project-skill-audit",
     "proof-kb",
@@ -177807,7 +177681,6 @@
     "math-olympiad"
   ],
   "usar": [
-    "skills/x402-express-wrapper",
     "x402-express-wrapper"
   ],
   "usas": [
@@ -179647,7 +179520,6 @@
     "product-analytics",
     "research-users",
     "segment-automation",
-    "signup-flow-cro",
     "skill-check",
     "skill-creation-guide",
     "software-architecture",
@@ -182740,7 +182612,6 @@
     "promo-video",
     "rea-video",
     "reelcue",
-    "remotion-best-practices",
     "remotion-create",
     "remotion-render",
     "remotion-video",
@@ -185581,9 +185452,6 @@
     "web-accessibility",
     "web-best-practices",
     "web-quality-audit"
-  ],
-  "web-artifacts-builder": [
-    "web-artifacts-builder"
   ],
   "web-best-practices": [
     "web-best-practices",
@@ -188851,7 +188719,6 @@
     "cocoindex",
     "code-audit",
     "comfyui",
-    "composition-patterns",
     "context-kit",
     "crossframe-suite",
     "cursor-ai",
@@ -189077,7 +188944,6 @@
     "competitor-gap-analyzer",
     "competitor-keyword-overlap-checker",
     "competitor-summary-report-creator",
-    "composition-patterns",
     "comprehensive-review-full-review",
     "content-freshness-checker",
     "content-gap-finder",
@@ -189281,7 +189147,6 @@
     "azure-kubernetes/azure-kubernetes-automatic-readiness",
     "azure-local",
     "azure-upgrade",
-    "cc-skill-clickhouse-io",
     "clickhouse-io",
     "cloud-sql-basics",
     "cost-estimation",
@@ -189687,7 +189552,6 @@
     "headroom",
     "playwright",
     "rdkit",
-    "skills/x402-express-wrapper",
     "terragrunt",
     "tesseract",
     "tool-use-guardian",
@@ -190579,7 +190443,6 @@
     "internet-court",
     "roundhouse-x402",
     "shapers-x402",
-    "skills/x402-express-wrapper",
     "x402-bazaar-check",
     "x402-cors-and-tags-check",
     "x402-express-wrapper",
@@ -190592,7 +190455,6 @@
     "x402-cors-and-tags-check"
   ],
   "x402-express-wrapper": [
-    "skills/x402-express-wrapper",
     "x402-express-wrapper"
   ],
   "x402-paid": [

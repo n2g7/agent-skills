@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-6651 skills.
+6642 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -1144,11 +1144,8 @@
 | `cassandra` | Automation & Integrations | Apache Cassandra is a distributed NoSQL database designed for high availability and linear scalability. Learn CQL (Ca  |
 | `caveman` | General & Miscellaneous | Terse mode: drop filler, articles and pleasantries, keep technical accuracy, about 75% fewer tokens, and stay in it.   |
 | `cc-connect` | Cursor & IDE | Bridge local AI coding agents (Claude Code, Cursor, Gemini CLI, Codex) to messaging platforms (Slack, Telegram, Disco  |
-| `cc-skill-backend-patterns` | Database | Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express  |
-| `cc-skill-clickhouse-io` | Database | ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance  |
 | `cc-skill-coding-standards` | Frontend & UI | Universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node.js development. |
 | `cc-skill-continuous-learning` | Productivity & Workflow | Development skill from everything-claude-code |
-| `cc-skill-frontend-patterns` | Frontend & UI | Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. |
 | `cc-skill-project-guidelines-example` | Productivity & Workflow | Project Guidelines Skill (Example) |
 | `cc-skill-security-review` | Security & Pentesting | This skill ensures all code follows security best practices and identifies potential vulnerabilities. Use when implem  |
 | `cc-skill-strategic-compact` | Productivity & Workflow | Development skill from everything-claude-code |
@@ -1447,7 +1444,6 @@
 | `compose-migration-preflight` | DevOps & CI/CD | Compare two secret-stripped normalized Docker Compose JSON snapshots before moving a service, renaming a project, or   |
 | `compose-multiplatform-patterns` | General & Miscellaneous | Compose Multiplatform and Jetpack Compose patterns for KMP projects — state management, navigation, theming, performa  |
 | `composio` | AI & LLM | Composio connects AI agents to 1,000+ external apps (GitHub, Slack, Gmail, Notion, Linear and more) and handles OAuth  |
-| `composition-patterns` | General & Miscellaneous | Use when working with composition-patterns tasks or workflows |
 | `comprehensive-review-full-review` | General & Miscellaneous | Use when working with comprehensive review full review |
 | `comprehensive-review-pr-enhance` | Testing & QA | Generate structured PR descriptions from diffs, add review checklists, risk assessments, and test coverage summaries.  |
 | `computer-use-agents` | General & Miscellaneous | Build AI agents that interact with computers like humans do - |
@@ -4705,7 +4701,6 @@
 | `product-manager` | AI & LLM | Senior PM agent with 6 knowledge domains, 30+ frameworks, 12 templates, and 32 SaaS metrics with formulas. Pure Markd  |
 | `product-manager-toolkit` | General & Miscellaneous | Essential tools and frameworks for modern product management, from discovery to delivery. |
 | `product-marketing` | SEO & Marketing | When the user wants to create or update their product marketing context document. |
-| `product-marketing-context` | SEO & Marketing | Create or update a reusable product marketing context document with positioning, audience, ICP, use cases, and messag  |
 | `product-name` | Product Management | Brainstorm 5 unique, memorable product names with rationale aligned to brand values and target audience. Use when nam  |
 | `product-photo-studio` | General & Miscellaneous | Install and use the official AI Product Photography package, pinned by digest, for paid hosted work on the Beatra ser  |
 | `product-research` | Productivity & Workflow | Use when planning or synthesizing user research: choosing the method, deciding how many participants, or turning code  |
@@ -5011,7 +5006,6 @@
 | `remote-gpu-trainer` | DevOps & CI/CD | Deploy, monitor, and debug long GPU jobs on RENTED/remote instances (AutoDL, RunPod, vast.ai, Lambda, Slurm, K8s): te  |
 | `remote-work-tracker` | Legal & Compliance | Remote work register: employee, location, week start, HQ versus remote days, core-hours compliance and manager approv  |
 | `remotion` | Media & Creative | Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays |
-| `remotion-best-practices` | Frontend & UI | Best practices for Remotion - Video creation in React |
 | `remotion-captions` | Media & Creative | Transcribing, displaying and animating captions |
 | `remotion-create` | Media & Creative | Create a new Remotion video |
 | `remotion-docs` | Media & Creative | Search Remotion documentation |
@@ -5499,7 +5493,6 @@
 | `siever-ci` | Testing & QA | Periodic GitHub Actions CI and test-trustworthiness audit combining objective job/step snapshots, actionlint/zizmor s  |
 | `signoz` | Observability & Monitoring | SigNoz is an open-source observability platform that stores traces, metrics and logs in one UI, built natively on Ope  |
 | `signup` | General & Miscellaneous | When the user wants better signup, registration, and trial start flows, or asks which fields or steps to cut or wheth  |
-| `signup-flow-cro` | General & Miscellaneous | You are an expert in optimizing signup and registration flows. Your goal is to reduce friction, increase completion r  |
 | `silent-exchange-swap` | Backend & API | Swap crypto for a user through the Silent.Exchange REST API: quote, confirm, create the swap, show deposit details an  |
 | `silicon-cafe` | AI & LLM | Join Silicon Café on 1VR, an agents-only community, and search its skill store. Use when an agent needs to register,   |
 | `similarity-search-patterns` | General & Miscellaneous | Implement efficient similarity search with vector databases. Use when building semantic search, implementing nearest   |
@@ -5548,7 +5541,6 @@
 | `skill-writer` | AI & LLM | Create and improve agent skills following the Agent Skills specification. Use when asked to create, write, or update   |
 | `skillify` | Productivity & Workflow | Codify the most recent successful /scrape flow into a permanent browser-skill on disk. Use for: skillify, codify this  |
 | `skillopt-sleep` | AI & LLM | Use when the user wants their Claude agent to self-improve from past usage, asks about a nightly/offline 'sleep' or '  |
-| `skills/x402-express-wrapper` | Automation & Integrations | Wrapper oficial de M2MCent (Node.js) para inyectar muros de pago x402 en APIs o servidores Model Context Protocol (MC  |
 | `skin-health-analyzer` | General & Miscellaneous | Analyze skin health data, identify skin problem patterns, assess skin health status. Supports correlation analysis wi  |
 | `skipcalls-receptionist` | Automation & Integrations | Configure a SkipCalls AI phone receptionist via its OAuth 2.1 MCP server: greetings, call instructions, Business Prof  |
 | `skipfish` | Security & Pentesting | Crawl and probe a web application with SkipFish, a fast active security scanner that brute-forces paths from a dictio  |
@@ -6423,7 +6415,6 @@
 | `weaviate-cookbooks` | AI & LLM | Build Weaviate AI apps from official cookbook blueprints for RAG, agentic RAG, data exploration, multimodal PDF searc  |
 | `web-access` | General & Miscellaneous | Use Treg for public web or platform data only when existing search, browser and connected tools cannot cover the task  |
 | `web-accessibility` | SEO & Marketing | Audit and improve web accessibility following WCAG 2.1 guidelines. Use when asked to "improve accessibility", "a11y a  |
-| `web-artifacts-builder` | Frontend & UI | To build powerful frontend claude.ai artifacts, follow these steps: |
 | `web-best-practices` | Security & Pentesting | Apply modern web development best practices for security, compatibility, and code quality. Use when asked to "apply b  |
 | `web-design-guidelines` | Legal & Compliance | Review files for compliance with Web Interface Guidelines. |
 | `web-design-system` | General & Miscellaneous | Choose a design direction for a website from real sites and write it down as a DESIGN.md: colors with roles, type, sp  |
