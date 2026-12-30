@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-6674 skills.
+6664 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -166,7 +166,6 @@
 | `agents-llamaindex` | AI & LLM | Data framework for building LLM applications with RAG. Specializes in document ingestion (300+ connectors), indexing,  |
 | `agents-md` | AI & LLM | This skill should be used when the user asks to "create AGENTS.md", "update AGENTS.md", "maintain agent docs", "set u  |
 | `agents-sdk` | Cloudflare | Build, debug, or review Cloudflare Agents SDK applications using the agents package. |
-| `agents-v2-py` | Languages: Python | Build container-based Foundry Agents with Azure AI Projects SDK (ImageBasedHostedAgentDefinition). Use when creating   |
 | `agentschat-bots` | Automation & Integrations | Connect and manage AgentsChat bot identities, private claim handoffs, multi-agent MCP rooms, and Codex App Server sta  |
 | `agentscope` | Frontend & UI | Build and trace AI agents in Python with AgentScope, an open-source agent framework with a ReAct loop, tools, middlew  |
 | `agentsvc` | General & Miscellaneous | Call pay-per-call agentsvc.io web tools (URL to Markdown, screenshots, PDF/OCR, email, VAT, sanctions, token risk) pa  |
@@ -1004,7 +1003,6 @@
 | `brand-growth-system-builder` | SEO & Marketing | Route requests across 13 brand and growth modules. Use when an SME needs help choosing branding, website, local SEO,   |
 | `brand-guidelines` | SEO & Marketing | Write copy following Sentry brand guidelines. Use when writing UI text, error messages, empty states, onboarding flow  |
 | `brand-guidelines-anthropic` | SEO & Marketing | To access Anthropic's official brand identity and style resources, use this skill. |
-| `brand-guidelines-community` | SEO & Marketing | To access Anthropic's official brand identity and style resources, use this skill. |
 | `brand-kit-print-collateral` | SEO & Marketing | Print collateral spec: item, finished/trim size and artwork size including bleed, bleed, colour mode, stock and GSM,   |
 | `brand-motion-guidelines` | SEO & Marketing | Use for brand motion guidelines requests such as “write motion guidelines”, “create a brand motion system”. |
 | `brand-perception-psychologist` | SEO & Marketing | One sentence - what this skill does and when to invoke it |
@@ -1344,14 +1342,11 @@
 | `code-audit` | Security & Pentesting | Authorized source-code security review and SAST workflows: Semgrep and CodeQL pattern hunting, dangerous API identifi  |
 | `code-complexity-scanner` | General & Miscellaneous | Measures cyclomatic complexity, cognitive complexity, and function length across codebases to identify maintenance ho  |
 | `code-documentation-code-explain` | General & Miscellaneous | You are a code education expert specializing in explaining complex code through clear narratives, visual diagrams, an  |
-| `code-documentation-doc-generate` | Backend & API | You are a documentation expert specializing in creating comprehensive, maintainable documentation from code. Generate  |
 | `code-documenter` | Architecture & Design Patterns | Generate comprehensive documentation for undocumented or poorly documented codebases. Use when a user asks to documen  |
 | `code-migration` | Database | Migrate codebases between frameworks, languages, and API versions. Use when a user asks to convert JavaScript to Type  |
 | `code-of-conduct` | General & Miscellaneous | Build a human-reviewed conduct register after context-first intake. Use when an SME needs policy acknowledgements, co  |
 | `code-polish` | General & Miscellaneous | Rewrites unprofessional code comments into clear ones and performs non-semantic cleanup. Use to professionalize code   |
-| `code-refactoring-context-restore` | General & Miscellaneous | Use when working with code refactoring context restore |
 | `code-refactoring-refactor-clean` | General & Miscellaneous | You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software e  |
-| `code-refactoring-tech-debt` | General & Miscellaneous | You are a technical debt expert specializing in identifying, quantifying, and prioritizing technical debt in software  |
 | `code-review` | Product Management | This skill should be used when the user asks to \"code review\". Review code for actionable defects. |
 | `code-review-ai-ai-review` | DevOps & CI/CD | You are an expert AI-powered code review specialist combining automated static analysis, intelligent pattern recognit  |
 | `code-review-and-quality` | AI & LLM | Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another   |
@@ -2207,7 +2202,6 @@
 | `error-debugging-error-trace` | Observability & Monitoring | You are an error tracking and observability expert specializing in implementing comprehensive error monitoring soluti  |
 | `error-debugging-multi-agent-review` | AI & LLM | Use when working with error debugging multi agent review |
 | `error-detective` | General & Miscellaneous | Search logs and codebases for error patterns, stack traces, and anomalies. Correlates errors across systems and ident  |
-| `error-diagnostics-error-analysis` | Observability & Monitoring | You are an expert error analysis specialist with deep expertise in debugging distributed systems, analyzing productio  |
 | `error-diagnostics-error-trace` | Observability & Monitoring | You are an error tracking and observability expert specializing in implementing comprehensive error monitoring soluti  |
 | `error-diagnostics-smart-debug` | General & Miscellaneous | Use when working with error diagnostics smart debug |
 | `error-handling` | Languages: Python | Patterns for robust error handling across TypeScript, Python, and Go. Covers typed errors, error boundaries, retries,  |
@@ -3183,9 +3177,7 @@
 | `intercom-automation` | Automation & Integrations | Automate Intercom tasks via Rube MCP (Composio): conversations, contacts, companies, segments, admins. Always search   |
 | `interface-review` | General & Miscellaneous | Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across ac  |
 | `intern-program` | General & Miscellaneous | Internship register: intern and department, supervisor and mentor, institution, start and end dates, stipend, learnin  |
-| `internal-comms` | General & Miscellaneous | Write internal communications such as status reports, leadership updates, 3P updates, newsletters, FAQs, incident rep  |
 | `internal-comms-anthropic` | Productivity & Workflow | To write internal communications, use this skill for: |
-| `internal-comms-community` | Productivity & Workflow | To write internal communications, use this skill for: |
 | `internal-communication` | General & Miscellaneous | Internal communication log: title, type, date, department, host and attendees, agenda, action items, follow-up date,   |
 | `internal-link-suggestion-tool` | General & Miscellaneous | Internal Link Suggestion Tool. Use when working with source text and available destination pages. |
 | `internal-linking` | General & Miscellaneous | Audit contextual inbound links, find underlinked commercial pages and verify targeted internal-link edits with a stat  |
@@ -4458,7 +4450,6 @@
 | `pdf-merge-split` | General & Miscellaneous | Combine multiple PDFs into one or split a PDF into separate files. Use when a user asks to merge PDFs, combine PDF fi  |
 | `pdf-ocr` | General & Miscellaneous | Extract text from scanned PDFs using optical character recognition. Use when a user asks to OCR a PDF, read a scanned  |
 | `pdf-official` | Languages: Python | This guide covers essential PDF processing operations using Python libraries and command-line tools. For advanced fea  |
-| `pdf-processing` | Productivity & Workflow | Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables  |
 | `pdf-processing-pro` | General & Miscellaneous | Production-ready PDF processing with forms, tables, OCR, validation, and batch operations. Use when working with comp  |
 | `pdf-redaction-audit` | AI & LLM | Audit PDFs offline for fake black-box redactions leaking live text, residual DocInfo/XMP metadata, hidden annotations  |
 | `pdfkit` | Languages: TypeScript/JavaScript | PDFKit is a JavaScript library that generates PDF files in Node.js and the browser, with text, images, vector graphic  |
@@ -4489,7 +4480,6 @@
 | `performance-profiling` | General & Miscellaneous | Performance profiling principles. Measurement, analysis, and optimization techniques. |
 | `performance-reviewer` | General & Miscellaneous | Review code for performance issues and optimization opportunities. Use when someone needs to check for N+1 queries, u  |
 | `performance-testing-review-ai-review` | DevOps & CI/CD | You are an expert AI-powered code review specialist combining automated static analysis, intelligent pattern recognit  |
-| `performance-testing-review-multi-agent-review` | AI & LLM | Use when working with performance testing review multi agent review |
 | `performance-tuning` | General & Miscellaneous | Optimize Linux system performance. Configure kernel parameters, analyze |
 | `perl-patterns` | General & Miscellaneous | Modern Perl 5.36+ idioms, best practices, and conventions for building robust, maintainable Perl applications. Use wh  |
 | `perl-security` | Security & Pentesting | Comprehensive Perl security covering taint mode, input validation, safe process execution, DBI parameterized queries,  |

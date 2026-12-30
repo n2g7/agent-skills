@@ -1689,7 +1689,6 @@
     "biopython",
     "boring-marketing-site-audit",
     "brand-guidelines-anthropic",
-    "brand-guidelines-community",
     "brenda-database",
     "broken-authentication",
     "capacitor",
@@ -2584,7 +2583,6 @@
     "tlc-plan"
   ],
   "acti": [
-    "code-refactoring-tech-debt",
     "codebase-cleanup-tech-debt"
   ],
   "acting": [
@@ -3501,7 +3499,6 @@
     "owasp-zap",
     "pb-collections",
     "pdf-anthropic",
-    "pdf-processing",
     "perfect-docs",
     "platform-oauth-linked-billing",
     "plugin-forge",
@@ -4807,7 +4804,6 @@
     "pair-agent",
     "pascal-editor",
     "pdf-conversion-router",
-    "performance-testing-review-multi-agent-review",
     "pi-custom-model",
     "pi-delegate",
     "picoclaw",
@@ -5287,7 +5283,6 @@
     "agents-llamaindex",
     "agents-md",
     "agents-sdk",
-    "agents-v2-py",
     "agentscope",
     "ai-agent-development",
     "ai-agent-security",
@@ -5553,9 +5548,6 @@
   ],
   "agents-sdk": [
     "agents-sdk"
-  ],
-  "agents-v2-py": [
-    "agents-v2-py"
   ],
   "agentschat": [
     "agentschat-bots"
@@ -5998,7 +5990,6 @@
     "azure-ai-anomalydetector-java",
     "azure-communication-callautomation-java",
     "business-analyst",
-    "code-documentation-doc-generate",
     "code-review-ai-ai-review",
     "code-reviewer",
     "content-marketer",
@@ -7478,7 +7469,6 @@
     "claude-scientific-skills",
     "cloud-resource-analyzer",
     "code-complexity-scanner",
-    "code-documentation-doc-generate",
     "code-review-ai-ai-review",
     "code-review-excellence",
     "code-showcase-systematic-debugging",
@@ -7525,7 +7515,6 @@
     "emblemai-crypto-wallet",
     "ensembl-database",
     "error-debugging-error-analysis",
-    "error-diagnostics-error-analysis",
     "error-monitoring",
     "error-resolver",
     "etsy-review-research",
@@ -7831,7 +7820,6 @@
     "claude-code-sessions",
     "claude-settings-audit",
     "code-refactoring-refactor-clean",
-    "code-refactoring-tech-debt",
     "codebase-cleanup-deps-audit",
     "codebase-cleanup-refactor-clean",
     "codebase-cleanup-tech-debt",
@@ -8032,7 +8020,6 @@
     "domain-identification-grouping",
     "dwarf-expert",
     "error-debugging-error-analysis",
-    "error-diagnostics-error-analysis",
     "excel-analysis",
     "experimental-design",
     "feedback-analysis",
@@ -8837,7 +8824,6 @@
     "bifrost",
     "braintrust",
     "brand-guidelines-anthropic",
-    "brand-guidelines-community",
     "claude-api",
     "claude-code",
     "claude-code-expert",
@@ -9294,7 +9280,6 @@
     "market-evaluation",
     "mermaid-studio",
     "pdf-anthropic",
-    "pdf-processing",
     "regression-tester",
     "rizamo-social-publishing",
     "startup-design",
@@ -9372,7 +9357,6 @@
     "decomposition-planning-roadmap",
     "internal-narrative",
     "pdf-anthropic",
-    "pdf-processing",
     "quote-build"
   ],
   "apartment": [
@@ -9528,7 +9512,6 @@
     "cloudflare-ai",
     "cocoindex",
     "code-audit",
-    "code-documentation-doc-generate",
     "code-migration",
     "cohere-api",
     "cohesivity",
@@ -11969,7 +11952,6 @@
     "cdo-review",
     "cloud-solution-architect",
     "cloudflare",
-    "code-documentation-doc-generate",
     "code-documenter",
     "code-tour",
     "coding-guidelines",
@@ -13566,7 +13548,6 @@
     "pdf-anthropic",
     "pdf-merge-split",
     "pdf-ocr",
-    "pdf-processing",
     "peft-fine-tuning",
     "pentagi",
     "performance-audit-static",
@@ -14066,7 +14047,6 @@
     "boring-marketing-reviews",
     "check-identity-pack",
     "cloudflare-one-migrations",
-    "code-refactoring-tech-debt",
     "code-review-and-quality",
     "codebase-cleanup-tech-debt",
     "event-staffing-compliance",
@@ -17377,7 +17357,6 @@
   ],
   "azure": [
     "agent-framework-azure-ai-py",
-    "agents-v2-py",
     "aks-network-capture",
     "aks-troubleshooting",
     "appinsights-instrumentation",
@@ -20226,7 +20205,6 @@
     "claude-code-guide",
     "clickhouse-io",
     "cloud-solution-architect",
-    "code-documentation-doc-generate",
     "code-refactoring-refactor-clean",
     "code-simplifier",
     "code-taste",
@@ -22974,7 +22952,6 @@
     "brand-growth-system-builder",
     "brand-guidelines",
     "brand-guidelines-anthropic",
-    "brand-guidelines-community",
     "brand-motion-guidelines",
     "brand-templates",
     "brand-vibes",
@@ -23028,9 +23005,6 @@
   ],
   "brand-guidelines-anthropic": [
     "brand-guidelines-anthropic"
-  ],
-  "brand-guidelines-community": [
-    "brand-guidelines-community"
   ],
   "brand-kit-print-collateral": [
     "brand-kit-print-collateral"
@@ -24112,7 +24086,6 @@
     "agentic-os",
     "agentphone",
     "agents-sdk",
-    "agents-v2-py",
     "agentscope",
     "ai-cold-outreach",
     "ai-engineer",
@@ -33277,11 +33250,9 @@
     "cocomem",
     "code-complexity-scanner",
     "code-documentation-code-explain",
-    "code-documentation-doc-generate",
     "code-documenter",
     "code-migration",
     "code-polish",
-    "code-refactoring-context-restore",
     "code-refactoring-refactor-clean",
     "code-review",
     "code-review-ai-ai-review",
@@ -33848,9 +33819,6 @@
   "code-documentation-code-explain": [
     "code-documentation-code-explain"
   ],
-  "code-documentation-doc-generate": [
-    "code-documentation-doc-generate"
-  ],
   "code-documenter": [
     "code-documenter"
   ],
@@ -33887,14 +33855,8 @@
     "coding-standards",
     "repo-maintainer"
   ],
-  "code-refactoring-context-restore": [
-    "code-refactoring-context-restore"
-  ],
   "code-refactoring-refactor-clean": [
     "code-refactoring-refactor-clean"
-  ],
-  "code-refactoring-tech-debt": [
-    "code-refactoring-tech-debt"
   ],
   "code-rename": [
     "ubiquitous-language"
@@ -33984,7 +33946,6 @@
     "clone-website",
     "code-complexity-scanner",
     "code-documenter",
-    "code-refactoring-tech-debt",
     "code-to-prd",
     "codebase-cleanup-tech-debt",
     "codebase-to-wordpress-converter",
@@ -34993,7 +34954,6 @@
     "geo-report",
     "huggingface-tool-builder",
     "pdf-anthropic",
-    "pdf-processing",
     "performance-testing-review-ai-review",
     "relsa-severity-assessment",
     "scientific-writing",
@@ -35648,9 +35608,7 @@
     "whatsapp-bot-builder"
   ],
   "communications": [
-    "internal-comms",
     "internal-comms-anthropic",
-    "internal-comms-community",
     "investor-outreach",
     "professional-communication"
   ],
@@ -37298,7 +37256,6 @@
     "claude-code-guide",
     "cloud-penetration-testing",
     "cocoindex",
-    "code-documentation-doc-generate",
     "code-documenter",
     "code-review-checklist",
     "competitive-landscape",
@@ -37317,7 +37274,6 @@
     "drugbank-database",
     "error-debugging-error-analysis",
     "error-debugging-error-trace",
-    "error-diagnostics-error-analysis",
     "error-diagnostics-error-trace",
     "fastapi-templates",
     "fp-refactor",
@@ -39343,7 +39299,6 @@
     "agent-introspection-debugging"
   ],
   "container": [
-    "agents-v2-py",
     "apple-container",
     "aws-ecs",
     "azd-deployment",
@@ -39391,7 +39346,6 @@
     "vaultwarden"
   ],
   "container-based": [
-    "agents-v2-py",
     "dagger",
     "hosted-agents-v2-py"
   ],
@@ -39832,7 +39786,6 @@
     "ck",
     "claude-hud",
     "claude-mem",
-    "code-refactoring-context-restore",
     "commit-smart",
     "context-and-decisions",
     "context-architecture",
@@ -42796,7 +42749,6 @@
     "cobra",
     "cocoindex",
     "code-documenter",
-    "code-refactoring-tech-debt",
     "codebase-cleanup-tech-debt",
     "command-creator",
     "command-development",
@@ -43325,7 +43277,6 @@
   "creating": [
     "3dsmax-scripting",
     "agents-autogpt",
-    "agents-v2-py",
     "ai-video-generator",
     "airflow-dag-patterns",
     "angular-developer",
@@ -43361,7 +43312,6 @@
     "claude-d3js-skill",
     "claude-hud",
     "cocoindex",
-    "code-documentation-doc-generate",
     "code-showcase-testing-patterns",
     "cold-email",
     "command-creator",
@@ -43445,7 +43395,6 @@
     "pb-collections",
     "pb-migrations",
     "pdf-anthropic",
-    "pdf-processing",
     "pi-agent",
     "plugin-forge",
     "plugin-validator",
@@ -45084,7 +45033,6 @@
     "ag-ui",
     "agent-creator",
     "agent-eval",
-    "agents-v2-py",
     "ai-agent-development",
     "airbyte",
     "azure-ai-document-intelligence-dotnet",
@@ -47662,7 +47610,6 @@
   "debt": [
     "brooks-debt",
     "brooks-sweep",
-    "code-refactoring-tech-debt",
     "codebase-cleanup-tech-debt",
     "context-architecture",
     "cto-advisor",
@@ -47794,7 +47741,6 @@
     "eas-update",
     "error-debugging-error-analysis",
     "error-debugging-multi-agent-review",
-    "error-diagnostics-error-analysis",
     "error-handling-patterns",
     "gdb-cli",
     "gh-address-comments",
@@ -48367,8 +48313,7 @@
   ],
   "decrypting": [
     "azure-keyvault-keys-ts",
-    "pdf-anthropic",
-    "pdf-processing"
+    "pdf-anthropic"
   ],
   "decryption": [
     "azure-security-keyvault-keys-dotnet"
@@ -48449,7 +48394,6 @@
     "deer-flow",
     "ebpf-observability",
     "error-debugging-error-analysis",
-    "error-diagnostics-error-analysis",
     "evolutionary-modular-architecture",
     "expo",
     "firecrawl-scraper",
@@ -52177,7 +52121,6 @@
     "c4-context",
     "chartquery-mcp",
     "code-documentation-code-explain",
-    "code-documentation-doc-generate",
     "d3",
     "dev-slides",
     "diagram-generator",
@@ -53544,7 +53487,6 @@
     "distributed-training-ray-train",
     "elixir-pro",
     "error-debugging-error-analysis",
-    "error-diagnostics-error-analysis",
     "fluentd",
     "hatchet",
     "jaeger",
@@ -54037,7 +53979,6 @@
     "brand-voice",
     "bright-data-mcp",
     "coda-automation",
-    "code-documentation-doc-generate",
     "code-documenter",
     "codenavi",
     "complexity-killer",
@@ -54333,7 +54274,6 @@
     "change-impact",
     "clinical-decision-support",
     "cloudflare",
-    "code-documentation-doc-generate",
     "code-documenter",
     "coding-guidelines",
     "confluence",
@@ -58372,8 +58312,7 @@
   ],
   "encrypting": [
     "azure-keyvault-keys-ts",
-    "pdf-anthropic",
-    "pdf-processing"
+    "pdf-anthropic"
   ],
   "encryption": [
     "azure-security-keyvault-keys-dotnet",
@@ -59818,7 +59757,6 @@
     "error-debugging-error-trace",
     "error-debugging-multi-agent-review",
     "error-detective",
-    "error-diagnostics-error-analysis",
     "error-diagnostics-error-trace",
     "error-diagnostics-smart-debug",
     "error-handling",
@@ -59894,9 +59832,6 @@
   ],
   "error-detective": [
     "error-detective"
-  ],
-  "error-diagnostics-error-analysis": [
-    "error-diagnostics-error-analysis"
   ],
   "error-diagnostics-error-trace": [
     "error-diagnostics-error-trace"
@@ -62371,9 +62306,7 @@
     "cloud-architect",
     "cloudflare-workers-expert",
     "code-documentation-code-explain",
-    "code-documentation-doc-generate",
     "code-refactoring-refactor-clean",
-    "code-refactoring-tech-debt",
     "code-review-ai-ai-review",
     "code-review-sensei",
     "code-reviewer",
@@ -62411,7 +62344,6 @@
     "emerging-techniques-moe-training",
     "error-debugging-error-analysis",
     "error-debugging-error-trace",
-    "error-diagnostics-error-analysis",
     "error-diagnostics-error-trace",
     "event-sourcing-architect",
     "evolution-concept",
@@ -62565,7 +62497,6 @@
     "emerging-techniques-model-merging",
     "energy-procurement",
     "error-debugging-error-analysis",
-    "error-diagnostics-error-analysis",
     "inventory-demand-planning",
     "kql",
     "logistics-exception-management",
@@ -63710,7 +63641,6 @@
     "openpiv",
     "osint-investigation",
     "pdf-anthropic",
-    "pdf-processing",
     "research-summarizer",
     "scrapy",
     "talking-head",
@@ -64568,7 +64498,6 @@
     "schema-markup-generator"
   ],
   "faqs": [
-    "internal-comms",
     "notion-knowledge-capture",
     "schema-markup-generator",
     "team-communications"
@@ -65869,7 +65798,6 @@
     "pb-sdk",
     "pdf-anthropic",
     "pdf-ocr",
-    "pdf-processing",
     "pentest-tools/src-hunter",
     "photopea-embedded-editor",
     "plankton-code-quality",
@@ -66203,7 +66131,6 @@
     "pdf-analyzer",
     "pdf-anthropic",
     "pdf-merge-split",
-    "pdf-processing",
     "pdfkit",
     "planning",
     "planning-with-files",
@@ -66365,7 +66292,6 @@
     "cobrapy",
     "nutrient-document-processing",
     "pdf-anthropic",
-    "pdf-processing",
     "playwright"
   ],
   "fills": [
@@ -69156,7 +69082,6 @@
     "ffmpeg",
     "image-compare",
     "imagemagick",
-    "internal-comms",
     "korean-text-qa",
     "ldraw-reference",
     "local-llm-expert",
@@ -69292,7 +69217,6 @@
     "openui",
     "pdf-anthropic",
     "pdf-official",
-    "pdf-processing",
     "pdf-processing-pro",
     "pi-agent",
     "playwright-mcp",
@@ -69451,7 +69375,6 @@
   "foundry": [
     "adaptyv",
     "agent-framework-azure-ai-py",
-    "agents-v2-py",
     "azure-ai-projects-dotnet",
     "azure-ai-projects-java",
     "azure-ai-projects-py",
@@ -71935,7 +71858,6 @@
     "claude-settings-audit",
     "cloudflare-ai",
     "cobra",
-    "code-documentation-doc-generate",
     "code-documenter",
     "comfyui",
     "comprehensive-review-pr-enhance",
@@ -76151,7 +76073,6 @@
     "article-writing",
     "azure-kubernetes/azure-kubernetes-automatic-readiness",
     "blender-grease-pencil",
-    "code-documentation-doc-generate",
     "code-documenter",
     "company-values",
     "create-game-assets",
@@ -78990,7 +78911,6 @@
   ],
   "hosted": [
     "ably",
-    "agents-v2-py",
     "ai-audiobook-narration",
     "ai-headshot-studio",
     "ai-image-generation-studio",
@@ -81060,7 +80980,6 @@
   "identifying": [
     "api-onboarding",
     "attack-tree-construction",
-    "code-refactoring-tech-debt",
     "codebase-cleanup-tech-debt",
     "competitive-landscape",
     "competitive-platform-analysis",
@@ -81095,7 +81014,6 @@
     "blender-genre-rpg",
     "brand-discovery",
     "brand-guidelines-anthropic",
-    "brand-guidelines-community",
     "broken-authentication",
     "check-identity-pack",
     "codex-fable5",
@@ -81519,7 +81437,6 @@
     "kling-ai-generate-image"
   ],
   "imagebasedhostedagentdefinition": [
-    "agents-v2-py",
     "hosted-agents-v2-py"
   ],
   "imagegen": [
@@ -81555,7 +81472,6 @@
     "yolf"
   ],
   "images": [
-    "agents-v2-py",
     "aiboom-ai-studio",
     "akf-trust-metadata",
     "anthropic-sdk",
@@ -81644,7 +81560,6 @@
     "parcel-coupon",
     "patentfig",
     "pdf-anthropic",
-    "pdf-processing",
     "pdfkit",
     "perf-web-optimization",
     "platform-factory",
@@ -81779,7 +81694,6 @@
     "axiom",
     "business-continuity",
     "change-impact",
-    "code-refactoring-tech-debt",
     "codebase-cleanup-tech-debt",
     "codegraph",
     "data-privacy-compliance",
@@ -82175,7 +82089,6 @@
     "emerging-techniques-moe-training",
     "error-debugging-error-analysis",
     "error-debugging-error-trace",
-    "error-diagnostics-error-analysis",
     "error-diagnostics-error-trace",
     "event-store-design",
     "formik-patterns",
@@ -82665,7 +82578,6 @@
     "incident-responder",
     "incident-response-incident-response",
     "incident-runbook-templates",
-    "internal-comms",
     "it-operations",
     "log-analyzer",
     "malware-analyst",
@@ -82725,7 +82637,6 @@
     "company-values",
     "environments",
     "error-debugging-error-analysis",
-    "error-diagnostics-error-analysis",
     "incident-commander",
     "incident-response",
     "information-security-manager-iso27001",
@@ -82775,7 +82686,6 @@
     "ldraw-buildings",
     "ml-paper-writing",
     "pdf-anthropic",
-    "pdf-processing",
     "primer-design",
     "qa-test-planner",
     "ray",
@@ -83355,7 +83265,6 @@
   ],
   "industry": [
     "career-changer-translator",
-    "code-documentation-doc-generate",
     "docker-expert",
     "documentation-generation-doc-generate",
     "evaluation-bigcode-evaluation-harness",
@@ -85786,9 +85695,7 @@
     "email-crm-contact-scorer",
     "fda-qsr-audit-prep",
     "fig",
-    "internal-comms",
     "internal-comms-anthropic",
-    "internal-comms-community",
     "internal-communication",
     "internal-link-suggestion-tool",
     "internal-linking-planner",
@@ -85821,14 +85728,8 @@
     "tools-page-seo-optimizer",
     "windmill"
   ],
-  "internal-comms": [
-    "internal-comms"
-  ],
   "internal-comms-anthropic": [
     "internal-comms-anthropic"
-  ],
-  "internal-comms-community": [
-    "internal-comms-community"
   ],
   "internal-communication": [
     "internal-communication"
@@ -86361,7 +86262,6 @@
     "pdf-conversion-router",
     "pdf-fill-studio",
     "pdf-merge-split",
-    "pdf-processing",
     "perf-lighthouse",
     "photo-slideshow",
     "photographing-software",
@@ -87714,7 +87614,6 @@
     "claude-code-guide",
     "click-path-audit",
     "code-refactoring-refactor-clean",
-    "code-refactoring-tech-debt",
     "code-taste",
     "codebase-cleanup-refactor-clean",
     "codebase-cleanup-tech-debt",
@@ -91879,7 +91778,6 @@
     "cro-advisor",
     "executive-resume-writer",
     "harvey-specter",
-    "internal-comms",
     "it-manager-pro",
     "meeting-insights-analyzer",
     "team-communications"
@@ -97266,7 +97164,6 @@
   "maintainable": [
     "api-design-principles",
     "architecture-patterns",
-    "code-documentation-doc-generate",
     "dagster",
     "documentation-generation-doc-generate",
     "dotnet-patterns",
@@ -97453,7 +97350,6 @@
     "pake",
     "particle-system",
     "pdf-anthropic",
-    "pdf-processing",
     "phaser",
     "photo-slideshow",
     "playground",
@@ -101409,7 +101305,6 @@
     "paper-lookup",
     "partner-affiliate",
     "pdf-anthropic",
-    "pdf-processing",
     "percy",
     "picoclaw",
     "portfolio-case-study-writer",
@@ -101585,7 +101480,6 @@
     "fallow",
     "pandas",
     "pdf-anthropic",
-    "pdf-processing",
     "pr-merge-champion",
     "pr-review-expert",
     "requesting-code-review",
@@ -106071,8 +105965,7 @@
     "itwalks"
   ],
   "multi": [
-    "error-debugging-multi-agent-review",
-    "performance-testing-review-multi-agent-review"
+    "error-debugging-multi-agent-review"
   ],
   "multi-": [
     "pymoo"
@@ -106675,7 +106568,6 @@
     "pdf-anthropic",
     "pdf-merge-split",
     "pdf-ocr",
-    "pdf-processing",
     "perplexity-search",
     "phylogenetics",
     "restic",
@@ -108743,7 +108635,6 @@
     "orca",
     "orch-change-feature",
     "pdf-anthropic",
-    "pdf-processing",
     "plugin-dev-agent-creator",
     "ppt-master",
     "product-engineering-start-here",
@@ -108897,7 +108788,6 @@
     "content-engine",
     "diff-marketing",
     "ghost",
-    "internal-comms",
     "linkedin-content-generator",
     "team-communications"
   ],
@@ -111001,7 +110891,6 @@
     "envoy",
     "error-debugging-error-analysis",
     "error-debugging-error-trace",
-    "error-diagnostics-error-analysis",
     "error-diagnostics-error-trace",
     "frontend-observability",
     "gcp-waf-reliability",
@@ -111239,7 +111128,6 @@
     "pdf-analyzer",
     "pdf-anthropic",
     "pdf-ocr",
-    "pdf-processing",
     "pdf-processing-pro",
     "structmint-automation",
     "tesseract",
@@ -111549,7 +111437,6 @@
     "beatra",
     "beatra-ai-video-studio",
     "brand-guidelines-anthropic",
-    "brand-guidelines-community",
     "chatcut-video-editor",
     "cra-vulnerability-obligations",
     "developer-seo",
@@ -112253,7 +112140,6 @@
     "parallel-workstream-delegation",
     "pdf-anthropic",
     "pdf-merge-split",
-    "pdf-processing",
     "perfect-docs",
     "pino",
     "pitch-psychologist",
@@ -116838,7 +116724,6 @@
     "paywalls",
     "pdf-anthropic",
     "pdf-merge-split",
-    "pdf-processing",
     "plane",
     "plasmo",
     "popups",
@@ -119089,7 +118974,6 @@
     "pdf-merge-split",
     "pdf-ocr",
     "pdf-official",
-    "pdf-processing",
     "pdf-processing-pro",
     "pdfkit",
     "ppt-master",
@@ -119136,9 +119020,6 @@
   "pdf-official": [
     "pdf-official"
   ],
-  "pdf-processing": [
-    "pdf-processing"
-  ],
   "pdf-processing-pro": [
     "pdf-processing-pro"
   ],
@@ -119176,7 +119057,6 @@
     "pdf-fill-studio",
     "pdf-merge-split",
     "pdf-ocr",
-    "pdf-processing",
     "pdf-processing-pro",
     "pdf-redaction-audit",
     "puppeteer",
@@ -119821,7 +119701,6 @@
     "performance-profiler",
     "performance-profiling",
     "performance-reviewer",
-    "performance-testing-review-multi-agent-review",
     "performance-tuning",
     "post-quantum-crypto-audit",
     "post-training-simpo",
@@ -119929,9 +119808,6 @@
   ],
   "performance-testing-review-ai-review": [
     "performance-testing-review-ai-review"
-  ],
-  "performance-testing-review-multi-agent-review": [
-    "performance-testing-review-multi-agent-review"
   ],
   "performance-tuning": [
     "performance-tuning"
@@ -124595,7 +124471,6 @@
     "claude-code-guide",
     "clickhouse-io",
     "cloud-solution-architect",
-    "code-documentation-doc-generate",
     "code-refactoring-refactor-clean",
     "code-review-ai-ai-review",
     "code-simplifier",
@@ -126193,7 +126068,6 @@
   ],
   "prioritizing": [
     "agile-product-owner",
-    "code-refactoring-tech-debt",
     "codebase-cleanup-tech-debt",
     "scientific-brainstorming",
     "threat-mitigation-mapping"
@@ -126782,7 +126656,6 @@
     "openclips-video-ads",
     "opendataloader-pdf",
     "pdf-anthropic",
-    "pdf-processing",
     "rea-growth",
     "report-generator",
     "resume-ats-review",
@@ -127239,7 +127112,6 @@
     "environments",
     "error-debugging-error-analysis",
     "error-debugging-error-trace",
-    "error-diagnostics-error-analysis",
     "error-monitoring",
     "eslint",
     "expo-deployment",
@@ -128012,7 +127884,6 @@
     "husky",
     "i18n-sync",
     "inherit-legacy-style",
-    "internal-comms",
     "invoices-billing",
     "ios-debugger-agent",
     "java-coding-standards",
@@ -128261,7 +128132,6 @@
   "projects": [
     "academy-guide",
     "agentflow",
-    "agents-v2-py",
     "android-clean-architecture",
     "angular-developer",
     "app-builder/templates",
@@ -128276,7 +128146,6 @@
     "blender-stylized-style",
     "bun-runtime",
     "capture",
-    "code-refactoring-tech-debt",
     "codebase-cleanup-tech-debt",
     "codex-profiles",
     "commercial-forecaster",
@@ -131525,7 +131394,6 @@
     "resume-quantifier"
   ],
   "quantifying": [
-    "code-refactoring-tech-debt",
     "codebase-cleanup-tech-debt",
     "feraterra-arena-trading",
     "radar-satellite-analysis"
@@ -134162,7 +134030,6 @@
     "notion",
     "outlook-email",
     "pdf-anthropic",
-    "pdf-processing",
     "pysam",
     "pywinauto",
     "research",
@@ -135873,7 +135740,6 @@
   "refactoring": [
     "angular-best-practices",
     "brooks-debt",
-    "code-refactoring-context-restore",
     "code-refactoring-refactor-clean",
     "code-simplification",
     "codebase-cleanup-refactor-clean",
@@ -136011,7 +135877,6 @@
     "agent-reels",
     "appinsights-instrumentation",
     "asyncapi-v3-operation-contract-testing",
-    "code-documentation-doc-generate",
     "command-development",
     "commit",
     "design-research-check",
@@ -137649,7 +137514,6 @@
     "effect-smol-performance-analysis",
     "esign-field-placement",
     "faker",
-    "internal-comms",
     "loopy",
     "nika",
     "rag-milvus",
@@ -138251,7 +138115,6 @@
     "hypothesis",
     "image-compare",
     "inbox-triage",
-    "internal-comms",
     "itwalks",
     "jev-social",
     "jupyter",
@@ -139672,7 +139535,6 @@
     "azure-search-nav",
     "bevy-ecs-expert",
     "brand-guidelines-anthropic",
-    "brand-guidelines-community",
     "build-mcp-app",
     "challenge",
     "cloud-resource-analyzer",
@@ -140105,7 +139967,6 @@
   "restore": [
     "affine",
     "agent-runtime-gateway-smoke-test",
-    "code-refactoring-context-restore",
     "conductor-manage",
     "context-management-context-restore",
     "context-restore",
@@ -141252,7 +141113,6 @@
     "performance-management",
     "performance-reviewer",
     "performance-testing-review-ai-review",
-    "performance-testing-review-multi-agent-review",
     "permission-manager",
     "plan-canvas",
     "plan-ceo-review",
@@ -142833,7 +142693,6 @@
     "azure-keyvault-keys-ts",
     "iron-session",
     "pdf-anthropic",
-    "pdf-processing",
     "secrets-vault-manager"
   ],
   "rotation": [
@@ -146346,7 +146205,6 @@
     "pdf-anthropic",
     "pdf-fill-studio",
     "pdf-ocr",
-    "pdf-processing",
     "tesseract"
   ],
   "scanner": [
@@ -148101,7 +147959,6 @@
     "adaptyv",
     "agent-framework-azure-ai-py",
     "agents-sdk",
-    "agents-v2-py",
     "ai-sdk",
     "android-cli",
     "anthropic-sdk",
@@ -148726,7 +148583,6 @@
     "atuin",
     "omnipdf",
     "pdf-anthropic",
-    "pdf-processing",
     "ragflow",
     "reference-builder",
     "ruflo",
@@ -155441,7 +155297,6 @@
     "brainstorm-ideas-new",
     "brainstorm-okrs",
     "brand-guidelines-anthropic",
-    "brand-guidelines-community",
     "brand-perception-psychologist",
     "build-mcp-app",
     "build-mcp-server",
@@ -155593,7 +155448,6 @@
     "intended-vs-implemented",
     "intent-driven-development",
     "internal-comms-anthropic",
-    "internal-comms-community",
     "internet-court",
     "interview",
     "interview-script",
@@ -155678,7 +155532,6 @@
     "partykit",
     "payload-cms",
     "pdf-anthropic",
-    "pdf-processing",
     "performance-audit-static",
     "perplexity-search",
     "pestle-analysis",
@@ -157123,7 +156976,6 @@
     "c4-architecture",
     "cli-for-agents",
     "code-refactoring-refactor-clean",
-    "code-refactoring-tech-debt",
     "codebase-cleanup-refactor-clean",
     "codebase-cleanup-tech-debt",
     "content-to-pipeline",
@@ -157303,7 +157155,6 @@
     "distributed-debugging-debug-trace",
     "error-debugging-error-analysis",
     "error-debugging-error-trace",
-    "error-diagnostics-error-analysis",
     "error-diagnostics-error-trace",
     "error-resolver",
     "hybrid-cloud-architect",
@@ -158398,7 +158249,6 @@
     "debugger",
     "dx-optimizer",
     "error-debugging-error-analysis",
-    "error-diagnostics-error-analysis",
     "faf-expert",
     "frontend-blueprint",
     "frontend-mobile-security-xss-scan",
@@ -158463,9 +158313,7 @@
     "cicd-automation-workflow-automate",
     "cloud-architect",
     "code-documentation-code-explain",
-    "code-documentation-doc-generate",
     "code-refactoring-refactor-clean",
-    "code-refactoring-tech-debt",
     "code-reviewer",
     "codebase-cleanup-deps-audit",
     "codebase-cleanup-refactor-clean",
@@ -159042,7 +158890,6 @@
     "homelab-vlan-segmentation",
     "linkerd",
     "pdf-anthropic",
-    "pdf-processing",
     "rsbuild",
     "stripe-connect",
     "tanstack-router",
@@ -160895,7 +160742,6 @@
     "health-wellness",
     "hig-components-status",
     "http-status-code-tester",
-    "internal-comms",
     "internal-communication",
     "issue-grievance-tracker",
     "ito-compute",
@@ -162871,7 +162717,6 @@
     "bdistill-behavioral-xray",
     "beautiful-prose",
     "brand-guidelines-anthropic",
-    "brand-guidelines-community",
     "brand-voice",
     "bugs-are-annoying",
     "code-taste",
@@ -163537,7 +163382,6 @@
     "huggingface-papers",
     "hyperswitch",
     "hypothesis",
-    "internal-comms",
     "isometric-animation",
     "jaeger",
     "javascript-animation",
@@ -165325,7 +165169,6 @@
     "error-debugging-error-analysis",
     "error-debugging-error-trace",
     "error-detective",
-    "error-diagnostics-error-analysis",
     "error-diagnostics-error-trace",
     "esl-price-sync",
     "evaluation",
@@ -165580,7 +165423,6 @@
     "pathway-enrichment",
     "pdf-analyzer",
     "pdf-anthropic",
-    "pdf-processing",
     "pdf-processing-pro",
     "pdfkit",
     "pgvector",
@@ -167106,8 +166948,6 @@
     "blog-article-design",
     "boring-marketing-site-audit",
     "caveman",
-    "code-documentation-doc-generate",
-    "code-refactoring-tech-debt",
     "codebase-cleanup-tech-debt",
     "content-to-pipeline",
     "create-adr",
@@ -168402,7 +168242,6 @@
     "pentagi",
     "pentest-commands",
     "percy",
-    "performance-testing-review-multi-agent-review",
     "perl-testing",
     "playwright-testing",
     "privilege-escalation-methods",
@@ -168827,7 +168666,6 @@
     "pdf-conversion-router",
     "pdf-fill-studio",
     "pdf-ocr",
-    "pdf-processing",
     "pdf-redaction-audit",
     "pdfkit",
     "photopea-embedded-editor",
@@ -169305,7 +169143,6 @@
     "openui",
     "otel-js",
     "pdf-anthropic",
-    "pdf-processing",
     "pgvector",
     "platform-oauth-linked-billing",
     "prometheus",
@@ -176504,7 +176341,6 @@
     "react-hook-form"
   ],
   "uncover": [
-    "code-refactoring-tech-debt",
     "codebase-cleanup-tech-debt",
     "meeting-insights-analyzer"
   ],
@@ -177526,7 +177362,6 @@
     "framework-migration-deps-upgrade",
     "gcp-firestore",
     "hugging-face-datasets",
-    "internal-comms",
     "itch-publish",
     "jira-integration",
     "legacy-modernizer",
@@ -178614,7 +178449,6 @@
     "cmo-advisor",
     "co-marketing",
     "cobra",
-    "code-documentation-doc-generate",
     "code-documenter",
     "code-migration",
     "code-review",
@@ -179284,7 +179118,6 @@
     "pdf-fill-studio",
     "pdf-merge-split",
     "pdf-ocr",
-    "pdf-processing",
     "peft-fine-tuning",
     "pentagi",
     "percy",
@@ -180161,7 +179994,6 @@
     "claude-speed-reader",
     "cloudflare-deploy",
     "cloudflare-security-audit",
-    "code-documentation-doc-generate",
     "code-showcase-core-components",
     "codebase-onboarding",
     "confluence-assistant",
@@ -180280,7 +180112,6 @@
     "image-generator",
     "inference-serving-vllm",
     "instructor",
-    "internal-comms",
     "ionic",
     "jarbird-cost-guard",
     "javascript-testing-patterns",
@@ -184982,7 +184813,6 @@
     "paywalls",
     "pdf-anthropic",
     "pdf-fill-studio",
-    "pdf-processing",
     "percy",
     "picoclaw",
     "plan-orchestrate",
@@ -185344,7 +185174,6 @@
     "imagemagick",
     "openscreen",
     "pdf-anthropic",
-    "pdf-processing",
     "sharp",
     "stirling-pdf"
   ],
@@ -187007,7 +186836,6 @@
     "notion-manual-import",
     "ontology-term-resolution",
     "pdf-anthropic",
-    "pdf-processing",
     "pm-skills",
     "pr-review-expert",
     "premium-web-design",
@@ -189399,7 +189227,6 @@
     "campaign-analytics",
     "canonical-tag-checker",
     "canonical-url-builder",
-    "code-refactoring-context-restore",
     "code-showcase-core-components",
     "code-to-video-cpp",
     "competitive-ads-extractor",
@@ -189512,7 +189339,6 @@
     "paragraph-keyword-optimizer",
     "pb-sdk",
     "pdf-processing-pro",
-    "performance-testing-review-multi-agent-review",
     "planning-with-files",
     "plugin-forge",
     "product-description-generator",
@@ -190193,9 +190019,7 @@
     "incremental-implementation",
     "influxdb",
     "install-cli",
-    "internal-comms",
     "internal-comms-anthropic",
-    "internal-comms-community",
     "jenkins-pipelines",
     "jest",
     "job-description",

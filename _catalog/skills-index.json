@@ -1,18 +1,18 @@
 {
-  "total": 6674,
+  "total": 6664,
   "categories": {
-    "General & Miscellaneous": 2343,
+    "General & Miscellaneous": 2340,
     "Automation & Integrations": 594,
-    "AI & LLM": 379,
-    "Backend & API": 346,
+    "AI & LLM": 378,
+    "Backend & API": 345,
     "DevOps & CI/CD": 329,
-    "SEO & Marketing": 270,
-    "Productivity & Workflow": 256,
+    "SEO & Marketing": 269,
+    "Productivity & Workflow": 254,
     "Security & Pentesting": 238,
     "Database": 236,
     "Frontend & UI": 224,
     "Azure": 175,
-    "Languages: Python": 135,
+    "Languages: Python": 134,
     "Testing & QA": 126,
     "Media & Creative": 113,
     "Product Management": 103,
@@ -25,7 +25,7 @@
     "Legal & Compliance": 52,
     "Google Cloud": 50,
     "Cloudflare": 48,
-    "Observability & Monitoring": 45,
+    "Observability & Monitoring": 44,
     "Game Development": 43,
     "Business & Startup": 42,
     "Data & Analytics": 30,
@@ -1650,12 +1650,6 @@
       "id": "peft-fine-tuning",
       "name": "peft-fine-tuning",
       "description": "Parameter-efficient fine-tuning for LLMs using LoRA, QLoRA, and 25+ methods. Use when a user asks to fine-tune a language model, train a custom LLM, adapt a model to their data, use LoRA or QLoRA, fine-tune Llama or Mistral, or train a model on consumer GPUs. Covers PEFT methods for 7B-70B parameter models.",
-      "category": "AI & LLM"
-    },
-    {
-      "id": "performance-testing-review-multi-agent-review",
-      "name": "performance-testing-review-multi-agent-review",
-      "description": "Use when working with performance testing review multi agent review",
       "category": "AI & LLM"
     },
     {
@@ -8238,12 +8232,6 @@
       "id": "cocoindex",
       "name": "cocoindex",
       "description": "Comprehensive toolkit for developing with the CocoIndex library. Use when users need to create data transformation pipelines (flows), write custom functions, or operate flows via CLI or API. Covers building ETL workflows for AI data processing, including embedding documents into vector databases, building knowledge graphs, creating search indexes, or processing data streams with incremental updates.",
-      "category": "Backend & API"
-    },
-    {
-      "id": "code-documentation-doc-generate",
-      "name": "code-documentation-doc-generate",
-      "description": "You are a documentation expert specializing in creating comprehensive, maintainable documentation from code. Generate API docs, architecture diagrams, user guides, and technical references using AI-powered analysis and industry best practices.",
       "category": "Backend & API"
     },
     {
@@ -18105,21 +18093,9 @@
       "category": "General & Miscellaneous"
     },
     {
-      "id": "code-refactoring-context-restore",
-      "name": "code-refactoring-context-restore",
-      "description": "Use when working with code refactoring context restore",
-      "category": "General & Miscellaneous"
-    },
-    {
       "id": "code-refactoring-refactor-clean",
       "name": "code-refactoring-refactor-clean",
       "description": "You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software engineering best practices. Analyze and refactor the provided code to improve its quality, maintainability, and performance.",
-      "category": "General & Miscellaneous"
-    },
-    {
-      "id": "code-refactoring-tech-debt",
-      "name": "code-refactoring-tech-debt",
-      "description": "You are a technical debt expert specializing in identifying, quantifying, and prioritizing technical debt in software projects. Analyze the codebase to uncover debt, assess its impact, and create acti",
       "category": "General & Miscellaneous"
     },
     {
@@ -22602,12 +22578,6 @@
       "id": "intern-program",
       "name": "intern-program",
       "description": "Internship register: intern and department, supervisor and mentor, institution, start and end dates, stipend, learning goals, mid-term and final scores, conversion flags. Use for intern tracking.",
-      "category": "General & Miscellaneous"
-    },
-    {
-      "id": "internal-comms",
-      "name": "internal-comms",
-      "description": "Write internal communications such as status reports, leadership updates, 3P updates, newsletters, FAQs, incident reports, and project updates using repeatable internal formats.",
       "category": "General & Miscellaneous"
     },
     {
@@ -30615,12 +30585,6 @@
       "category": "Languages: Python"
     },
     {
-      "id": "agents-v2-py",
-      "name": "agents-v2-py",
-      "description": "Build container-based Foundry Agents with Azure AI Projects SDK (ImageBasedHostedAgentDefinition). Use when creating hosted agents with custom container images in Azure AI Foundry.",
-      "category": "Languages: Python"
-    },
-    {
       "id": "ai-chat-export-to-obsidian",
       "name": "ai-chat-export-to-obsidian",
       "description": "Convert official ChatGPT and Claude JSON exports into clean Obsidian Markdown notes with YAML frontmatter and an INDEX.md, offline using Python stdlib.",
@@ -33843,12 +33807,6 @@
       "category": "Observability & Monitoring"
     },
     {
-      "id": "error-diagnostics-error-analysis",
-      "name": "error-diagnostics-error-analysis",
-      "description": "You are an expert error analysis specialist with deep expertise in debugging distributed systems, analyzing production incidents, and implementing comprehensive observability solutions.",
-      "category": "Observability & Monitoring"
-    },
-    {
       "id": "error-diagnostics-error-trace",
       "name": "error-diagnostics-error-trace",
       "description": "You are an error tracking and observability expert specializing in implementing comprehensive error monitoring solutions. Set up error tracking systems, configure alerts, implement structured logging,",
@@ -35433,12 +35391,6 @@
       "category": "Productivity & Workflow"
     },
     {
-      "id": "internal-comms-community",
-      "name": "internal-comms-community",
-      "description": "To write internal communications, use this skill for:",
-      "category": "Productivity & Workflow"
-    },
-    {
       "id": "inventory-demand-planning",
       "name": "inventory-demand-planning",
       "description": "Codified expertise for demand forecasting, safety stock optimisation, replenishment planning, and promotional lift estimation at multi-location retailers.",
@@ -35699,12 +35651,6 @@
     {
       "id": "pdf-anthropic",
       "name": "pdf-anthropic",
-      "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
-      "category": "Productivity & Workflow"
-    },
-    {
-      "id": "pdf-processing",
-      "name": "pdf-processing",
       "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
       "category": "Productivity & Workflow"
     },
@@ -36581,12 +36527,6 @@
     {
       "id": "brand-guidelines-anthropic",
       "name": "brand-guidelines-anthropic",
-      "description": "To access Anthropic's official brand identity and style resources, use this skill.",
-      "category": "SEO & Marketing"
-    },
-    {
-      "id": "brand-guidelines-community",
-      "name": "brand-guidelines-community",
       "description": "To access Anthropic's official brand identity and style resources, use this skill.",
       "category": "SEO & Marketing"
     },

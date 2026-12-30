@@ -5,6 +5,25 @@ Every change made after import is recorded here (newest first). Format: date —
 ## 2026-12-30 — provenance layer added
 - Added `ATTRIBUTION.md`, `_catalog/CHANGES.md`, `_catalog/license-audit.md`; extended `_catalog/sources.json` with legacy sources; README links.
 
+## 2026-12-30 — fuzzy dedupe A (PR #11)
+**A1 — kept nested bundle skills, removed 8 top-level duplicates (identical SKILL.md):**
+- `preset`, `capacity`, `customize` → kept `microsoft-foundry/models/deploy-model/{preset,capacity,customize}`
+- `finetuning` → kept `microsoft-foundry/finetuning`
+- `slack-to-teams` → kept `teams-app-developer/slack-to-teams`
+- `azure-kubernetes-app-deploy`, `azure-kubernetes-automatic-readiness` → kept `azure-kubernetes/...`
+- `sample-skill` → kept `skill-tester/assets/sample-skill` (its `SOURCE.md` moved into the nested fixture)
+
+**A2 — removed identical-body duplicates, kept ids (both sides credited in each kept skill's `SOURCE.md`):**
+- `internal-comms-anthropic` ← `internal-comms`, `internal-comms-community`
+- `brand-guidelines-anthropic` ← `brand-guidelines-community`
+- `pdf-anthropic` ← `pdf-processing`
+- `documentation-generation-doc-generate` ← `code-documentation-doc-generate`
+- `codebase-cleanup-tech-debt` ← `code-refactoring-tech-debt`
+- `context-management-context-restore` ← `code-refactoring-context-restore`
+- `error-debugging-error-analysis` ← `error-diagnostics-error-analysis`
+- `error-debugging-multi-agent-review` ← `performance-testing-review-multi-agent-review`
+- `hosted-agents-v2-py` ← `agents-v2-py`
+
 ## 2026-12-30 — fuzzy dedupe D (PR #11, expanded branch)
 - **D1 merge:** `torch_geometric` (davila7/claude-code-templates) → `torch-geometric` (K-Dense-AI/scientific-agent-skills kept as body; added davila7's layers/transforms/datasets references + 3 scripts; provenance note added to `torch-geometric/SOURCE.md`).
 - **D2 merge:** `deploy` (davila7/claude-code-templates) → `railway-deploy` (TerminalSkills/skills kept; 2 notes — rootDirectory linking, `--ci` log gotcha — merged; provenance note added to `railway-deploy/SOURCE.md`).
