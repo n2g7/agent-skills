@@ -1,18 +1,18 @@
 {
-  "total": 6661,
+  "total": 6657,
   "categories": {
-    "General & Miscellaneous": 2338,
+    "General & Miscellaneous": 2339,
     "Automation & Integrations": 594,
-    "AI & LLM": 378,
-    "Backend & API": 345,
+    "AI & LLM": 376,
+    "Backend & API": 344,
     "DevOps & CI/CD": 329,
     "SEO & Marketing": 269,
-    "Productivity & Workflow": 254,
+    "Productivity & Workflow": 253,
     "Security & Pentesting": 238,
     "Database": 236,
     "Frontend & UI": 223,
     "Azure": 175,
-    "Languages: Python": 134,
+    "Languages: Python": 133,
     "Testing & QA": 126,
     "Media & Creative": 113,
     "Product Management": 103,
@@ -1041,12 +1041,6 @@
       "category": "AI & LLM"
     },
     {
-      "id": "hugging-face-community-evals",
-      "name": "hugging-face-community-evals",
-      "description": "Run local evaluations for Hugging Face Hub models with inspect-ai or lighteval.",
-      "category": "AI & LLM"
-    },
-    {
       "id": "hugging-face-jobs",
       "name": "hugging-face-jobs",
       "description": "Run workloads on Hugging Face Jobs with managed CPUs, GPUs, TPUs, secrets, and Hub persistence.",
@@ -1062,12 +1056,6 @@
       "id": "hugging-face-paper-publisher",
       "name": "hugging-face-paper-publisher",
       "description": "Publish and manage research papers on Hugging Face Hub. Supports creating paper pages, linking papers to models/datasets, claiming authorship, and generating professional markdown-based research articles.",
-      "category": "AI & LLM"
-    },
-    {
-      "id": "hugging-face-vision-trainer",
-      "name": "hugging-face-vision-trainer",
-      "description": "Train or fine-tune vision models on Hugging Face Jobs for detection, classification, and SAM or SAM2 segmentation.",
       "category": "AI & LLM"
     },
     {
@@ -8778,12 +8766,6 @@
       "id": "hugging-face-evaluation",
       "name": "hugging-face-evaluation",
       "description": "Add and manage evaluation results in Hugging Face model cards. Supports extracting eval tables from README content, importing scores from Artificial Analysis API, and running custom model evaluations with vLLM/lighteval. Works with the model-index metadata format.",
-      "category": "Backend & API"
-    },
-    {
-      "id": "hugging-face-papers",
-      "name": "hugging-face-papers",
-      "description": "Read and analyze Hugging Face paper pages or arXiv papers with markdown and papers API metadata.",
       "category": "Backend & API"
     },
     {
@@ -22035,6 +22017,12 @@
       "category": "General & Miscellaneous"
     },
     {
+      "id": "huggingface-community-evals",
+      "name": "huggingface-community-evals",
+      "description": "Run local evaluations for Hugging Face Hub models with inspect-ai or lighteval.",
+      "category": "General & Miscellaneous"
+    },
+    {
       "id": "huggingface-local-models",
       "name": "huggingface-local-models",
       "description": "Use to select models to run locally with llama.cpp and GGUF on CPU, Mac Metal, CUDA, or ROCm. Covers finding GGUFs, quant selection, running servers, exact GGUF file lookup, conversion, and OpenAI-compatible local serving.",
@@ -30843,12 +30831,6 @@
       "category": "Languages: Python"
     },
     {
-      "id": "hugging-face-trackio",
-      "name": "hugging-face-trackio",
-      "description": "Track ML experiments with Trackio using Python logging, alerts, and CLI metric retrieval.",
-      "category": "Languages: Python"
-    },
-    {
       "id": "huggingface-gradio",
       "name": "huggingface-gradio",
       "description": "Build Gradio web UIs and demos in Python. Use when creating, modifying, debugging, or answering questions about Gradio and its capabilities, components, event listeners, or layouts.",
@@ -35232,12 +35214,6 @@
       "id": "homelab-network-setup",
       "name": "homelab-network-setup",
       "description": "Practical home and homelab network planning for gateways, switches, access points, IP ranges, DHCP reservations, DNS, cabling, and common beginner mistakes. Use when planning or fixing a home or homelab network \u2014 gateway, switch, AP, IP ranges, DHCP, DNS, or cabling.",
-      "category": "Productivity & Workflow"
-    },
-    {
-      "id": "huggingface-community-evals",
-      "name": "huggingface-community-evals",
-      "description": "Curated upstream guidance for Huggingface Community Evals; use when the workflow matches the user goal.",
       "category": "Productivity & Workflow"
     },
     {

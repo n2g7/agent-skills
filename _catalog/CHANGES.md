@@ -5,6 +5,12 @@ Every change made after import is recorded here (newest first). Format: date —
 ## 2026-12-30 — provenance layer added
 - Added `ATTRIBUTION.md`, `_catalog/CHANGES.md`, `_catalog/license-audit.md`; extended `_catalog/sources.json` with legacy sources; README links.
 
+## 2026-12-30 — fuzzy dedupe B2, Hugging Face family (PR #11)
+- `hugging-face-papers` → kept `huggingface-papers` (direct huggingface/skills import, Apache-2.0); both credited
+- `hugging-face-vision-trainer` → kept `huggingface-vision-trainer` (newer: `hf jobs uv run` CLI, updated scripts); both credited
+- `hugging-face-trackio` → kept `huggingface-trackio` (newer Space-privacy notes/reference); both credited
+- `hugging-face-community-evals` → kept `huggingface-community-evals`; restored meaningful description + specific When-to-Use from the removed copy, added `license: Apache-2.0`; both credited
+
 ## 2026-12-30 — fuzzy dedupe B1, fp-ts family (PR #11)
 - `fp-react` → kept `fp-ts-react` (ported `version 2.0.0`, `author: fp-ts-skills`, tags)
 - `fp-errors` → kept `fp-ts-errors` (ported `version 1.0.0`, `author: kadu`, tags)

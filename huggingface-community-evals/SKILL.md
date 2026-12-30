@@ -1,18 +1,21 @@
 ---
 disable-model-invocation: true
-description: Curated upstream guidance for Huggingface Community Evals; use when the workflow matches the user goal.
+description: Run local evaluations for Hugging Face Hub models with inspect-ai or lighteval.
 name: huggingface-community-evals
 source_repo: huggingface/skills
 source_type: official
 source: huggingface
 date_added: '2026-09-21'
 risk: unknown
+license: Apache-2.0
+license_source: "https://github.com/huggingface/skills/blob/a36995947892afcd42e27f168c9d9962f54ff273/LICENSE"
+source_repo_path: "skills/huggingface-community-evals"
 ---
-## When to Use
-- Use when this upstream workflow matches the user's stated goal.
-- Use when the task requires the procedures documented in this skill.
 
 # Overview
+
+## When to Use
+Use this skill for local model evaluation, backend selection, and GPU smoke tests outside the Hugging Face Jobs workflow.
 
 This skill is for **running evaluations against models on the Hugging Face Hub on local hardware**.
 
@@ -215,15 +218,7 @@ See:
 - `scripts/inspect_vllm_uv.py`
 - `scripts/lighteval_vllm_uv.py`
 
-
-## Examples
-
-```text
-User: Apply this skill to my current task.
-Assistant: Follow the workflow in this skill, cite limitations, and ask before risky steps.
-```
-
 ## Limitations
-
-- Imported upstream skill; verify credentials, permissions, and safety boundaries before execution.
-- Does not replace environment-specific validation, testing, or maintainer review.
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-6661 skills.
+6657 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -2958,7 +2958,6 @@
 | `hubspot-automation` | Automation & Integrations | Automate HubSpot CRM operations (contacts, companies, deals, tickets, properties) via Rube MCP using Composio integra  |
 | `hubspot-integration` | Automation & Integrations | Expert patterns for HubSpot CRM integration including OAuth |
 | `hugging-face-cli` | AI & LLM | Use the Hugging Face Hub CLI (`hf`) to download, upload, and manage models, datasets, and Spaces. |
-| `hugging-face-community-evals` | AI & LLM | Run local evaluations for Hugging Face Hub models with inspect-ai or lighteval. |
 | `hugging-face-dataset-viewer` | Backend & API | Query Hugging Face datasets through the Dataset Viewer API for splits, rows, search, filters, and parquet links. |
 | `hugging-face-datasets` | Automation & Integrations | Create and manage datasets on Hugging Face Hub. Supports initializing repos, defining configs/system prompts, streami  |
 | `hugging-face-evaluation` | Backend & API | Add and manage evaluation results in Hugging Face model cards. Supports extracting eval tables from README content, i  |
@@ -2966,14 +2965,11 @@
 | `hugging-face-jobs` | AI & LLM | Run workloads on Hugging Face Jobs with managed CPUs, GPUs, TPUs, secrets, and Hub persistence. |
 | `hugging-face-model-trainer` | AI & LLM | Train or fine-tune TRL language models on Hugging Face Jobs, including SFT, DPO, GRPO, and GGUF export. |
 | `hugging-face-paper-publisher` | AI & LLM | Publish and manage research papers on Hugging Face Hub. Supports creating paper pages, linking papers to models/datas  |
-| `hugging-face-papers` | Backend & API | Read and analyze Hugging Face paper pages or arXiv papers with markdown and papers API metadata. |
 | `hugging-face-tool-builder` | Backend & API | Your purpose is now is to create reusable command line scripts and utilities for using the Hugging Face API, allowing  |
-| `hugging-face-trackio` | Languages: Python | Track ML experiments with Trackio using Python logging, alerts, and CLI metric retrieval. |
-| `hugging-face-vision-trainer` | AI & LLM | Train or fine-tune vision models on Hugging Face Jobs for detection, classification, and SAM or SAM2 segmentation. |
 | `hugging-science` | General & Miscellaneous | Discovers and evaluates scientific datasets, models, methodology posts, and Spaces through the Hugging Science catalo  |
 | `huggingface` | Backend & API | Hugging Face is the hub and Python libraries (transformers, datasets, peft, huggingface_hub) for downloading, running  |
 | `huggingface-best` | General & Miscellaneous | Use when the user asks about finding the best, top, or recommended model for a task, wants to know what AI model to u  |
-| `huggingface-community-evals` | Productivity & Workflow | Curated upstream guidance for Huggingface Community Evals; use when the workflow matches the user goal. |
+| `huggingface-community-evals` | General & Miscellaneous | Run local evaluations for Hugging Face Hub models with inspect-ai or lighteval. |
 | `huggingface-datasets` | Backend & API | Use this skill for Hugging Face Dataset Viewer API workflows that fetch |
 | `huggingface-gradio` | Languages: Python | Build Gradio web UIs and demos in Python. Use when creating, modifying, debugging, or answering questions about Gradi  |
 | `huggingface-local-models` | General & Miscellaneous | Use to select models to run locally with llama.cpp and GGUF on CPU, Mac Metal, CUDA, or ROCm. Covers finding GGUFs, q  |
