@@ -1,7 +1,7 @@
 # Skills Catalog Overview
 
 **Total skills:** 6637  
-**Location:** repo root, `~/.agents/skills/`, or `.agents/skills/` submodule
+**Location:** `skills/<category>/<skill-id>/SKILL.md` (repo root), or the same layout under `~/.agents/skills/` / `.agents/skills/` submodule
 
 ## How to use this catalog
 
@@ -10,46 +10,44 @@
 3. **Curated picks** — [top-skills.md](top-skills.md)
 4. **Full index** — [full-index.md](full-index.md)
 5. **Machine-readable** — [skills-index.json](skills-index.json)
-6. **Uncategorized skills** — [general-subcategories.md](general-subcategories.md)
-
 Refresh: `python3 _catalog/regenerate.py`
 
 ## Category summary
 
 | Category | Count | Top examples |
 |----------|------:|--------------|
-| General & Miscellaneous | 2335 | `00-andruia-consultant`, `100-looks`, `13c-metabolic-flux` |
-| Automation & Integrations | 593 | `3dstudio-ai-render`, `a4a`, `academy-guide` |
-| AI & LLM | 376 | `a2a-protocol`, `aas-compose-stack`, `adhx` |
-| Backend & API | 344 | `2slides-ppt-generator`, `ably`, `adaptyv` |
-| DevOps & CI/CD | 328 | `3proxy`, `3x-ui`, `act` |
-| SEO & Marketing | 268 | `ai-content-detection`, `ai-content-monetization`, `ai-decision-authority` |
-| Productivity & Workflow | 255 | `10-andruia-skill-smith`, `abc-xyz-segmentation`, `accounting-audit-system-builder` |
-| Security & Pentesting | 236 | `007`, `access-lifecycle`, `active-directory-attacks` |
-| Database | 233 | `360-feedback-system`, `access-matrix`, `accounting-software-selection` |
-| Frontend & UI | 219 | `3d-web-experience`, `a11y-audit`, `a2ui` |
+| General & Miscellaneous | 841 | `13c-metabolic-flux`, `3d-ui`, `3dsmax-rendering` |
+| Automation & Integrations | 598 | `3dstudio-ai-render`, `a4a`, `academy-guide` |
+| AI & LLM | 524 | `a2a-card-lint`, `a2a-protocol`, `aas-compose-stack` |
+| Media & Creative | 439 | `100-looks`, `3d-science-shorts`, `60fps-animation` |
+| SEO & Marketing | 435 | `20-andruia-niche-intelligence`, `ad-creative`, `ahrefs-research` |
+| DevOps & CI/CD | 400 | `3proxy`, `3x-ui`, `act` |
+| Productivity & Workflow | 377 | `10-andruia-skill-smith`, `aas-discover`, `aas-review-stack` |
+| Backend & API | 360 | `2slides-ppt-generator`, `ably`, `adaptyv` |
+| Security & Pentesting | 339 | `007`, `access-lifecycle`, `access-review` |
+| Frontend & UI | 270 | `3d-web-experience`, `a11y-audit`, `a2ui` |
+| Database | 246 | `360-feedback-system`, `access-matrix`, `accounting-software-selection` |
+| Testing & QA | 223 | `ab-test-setup`, `ab-testing`, `agentic-test-audit` |
+| Business & Startup | 209 | `00-andruia-consultant`, `acp-feed-lint`, `ai-product` |
 | Azure | 175 | `agent-framework-azure-ai-py`, `aks-cost-optimization`, `aks-gpu-inference` |
 | Languages: Python | 132 | `3dsmax-scripting`, `ag2`, `agentic-verify` |
-| Testing & QA | 125 | `ab-test-setup`, `ab-testing`, `agentic-test-audit` |
-| Media & Creative | 113 | `ad-creative-video`, `ai-video-generator`, `animated-infographic` |
-| Product Management | 103 | `ab-test-analysis`, `analyze-cohorts`, `analyze-feature-requests` |
-| Mobile | 84 | `android-dev`, `app-store-optimization`, `apple-hig-expert` |
+| Product Management | 132 | `ab-test-analysis`, `analyze-cohorts`, `analyze-feature-requests` |
+| Data & Analytics | 102 | `ad-campaign-analyzer`, `airflow-dag-patterns`, `analytics` |
+| Game Development | 91 | `2d-games`, `3d-games`, `ai-behavior-trees-utility-ai` |
+| Mobile | 89 | `android-app-link-association-audit`, `android-cli`, `android-dev` |
+| Architecture & Design Patterns | 87 | `ai-pricing`, `ai-ugc-ads`, `architect-review` |
 | Languages: TypeScript/JavaScript | 82 | `alpine`, `amqplib`, `animejs-animation` |
-| Architecture & Design Patterns | 80 | `ai-pricing`, `ai-ugc-ads`, `architect-review` |
-| Git & Version Control | 65 | `agenthub`, `agy-powerline`, `ai-travel-booking-safety` |
+| Git & Version Control | 77 | `address-github-comments`, `agenthub`, `agy-powerline` |
+| Legal & Compliance | 66 | `accessibility-auditor`, `accessibility-compliance-accessibility-audit`, `advogado-criminal` |
 | Languages: Rust | 61 | `axum-development`, `bevy`, `bevy-ecs` |
 | AWS | 57 | `amazon-alexa`, `asin-mcp`, `aws-advisor` |
-| Legal & Compliance | 51 | `accessibility-auditor`, `accessibility-compliance-accessibility-audit`, `ai-md` |
 | Google Cloud | 50 | `appwrite`, `cloud-architect`, `cloud-devops` |
 | Cloudflare | 48 | `a7s-analytics`, `agents-sdk`, `cdn-setup` |
-| Observability & Monitoring | 44 | `alert-optimizer`, `censys`, `config-health` |
-| Game Development | 43 | `asha-arena`, `audio-design`, `babylonjs` |
-| Business & Startup | 42 | `app-lifecycle`, `business-analyst`, `business-finance-fundamentals` |
-| Data & Analytics | 30 | `analytics`, `analytics-product`, `analytics-tracking` |
+| Observability & Monitoring | 44 | `alert-optimizer`, `censys`, `command-center-ui` |
+| Blockchain & Web3 | 27 | `baseguard`, `blockchain-developer`, `bridge-asset-identity` |
 | Languages: Java/Kotlin | 16 | `android-clean-architecture`, `apk-reverse`, `earllm-build` |
 | Apple HIG & Design | 14 | `hig-components-content`, `hig-components-controls`, `hig-components-dialogs` |
 | Odoo & ERP | 13 | `odoo-accounting-setup`, `odoo-edi-connector`, `odoo-hr-payroll-setup` |
-| Blockchain & Web3 | 9 | `blockchain-developer`, `defi-protocol-templates`, `defi-yield-strategy-allocator` |
 | Languages: Go | 6 | `dbos-golang`, `golang-patterns`, `golang-pro` |
 | Cursor & IDE | 4 | `cc-connect`, `cursor-rig`, `deja-history` |
 | Languages: C#/.NET | 3 | `dotnet-patterns`, `dotnet-reverse`, `m365-agents-dotnet` |

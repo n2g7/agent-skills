@@ -24,3 +24,6 @@ credentials.json
 # SkillSpector bulky per-skill JSON (keep summary + high-critical list)
 _security/skillspector/per-skill/
 _security/skillspector/static-report.json
+
+# Local plan files
+.hermes/

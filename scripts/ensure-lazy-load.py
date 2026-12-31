@@ -39,8 +39,9 @@ def main() -> int:
     for root, dirs, files in os.walk(SKILLS_ROOT):
         dirs[:] = [d for d in dirs if d not in SKIP_DIRS and not d.startswith(".")]
         if "SKILL.md" in files:
-            rel = os.path.relpath(root, SKILLS_ROOT).split(os.sep)[0]
-            if rel in META_DIRS or rel in ALLOW_MODEL_INVOCATION:
+            leaf = os.path.basename(root)
+            first = os.path.relpath(root, SKILLS_ROOT).split(os.sep)[0]
+            if first in META_DIRS or leaf in ALLOW_MODEL_INVOCATION:
                 continue
             if ensure_lazy(os.path.join(root, "SKILL.md")):
                 updated += 1

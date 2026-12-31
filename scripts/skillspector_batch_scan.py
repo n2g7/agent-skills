@@ -79,8 +79,8 @@ def scan_one(
     offline: bool,
     timeout_sec: int = 600,
 ) -> dict:
-    skill_id = skill_dir.relative_to(root).as_posix()
-    out_path = out_dir / f"{skill_id.replace('/', '__')}.json"
+    skill_id = skill_dir.name
+    out_path = out_dir / f"{skill_id}.json"
     cmd = [
         skillspector,
         "scan",
@@ -356,8 +356,8 @@ def main() -> int:
     if args.resume:
         pending: list[Path] = []
         for skill in skills:
-            skill_id = skill.relative_to(root).as_posix()
-            out_path = per_skill / f"{skill_id.replace('/', '__')}.json"
+            skill_id = skill.name
+            out_path = per_skill / f"{skill_id}.json"
             report = None
             if out_path.is_file():
                 try:

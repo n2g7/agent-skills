@@ -17,6 +17,8 @@ import sys
 import tempfile
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(REPO_ROOT, "_catalog"))
+from skill_category import slug_for_name  # noqa: E402
 UPSTREAM_URL = "https://github.com/phuryn/pm-skills.git"
 UPSTREAM_WEB = "https://github.com/phuryn/pm-skills"
 LICENSE_URL = "https://github.com/phuryn/pm-skills/blob/main/LICENSE"
@@ -336,7 +338,8 @@ def main() -> int:
                 return 1
             planned[local_id] = "command"
 
-        blocked = [skill_id for skill_id in planned if os.path.exists(os.path.join(REPO_ROOT, skill_id))]
+        pm_slug = slug_for_name("Product Management")
+        blocked = [skill_id for skill_id in planned if os.path.exists(os.path.join(REPO_ROOT, "skills", pm_slug, skill_id))]
         if blocked:
             print("Refusing to overwrite:", ", ".join(sorted(blocked)), file=sys.stderr)
             return 1
@@ -347,7 +350,7 @@ def main() -> int:
 
         for plugin, name, src in skills:
             local_id = skill_local_id(name)
-            dest = os.path.join(REPO_ROOT, local_id)
+            dest = os.path.join(REPO_ROOT, "skills", pm_slug, local_id)
             shutil.copytree(src, dest)
             skill_md = os.path.join(src, "SKILL.md")
             fields, body = split_frontmatter(open(skill_md, encoding="utf-8").read())
@@ -384,7 +387,7 @@ def main() -> int:
             if name in FOLD_COMMANDS:
                 continue
             local_id = command_local_id(name)
-            dest = os.path.join(REPO_ROOT, local_id)
+            dest = os.path.join(REPO_ROOT, "skills", pm_slug, local_id)
             os.makedirs(dest)
             fields, body = split_frontmatter(open(path, encoding="utf-8").read())
             description, changed = fit_description(fields.get("description", ""), local_id)
@@ -409,7 +412,7 @@ def main() -> int:
         critical: list[str] = []
         suggestions: list[str] = []
         for skill_id in written:
-            skill_dir = os.path.join(REPO_ROOT, skill_id)
+            skill_dir = os.path.join(REPO_ROOT, "skills", pm_slug, skill_id)
             text = open(os.path.join(skill_dir, "SKILL.md"), encoding="utf-8").read()
             validate(skill_id, skill_dir, text, critical, suggestions)
 

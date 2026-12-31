@@ -17,10 +17,11 @@ check() {
   fi
 }
 
-check "Git repo initialized" "test -d .git"
+check "Git repo initialized" "test -e .git"
 check "skill-recommender exists" "test -f skill-recommender/SKILL.md"
 check "Catalog JSON exists" "test -f _catalog/skills-index.json"
 check "Catalog has skills" "python3 -c \"import json; d=json.load(open('_catalog/skills-index.json')); assert d['total']>1000\""
+check "skills/ directory exists" "test -d skills"
 
 SKILL_COUNT=$(find . -name SKILL.md -not -path './.git/*' | wc -l | tr -d ' ')
 echo "    SKILL.md count: $SKILL_COUNT"
