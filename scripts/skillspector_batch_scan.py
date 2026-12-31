@@ -47,12 +47,13 @@ def repo_root() -> Path:
 
 def discover_skills(root: Path) -> list[Path]:
     skills: list[Path] = []
-    for child in sorted(root.iterdir()):
-        if not child.is_dir() or child.name in SKIP_DIR_NAMES or child.name.startswith("."):
-            continue
-        if (child / "SKILL.md").is_file():
-            skills.append(child)
-    return skills
+    for dirpath, dirnames, filenames in os.walk(root):
+        dirnames[:] = sorted(
+            d for d in dirnames if d not in SKIP_DIR_NAMES and not d.startswith(".")
+        )
+        if "SKILL.md" in filenames:
+            skills.append(Path(dirpath))
+    return sorted(skills)
 
 
 def find_skillspector() -> str:
@@ -72,12 +73,14 @@ def find_skillspector() -> str:
 
 def scan_one(
     skillspector: str,
+    root: Path,
     skill_dir: Path,
     out_dir: Path,
     offline: bool,
+    timeout_sec: int = 600,
 ) -> dict:
-    skill_id = skill_dir.name
-    out_path = out_dir / f"{skill_id}.json"
+    skill_id = skill_dir.relative_to(root).as_posix()
+    out_path = out_dir / f"{skill_id.replace('/', '__')}.json"
     cmd = [
         skillspector,
         "scan",
@@ -100,7 +103,7 @@ def scan_one(
             capture_output=True,
             text=True,
             env=env,
-            timeout=600,
+            timeout=timeout_sec,
         )
         elapsed = time.time() - started
         report = None
@@ -110,38 +113,29 @@ def scan_one(
             except json.JSONDecodeError:
                 report = None
 
-        ra = (report or {}).get("risk_assessment") or {}
-        issues = (report or {}).get("issues") or []
         # SkillSpector may exit non-zero on high risk; a parsed report counts as success.
-        return {
-            "skill_id": skill_id,
-            "path": skill_id,
-            "ok": report is not None,
-            "returncode": proc.returncode,
-            "elapsed_sec": round(elapsed, 3),
-            "score": ra.get("score"),
-            "severity": ra.get("severity"),
-            "recommendation": ra.get("recommendation"),
-            "max_issue_severity": ra.get("max_issue_severity"),
-            "issue_count": len(issues),
-            "top_rules": _top_rules(issues),
-            "stderr_tail": (proc.stderr or "")[-500:],
-            "report_file": str(out_path.relative_to(repo_root())) if out_path.is_file() else None,
-        }
+        return result_from_report(
+            skill_id,
+            out_path,
+            report,
+            returncode=proc.returncode,
+            elapsed_sec=elapsed,
+            stderr_tail=(proc.stderr or "")[-500:],
+        )
     except subprocess.TimeoutExpired:
         return {
             "skill_id": skill_id,
             "path": skill_id,
             "ok": False,
             "returncode": -1,
-            "elapsed_sec": 600,
+            "elapsed_sec": timeout_sec,
             "score": None,
             "severity": None,
             "recommendation": None,
             "max_issue_severity": None,
             "issue_count": 0,
             "top_rules": [],
-            "stderr_tail": "timeout after 600s",
+            "stderr_tail": f"timeout after {timeout_sec}s",
             "report_file": None,
         }
 
@@ -153,6 +147,42 @@ def _top_rules(issues: list[dict], limit: int = 5) -> list[str]:
         counts[rid] = counts.get(rid, 0) + 1
     ranked = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))
     return [f"{rid}×{n}" if n > 1 else rid for rid, n in ranked[:limit]]
+
+
+def result_from_report(
+    skill_id: str,
+    out_path: Path,
+    report: dict | None,
+    *,
+    returncode: int = 0,
+    elapsed_sec: float = 0.0,
+    stderr_tail: str = "",
+) -> dict:
+    """Shape one scan result from a parsed report (fresh run or --resume cache)."""
+    ra = (report or {}).get("risk_assessment") or {}
+    issues = (report or {}).get("issues") or []
+    if out_path.is_file():
+        try:
+            report_file = str(out_path.relative_to(repo_root()))
+        except ValueError:
+            report_file = str(out_path)
+    else:
+        report_file = None
+    return {
+        "skill_id": skill_id,
+        "path": skill_id,
+        "ok": report is not None,
+        "returncode": returncode,
+        "elapsed_sec": round(elapsed_sec, 3),
+        "score": ra.get("score"),
+        "severity": ra.get("severity"),
+        "recommendation": ra.get("recommendation"),
+        "max_issue_severity": ra.get("max_issue_severity"),
+        "issue_count": len(issues),
+        "top_rules": _top_rules(issues),
+        "stderr_tail": stderr_tail,
+        "report_file": report_file,
+    }
 
 
 def write_outputs(out_root: Path, results: list[dict], meta: dict) -> None:
@@ -292,6 +322,17 @@ def main() -> int:
     parser.add_argument("--workers", type=int, default=12)
     parser.add_argument("--offline", action="store_true", help="Hint offline/static mode to SkillSpector")
     parser.add_argument("--limit", type=int, default=0, help="Scan only first N skills (debug)")
+    parser.add_argument(
+        "--timeout",
+        type=int,
+        default=600,
+        help="Per-skill timeout in seconds (default 600)",
+    )
+    parser.add_argument(
+        "--resume",
+        action="store_true",
+        help="Reuse valid per-skill/*.json from an interrupted run and scan only missing skills",
+    )
     args = parser.parse_args()
 
     root = args.root.resolve()
@@ -308,13 +349,33 @@ def main() -> int:
         print("No skills discovered.", file=sys.stderr)
         return 1
 
-    print(f"Scanning {len(skills)} skills with {args.workers} workers via {skillspector}")
+    total_discovered = len(skills)
     started = time.time()
     results: list[dict] = []
 
+    if args.resume:
+        pending: list[Path] = []
+        for skill in skills:
+            skill_id = skill.relative_to(root).as_posix()
+            out_path = per_skill / f"{skill_id.replace('/', '__')}.json"
+            report = None
+            if out_path.is_file():
+                try:
+                    report = json.loads(out_path.read_text(encoding="utf-8"))
+                except (OSError, json.JSONDecodeError):
+                    report = None
+            if isinstance(report, dict) and report.get("risk_assessment") is not None:
+                results.append(result_from_report(skill_id, out_path, report))
+            else:
+                pending.append(skill)
+        print(f"Resume: {len(results)} cached, {len(pending)} to scan")
+        skills = pending
+
+    print(f"Scanning {len(skills)} skills with {args.workers} workers via {skillspector}")
+
     with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
         futures = {
-            pool.submit(scan_one, skillspector, skill, per_skill, args.offline): skill
+            pool.submit(scan_one, skillspector, root, skill, per_skill, args.offline, args.timeout): skill
             for skill in skills
         }
         done = 0
@@ -330,9 +391,9 @@ def main() -> int:
     meta = {
         "scanned_at": datetime.now(timezone.utc).isoformat(),
         "root": str(root),
-        "discovered": len(skills),
+        "discovered": total_discovered,
         "ok": ok,
-        "failed": len(skills) - ok,
+        "failed": total_discovered - ok,
         "workers": args.workers,
         "duration_sec": duration,
         "mode": "static --no-llm",
@@ -341,11 +402,11 @@ def main() -> int:
         "offline": bool(args.offline),
     }
     write_outputs(out_root, results, meta)
-    print(f"Done in {duration}s — ok={ok} failed={len(skills)-ok}")
+    print(f"Done in {duration}s — ok={ok} failed={total_discovered-ok}")
     print(f"Wrote {out_root / 'static-report.json'}")
     print(f"Wrote {out_root / 'static-summary.md'}")
     print(f"Wrote {out_root / 'high-critical.txt'}")
-    return 0 if ok == len(skills) else 2
+    return 0 if ok == total_discovered else 2
 
 
 if __name__ == "__main__":
