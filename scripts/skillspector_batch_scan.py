@@ -77,6 +77,7 @@ def scan_one(
     skill_dir: Path,
     out_dir: Path,
     offline: bool,
+    timeout_sec: int = 600,
 ) -> dict:
     skill_id = skill_dir.relative_to(root).as_posix()
     out_path = out_dir / f"{skill_id.replace('/', '__')}.json"
@@ -102,7 +103,7 @@ def scan_one(
             capture_output=True,
             text=True,
             env=env,
-            timeout=600,
+            timeout=timeout_sec,
         )
         elapsed = time.time() - started
         report = None
@@ -127,14 +128,14 @@ def scan_one(
             "path": skill_id,
             "ok": False,
             "returncode": -1,
-            "elapsed_sec": 600,
+            "elapsed_sec": timeout_sec,
             "score": None,
             "severity": None,
             "recommendation": None,
             "max_issue_severity": None,
             "issue_count": 0,
             "top_rules": [],
-            "stderr_tail": "timeout after 600s",
+            "stderr_tail": f"timeout after {timeout_sec}s",
             "report_file": None,
         }
 
@@ -322,6 +323,12 @@ def main() -> int:
     parser.add_argument("--offline", action="store_true", help="Hint offline/static mode to SkillSpector")
     parser.add_argument("--limit", type=int, default=0, help="Scan only first N skills (debug)")
     parser.add_argument(
+        "--timeout",
+        type=int,
+        default=600,
+        help="Per-skill timeout in seconds (default 600)",
+    )
+    parser.add_argument(
         "--resume",
         action="store_true",
         help="Reuse valid per-skill/*.json from an interrupted run and scan only missing skills",
@@ -368,7 +375,7 @@ def main() -> int:
 
     with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
         futures = {
-            pool.submit(scan_one, skillspector, root, skill, per_skill, args.offline): skill
+            pool.submit(scan_one, skillspector, root, skill, per_skill, args.offline, args.timeout): skill
             for skill in skills
         }
         done = 0

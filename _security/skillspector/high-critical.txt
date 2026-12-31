@@ -20,9 +20,11 @@ bleu
 book-to-skill
 boring-marketing-site-audit
 brenda-database
+browse
 bug-bounty
 build-mcpb
 careful
+cinetic
 ck
 claude-automation-recommender
 claude-code
@@ -58,6 +60,7 @@ ethical-hacking-methodology
 fact-check-x-unified
 falco
 fine-tuning-axolotl
+fine-tuning-unsloth
 gemini-agents
 gemini-omni-flash-api
 git-worktree-manager
@@ -85,6 +88,7 @@ launch-check
 linux-privilege-escalation
 literature-review
 llm-security
+loki-mode
 lore
 luma-imagegen
 macos-spm-app-packaging
@@ -104,11 +108,14 @@ openai-codex-cli
 packer
 paper-lookup
 paperclip
+pentest-tools
+pentest-tools/src-hunter
 pi-agent
 plan-design-review
 plugin-structure
 privilege-escalation-methods
 prompt-injection-defense
+rclone-cli
 remote-gpu-trainer
 research-lookup
 reverse-engineer-marketing
@@ -177,6 +184,7 @@ supabase-production
 azure-compute
 hunt-xxe
 manage-skills
+stock-analysis
 cline-pilot
 startup-it-troubleshooting
 ecc-contribution-review
@@ -422,6 +430,7 @@ pptx
 rsync
 service-mesh
 social-engineer-toolkit
+3d-science-shorts
 api-security
 assess-observability-health
 azure-ai

@@ -1,6 +1,6 @@
 # LLM intent review of High/Critical skills (2026-12-31 refresh)
 
-Mechanical first pass over the **543 High/Critical** skills from `static-summary.md` (SkillSpector v2.14.0, `--no-llm`, 6636 skills discovered, 6627 scanned OK, 9 timed out at 600s). This replaces the 2026-09-10 review (v2.11.2, 112 High/Critical of 1,636 skills).
+Mechanical first pass over the **552 High/Critical** skills from `static-summary.md` (SkillSpector v2.14.0, `--no-llm`, 6636 skills discovered, 6636 scanned OK, 0 failed). This replaces the 2026-09-10 review (v2.11.2, 112 High/Critical of 1,636 skills).
 
 Evidence used (no bulk `SKILL.md` reads):
 
@@ -10,22 +10,22 @@ Evidence used (no bulk `SKILL.md` reads):
 
 ## What changed since the September review
 
-- 2026-09-10: 112 High/Critical of 1,636 skills. 2026-12-31: **543** of **6636** (8.2%) — 259 CRITICAL + 284 HIGH.
-- Of the old 112: **92 still High/Critical**, **20 dropped to MEDIUM/LOW**.
-- **451 High/Critical skills are new** since the September list (upstream sync PR #10 + the 2,532-skill expansion PR #11 account for most).
-- Failed scans (not scored): `3d-science-shorts`, `browse`, `cinetic`, `fine-tuning-unsloth`, `loki-mode`, `pentest-tools`, `pentest-tools/src-hunter`, `rclone-cli`, `stock-analysis`. These are the largest bundled skill folders (2–11 MB) that hit the 600s per-skill timeout.
+- 2026-09-10: 112 High/Critical of 1,636 skills. 2026-12-31: **552** of **6636** (8.3%) — 267 CRITICAL + 285 HIGH.
+- Of the old 112: **93 still High/Critical**, **19 dropped to MEDIUM/LOW**.
+- **459 High/Critical skills are new** since the September list (upstream sync PR #10 + the 2,532-skill expansion PR #11 account for most).
+- No failed scans: all 6636 skills scored OK. The 9 skills that hit the 600s timeout in the first pass were re-scanned with `--timeout 3600` and all passed.
 
-### Category mix of the 543 High/Critical
+### Category mix of the 552 High/Critical
 
 | Category | Count |
 |---|---:|
-| General & Miscellaneous | 170 |
+| General & Miscellaneous | 174 |
 | DevOps & CI/CD | 49 |
-| Security & Pentesting | 45 |
-| AI & LLM | 45 |
+| Security & Pentesting | 47 |
+| AI & LLM | 46 |
 | Automation & Integrations | 41 |
 | Backend & API | 30 |
-| Productivity & Workflow | 24 |
+| Productivity & Workflow | 25 |
 | Azure | 19 |
 | Database | 16 |
 | SEO & Marketing | 14 |
@@ -38,37 +38,37 @@ Evidence used (no bulk `SKILL.md` reads):
 
 | Rule | Skills |
 |---|---:|
-| `PE3` | 268 |
-| `E1` | 189 |
-| `AE1` | 178 |
-| `EA2` | 146 |
-| `RP1` | 120 |
-| `LP3` | 118 |
-| `TM1` | 99 |
-| `PE2` | 97 |
-| `RA2` | 76 |
-| `AST4` | 64 |
-| `TM2` | 61 |
-| `YR4` | 54 |
-| `SC2` | 49 |
-| `RA1` | 45 |
+| `PE3` | 273 |
+| `E1` | 193 |
+| `AE1` | 179 |
+| `EA2` | 149 |
+| `RP1` | 122 |
+| `LP3` | 120 |
+| `TM1` | 104 |
+| `PE2` | 99 |
+| `RA2` | 77 |
+| `AST4` | 65 |
+| `TM2` | 62 |
+| `YR4` | 56 |
+| `SC2` | 52 |
+| `RA1` | 47 |
 
 ## Verdict at a glance
 
 | Bucket | Meaning | Count |
 |--------|---------|------:|
-| A. Offensive by design | Privilege, exploits or tradecraft **are** the product. High/Critical is expected and useful; keep with an authorized-use warning. | 46 |
-| B. Dual-use / operational privilege | The stated job needs shell, credentials, network or agent-config access. Powerful, not sneaky; least-privilege still applies. | 416 |
+| A. Offensive by design | Privilege, exploits or tradecraft **are** the product. High/Critical is expected and useful; keep with an authorized-use warning. | 48 |
+| B. Dual-use / operational privilege | The stated job needs shell, credentials, network or agent-config access. Powerful, not sneaky; least-privilege still applies. | 421 |
 | C. Unjustified privilege candidates (SDI-2) | Description does not explain the flagged capability. Start here. | 19 |
-| D. Likely static noise | Score is driven by URL/document/YARA-keyword volume rather than a privilege story. | 62 |
+| D. Likely static noise | Score is driven by URL/document/YARA-keyword volume rather than a privilege story. | 64 |
 
-**543 = 46 + 416 + 19 + 62.**
+**552 = 48 + 421 + 19 + 64.**
 
 Intent labels follow SkillSpector: **benign / negligent / malicious-leaning**. Nothing is called confirmed-malicious without a full-file read.
 
 ---
 
-## A. Offensive by design (46)
+## A. Offensive by design (48)
 
 These skills exist to teach or perform pentest, exploit, red-team or post-exploitation work. Static hits on `PE2`, `PE3`, `YR1`, `YR4`, `SSRF1`, `P1`, `AR3` are the syllabus, not a mismatch. Do not delete them because of a static score: require the authorized-use warning (`SQP-2`) and keep them out of unattended loops.
 
@@ -92,6 +92,8 @@ These skills exist to teach or perform pentest, exploit, red-team or post-exploi
 | `metasploit` | 100 | Exploit vulnerabilities with Metasploit Framework. Use when a user asks to exploit known CVEs, generate payloads, perfo… | YR4×3, PE3×2, YR1 |
 | `metasploit-framework` | 100 | ⚠️ AUTHORIZED USE ONLY > This skill is for educational purposes or authorized security assessments only. > You must hav… | YR4×2, P1, PE2, YR1 |
 | `network-101` | 100 | Configure and test common network services (HTTP, HTTPS, SNMP, SMB) for penetration testing lab environments. Enable ha… | PE2×32, TM2×4, TM1×2, YR4×2, RA2 |
+| `pentest-tools` | 100 | Operate 20+ penetration-testing tools (Nmap, Nuclei, SQLMap, FFUF, Hashcat, and more) through structured workflows with… | PE3×588, SSRF1×178, E1×145, YR4×59, SC2×36 |
+| `pentest-tools/src-hunter` | 100 | Bug-bounty/SRC vulnerability-hunting workflow: five-phase methodology (intake, recon, enumeration, hunt, report) with a… | PE3×572, SSRF1×175, E1×138, YR4×41, SC2×36 |
 | `privilege-escalation-methods` | 100 | Provide comprehensive techniques for escalating privileges from a low-privileged user to root/administrator access on c… | PE2×18, TM2×3, PE3×2, YR4×2, YR1 |
 | `reverse-engineering` | 100 | General reverse-engineering methodology for compiled, obfuscated, packed, or virtualized targets: GDB, Frida, angr, Uni… | RA1×20, YR1×7, AE1×5, PE3×5, YR4×5 |
 | `security-arsenal` | 100 | Security payloads, bypass tables, wordlists, gf pattern names, always-rejected | PE3×18, SSRF1×9, E1×3, EA2, YR4 |
@@ -123,7 +125,7 @@ These skills exist to teach or perform pentest, exploit, red-team or post-exploi
 
 ---
 
-## B. Dual-use / operational privilege (416)
+## B. Dual-use / operational privilege (421)
 
 SDI-2 do-not-flag: the capability is a direct requirement of the stated job. Static High/Critical here usually means "this skill is powerful", not "it is pretending to be a calendar reminder while spawning shells". Still worth least-privilege review: narrow sudo, pin dependencies, drop anti-refusal overlays (`AR1`, `AR3`, `P1`) the job does not need.
 
@@ -149,6 +151,7 @@ Top 30 by score (the rest are in the full index):
 | `book-to-skill` | 100 | AI & LLM | Use when turning a book, docs folder or spec collection (PDF, EPUB, DOCX, HTML, Markdown) into an agent skill… | TM3×10, AST4×4, TM1×4, AST3, EA2 |
 | `boring-marketing-site-audit` | 100 | SEO & Marketing | Crawl a site and prioritize technical SEO fixes. Use to check robots.txt, sitemaps, noindex, duplicate pages,… | TT3×2, E1, LP3 |
 | `brenda-database` | 100 | Database | Access BRENDA enzyme database via SOAP API. Retrieve kinetic parameters (Km, kcat), reaction equations, organ… | PE3×6, AE4×3, AE1×2, LP3, P5 |
+| `browse` | 100 | General & Miscellaneous | Drive a real browser via Aside: open pages, click flows, take screenshots, check console. Use for: browse a p… | PE3×97, RA2×39, P1×20, TM1×14, E1×13 |
 | `ck` | 100 | General & Miscellaneous | Persistent per-project memory for Claude Code (Context Keeper) driven by deterministic Node.js /ck commands: … | AE1×2, AS1, EA2, LP3, MP3 |
 | `claude-automation-recommender` | 100 | Automation & Integrations | Analyze a codebase and recommend Claude Code automations (hooks, subagents, skills, plugins, MCP servers). Us… | PE3×6, EA5×2, RP1×2, AE1, EA2 |
 | `claude-code` | 100 | Automation & Integrations | Claude Code is Anthropic's AI coding agent for the terminal, IDEs, desktop and web: it reads a codebase, edit… | EA2×3, EA5×2, RP1×2, AS1, AS2 |
@@ -160,7 +163,6 @@ Top 30 by score (the rest are in the full index):
 | `command-development` | 100 | Productivity & Workflow | This skill should be used when the user asks to "create a slash command", "add a command", "write a custom co… | AS1×17, TM1×6, AE1×4, P2, RA1 |
 | `competitor-analysis` | 100 | General & Miscellaneous | Research competitors with Browserbase discovery, enrichment lanes, screenshots, matrices, and HTML reports. | AE1×5, TM1×3, AS1, LP1, TM2 |
 | `computer-use-agents` | 100 | General & Miscellaneous | Build AI agents that interact with computers like humans do - | EA2×17, RP1×3, TM1×3, AR1, E1 |
-| `connect-observability` | 100 | AI & LLM | Find or connect an Azure application's or Foundry agent's telemetry for an explicit observability, monitoring… | EA2×7, AST4×2, PE3×2, AR3, E2 |
 
 ---
 
@@ -192,13 +194,14 @@ Stated purpose is content, design, docs, research, planning or similar, while th
 
 ---
 
-## D. Likely static noise (62)
+## D. Likely static noise (64)
 
 High issue counts here are mostly **documentation shape**, not privilege: `RP1` (every URL looks like a mutable reference), `E1` (any https URL in a catalog), `AE1` (coverage gaps), `P9` (whitespace), `SC1`/`SC4` (unpinned/CVE examples), `YR1`/`YR4` (word "exploit" in docs or QA text), `AST*` (dynamic getattr in SDK docs). Meta-analyzer would likely mark many as false positive.
 
 | Skill | Score | Inflator | Top rules |
 |-------|------:|----------|-----------|
 | `build-mcpb` | 100 | RP1×8 | RP1×8, AE1×4, EA2, PE3, TM1 |
+| `cinetic` | 100 | AE1×16 | AE1×16, E1×10, PE3×5, TM1×4, EA2×2 |
 | `cloudflare-deploy` | 100 | RP1×238 | RP1×238, E1×171, PE3×17, SSRF2×9, EA2×6 |
 | `declarative-agent-developer` | 100 | RP1×102 | RP1×102, EA2×6, PE3×5, AE1×4, E1×3 |
 | `design-how-build-design-system` | 100 | RP1×4 | RP1×4, AE1×3, E1×3, AS3×2, AR2 |
@@ -251,6 +254,7 @@ High issue counts here are mostly **documentation shape**, not privilege: `RP1` 
 | `typescript-expert` | 64 | RP1×14 | RP1×14, TM1×2, AST4, LP3 |
 | `bright-data-best-practices` | 62 | E1×74 | E1×74, AE1×6, EA2 |
 | `identity-access-management` | 61 | E1×14 | E1×14, TM1×2, SC2 |
+| `3d-science-shorts` | 60 | AST4×10 | AST4×10, LP3, OH3, SSRF2, TM1 |
 | `cloudflare-email-service` | 59 | E1×9 | E1×9, RP1×7, AE1×2 |
 | `m365-agent-evaluator` | 59 | RP1×61 | RP1×61, P6×2, PE3 |
 | `remotion-to-hyperframes` | 57 | RP1×13 | RP1×13, SC1×9, SC4×6, AE1, E1 |
@@ -263,7 +267,7 @@ High issue counts here are mostly **documentation shape**, not privilege: `RP1` 
 
 ---
 
-## Full index (all 543)
+## Full index (all 552)
 
 Legend: **A** offensive-by-design · **B** dual-use/operational · **C** unjustified privilege candidate · **D** likely noise. Primary bucket only.
 
@@ -271,6 +275,7 @@ Legend: **A** offensive-by-design · **B** dual-use/operational · **C** unjusti
 |-------|-----|------:|--------|-----------|
 | `007` | CRITICAL | 100 | A | PE3×26, AR3×5, P1×4, P6×3, YR4×3 |
 | `2slides-ppt-generator` | CRITICAL | 100 | B | TT3×7, PE3×6, E1×5, SC1×3, SC4×3 |
+| `3d-science-shorts` | HIGH | 60 | D | AST4×10, LP3, OH3, SSRF2, TM1 |
 | `3proxy` | HIGH | 57 | B | PE2×17, PE3×2, TM2 |
 | `3x-ui` | CRITICAL | 93 | B | PE2×12, E1×2, TM2×2, PE5, SC2 |
 | `a11y-audit` | HIGH | 58 | B | AE1×5, EA2, LP3 |
@@ -356,6 +361,7 @@ Legend: **A** offensive-by-design · **B** dual-use/operational · **C** unjusti
 | `boring-marketing-start-here` | HIGH | 78 | B | PE3×9, EA2×2, AE1, LP3 |
 | `brenda-database` | CRITICAL | 100 | B | PE3×6, AE4×3, AE1×2, LP3, P5 |
 | `bright-data-best-practices` | HIGH | 62 | D | E1×74, AE1×6, EA2 |
+| `browse` | CRITICAL | 100 | B | PE3×97, RA2×39, P1×20, TM1×14, E1×13 |
 | `bug-bounty` | CRITICAL | 100 | A | SSRF1×7, RP1×6, E1×4, EA2×4, YR4×3 |
 | `build-mcpb` | CRITICAL | 100 | D | RP1×8, AE1×4, EA2, PE3, TM1 |
 | `bun-development` | CRITICAL | 89 | B | PE3×2, SC2×2, TM2×2, RP1 |
@@ -367,6 +373,7 @@ Legend: **A** offensive-by-design · **B** dual-use/operational · **C** unjusti
 | `chatgpt-plugin` | HIGH | 68 | B | AS2, EA1, LP3, PE3, RP1 |
 | `ci-audit` | HIGH | 62 | B | TM1×4, EA5 |
 | `cicd-automation-workflow-automate` | CRITICAL | 83 | B | PE3×8, RP1×3, AE1×2, EA2 |
+| `cinetic` | CRITICAL | 100 | D | AE1×16, E1×10, PE3×5, TM1×4, EA2×2 |
 | `ck` | CRITICAL | 100 | B | AE1×2, AS1, EA2, LP3, MP3 |
 | `claimable-postgres` | HIGH | 57 | B | RP1×4, EA2×3, PE3×3, E1 |
 | `claude-agents` | CRITICAL | 97 | B | AST4×2, TT2×2, AS2, E2, EA5 |
@@ -467,6 +474,7 @@ Legend: **A** offensive-by-design · **B** dual-use/operational · **C** unjusti
 | `fictiv` | CRITICAL | 99 | B | AE1×2, E4×2, PE1×2, LP3, P6 |
 | `file-path-traversal` | CRITICAL | 93 | A | PE3×35, E1, PE2, YR2 |
 | `fine-tuning-axolotl` | CRITICAL | 100 | B | OH3×4, EA3×2, MP2×2, MP3×2, TM2×2 |
+| `fine-tuning-unsloth` | CRITICAL | 100 | B | TM2×34, SC2×30, PE2×23, RP1×17, P9×11 |
 | `firmware-pentest` | HIGH | 78 | A | PE2×29, TM2×4, YR4×3 |
 | `flight-deck` | CRITICAL | 90 | B | AE1×2, MP3×2, EA5 |
 | `foundry-iq` | HIGH | 56 | B | EA2×22, AR2×3, LP3 |
@@ -569,6 +577,7 @@ Legend: **A** offensive-by-design · **B** dual-use/operational · **C** unjusti
 | `literature-review` | CRITICAL | 100 | B | PE3×12, E1×10, AST4×3, LP1×2, TT2×2 |
 | `llm-app-security` | HIGH | 56 | B | E1, MP3, P1, P7 |
 | `llm-security` | CRITICAL | 100 | B | P7×4, AR3×3, P1×3, P2×3, YR4×3 |
+| `loki-mode` | CRITICAL | 100 | B | EA2×19, SC1×19, RP1×16, RA1×12, TM1×11 |
 | `lore` | CRITICAL | 100 | B | AST4×6, P1×3, AR3×2, RA1×2, AR2 |
 | `lovable-cleanup` | HIGH | 60 | B | PE3×2, P2, YR4 |
 | `luma-imagegen` | CRITICAL | 100 | B | PE3×4, E1, EA2, LP3, TT3 |
@@ -639,6 +648,8 @@ Legend: **A** offensive-by-design · **B** dual-use/operational · **C** unjusti
 | `paperless-ngx` | HIGH | 55 | B | E1×3, PE3×2, SC2 |
 | `pentagi` | HIGH | 51 | A | PE3×2, TM1×2, E1 |
 | `pentest-commands` | HIGH | 70 | A | YR4×2, YR1 |
+| `pentest-tools` | CRITICAL | 100 | A | PE3×588, SSRF1×178, E1×145, YR4×59, SC2×36 |
+| `pentest-tools/src-hunter` | CRITICAL | 100 | A | PE3×572, SSRF1×175, E1×138, YR4×41, SC2×36 |
 | `performance-profiler` | HIGH | 65 | B | AE1×2, E1, EA4, LP3, RP1 |
 | `perl-security` | HIGH | 76 | B | TM1×4, TM2, YR1 |
 | `perplexity-search` | HIGH | 65 | B | PE3×23, RA2×2, LP3, YR1 |
@@ -671,6 +682,7 @@ Legend: **A** offensive-by-design · **B** dual-use/operational · **C** unjusti
 | `pw` | HIGH | 67 | B | RP1×6, AE1×2, PE3 |
 | `pysam` | HIGH | 56 | B | AE1, EA2, LP1 |
 | `rag-qdrant` | CRITICAL | 98 | B | RP1×4, E1×2, AE1, EA2, OH1 |
+| `rclone-cli` | CRITICAL | 100 | B | PE3×94, PE2×65, TM1×25, RA1×19, TM3×17 |
 | `react-dev` | HIGH | 68 | D | AE1×12, E1, MP3 |
 | `readme` | CRITICAL | 88 | C | PE3×3, PE2×2, TM1×2, EA2, RP1 |
 | `readme-polish` | HIGH | 70 | B | AE1×3, LP3, YR4 |
@@ -741,6 +753,7 @@ Legend: **A** offensive-by-design · **B** dual-use/operational · **C** unjusti
 | `stability-ai` | HIGH | 54 | C | PE3×5, E1×2, LP3, SC1, SC4 |
 | `stageshow` | CRITICAL | 93 | D | SC1×8, EA3×2, AE1, LP3, MP2 |
 | `startup-it-troubleshooting` | CRITICAL | 95 | B | PE2×32, TM2×14, E1×2, SC2, TM1 |
+| `stock-analysis` | CRITICAL | 96 | B | AR2×10, AE4×6, EA2×6, AST7, LP3 |
 | `story-lifecycle` | CRITICAL | 84 | B | AE1×2, LP3, P1, YR4 |
 | `suno-lyrics-to-song` | HIGH | 77 | B | PE3×4, RA1×3, E1×2 |
 | `supabase-production` | CRITICAL | 97 | D | RP1×15, EA2×4, AS2×2, PE3, TM1 |
@@ -821,6 +834,6 @@ Legend: **A** offensive-by-design · **B** dual-use/operational · **C** unjusti
 2. **Bucket B is "powerful, not sneaky".** Tighten sudo, pin dependencies, and drop overlays (`AR1`, `AS3`, `P3`) that the job does not need.
 3. **Bucket C is the real SDI-2 queue.** Read those files one at a time before touching anything.
 4. **Bucket D is why `--no-llm` over-fires.** A future SkillSpector run *with* the meta-analyzer would likely drop most of these.
-5. **Re-check the 9 timed-out skills separately** if they matter; they are listed in `static-summary.md` (Failed scans).
+5. **The previously timed-out skills are included.** The 9 folders that hit 600s were re-scanned with `--timeout 3600`; no failed scans remain.
 
-Limitation: this pass used catalog descriptions + static rule mixes, at skill granularity; it did not open 543 `SKILL.md` files. Bucket assignment is a deterministic keyword pass, not individual LLM judgment. Confirm before editing any skill.
+Limitation: this pass used catalog descriptions + static rule mixes, at skill granularity; it did not open 552 `SKILL.md` files. Bucket assignment is a deterministic keyword pass, not individual LLM judgment. Confirm before editing any skill.

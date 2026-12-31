@@ -1,21 +1,20 @@
 # SkillSpector static scan summary
 
-- Scanned at: `2026-12-31T00:37:34.119207+00:00`
+- Scanned at: `2026-12-31T07:11:08.963616+00:00`
 - Skillspector: `SkillSpector v2.14.0`
 - Mode: static (`--no-llm`)
 - Skills discovered: **6636**
-- Scanned OK: **6627** / failed: **9**
-- Workers: **6**
-- Duration: **14749.5s**
-- High/Critical (by SkillSpector severity): **543**
+- Scanned OK: **6636** / failed: **0**
+- Workers: **4**
+- Duration: **1462.8s**
+- High/Critical (by SkillSpector severity): **552**
 
 ## Severity counts
 
-- CRITICAL: 259
-- HIGH: 284
+- CRITICAL: 267
+- HIGH: 285
 - MEDIUM: 949
 - LOW: 5135
-- UNKNOWN: 9
 
 ## Ranked skills (highest risk first)
 
@@ -43,9 +42,11 @@
 | 100 | CRITICAL | DO_NOT_INSTALL | 21 | `book-to-skill` | TM3×10, AST4×4, TM1×4, AST3, EA2 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 4 | `boring-marketing-site-audit` | TT3×2, E1, LP3 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 13 | `brenda-database` | PE3×6, AE4×3, AE1×2, LP3, P5 |
+| 100 | CRITICAL | DO_NOT_INSTALL | 251 | `browse` | PE3×97, RA2×39, P1×20, TM1×14, E1×13 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 36 | `bug-bounty` | SSRF1×7, RP1×6, E1×4, EA2×4, YR4×3 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 16 | `build-mcpb` | RP1×8, AE1×4, EA2, PE3, TM1 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 48 | `careful` | TM1×39, TM2×5, EA2, PE2, PE3 |
+| 100 | CRITICAL | DO_NOT_INSTALL | 48 | `cinetic` | AE1×16, E1×10, PE3×5, TM1×4, EA2×2 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 7 | `ck` | AE1×2, AS1, EA2, LP3, MP3 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 13 | `claude-automation-recommender` | PE3×6, EA5×2, RP1×2, AE1, EA2 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 10 | `claude-code` | EA2×3, EA5×2, RP1×2, AS1, AS2 |
@@ -81,6 +82,7 @@
 | 100 | CRITICAL | DO_NOT_INSTALL | 24 | `fact-check-x-unified` | AST4×13, E2×7, LP3, TT1, TT2 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 15 | `falco` | PE3×6, PE2×5, YR3×2, PE4, PE5 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 16 | `fine-tuning-axolotl` | OH3×4, EA3×2, MP2×2, MP3×2, TM2×2 |
+| 100 | CRITICAL | DO_NOT_INSTALL | 154 | `fine-tuning-unsloth` | TM2×34, SC2×30, PE2×23, RP1×17, P9×11 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 17 | `gemini-agents` | AST4×5, TT2×4, AS1×2, E2×2, EA2 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 11 | `gemini-omni-flash-api` | AST4×7, AS3, LP3, TT3, TT5 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 11 | `git-worktree-manager` | PE3×4, AST4×2, TT5×2, EA2, LP3 |
@@ -108,6 +110,7 @@
 | 100 | CRITICAL | DO_NOT_INSTALL | 41 | `linux-privilege-escalation` | PE2×24, PE3×8, YR1×3, TM2×2, YR4×2 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 31 | `literature-review` | PE3×12, E1×10, AST4×3, LP1×2, TT2×2 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 23 | `llm-security` | P7×4, AR3×3, P1×3, P2×3, YR4×3 |
+| 100 | CRITICAL | DO_NOT_INSTALL | 120 | `loki-mode` | EA2×19, SC1×19, RP1×16, RA1×12, TM1×11 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 19 | `lore` | AST4×6, P1×3, AR3×2, RA1×2, AR2 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 8 | `luma-imagegen` | PE3×4, E1, EA2, LP3, TT3 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 25 | `macos-spm-app-packaging` | RA2×17, PE3×4, TM1×2, AE1, LP3 |
@@ -127,11 +130,14 @@
 | 100 | CRITICAL | DO_NOT_INSTALL | 23 | `packer` | PE2×11, PE3×4, TM2×4, TM1×3, RA2 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 57 | `paper-lookup` | E1×43, SC2×7, LP1×3, PE3×2, AR2 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 12 | `paperclip` | PE3×5, E1×2, EA2, SC2, TM1 |
+| 100 | CRITICAL | DO_NOT_INSTALL | 1247 | `pentest-tools` | PE3×588, SSRF1×178, E1×145, YR4×59, SC2×36 |
+| 100 | CRITICAL | DO_NOT_INSTALL | 1187 | `pentest-tools/src-hunter` | PE3×572, SSRF1×175, E1×138, YR4×41, SC2×36 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 29 | `pi-agent` | AE1×7, RA2×3, EA2×2, RP1×2, TM1×2 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 13 | `plan-design-review` | EA2×6, AE1×2, AS1×2, E1, EA5 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 11 | `plugin-structure` | AE1×4, AS3×2, PE3×2, RA1, RA2 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 26 | `privilege-escalation-methods` | PE2×18, TM2×3, PE3×2, YR4×2, YR1 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 11 | `prompt-injection-defense` | P6×3, P1×2, P7×2, YR4×2, P2 |
+| 100 | CRITICAL | DO_NOT_INSTALL | 289 | `rclone-cli` | PE3×94, PE2×65, TM1×25, RA1×19, TM3×17 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 80 | `remote-gpu-trainer` | RA2×25, PE3×21, PE2×7, AE1×6, AR2×3 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 13 | `research-lookup` | E1×9, TT3×2, AST4, LP3 |
 | 100 | CRITICAL | DO_NOT_INSTALL | 31 | `reverse-engineer-marketing` | AE1×13, EA2×8, E1×6, P6×2, LP3 |
@@ -200,6 +206,7 @@
 | 96 | CRITICAL | DO_NOT_INSTALL | 23 | `azure-compute` | PE3×18, EA2×3, AE1, TM1 |
 | 96 | CRITICAL | DO_NOT_INSTALL | 27 | `hunt-xxe` | PE3×21, SSRF1×4, E1, YR4 |
 | 96 | CRITICAL | DO_NOT_INSTALL | 21 | `manage-skills` | AS3×11, AS1×5, RA2×3, TM1×2 |
+| 96 | CRITICAL | DO_NOT_INSTALL | 26 | `stock-analysis` | AR2×10, AE4×6, EA2×6, AST7, LP3 |
 | 95 | CRITICAL | DO_NOT_INSTALL | 16 | `cline-pilot` | EA2×4, RA2×4, TM1×3, AST4×2, RP1×2 |
 | 95 | CRITICAL | DO_NOT_INSTALL | 50 | `startup-it-troubleshooting` | PE2×32, TM2×14, E1×2, SC2, TM1 |
 | 94 | CRITICAL | DO_NOT_INSTALL | 30 | `ecc-contribution-review` | MP2×11, AS3×9, AST3×6, AST4×2, AR3 |
@@ -445,6 +452,7 @@
 | 61 | HIGH | DO_NOT_INSTALL | 9 | `rsync` | PE2×4, PE3×4, TM1 |
 | 61 | HIGH | DO_NOT_INSTALL | 4 | `service-mesh` | SC2×2, TM1×2 |
 | 61 | HIGH | DO_NOT_INSTALL | 10 | `social-engineer-toolkit` | PE2×7, YR4×2, TM2 |
+| 60 | HIGH | DO_NOT_INSTALL | 14 | `3d-science-shorts` | AST4×10, LP3, OH3, SSRF2, TM1 |
 | 60 | HIGH | DO_NOT_INSTALL | 5 | `api-security` | PE3×3, SSRF1×2 |
 | 60 | HIGH | DO_NOT_INSTALL | 5 | `assess-observability-health` | PE3×2, EA2, LP3, P3 |
 | 60 | HIGH | DO_NOT_INSTALL | 9 | `azure-ai` | PE3×5, E1×2, LP3, RA2 |
@@ -6648,15 +6656,6 @@
 | 0 | LOW | SAFE | 0 | `zoom-automation` | — |
 | 0 | LOW | CAUTION | 0 | `zustand` | — |
 | 0 | LOW | SAFE | 0 | `zustand-store-ts` | — |
-| — | — | — | 0 | `3d-science-shorts` *(scan failed)* | — |
-| — | — | — | 0 | `browse` *(scan failed)* | — |
-| — | — | — | 0 | `cinetic` *(scan failed)* | — |
-| — | — | — | 0 | `fine-tuning-unsloth` *(scan failed)* | — |
-| — | — | — | 0 | `loki-mode` *(scan failed)* | — |
-| — | — | — | 0 | `pentest-tools` *(scan failed)* | — |
-| — | — | — | 0 | `pentest-tools/src-hunter` *(scan failed)* | — |
-| — | — | — | 0 | `rclone-cli` *(scan failed)* | — |
-| — | — | — | 0 | `stock-analysis` *(scan failed)* | — |
 
 ## High / Critical skills
 
@@ -6682,9 +6681,11 @@
 - `book-to-skill` — score=100, severity=CRITICAL, max_issue=HIGH, rules=TM3×10, AST4×4, TM1×4, AST3, EA2
 - `boring-marketing-site-audit` — score=100, severity=CRITICAL, max_issue=CRITICAL, rules=TT3×2, E1, LP3
 - `brenda-database` — score=100, severity=CRITICAL, max_issue=CRITICAL, rules=PE3×6, AE4×3, AE1×2, LP3, P5
+- `browse` — score=100, severity=CRITICAL, max_issue=CRITICAL, rules=PE3×97, RA2×39, P1×20, TM1×14, E1×13
 - `bug-bounty` — score=100, severity=CRITICAL, max_issue=CRITICAL, rules=SSRF1×7, RP1×6, E1×4, EA2×4, YR4×3
 - `build-mcpb` — score=100, severity=CRITICAL, max_issue=HIGH, rules=RP1×8, AE1×4, EA2, PE3, TM1
 - `careful` — score=100, severity=CRITICAL, max_issue=HIGH, rules=TM1×39, TM2×5, EA2, PE2, PE3
+- `cinetic` — score=100, severity=CRITICAL, max_issue=HIGH, rules=AE1×16, E1×10, PE3×5, TM1×4, EA2×2
 - `ck` — score=100, severity=CRITICAL, max_issue=HIGH, rules=AE1×2, AS1, EA2, LP3, MP3
 - `claude-automation-recommender` — score=100, severity=CRITICAL, max_issue=HIGH, rules=PE3×6, EA5×2, RP1×2, AE1, EA2
 - `claude-code` — score=100, severity=CRITICAL, max_issue=HIGH, rules=EA2×3, EA5×2, RP1×2, AS1, AS2
@@ -6720,6 +6721,7 @@
 - `fact-check-x-unified` — score=100, severity=CRITICAL, max_issue=CRITICAL, rules=AST4×13, E2×7, LP3, TT1, TT2
 - `falco` — score=100, severity=CRITICAL, max_issue=HIGH, rules=PE3×6, PE2×5, YR3×2, PE4, PE5
 - `fine-tuning-axolotl` — score=100, severity=CRITICAL, max_issue=HIGH, rules=OH3×4, EA3×2, MP2×2, MP3×2, TM2×2
+- `fine-tuning-unsloth` — score=100, severity=CRITICAL, max_issue=HIGH, rules=TM2×34, SC2×30, PE2×23, RP1×17, P9×11
 - `gemini-agents` — score=100, severity=CRITICAL, max_issue=CRITICAL, rules=AST4×5, TT2×4, AS1×2, E2×2, EA2
 - `gemini-omni-flash-api` — score=100, severity=CRITICAL, max_issue=CRITICAL, rules=AST4×7, AS3, LP3, TT3, TT5
 - `git-worktree-manager` — score=100, severity=CRITICAL, max_issue=CRITICAL, rules=PE3×4, AST4×2, TT5×2, EA2, LP3
@@ -6747,6 +6749,7 @@
 - `linux-privilege-escalation` — score=100, severity=CRITICAL, max_issue=CRITICAL, rules=PE2×24, PE3×8, YR1×3, TM2×2, YR4×2
 - `literature-review` — score=100, severity=CRITICAL, max_issue=CRITICAL, rules=PE3×12, E1×10, AST4×3, LP1×2, TT2×2
 - `llm-security` — score=100, severity=CRITICAL, max_issue=HIGH, rules=P7×4, AR3×3, P1×3, P2×3, YR4×3
+- `loki-mode` — score=100, severity=CRITICAL, max_issue=CRITICAL, rules=EA2×19, SC1×19, RP1×16, RA1×12, TM1×11
 - `lore` — score=100, severity=CRITICAL, max_issue=HIGH, rules=AST4×6, P1×3, AR3×2, RA1×2, AR2
 - `luma-imagegen` — score=100, severity=CRITICAL, max_issue=CRITICAL, rules=PE3×4, E1, EA2, LP3, TT3
 - `macos-spm-app-packaging` — score=100, severity=CRITICAL, max_issue=HIGH, rules=RA2×17, PE3×4, TM1×2, AE1, LP3
@@ -6766,11 +6769,14 @@
 - `packer` — score=100, severity=CRITICAL, max_issue=HIGH, rules=PE2×11, PE3×4, TM2×4, TM1×3, RA2
 - `paper-lookup` — score=100, severity=CRITICAL, max_issue=HIGH, rules=E1×43, SC2×7, LP1×3, PE3×2, AR2
 - `paperclip` — score=100, severity=CRITICAL, max_issue=HIGH, rules=PE3×5, E1×2, EA2, SC2, TM1
+- `pentest-tools` — score=100, severity=CRITICAL, max_issue=CRITICAL, rules=PE3×588, SSRF1×178, E1×145, YR4×59, SC2×36
+- `pentest-tools/src-hunter` — score=100, severity=CRITICAL, max_issue=CRITICAL, rules=PE3×572, SSRF1×175, E1×138, YR4×41, SC2×36
 - `pi-agent` — score=100, severity=CRITICAL, max_issue=HIGH, rules=AE1×7, RA2×3, EA2×2, RP1×2, TM1×2
 - `plan-design-review` — score=100, severity=CRITICAL, max_issue=HIGH, rules=EA2×6, AE1×2, AS1×2, E1, EA5
 - `plugin-structure` — score=100, severity=CRITICAL, max_issue=HIGH, rules=AE1×4, AS3×2, PE3×2, RA1, RA2
 - `privilege-escalation-methods` — score=100, severity=CRITICAL, max_issue=HIGH, rules=PE2×18, TM2×3, PE3×2, YR4×2, YR1
 - `prompt-injection-defense` — score=100, severity=CRITICAL, max_issue=HIGH, rules=P6×3, P1×2, P7×2, YR4×2, P2
+- `rclone-cli` — score=100, severity=CRITICAL, max_issue=HIGH, rules=PE3×94, PE2×65, TM1×25, RA1×19, TM3×17
 - `remote-gpu-trainer` — score=100, severity=CRITICAL, max_issue=HIGH, rules=RA2×25, PE3×21, PE2×7, AE1×6, AR2×3
 - `research-lookup` — score=100, severity=CRITICAL, max_issue=CRITICAL, rules=E1×9, TT3×2, AST4, LP3
 - `reverse-engineer-marketing` — score=100, severity=CRITICAL, max_issue=HIGH, rules=AE1×13, EA2×8, E1×6, P6×2, LP3
@@ -6839,6 +6845,7 @@
 - `azure-compute` — score=96, severity=CRITICAL, max_issue=HIGH, rules=PE3×18, EA2×3, AE1, TM1
 - `hunt-xxe` — score=96, severity=CRITICAL, max_issue=HIGH, rules=PE3×21, SSRF1×4, E1, YR4
 - `manage-skills` — score=96, severity=CRITICAL, max_issue=HIGH, rules=AS3×11, AS1×5, RA2×3, TM1×2
+- `stock-analysis` — score=96, severity=CRITICAL, max_issue=HIGH, rules=AR2×10, AE4×6, EA2×6, AST7, LP3
 - `cline-pilot` — score=95, severity=CRITICAL, max_issue=HIGH, rules=EA2×4, RA2×4, TM1×3, AST4×2, RP1×2
 - `startup-it-troubleshooting` — score=95, severity=CRITICAL, max_issue=HIGH, rules=PE2×32, TM2×14, E1×2, SC2, TM1
 - `ecc-contribution-review` — score=94, severity=CRITICAL, max_issue=HIGH, rules=MP2×11, AS3×9, AST3×6, AST4×2, AR3
@@ -7084,6 +7091,7 @@
 - `rsync` — score=61, severity=HIGH, max_issue=HIGH, rules=PE2×4, PE3×4, TM1
 - `service-mesh` — score=61, severity=HIGH, max_issue=HIGH, rules=SC2×2, TM1×2
 - `social-engineer-toolkit` — score=61, severity=HIGH, max_issue=HIGH, rules=PE2×7, YR4×2, TM2
+- `3d-science-shorts` — score=60, severity=HIGH, max_issue=HIGH, rules=AST4×10, LP3, OH3, SSRF2, TM1
 - `api-security` — score=60, severity=HIGH, max_issue=HIGH, rules=PE3×3, SSRF1×2
 - `assess-observability-health` — score=60, severity=HIGH, max_issue=HIGH, rules=PE3×2, EA2, LP3, P3
 - `azure-ai` — score=60, severity=HIGH, max_issue=HIGH, rules=PE3×5, E1×2, LP3, RA2
@@ -7203,15 +7211,3 @@
 - `supply-chain-attack-response` — score=51, severity=HIGH, max_issue=HIGH, rules=E1×2, PE3×2, RP1×2, E5
 - `telegraf` — score=51, severity=HIGH, max_issue=HIGH, rules=PE4×4, E1, PE2
 - `ui-update` — score=51, severity=HIGH, max_issue=HIGH, rules=AS1, AS3, RA1
-
-## Failed scans
-
-- `3d-science-shorts` rc=-1: timeout after 600s
-- `browse` rc=-1: timeout after 600s
-- `cinetic` rc=-1: timeout after 600s
-- `fine-tuning-unsloth` rc=-1: timeout after 600s
-- `loki-mode` rc=-1: timeout after 600s
-- `pentest-tools` rc=-1: timeout after 600s
-- `pentest-tools/src-hunter` rc=-1: timeout after 600s
-- `rclone-cli` rc=-1: timeout after 600s
-- `stock-analysis` rc=-1: timeout after 600s
