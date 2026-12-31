@@ -22,7 +22,7 @@ CATS = json.loads((REPO / "_catalog" / "categories.json").read_text(encoding="ut
 NAME_TO_SLUG = {v: k for k, v in CATS.items()}
 GENERAL = "General & Miscellaneous"
 KEEP = {
-    "skills", "_catalog", "_security", "scripts", "adapters", "skill-recommender",
+    "skills", "docs", "_catalog", "_security", "scripts", "adapters", "skill-recommender",
     ".agents", ".cursor", ".hermes", ".git",
 }
 
