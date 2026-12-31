@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-6635 skills.
+6637 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -2869,6 +2869,7 @@
 | `hermes-blind` | General & Miscellaneous | Recover the original user request from a selected local Claude Code or Codex session log using Hermes Blind. |
 | `hermes-imports` | Productivity & Workflow | Convert local Hermes operator workflows into sanitized ECC skills and release-pack artifacts. Use when preparing a He  |
 | `hermes-rubric-assessment-gate` | General & Miscellaneous | Gate saved Hermes Rubric 1.2.3 assessments offline on evidence coverage and a caller-defined score threshold, with JU  |
+| `hermes-taste` | Productivity & Workflow | Learn this Hermes agent's own behaviour taste from its whole session tree: walk every thread and branch in state.db,   |
 | `hetzner-cloud` | General & Miscellaneous | Manage Hetzner Cloud infrastructure from the terminal. Use when a user asks to create a Hetzner server, manage VPS in  |
 | `hexagonal-architecture` | Languages: TypeScript/JavaScript | Design, implement, and refactor Ports & Adapters systems with clear domain boundaries, dependency inversion, and test  |
 | `heygen-api` | SEO & Marketing | HeyGen API for AI video generation — talking avatar videos, lip-sync, and video translation. Use when creating person  |
@@ -5450,6 +5451,7 @@
 | `shader-programming-glsl` | Frontend & UI | Expert guide for writing efficient GLSL shaders (Vertex/Fragment) for web and game engines, covering syntax, uniforms  |
 | `shap` | General & Miscellaneous | Explain and audit machine-learning predictions with SHAP. Use for selecting SHAP explainers and maskers, computing an  |
 | `shapers-x402` | General & Miscellaneous | Discover and verify engineers and scientists from public work (GitHub PRs, ORCID papers, patents, SBIR) over stateles  |
+| `shared-taste` | Productivity & Workflow | Read, add, prune or sync the shared Hermes taste file that every agent uses: maintain ~/.hermes/shared/TASTE.md, dedu  |
 | `sharepoint` | Automation & Integrations | Build integrations with SharePoint Online for document management, site automation, and intranet development. Use whe  |
 | `shark` | AI & LLM | Pitch a business idea to a Shark Tank-style panel of Claude sub-agent investors who grill it, hear a founder agent an  |
 | `sharp` | General & Miscellaneous | Process and transform images with Sharp for Node.js. Use when a user asks to resize images, convert image formats (We  |

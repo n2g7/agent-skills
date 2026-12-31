@@ -3339,6 +3339,7 @@
     "senior-qa",
     "sfxmint",
     "shadcn-ui",
+    "shared-taste",
     "sharp",
     "skill-development",
     "snipcart",
@@ -4699,6 +4700,7 @@
     "haystack",
     "headroom",
     "hermes-agent",
+    "hermes-taste",
     "hf-share-trace",
     "hindsight",
     "hookify-rules",
@@ -4829,6 +4831,7 @@
     "sendblue/sendblue-notify",
     "senior-prompt-engineer",
     "seog",
+    "shared-taste",
     "shark",
     "silicon-cafe",
     "skeleton-first",
@@ -5463,6 +5466,7 @@
     "ruflo",
     "runapi-cli",
     "safety-guard",
+    "shared-taste",
     "since-cutoff",
     "skill-architect",
     "skill-comply",
@@ -6677,6 +6681,7 @@
     "projects",
     "rfq-to-quote",
     "rust-flate2-gzip-members",
+    "shared-taste",
     "social-content",
     "sox",
     "statuspage",
@@ -13274,6 +13279,7 @@
     "hatchet",
     "headroom",
     "hermes-agent",
+    "hermes-taste",
     "hetzner-cloud",
     "hf-cloud-python-env-setup",
     "hf-cloud-sagemaker-deployment-planner",
@@ -13661,6 +13667,7 @@
     "serverless-debugger",
     "setup-metrics",
     "shadcn-ui",
+    "shared-taste",
     "sharepoint",
     "sharp",
     "ship-check",
@@ -19912,6 +19919,7 @@
   ],
   "behaviour": [
     "ghidra",
+    "hermes-taste",
     "ink-cli",
     "ldraw-cli-contracts",
     "performance-management",
@@ -21702,6 +21710,7 @@
     "fail2ban",
     "git-guardrails-claude-code",
     "hardhat",
+    "hermes-taste",
     "hook-development",
     "hookify-rules",
     "image-analysis",
@@ -22831,6 +22840,7 @@
     "git-context-controller",
     "git-guardrails-claude-code",
     "git-pushing",
+    "hermes-taste",
     "interface-review",
     "makepad-widgets",
     "merge",
@@ -37790,6 +37800,9 @@
     "the-jury",
     "wealthville-pool-scoring"
   ],
+  "confidence-scored": [
+    "hermes-taste"
+  ],
   "confidence-weighted": [
     "council"
   ],
@@ -41173,6 +41186,7 @@
     "boring-marketing-google-ads-tracking",
     "code-taste",
     "deja-reflect",
+    "hermes-taste",
     "marine-carbonate-chemistry"
   ],
   "corrective": [
@@ -48226,6 +48240,9 @@
     "payroll-finance",
     "salary-wage-accounting",
     "setsuzei-japan-tax-savings"
+  ],
+  "dedupe": [
+    "shared-taste"
   ],
   "deduplicate": [
     "deslop-shared-libs",
@@ -59142,7 +59159,8 @@
     "memory-status",
     "notion-knowledge-capture",
     "odoo-hr-payroll-setup",
-    "self-improving-agent"
+    "self-improving-agent",
+    "shared-taste"
   ],
   "entropy": [
     "entropy-box"
@@ -60790,6 +60808,7 @@
     "grok-build",
     "hard-call",
     "helicone",
+    "hermes-taste",
     "husky",
     "image-compare",
     "incident-reporting-navigator",
@@ -60827,6 +60846,7 @@
     "scientific-db-openalex-database",
     "scientific-writing",
     "seoagent",
+    "shared-taste",
     "shodan",
     "source-driven-development",
     "state-machine",
@@ -65686,6 +65706,7 @@
     "security-guidance",
     "seo-blog-images",
     "seo-images",
+    "shared-taste",
     "sharepoint",
     "short-video-distribution",
     "siege",
@@ -77604,8 +77625,10 @@
     "hermes-blind",
     "hermes-imports",
     "hermes-rubric-assessment-gate",
+    "hermes-taste",
     "hf-share-trace",
     "nemoclaw",
+    "shared-taste",
     "unified-memory",
     "xquik-twitter"
   ],
@@ -77620,6 +77643,9 @@
   ],
   "hermes-rubric-assessment-gate": [
     "hermes-rubric-assessment-gate"
+  ],
+  "hermes-taste": [
+    "hermes-taste"
   ],
   "hero": [
     "aceternity-ui",
@@ -85960,6 +85986,7 @@
     "health",
     "healthcare-cdss-patterns",
     "hermes-imports",
+    "hermes-taste",
     "hf-cloud-python-env-setup",
     "homelab-network-readiness",
     "homelab-vlan-segmentation",
@@ -87442,6 +87469,7 @@
     "greatpages-landing-page",
     "grow-sustainably",
     "hermes-agent",
+    "hermes-taste",
     "hf-cloud-serving-image-selection",
     "hosted",
     "huggingface-gradio",
@@ -91685,6 +91713,7 @@
     "dbt",
     "deepread",
     "design-ux",
+    "hermes-taste",
     "learn",
     "make-me-an-expert",
     "metabase",
@@ -96922,6 +96951,7 @@
     "sandbox-next",
     "sandbox-stable",
     "seo-content-refresher",
+    "shared-taste",
     "wiki-builder",
     "workflow-yylo"
   ],
@@ -115682,6 +115712,7 @@
     "gsc-pap",
     "hashcat",
     "hermes-agent",
+    "hermes-taste",
     "hydra",
     "image-to-text",
     "immich",
@@ -119919,6 +119950,7 @@
     "dhdna-profiler",
     "doordash-allergy-shield",
     "facial-anthropometry-norms",
+    "hermes-taste",
     "jellyfin",
     "linkedin-content-generator",
     "linkedin-marketing",
@@ -120566,6 +120598,7 @@
     "lusor-phone",
     "nitropack",
     "react-bits",
+    "shared-taste",
     "tech-stack-evaluator",
     "trade-study-report",
     "tradeoff-analysis",
@@ -124673,13 +124706,15 @@
     "jotai",
     "microsoft-foundry/finetuning",
     "post-training-simpo",
-    "post-training-trl-fine-tuning"
+    "post-training-trl-fine-tuning",
+    "shared-taste"
   ],
   "preferences": [
     "agirails-agent-payments",
     "apify-audience-analysis",
     "cline-pilot",
     "frontend-blueprint",
+    "hermes-taste",
     "inspo-to-design",
     "mem0",
     "notification-system",
@@ -127162,6 +127197,7 @@
     "gbp-local-seo-intent",
     "github-presence",
     "gmb-optimization-helper",
+    "hermes-taste",
     "hf-cloud-aws-context-discovery",
     "http-cache-age-calculation-audit",
     "ideal-customer-profile",
@@ -127233,6 +127269,7 @@
     "playwright-mcp",
     "posthog-automation",
     "scrapingrabbit",
+    "shared-taste",
     "shuffle-social-calendar",
     "social-media-osint",
     "spiderfoot",
@@ -129311,6 +129348,7 @@
   "prune": [
     "memory-review",
     "memory-status",
+    "shared-taste",
     "worktree-cleaner"
   ],
   "prunes": [
@@ -133400,6 +133438,7 @@
     "google-slides-automation",
     "googlesheets-automation",
     "groundsocial-subreddit-research",
+    "hermes-taste",
     "home-assistant",
     "huggingface-papers",
     "huntapi-mcp",
@@ -133454,6 +133493,7 @@
     "sap",
     "senior-data-scientist",
     "serply-search-mcp",
+    "shared-taste",
     "solidping",
     "sparkray",
     "stitch-mcp",
@@ -143579,6 +143619,7 @@
     "setup-matt-pocock-skills",
     "sglang",
     "shacl-core-validation-regression-testing",
+    "shared-taste",
     "siege",
     "skillopt-sleep",
     "smolagents",
@@ -151526,6 +151567,7 @@
     "growth-log",
     "hackathon",
     "hermes-blind",
+    "hermes-taste",
     "hf-share-trace",
     "hotjar",
     "hunt-session",
@@ -152793,6 +152835,7 @@
     "ruflo",
     "rust-yrs-shared-map-identity",
     "saas-architecture-advisor",
+    "shared-taste",
     "software-factory",
     "team-calendar",
     "ubiquitous-language",
@@ -152811,6 +152854,9 @@
   ],
   "shared-schema": [
     "saas-multi-tenant"
+  ],
+  "shared-taste": [
+    "shared-taste"
   ],
   "sharedobject": [
     "expo-migrate-module"
@@ -157219,6 +157265,7 @@
     "computer-vision-expert"
   ],
   "soul": [
+    "hermes-taste",
     "openclaw-persona-forge",
     "soul-check"
   ],
@@ -159977,6 +160024,7 @@
     "godot-patterns",
     "handover",
     "hermes-imports",
+    "hermes-taste",
     "hub-status",
     "incident-reporting-navigator",
     "interview-coach",
@@ -162368,6 +162416,7 @@
     "five-axis-code-review",
     "frontend-architecture",
     "game-development/game-art",
+    "hermes-taste",
     "humanize-chinese",
     "image-analysis",
     "infographics",
@@ -164331,6 +164380,7 @@
     "sap",
     "search-engine-setup",
     "seog",
+    "shared-taste",
     "sqlalchemy",
     "sqlite-development",
     "structmint-automation",
@@ -164352,6 +164402,9 @@
   ],
   "sync-lipsync": [
     "sync-lipsync"
+  ],
+  "sync_rules": [
+    "shared-taste"
   ],
   "syncbook": [
     "syncbook-discovery"
@@ -166073,6 +166126,8 @@
     "design-qa",
     "design-taste",
     "design-taste-frontend",
+    "hermes-taste",
+    "shared-taste",
     "taste",
     "tasteforge-video"
   ],
@@ -168729,6 +168784,7 @@
     "gltf-sparse-accessor-override-audit",
     "great-expectations",
     "hapi",
+    "hermes-taste",
     "hindsight",
     "idea-darwin",
     "improve-codebase-architecture",
@@ -168775,6 +168831,7 @@
     "scrapling",
     "segment",
     "senior-prompt-engineer",
+    "shared-taste",
     "siege",
     "since-cutoff",
     "skill-retro",
@@ -169352,6 +169409,7 @@
     "customer-inquiry-intake",
     "doordash-group-orders",
     "expo-animation",
+    "hermes-taste",
     "jan",
     "messages-ops",
     "react-native-reanimated",
@@ -173469,6 +173527,7 @@
     "family-tree-builder",
     "game-ai",
     "git-tree-path-portability-audit",
+    "hermes-taste",
     "htop",
     "iskillz",
     "motion-advanced",
@@ -176876,6 +176935,7 @@
     "foliyo",
     "freshservice-automation",
     "gstack-upgrade",
+    "hermes-taste",
     "hf-space-static",
     "hig-project-context",
     "hotwire",
@@ -176907,6 +176967,7 @@
     "rust-reqwest-etag-revalidation",
     "rust-tokio-watch-updates",
     "rust-tree-sitter-queries",
+    "shared-taste",
     "ship",
     "skill-creation-guide",
     "skill-writer",
@@ -178397,6 +178458,7 @@
     "helicone",
     "hermes-agent",
     "hermes-blind",
+    "hermes-taste",
     "hetzner-cloud",
     "hf-cli",
     "hf-cloud-python-env-setup",
@@ -178950,6 +179012,7 @@
     "setup-help",
     "setup-metrics",
     "shadcn-ui",
+    "shared-taste",
     "sharp",
     "ship-check",
     "ship-learn-next",
@@ -179444,6 +179507,7 @@
     "rust-cli-builder",
     "safety-alignment-nemo-guardrails",
     "scientific-schematics",
+    "shared-taste",
     "since-cutoff",
     "stage-launch",
     "startup-credits",
@@ -184002,6 +184066,7 @@
   ],
   "walk": [
     "blender-animation",
+    "hermes-taste",
     "makepad-layout",
     "pageindex",
     "setup-help",
@@ -184317,6 +184382,7 @@
     "harness-eval",
     "harper",
     "haystack",
+    "hermes-taste",
     "hf-cloud-sagemaker-deployment-planner",
     "hotwire",
     "huggingface-best",
@@ -184459,6 +184525,7 @@
     "seo-aeo-landing-page-writer",
     "seo-aeo-meta-description-generator",
     "seo-aeo-schema-generator",
+    "shared-taste",
     "ship-learn-next",
     "short-video-distribution",
     "signup",
@@ -186149,6 +186216,7 @@
     "headline-psychologist",
     "hello",
     "hermes-agent",
+    "hermes-taste",
     "hosted",
     "huggingface-best",
     "identity-mirror",
@@ -186226,6 +186294,7 @@
     "senior-security",
     "sentry",
     "sequence-psychologist",
+    "shared-taste",
     "shodan",
     "shuffle-social-calendar",
     "siege",
@@ -186907,6 +186976,7 @@
     "document-release",
     "expo-dom",
     "focused-fix",
+    "hermes-taste",
     "hub-run",
     "react-hook-form",
     "responsive-table-scroll-boundaries",
@@ -188849,6 +188919,7 @@
     "guest-posting-opportunity-finder",
     "heading-analyzer",
     "headline-analyzer",
+    "hermes-taste",
     "hreflang-tag-generator",
     "http-status-code-tester",
     "image-alt-tag-generator",
@@ -189573,6 +189644,7 @@
     "handover",
     "hasura",
     "haystack",
+    "hermes-taste",
     "hf-cloud-sagemaker-iam-preflight",
     "hf-cloud-sagemaker-production-defaults",
     "home-assistant",
