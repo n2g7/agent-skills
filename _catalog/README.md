@@ -1,6 +1,6 @@
 # Skills Catalog Overview
 
-**Total skills:** 6637  
+**Total skills:** 6638  
 **Location:** `skills/<category>/<skill-id>/SKILL.md` (repo root), or the same layout under `~/.agents/skills/` / `.agents/skills/` submodule
 
 ## How to use this catalog
@@ -22,7 +22,7 @@ Refresh: `python3 _catalog/regenerate.py`
 | Media & Creative | 439 | `100-looks`, `3d-science-shorts`, `60fps-animation` |
 | SEO & Marketing | 435 | `20-andruia-niche-intelligence`, `ad-creative`, `ahrefs-research` |
 | DevOps & CI/CD | 400 | `3proxy`, `3x-ui`, `act` |
-| Productivity & Workflow | 377 | `10-andruia-skill-smith`, `aas-discover`, `aas-review-stack` |
+| Productivity & Workflow | 378 | `10-andruia-skill-smith`, `aas-discover`, `aas-review-stack` |
 | Backend & API | 360 | `2slides-ppt-generator`, `ably`, `adaptyv` |
 | Security & Pentesting | 339 | `007`, `access-lifecycle`, `access-review` |
 | Frontend & UI | 270 | `3d-web-experience`, `a11y-audit`, `a2ui` |

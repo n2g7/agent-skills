@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-6637 skills.
+6638 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -4652,6 +4652,7 @@
 | `pricing-strategy` | Business & Startup | Design pricing, packaging, and monetization strategies based on value, customer willingness to pay, and growth object  |
 | `primekg` | General & Miscellaneous | Queries a pinned Precision Medicine Knowledge Graph (PrimeKG) CSV for typed gene, drug, disease, and phenotype nodes,  |
 | `primer-design` | General & Miscellaneous | Designs and audits PCR and RT-qPCR primers with Primer3, explicit thermodynamic conditions, reference-based off-targe  |
+| `prior-art-research` | Productivity & Workflow | Research an app or product idea before building: commercial competitors, open-source prior art, how the top examples   |
 | `prioritization-frameworks` | Product Management | This skill should be used when the user asks to \"prioritization frameworks\". Reference guide to 9 prioritization fr  |
 | `prioritize-assumptions` | Product Management | This skill should be used when the user asks to \"prioritize assumptions\". Prioritize assumptions using an Impact ×   |
 | `prioritize-features` | Product Management | This skill should be used when the user asks to \"prioritize features\". Prioritize a backlog of feature ideas based   |

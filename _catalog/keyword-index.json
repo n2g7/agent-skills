@@ -6820,6 +6820,7 @@
     "bulk-rnaseq",
     "flowkit",
     "hybrid-search-implementation",
+    "prior-art-research",
     "scvelo",
     "threejs-scene",
     "tlc-trace",
@@ -7085,6 +7086,7 @@
     "design-an-interface",
     "kickinpon",
     "preset",
+    "prior-art-research",
     "react-useeffect",
     "recommerce-kits",
     "request-refactor-plan",
@@ -10588,6 +10590,7 @@
     "post",
     "postmark",
     "preact",
+    "prior-art-research",
     "pro-launch",
     "product-demo-video",
     "progressive-web-app",
@@ -12476,6 +12479,7 @@
     "motion-art-direction",
     "patent",
     "patentfig",
+    "prior-art-research",
     "qrx",
     "reel-dan-koe",
     "uspto-database"
@@ -13558,6 +13562,7 @@
     "pre-mortem",
     "premium-web-design",
     "pricewin-travel-search",
+    "prior-art-research",
     "prioritization-frameworks",
     "prioritize-assumptions",
     "prioritize-features",
@@ -19669,6 +19674,7 @@
     "prd-to-plan",
     "pre-ship-gate",
     "prediction-market-risk-review",
+    "prior-art-research",
     "product-capability",
     "product-design-harness",
     "product-lens",
@@ -21920,6 +21926,7 @@
     "blueprint",
     "entra-agent-id",
     "idea-to-blueprint",
+    "prior-art-research",
     "render",
     "unreal-blueprints"
   ],
@@ -23245,6 +23252,7 @@
     "ldraw-review-and-deliver",
     "mimikflow-hot-leads-rundown",
     "prd-writing",
+    "prior-art-research",
     "product-engineering-competitor-analysis",
     "product-lens",
     "project-brief",
@@ -24971,6 +24979,7 @@
     "pocketbase",
     "prediction-markets",
     "premium-3d-website",
+    "prior-art-research",
     "privacy-by-design",
     "product-discovery",
     "product-engineering-propose",
@@ -25311,6 +25320,7 @@
     "post-training-openrlhf",
     "prd-to-issues",
     "premium-web-design",
+    "prior-art-research",
     "privacy-by-design",
     "regulatory-threat-model",
     "research-ops",
@@ -26878,6 +26888,7 @@
     "pptx",
     "prd-to-issues",
     "prd-to-plan",
+    "prior-art-research",
     "project-artifact",
     "recommerce-collect",
     "redis-om",
@@ -35261,6 +35272,7 @@
     "free-tier-strategy",
     "internal-linking",
     "openscreen",
+    "prior-art-research",
     "supplier-quote-request"
   ],
   "commercial-forecaster": [
@@ -36212,6 +36224,7 @@
     "keyword-share-estimator",
     "pm-competitor-analysis",
     "positioning-ideas",
+    "prior-art-research",
     "product-engineering-competitor-analysis",
     "reverse-engineer-marketing",
     "seog",
@@ -40950,6 +40963,7 @@
     "manage-skills",
     "marketing-campaign",
     "playground",
+    "prior-art-research",
     "rclone-cli",
     "renhua",
     "reverse-engineer-marketing",
@@ -54673,7 +54687,8 @@
   ],
   "door": [
     "legal-pages",
-    "pascal-editor"
+    "pascal-editor",
+    "prior-art-research"
   ],
   "doordash": [
     "doordash-allergy-shield",
@@ -56179,6 +56194,7 @@
     "postey-social-media-manager",
     "prd-to-issues",
     "prd-to-plan",
+    "prior-art-research",
     "prioritize-assumptions",
     "project-artifact",
     "quote-build",
@@ -61240,6 +61256,7 @@
     "ldraw-find-constructions-and-parts",
     "link-toxicity-checker",
     "odoo-rpc-api",
+    "prior-art-research",
     "prompts-chat",
     "seo-content-refresher",
     "tutorial-engineer",
@@ -61644,6 +61661,7 @@
     "onekgpd",
     "orch-add-feature",
     "performance-optimization",
+    "prior-art-research",
     "search-first",
     "spec-driven-development"
   ],
@@ -69944,6 +69962,7 @@
     "hyperswitch",
     "ldraw-render-views",
     "legal-pages",
+    "prior-art-research",
     "vibe-abliteration",
     "wiki-ado-convert"
   ],
@@ -79004,6 +79023,7 @@
     "openai-docs",
     "paywalls",
     "prd-to-plan",
+    "prior-art-research",
     "product-research",
     "protobuf",
     "railway-docs",
@@ -80481,6 +80501,7 @@
     "location-based-content-idea-generator",
     "market-evaluation",
     "market-validator",
+    "prior-art-research",
     "product-discovery",
     "product-engineering-propose",
     "product-engineering-start-here",
@@ -90397,6 +90418,7 @@
     "competitive-platform-analysis",
     "competitive-report-structure",
     "patent",
+    "prior-art-research",
     "startup-competitors",
     "startup-design"
   ],
@@ -104455,6 +104477,7 @@
     "odoo-upgrade-advisor",
     "opentofu",
     "plc-program-design",
+    "prior-art-research",
     "re-create",
     "react-native-expert",
     "request-refactor-plan",
@@ -104522,6 +104545,7 @@
     "odoo-shopify-integration",
     "opentrons-integration",
     "plane",
+    "prior-art-research",
     "react-doctor-verified-cleanup",
     "react-native-architecture",
     "react-native-expert",
@@ -111849,6 +111873,7 @@
     "price-psychology-strategist",
     "pricewin-travel-search",
     "pricing-strategist",
+    "prior-art-research",
     "project-artifact",
     "project-brief",
     "project-memory-log",
@@ -112559,6 +112584,7 @@
     "posthog",
     "postiz",
     "powertools-lambda",
+    "prior-art-research",
     "prometheus",
     "promptfoo",
     "qdrant",
@@ -114572,6 +114598,9 @@
   "oss-hunter": [
     "oss-hunter"
   ],
+  "oss-prior-art": [
+    "prior-art-research"
+  ],
   "ost": [
     "opportunity-solution-tree"
   ],
@@ -115324,6 +115353,7 @@
     "pi-agent",
     "ppl-personal-crm",
     "pr-review-expert",
+    "prior-art-research",
     "prometheus",
     "pusher",
     "qdrant",
@@ -125636,6 +125666,7 @@
     "ncr-writeup",
     "no-obvious-questions",
     "patent",
+    "prior-art-research",
     "quote-build",
     "rfq-to-quote",
     "root-cause-capa",
@@ -125646,6 +125677,9 @@
   ],
   "prior-art": [
     "patent"
+  ],
+  "prior-art-research": [
+    "prior-art-research"
   ],
   "priori": [
     "statistical-power"
@@ -126517,6 +126551,7 @@
     "prd-to-plan",
     "prd-writing",
     "prediction-market-oracle-research",
+    "prior-art-research",
     "pro-launch",
     "product-capability",
     "product-demo-video",
@@ -134203,6 +134238,7 @@
     "leanrea",
     "nitrosend-klaviyo-migration",
     "nitrosend-mailchimp-migration",
+    "prior-art-research",
     "sqlite-development",
     "stitch-mcp",
     "wix-to-react"
@@ -138718,6 +138754,7 @@
     "post-quantum-crypto-research",
     "pptx-posters",
     "prediction-market-oracle-research",
+    "prior-art-research",
     "product-engineering-competitor-analysis",
     "product-engineering-propose",
     "product-research",
@@ -138833,6 +138870,7 @@
   ],
   "researched": [
     "idea-to-blueprint",
+    "prior-art-research",
     "research",
     "unpolish-ai-writing"
   ],
@@ -143497,6 +143535,7 @@
     "pre-mortem",
     "pre-release-review",
     "prefect",
+    "prior-art-research",
     "prisma",
     "product-skills",
     "prompt-governance",
@@ -149253,6 +149292,7 @@
     "offline-ai-toolkit",
     "papers-skill",
     "playground",
+    "prior-art-research",
     "siege",
     "solo"
   ],
@@ -159248,6 +159288,7 @@
     "observability-setup",
     "opa",
     "pick-ui-library",
+    "prior-art-research",
     "pulumi",
     "pwn-chain",
     "rails-patterns",
@@ -166466,6 +166507,12 @@
     "remote-gpu-trainer",
     "teardown"
   ],
+  "teardown-binary": [
+    "prior-art-research"
+  ],
+  "teardown-docs": [
+    "prior-art-research"
+  ],
   "teardowns": [
     "outlier-research"
   ],
@@ -169022,6 +169069,7 @@
     "andreessen",
     "azure-app-onboard-prereq",
     "ncr-writeup",
+    "prior-art-research",
     "validate-idea",
     "windows-agent-shell"
   ],
@@ -170889,6 +170937,7 @@
     "ui-motion"
   ],
   "toggleable": [
+    "prior-art-research",
     "prototype"
   ],
   "token": [
@@ -171819,6 +171868,7 @@
     "netapi",
     "owasp-zap",
     "preact",
+    "prior-art-research",
     "prioritize-features",
     "readme-polish",
     "red-team-tools",
@@ -178733,6 +178783,7 @@
     "premium-web-design",
     "pricewin-travel-search",
     "pricing",
+    "prior-art-research",
     "prioritization-frameworks",
     "prioritize-assumptions",
     "prioritize-features",
@@ -181752,6 +181803,7 @@
     "policy-library",
     "postel-writing",
     "preset",
+    "prior-art-research",
     "professional-proofreader",
     "protocolsio-integration",
     "react-modernization",
@@ -184373,6 +184425,7 @@
     "prd-to-plan",
     "preact",
     "pricing",
+    "prior-art-research",
     "product-marketing",
     "progressive-web-app",
     "project-flow-ops",
@@ -186178,6 +186231,7 @@
     "plan-orchestrate",
     "post-quantum-cryptography-check",
     "price-psychology-strategist",
+    "prior-art-research",
     "product-analytics",
     "product-engineering-propose",
     "product-engineering-retro",
