@@ -1,5 +1,5 @@
 {
-  "total": 6637,
+  "total": 6638,
   "categories": {
     "General & Miscellaneous": 841,
     "Automation & Integrations": 598,
@@ -7,7 +7,7 @@
     "Media & Creative": 439,
     "SEO & Marketing": 435,
     "DevOps & CI/CD": 400,
-    "Productivity & Workflow": 377,
+    "Productivity & Workflow": 378,
     "Backend & API": 360,
     "Security & Pentesting": 339,
     "Frontend & UI": 270,
@@ -38656,6 +38656,13 @@
       "description": "One sentence - what this skill does and when to invoke it",
       "category": "Productivity & Workflow",
       "path": "skills/productivity-workflow/price-psychology-strategist"
+    },
+    {
+      "id": "prior-art-research",
+      "name": "prior-art-research",
+      "description": "Research an app or product idea before building: commercial competitors, open-source prior art, how the top examples are built, and a rebuild blueprint for the user's stack. One front door over toggleable modules (landscape, oss-prior-art, teardown-docs, teardown-binary, blueprint, brief); each module is self-contained and can be run alone. Use when the user asks for \"prior-art-research\", \"prior art on this idea\", \"what competitors exist\", \"is there an open-source version\", \"open-source alternatives\", \"how is X built\", \"copy this app\", or wants an idea researched before building.",
+      "category": "Productivity & Workflow",
+      "path": "skills/productivity-workflow/prior-art-research"
     },
     {
       "id": "product-capability",
