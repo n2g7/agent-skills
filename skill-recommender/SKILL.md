@@ -147,10 +147,7 @@ Tell the agent: "Use the `skill-id` skill" or "@skill-id" — do not auto-load u
 ## Special cases
 
 ### Agent built-in skills
-Each agent ships its own skills outside this library. Mention them when the task is about that agent itself:
-- **Cursor:** `~/.cursor/skills-cursor/` (create-skill, create-rule, babysit, canvas, ...) and plugin skills under `~/.cursor/plugins/cache/`.
-- **Antigravity (agy):** built-ins such as `agy-customizations`, `antigravity-guide`, `run-workflow`; run `/skills` to list them.
-- **Claude Code / Codex:** their own `~/.claude/skills/`, `~/.codex/` setups.
+Each agent may ship its own skills outside this library (in its own skills folder or config). Mention them when the task is about that agent itself — check that agent's docs for where they live and how to list them.
 
 ### Placeholder skills
 Many skills still have template descriptions ("Describe what this skill does..."). Warn the user and suggest better-documented alternatives from `top-skills.md`.

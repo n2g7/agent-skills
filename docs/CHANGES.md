@@ -2,8 +2,15 @@
 
 Every change made after import is recorded here (newest first). Format: date — action — ids — source(s) — reason.
 
+## 2026-12-31 — category reorg (PR reorg-by-category)
+- Moved all 6,637 skills from the repo root to `skills/<category>/<skill-id>/SKILL.md` (35 category folders; `skill-recommender/` stays at root).
+- Reclassified 1,494 of 2,335 General & Miscellaneous skills into the 34 primary categories using upstream `skills_index.json` tags (`TAG_MAP` in `scripts/reorg_by_category.py`); General now 841. Left in General: 750 with no upstream id + `programming-languages` 23, `health` 19, `development` 18, `lifestyle` 11, `science` 7, `education` 7, `embedded-systems` 6.
+- Flattened 114 nested skills to leaf ids (no collisions), e.g. `design-it/bento-ui` → `bento-ui`.
+- Catalog: `id` = leaf id, `path` = `skills/<slug>/<id>`, `category` from `_catalog/categories.json`; scripts and docs updated for the new layout.
+- Moved docs to `docs/` (ATTRIBUTION.md, CHANGES.md, license-audit.md, sources.json, CREDITS.md); README is agent-agnostic; removed `.agents/`, `.cursor/`, `adapters/`, `.hermes/`, `_catalog/general-subcategories.md`.
+
 ## 2026-12-30 — provenance layer added
-- Added `ATTRIBUTION.md`, `_catalog/CHANGES.md`, `_catalog/license-audit.md`; extended `_catalog/sources.json` with legacy sources; README links.
+- Added `ATTRIBUTION.md`, `CHANGES.md`, `license-audit.md`; extended `sources.json` with legacy sources; README links.
 
 ## 2026-12-30 — fuzzy dedupe B6, practices / analysis updates (PR #11)
 - kept `web-accessibility` (tech-leads-club, MIT) ← `accessibility` (davila7, MIT; formatting-only diff)
@@ -77,7 +84,7 @@ Removed 8 duplicate skill folders whose `SKILL.md` was byte-identical (kept copy
 - root `deploy-model/` (SKILL.md + preset + capacity + customize) → `microsoft-foundry/models/deploy-model/…` (identical trees; Foundry bundle links to nested paths)
 
 ## 2026-12-30 — expand import (PR #11)
-- Imported 2,532 new skills from 16 community collections (`_catalog/sources.json`). Every imported skill got a `SOURCE.md`; collisions skipped (164 cross-source + 57 within-source); skipped `vercel-labs/agent-skills` (no licence), `nexu-io/open-design` (design templates/huge repo), cloudflare bench variant.
+- Imported 2,532 new skills from 16 community collections (`sources.json`). Every imported skill got a `SOURCE.md`; collisions skipped (164 cross-source + 57 within-source); skipped `vercel-labs/agent-skills` (no licence), `nexu-io/open-design` (design templates/huge repo), cloudflare bench variant.
 - Fixed `_catalog/regenerate.py` YAML block-scalar description parsing (961 skills previously had empty descriptions).
 
 ## 2026-12-29 — upstream sync + imports (PR #10)

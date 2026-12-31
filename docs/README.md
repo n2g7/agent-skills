@@ -1,5 +1,16 @@
 # Documentation Index
 
+
+## This repository
+
+- [ATTRIBUTION.md](ATTRIBUTION.md) — attribution and provenance policy
+- [CREDITS.md](CREDITS.md) — credits for every upstream source collection
+- [CHANGES.md](CHANGES.md) — change ledger (imports, merges, renames, deletions)
+- [license-audit.md](license-audit.md) — licence counts and non-standard/missing licences
+- [sources.json](sources.json) — machine-readable source collections
+
+## Upstream guides (Antigravity Awesome Skills)
+
 ## Users
 
 - [`users/getting-started.md`](users/getting-started.md)

@@ -12,4 +12,4 @@ Imported from [davila7/claude-code-templates](https://github.com/davila7/claude-
 
 ## Merged duplicate (2026-12-30, fuzzy dedupe B5)
 
-`web-artifacts-builder` (removed; older 2026-02-27 community snapshot) was the same skill from the same upstream `davila7/claude-code-templates` copy. Kept this one (richer description, extra `scripts/shadcn-components.tar.gz`). Licence recorded as Anthropic `Complete terms in LICENSE.txt` (non-MIT term; see `_catalog/license-audit.md`). Both copies credited.
+`web-artifacts-builder` (removed; older 2026-02-27 community snapshot) was the same skill from the same upstream `davila7/claude-code-templates` copy. Kept this one (richer description, extra `scripts/shadcn-components.tar.gz`). Licence recorded as Anthropic `Complete terms in LICENSE.txt` (non-MIT term; see `docs/license-audit.md`). Both copies credited.

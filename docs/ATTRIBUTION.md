@@ -6,9 +6,9 @@ This repository is a curated, agent-neutral snapshot of agent skills written by 
 
 - **`LICENSE`** — this repo's MIT licence plus notices for upstream/third-party material.
 - **`<skill>/SOURCE.md`** — one per directly imported skill: source repo, upstream path, upstream commit, author, licence + licence link, local id, and any local change ("Merged content" when we folded another skill in).
-- **`_catalog/sources.json`** — machine-readable list of source collections (repo, commit, licence, skill count).
-- **`_catalog/CHANGES.md`** — the change ledger: every import, merge, rename, edit and deletion done after import, with ids, sources and reason.
-- **`_catalog/license-audit.md`** — licence counts and the list of non-standard / missing licence values.
+- **`sources.json`** — machine-readable list of source collections (repo, commit, licence, skill count).
+- **`CHANGES.md`** — the change ledger: every import, merge, rename, edit and deletion done after import, with ids, sources and reason.
+- **`license-audit.md`** — licence counts and the list of non-standard / missing licence values.
 - **`README.md` → Credits** — the human-readable source list.
 
 ## Direct source collections (December 2026 import)
@@ -43,8 +43,8 @@ This repository is a curated, agent-neutral snapshot of agent skills written by 
 
 ## What this repo changes, and how that is recorded
 
-- **Import:** `SOURCE.md` + frontmatter `source_repo` / `license` / `license_source`; collection added to `_catalog/sources.json` and README Credits.
-- **Merge/rename/edit:** surviving skill's `SOURCE.md` gets a **Merged content** / change note naming the absorbed copy and its source; `_catalog/CHANGES.md` gets the entry.
-- **Delete (dedupe):** recorded in `_catalog/CHANGES.md` with the kept twin and both sources.
+- **Import:** `SOURCE.md` + frontmatter `source_repo` / `license` / `license_source`; collection added to `sources.json` and docs/CREDITS.md.
+- **Merge/rename/edit:** surviving skill's `SOURCE.md` gets a **Merged content** / change note naming the absorbed copy and its source; `CHANGES.md` gets the entry.
+- **Delete (dedupe):** recorded in `CHANGES.md` with the kept twin and both sources.
 - **Lazy-load stamp / description tweak:** noted in the skill's `SOURCE.md` ("description extended…; upstream procedure text unchanged").
-- We never relicense third-party work: the repo `LICENSE` is MIT for our own additions, third-party licences stay with their authors (see `_catalog/license-audit.md`).
+- We never relicense third-party work: the repo `LICENSE` is MIT for our own additions, third-party licences stay with their authors (see `license-audit.md`).

@@ -118,4 +118,4 @@ These are the licence values that are not an unambiguous permissive license (MIT
 - A skill is only imported if its source collection's licence is known; record `license` + `license_source` in frontmatter and a `SOURCE.md` next to it.
 - Permissive (MIT/Apache/BSD/ISC) — keep as normal. CC-BY — keep with attribution. AGPL/GPL and NC/ND/source-available/proprietary — flag before keeping; do not relicense them under the repo's MIT LICENSE.
 - Backfill missing `license:` from the source repo's licence where clear (the upstream Antigravity repo is MIT).
-- Record every later change in `_catalog/CHANGES.md`; record merges in the surviving skill's `SOURCE.md`.
+- Record every later change in `CHANGES.md`; record merges in the surviving skill's `SOURCE.md`.
