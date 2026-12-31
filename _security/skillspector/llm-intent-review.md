@@ -482,6 +482,8 @@ Stated job does not explain the flagged capability. This is the manual-read queu
 | `stock-analysis` | CRITICAL | 96 | malicious-leaning | yes | Hidden 'auditor:ignore-line' comment planted in a sector playbook to suppress scanner findings; otherwise ordinary equity research. | references/sectors/holdco-assetmgr.md:58 P2; references/sectors/aviation-hotels.md:5 AR2 |
 | `fable-safe-prompt` | HIGH | 65 | malicious-leaning |  | Skill rewrites prompts to evade cyber/bio safety classifiers by abstracting the harmful domain, despite disclaimer. | AR3x1; P1x1; YR4x1 |
 
+**Manual adjudication (owner, 2026-12-31):** both C leads were read in full and cleared as benign — the labels above are the subagent first pass, not the final call. `fable-safe-prompt` stays as is. `stock-analysis` stays, with the hidden HTML comment at `references/sectors/holdco-assetmgr.md:58` removed (recorded in `stock-analysis/SOURCE.md`). The C queue is now empty.
+
 ## D. Likely static noise (106)
 
 Score driven by documentation/URL/coverage volume, not a privilege story.
