@@ -18,14 +18,17 @@ skipped=0
 for skill_dir in "$AG_SKILLS"/*/; do
   name="$(basename "$skill_dir")"
   [[ -f "$skill_dir/SKILL.md" ]] || continue
-  dest="$SKILLS_ROOT/$name"
-  if [[ -d "$dest" ]]; then
+  existing="$(find "$SKILLS_ROOT/skills" -maxdepth 2 -type d -name "$name" -print -quit)"
+  if [[ -n "$existing" ]]; then
     ((skipped++)) || true
     continue
   fi
+  slug="$(python3 "$SKILLS_ROOT/_catalog/skill_category.py" "$skill_dir")"
+  dest="$SKILLS_ROOT/skills/$slug/$name"
+  mkdir -p "$SKILLS_ROOT/skills/$slug"
   cp -R "$skill_dir" "$dest"
   ((added++)) || true
-  echo "  + $name"
+  echo "  + $slug/$name"
 done
 
 echo ""
