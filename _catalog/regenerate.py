@@ -10,6 +10,11 @@ from collections import defaultdict
 SKILLS_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATALOG_DIR = os.path.join(SKILLS_ROOT, "_catalog")
 
+SKILLS_DIR = os.path.join(SKILLS_ROOT, "skills")
+CATEGORY_SLUGS = json.load(
+    open(os.path.join(CATALOG_DIR, "categories.json"), encoding="utf-8")
+)
+
 
 def parse_frontmatter(content):
     m = re.match(r"^---\s*\n(.*?)\n---", content, re.DOTALL)
@@ -43,67 +48,33 @@ def parse_frontmatter(content):
     return name, desc, catalog_category
 
 
-def categorize(skill_id, name, desc):
-    text = f"{skill_id} {name or ''} {desc or ''}".lower()
-    rules = [
-        ("Azure", [r"\bazure[-_]"]),
-        ("AWS", [r"\baws[-_]", r"\bamazon\b"]),
-        ("Google Cloud", [r"\bgcp\b", r"\bgoogle[-_]cloud", r"\bfirebase\b"]),
-        ("Cloudflare", [r"\bcloudflare\b", r"\bwrangler\b", r"\bdurable[-_]object"]),
-        ("AI & LLM", [r"\bcoreai\b", r"\bcore ai\b"]),
-        ("DevOps & CI/CD", [r"\bdevops\b", r"\bci[-_/]cd\b", r"\bterraform\b", r"\bkubernetes\b", r"\bdocker\b", r"\bdeploy\b"]),
-        ("Security & Pentesting", [r"\bsecurity\b", r"\bpenetration\b", r"\bpentest\b", r"\bxss\b", r"\bburp\b", r"\bowasp\b", r"\bpci\b"]),
-        ("SEO & Marketing", [r"\bseo\b", r"\bmarketing\b", r"\bemail[-_]sequence\b", r"\bbrand\b", r"\bcopywriting\b"]),
-        ("Automation & Integrations", [r"\bautomation\b", r"\bn8n\b", r"\bmcp\b", r"\bintegration\b"]),
-        ("Database", [r"\bdatabase\b", r"\bpostgres\b", r"\bmysql\b", r"\bsupabase\b", r"\bmigration\b", r"\bsql\b"]),
-        ("Frontend & UI", [r"\breact\b", r"\bvue\b", r"\btailwind\b", r"\bfrontend\b", r"\bthreejs\b", r"\bshader\b"]),
-        ("Mobile", [r"\bexpo\b", r"\bflutter\b", r"\bios\b", r"\bswiftui\b", r"\bmobile\b"]),
-        ("Backend & API", [r"\bbackend\b", r"\bapi\b", r"\bgraphql\b", r"\bgrpc\b", r"\bdjango\b", r"\blaravel\b"]),
-        ("Languages: Python", [r"\bpython\b", r"[-_]py\b"]),
-        ("Languages: TypeScript/JavaScript", [r"\btypescript\b", r"\bjavascript\b", r"[-_]ts\b", r"[-_]js\b"]),
-        ("Languages: Go", [r"\bgolang\b", r"[-_]go\b"]),
-        ("Languages: Rust", [r"\brust\b", r"[-_]rs\b"]),
-        ("Languages: C#/.NET", [r"\bdotnet\b", r"[-_]dotnet\b"]),
-        ("Languages: Java/Kotlin", [r"\bjava\b", r"\bkotlin\b"]),
-        ("AI & LLM", [r"\bllm\b", r"\blangchain\b", r"\bagent\b", r"\brag\b", r"\bhugging[-_]face\b"]),
-        ("Testing & QA", [r"\btest\b", r"\btdd\b", r"\be2e\b", r"\bplaywright\b"]),
-        ("Git & Version Control", [r"\bgit\b", r"\bcommit\b", r"\bpull[-_]request\b"]),
-        ("Observability & Monitoring", [r"\bobservability\b", r"\bmonitoring\b", r"\bopentelemetry\b", r"\bslo\b"]),
-        ("Architecture & Design Patterns", [r"\barchitecture\b", r"\bcqrs\b", r"\bddd\b"]),
-        ("Business & Startup", [r"\bstartup\b", r"\bsaas\b", r"\bmvp\b", r"\bkpi\b"]),
-        ("Productivity & Workflow", [r"\bworkflow\b", r"\bplanning\b", r"\bskill\b"]),
-        ("Apple HIG & Design", [r"\bhig[-_]"]),
-        ("Odoo & ERP", [r"\bodoo\b"]),
-        ("Blockchain & Web3", [r"\bweb3\b", r"\bsolidity\b", r"\bdefi\b"]),
-        ("Data & Analytics", [r"\banalytics\b", r"\bdashboard\b"]),
-        ("Game Development", [r"\bgame\b", r"\bminecraft\b"]),
-        ("Media & Creative", [r"\bvideo\b", r"\baudio\b", r"\bremotion\b"]),
-        ("Legal & Compliance", [r"\bcompliance\b", r"\bgdpr\b", r"\bprivacy\b"]),
-        ("Cursor & IDE", [r"\bcursor\b", r"\bdevcontainer\b"]),
-    ]
-    for cat, patterns in rules:
-        if any(re.search(p, text) for p in patterns):
-            return cat
-    return "General & Miscellaneous"
-
-
 def main():
     skills = []
-    for root, _, files in os.walk(SKILLS_ROOT):
-        if "_catalog" in root.split(os.sep) or "skill-recommender" in root.split(os.sep):
+    seen = set()
+    for slug, category in sorted(CATEGORY_SLUGS.items()):
+        cat_dir = os.path.join(SKILLS_DIR, slug)
+        if not os.path.isdir(cat_dir):
             continue
-        if "SKILL.md" not in files:
-            continue
-        rel = os.path.relpath(root, SKILLS_ROOT)
-        skill_id = rel if rel != "." else os.path.basename(root)
-        with open(os.path.join(root, "SKILL.md"), encoding="utf-8", errors="replace") as f:
-            name, desc, catalog_category = parse_frontmatter(f.read(8000))
-        skills.append({
-            "id": skill_id,
-            "name": name or skill_id.split("/")[-1],
-            "description": (desc or "").strip(),
-            "category": catalog_category or categorize(skill_id, name, desc),
-        })
+        for dirpath, dirnames, files in os.walk(cat_dir):
+            dirnames[:] = [
+                d for d in dirnames
+                if not d.startswith(".") and d not in ("node_modules", "__pycache__")
+            ]
+            if "SKILL.md" not in files:
+                continue
+            rel = os.path.relpath(dirpath, cat_dir).replace(os.sep, "/")
+            if rel in seen:
+                raise SystemExit(f"duplicate skill id: {rel}")
+            seen.add(rel)
+            with open(os.path.join(dirpath, "SKILL.md"), encoding="utf-8", errors="replace") as f:
+                name, desc, _catalog_category = parse_frontmatter(f.read(8000))
+            skills.append({
+                "id": rel,
+                "name": name or rel.split("/")[-1],
+                "description": (desc or "").strip(),
+                "category": category,
+                "path": f"skills/{slug}/{rel}",
+            })
 
     skills.sort(key=lambda s: (s["category"], s["id"]))
     cats = defaultdict(list)
@@ -158,14 +129,13 @@ def main():
     readme = [
         "# Skills Catalog Overview\n",
         f"**Total skills:** {len(skills)}  ",
-        "**Location:** repo root, `~/.agents/skills/`, or `.agents/skills/` submodule\n",
+        "**Location:** `skills/<category>/<skill-id>/SKILL.md` (repo root), or the same layout under `~/.agents/skills/` / `.agents/skills/` submodule\n",
         "## How to use this catalog\n",
         "1. **Ask for recommendations** — Use `skill-recommender`: *\"Which skill should I use for X?\"*",
         "2. **Browse by category** — [categories.md](categories.md)",
         "3. **Curated picks** — [top-skills.md](top-skills.md)",
         "4. **Full index** — [full-index.md](full-index.md)",
         "5. **Machine-readable** — [skills-index.json](skills-index.json)",
-        "6. **Uncategorized skills** — [general-subcategories.md](general-subcategories.md)\n",
         "Refresh: `python3 _catalog/regenerate.py`\n",
         "## Category summary\n",
         "| Category | Count | Top examples |",
