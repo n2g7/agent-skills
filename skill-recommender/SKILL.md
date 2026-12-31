@@ -23,14 +23,13 @@ This is the only skill in the library that the model sees automatically (no `dis
 
 Resolve the skills root from the first path that exists (any agent):
 
-1. **Project submodule:** `.agents/skills/<skill-id>/SKILL.md` (when embedded in a code repo)
-2. **This repo as workspace:** `<skill-id>/SKILL.md` at repo root (standalone skills repo)
-3. **Global install:** `~/.agents/skills/<skill-id>/SKILL.md`
-4. **Antigravity (agy) via manifest:** the folder listed in `~/.gemini/config/skills.json` (on the box: `/workspace/agent-skills/`)
+1. **Project submodule:** `.agents/skills/skills/<category>/<skill-id>/SKILL.md` (when embedded in a code repo)
+2. **This repo as workspace:** `skills/<category>/<skill-id>/SKILL.md` (standalone skills repo)
+3. **Global install:** `~/.agents/skills/skills/<category>/<skill-id>/SKILL.md`
 
 The catalog is always `_catalog/` inside that root.
 
-Skill IDs in `_catalog/skills-index.json` are paths relative to the root, so nested skills look like `design-it/bento-ui` or `super-code/python`. The file to open is `<root>/<id>/SKILL.md`.
+Skill IDs in `_catalog/skills-index.json` are the skill folder names (no slashes). Each entry's `path` field is the open path, `skills/<category>/<skill-id>`; the file to open is `<root>/<path>/SKILL.md`. Nested groups were flattened.
 
 Catalog (generated index of all skills):
 
@@ -39,7 +38,6 @@ Catalog (generated index of all skills):
 | [_catalog/README.md](../_catalog/README.md) | Category overview + decision guide |
 | [_catalog/top-skills.md](../_catalog/top-skills.md) | Best-documented skills per category |
 | [_catalog/categories.md](../_catalog/categories.md) | Full list grouped by category |
-| [_catalog/general-subcategories.md](../_catalog/general-subcategories.md) | 270+ uncategorized skills, sub-grouped |
 | [_catalog/full-index.md](../_catalog/full-index.md) | Alphabetical lookup of every skill |
 | [_catalog/skills-index.json](../_catalog/skills-index.json) | Machine search by keyword |
 | [_catalog/keyword-index.json](../_catalog/keyword-index.json) | Keyword → skill ID mapping |
@@ -53,14 +51,14 @@ Every other skill in this library sets `disable-model-invocation: true`. When re
 1. Search with `search.py` / `_catalog/` only — do not open skill folders during recommendation.
 2. Return skill IDs and rationale.
 3. Tell the user how to invoke the chosen skill explicitly.
-4. Read `<skill-id>/SKILL.md` **only after** the user confirms they want to use it.
+4. Read `<root>/<path>/SKILL.md` **only after** the user confirms they want to use it.
 
 ## Open a skill by name
 
 When the user names a skill ("use `bento-ui`", "/bento-ui") and your agent hasn't already loaded it:
 
-1. Look the name up in `_catalog/skills-index.json` (match `id`, or `name` for nested skills).
-2. Read exactly that one `<root>/<id>/SKILL.md` and follow it. Do not open neighbours.
+1. Look the name up in `_catalog/skills-index.json` by `id`.
+2. Read exactly that one `<root>/<path>/SKILL.md` and follow it. Do not open neighbours.
 
 ## Recommendation workflow
 
@@ -143,8 +141,8 @@ Tell the agent: "Use the `skill-id` skill" or "@skill-id" — do not auto-load u
 | Python / TypeScript / Go / Rust patterns | Languages: * | `python-patterns`, `rust-pro`, `golang-pro` |
 | Architecture, CQRS, DDD | Architecture & Design Patterns | `cqrs-implementation`, `ddd-strategic-design` |
 | Reverse engineer an app, binary, Electron/asar, APK, firmware; REA | General & Miscellaneous | `reverse-engineer-anything`, `leanrea` |
-| Code review, refactor, simplify | Code Quality (see general-subcategories) | `code-simplifier`, `vibers-code-review` |
-| Debug errors, trace failures | Debugging (see general-subcategories) | `error-diagnostics-error-trace`, `devops-troubleshooter` |
+| Code review, refactor, simplify | Testing & QA | `code-simplifier`, `vibers-code-review` |
+| Debug errors, trace failures | Testing & QA | `error-diagnostics-error-trace`, `devops-troubleshooter` |
 
 ## Special cases
 
@@ -182,6 +180,5 @@ The catalog in `_catalog/` was auto-generated from all SKILL.md frontmatter. To 
 
 ```bash
 python3 _catalog/regenerate.py
-# agy users: also re-run python3 adapters/antigravity/gen-skills-manifest.py
-# Count: ls */SKILL.md */*/SKILL.md | wc -l
+# Count: find skills -name SKILL.md | wc -l
 ```

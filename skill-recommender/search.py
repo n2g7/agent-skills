@@ -36,4 +36,4 @@ for s in data["skills"]:
 scored.sort(key=lambda x: (-x[0], x[1]["id"]))
 for score, s in scored[:n]:
     print(f"{s['id']}  [{s.get('category','')}]  {s.get('description','')[:160]}")
-print(f"-- {len(scored)} matches of {data['total']} skills; open one with <root>/<id>/SKILL.md")
+print(f"-- {len(scored)} matches of {data['total']} skills; open one via its 'path' in _catalog/skills-index.json (<root>/<path>/SKILL.md)")
