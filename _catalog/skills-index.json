@@ -1,5 +1,5 @@
 {
-  "total": 6635,
+  "total": 6637,
   "categories": {
     "General & Miscellaneous": 2335,
     "Automation & Integrations": 593,
@@ -7,7 +7,7 @@
     "Backend & API": 344,
     "DevOps & CI/CD": 328,
     "SEO & Marketing": 268,
-    "Productivity & Workflow": 253,
+    "Productivity & Workflow": 255,
     "Security & Pentesting": 236,
     "Database": 233,
     "Frontend & UI": 219,
@@ -35085,6 +35085,12 @@
       "category": "Productivity & Workflow"
     },
     {
+      "id": "hermes-taste",
+      "name": "hermes-taste",
+      "description": "Learn this Hermes agent's own behaviour taste from its whole session tree: walk every thread and branch in state.db, read the user's corrections and preferences in them, and write a confidence-scored taste block into the profile's SOUL.md. Use when the user asks for \"/hermes-taste\", \"learn your taste\", \"update your taste block\", \"what is your taste\", or wants the agent to learn its personal style and working preferences.",
+      "category": "Productivity & Workflow"
+    },
+    {
       "id": "hf-cli",
       "name": "hf-cli",
       "description": "Curated upstream guidance for Hf Cli; use when the workflow matches the user goal.",
@@ -35682,6 +35688,12 @@
       "id": "sequence-psychologist",
       "name": "sequence-psychologist",
       "description": "One sentence - what this skill does and when to invoke it",
+      "category": "Productivity & Workflow"
+    },
+    {
+      "id": "shared-taste",
+      "name": "shared-taste",
+      "description": "Read, add, prune or sync the shared Hermes taste file that every agent uses: maintain ~/.hermes/shared/TASTE.md, dedupe entries and run sync_rules.py so all profiles pick them up. Use when the user asks for \"/shared-taste\", \"add this to shared taste\", \"what is in shared taste\", \"update shared taste\", or wants a preference shared by all agents.",
       "category": "Productivity & Workflow"
     },
     {
