@@ -1,6 +1,6 @@
 # Full Skills Index (Alphabetical)
 
-6638 skills.
+7192 skills.
 
 | Skill ID | Category | Description (truncated) |
 |----------|----------|-------------------------|
@@ -40,6 +40,8 @@
 | `ably` | Backend & API | Ably is a hosted realtime messaging service: clients publish and subscribe to named channels over WebSockets, see who  |
 | `academic-cv-builder` | General & Miscellaneous | Format CVs for academic positions, including publications, grants, teaching, and research experience. Use when the us  |
 | `academy-guide` | Automation & Integrations | Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it r  |
+| `accelerated-computing-cudf` | Data & Analytics | Official NVIDIA-authored guidance for NVIDIA cuDF GPU DataFrames, pandas acceleration, dask-cuDF, ETL, joins, groupby  |
+| `accelerated-computing-cugraph` | Data & Analytics | Accelerate existing graph analytics workflows with NVIDIA cuGraph and pylibcugraph, preserving graph semantics and va  |
 | `accept-session` | General & Miscellaneous | Independently verify one increment against its agreed scope and Definition of Done. |
 | `acceptance-orchestrator` | AI & LLM | Use when a coding task should be driven end-to-end from issue intake through implementation, review, deployment, and   |
 | `access` | General & Miscellaneous | Manage Discord channel access — approve pairings, edit allowlists, set DM/group policy. Use when the user asks to pai  |
@@ -84,6 +86,7 @@
 | `aegisops-ai` | DevOps & CI/CD | Autonomous DevSecOps & FinOps Guardrails. Orchestrates Gemini 3 Flash to audit Linux Kernel patches, Terraform cost d  |
 | `aeo` | General & Miscellaneous | Use when content should be cited by ChatGPT, Perplexity, Claude or Gemini (answer engine optimization), before rewrit  |
 | `aeon` | Productivity & Workflow | This skill should be used for time series machine learning tasks including classification, regression, clustering, fo  |
+| `aerial-sdk-troubleshooting` | DevOps & CI/CD | Diagnose and fix Aerial SDK (cuBB) build, deploy, and run failures. Use when the user reports build errors such as nv  |
 | `affectui` | Frontend & UI | Choose AffectUI registry components for a React agent interface and map runtime events to accessible view states. |
 | `affine` | DevOps & CI/CD | AFFiNE is an open-source workspace that combines documents, whiteboards and databases, and its server can be self-hos  |
 | `after-effects` | Media & Creative | Use for after effects requests such as “write an After Effects expression”, “make a wiggle / loopOut / inertial bounce”. |
@@ -247,6 +250,18 @@
 | `ai-video-generator` | Media & Creative | Generate short-form videos with AI — script writing, text-to-speech narration, stock footage selection, subtitle gene  |
 | `ai-video-pricing` | Automation & Integrations | Query live AI video model pricing, direct API floors, and 1x-3x retry-adjusted cost-per-clip budgets using AIVideoWat  |
 | `ai-wrapper-product` | Business & Startup | Expert in building products that wrap AI APIs (OpenAI, Anthropic, |
+| `ai4m-afx-sdk-dev` | AI & LLM | Use for NVIDIA Audio Effects (AFX) C/C++ integration, code review or fixes: NvAFX_* lifecycle, buffers, streams and s  |
+| `ai4m-afx-sdk-run` | AI & LLM | Use for NVIDIA Audio Effects (AFX) WAV sample runs, effect or chain selection, and Windows or Linux sample configurat  |
+| `ai4m-afx-sdk-setup` | AI & LLM | Use to set up NVIDIA Audio Effects (AFX) Core, features, models and samples, build a sample, or stage an offline bundle. |
+| `ai4m-afx-sdk-troubleshoot` | AI & LLM | Use to diagnose NVIDIA AFX setup, loader, API, audio and performance failures; chat-only hypotheses, user-run checks   |
+| `ai4m-ar-sdk-dev` | Media & Creative | Use when writing or reviewing C or C++ code calling the NVIDIA Augmented Reality (AR) SDK. Not for install (ai4m-ar-s  |
+| `ai4m-ar-sdk-run` | AI & LLM | Use when running NVIDIA Augmented Reality (AR) SDK sample apps on videos without code. Not for install (ai4m-ar-sdk-s  |
+| `ai4m-ar-sdk-setup` | Media & Creative | Use when installing the NVIDIA Augmented Reality (AR) SDK, features and models, or building samples. Not for runs (ai  |
+| `ai4m-ar-sdk-troubleshoot` | Media & Creative | Use when the NVIDIA Augmented Reality (AR) SDK or samples fail: errors, crashes, bad output, slowness. Not for new in  |
+| `ai4m-vfx-sdk-dev` | AI & LLM | Use when writing, fixing, reviewing or porting C or C++ code that calls the NVIDIA Video Effects (VFX) SDK (NvVFX_* a  |
+| `ai4m-vfx-sdk-run` | AI & LLM | Use when running NVIDIA Video Effects (VFX) SDK sample apps on images or videos without code. Not for install (ai4m-v  |
+| `ai4m-vfx-sdk-setup` | AI & LLM | Use when installing or setting up the NVIDIA Video Effects (VFX) SDK: SDK Core, features and models from NGC, buildin  |
+| `ai4m-vfx-sdk-troubleshoot` | AI & LLM | Use when diagnosing errors, crashes, wrong output or slow performance in the NVIDIA Video Effects (VFX) SDK or its sa  |
 | `aiboom-ai-studio` | Automation & Integrations | Generate AI videos, 2K/4K images, 4K upscales, and stereo music via the aiboom.ai remote MCP server with live catalog  |
 | `aident-loadout` | Automation & Integrations | Run multi-step work across apps the user connected in Aident Loadout: live action schemas, connection checks, cost pr  |
 | `aider` | AI & LLM | Aider is an open-source terminal AI pair programmer that edits files in your git repository with an LLM and commits e  |
@@ -261,6 +276,8 @@
 | `airtable-automation` | Automation & Integrations | Automate Airtable tasks via Rube MCP (Composio): records, bases, tables, fields, views. Always search tools first for  |
 | `airunway-aks-setup` | DevOps & CI/CD | Set up AI Runway on AKS — from bare cluster to running model. Covers cluster verification, controller install, GPU as  |
 | `aiseotracker` | SEO & Marketing | Use an authorized AI SEO Tracker connection to inspect tracked prompts, brand mentions, cited domains and competitors  |
+| `aisim-deployment-search` | AI & LLM | Ranks serving configs for one model on a GPU type and budget already chosen, simulated on CPU with AISim. Not for siz  |
+| `aisim-gpu-selection-and-sizing` | AI & LLM | Sizes how many GPUs of which type serve a model's inference request rate within a latency SLA (AISim on CPU). Not for  |
 | `akf-trust-metadata` | Legal & Compliance | The AI native file format. EXIF for AI — stamps every file with trust scores, source provenance, and compliance metad  |
 | `aks-cost-optimization` | Azure | Analyze advanced AKS cost efficiency. WHEN: \"AKS NAP readiness\", \"AKS bin packing\", \"AKS node scaling bottleneck  |
 | `aks-gpu-inference` | Azure | Diagnose Day-2 AKS GPU and KAITO incidents using profile-aware, read-only evidence. WHEN: 'Insufficient nvidia.com/gp  |
@@ -286,6 +303,11 @@
 | `alumni-re-hire-tracker` | Database | Alumni and re-hire register: former role, last working day, re-hire eligibility, current employer and re-engagement d  |
 | `amass` | Security & Pentesting | OWASP Amass maps an organization's external attack surface: it finds subdomains, IP addresses, netblocks and ASNs fro  |
 | `amazon-alexa` | AWS | Integracao completa com Amazon Alexa para criar skills de voz inteligentes, transformar Alexa em assistente com Claud  |
+| `ambient-healthcare-agent-with-nemotron-voice-agent` | AI & LLM | Customize NVIDIA Nemotron Voice Agent's Generic Pipecat example for healthcare appointment, five-field patient intake  |
+| `amc-run-rtsp-calibration` | AI & LLM | Calibrate a new dataset from live RTSP camera streams via the AutoMagicCalib REST API. Use when the user provides RTS  |
+| `amc-run-sample-calibration` | AI & LLM | Run end-to-end calibration on the shipped sample dataset (sdg_08_2_sample_data_010926.zip) against a running AMC micr  |
+| `amc-run-video-calibration` | AI & LLM | Calibrates pre-recorded `cam_*.mp4` datasets through the AutoMagicCalib REST API. Use for user-supplied local MP4s; r  |
+| `amc-setup-calibration-stack` | AI & LLM | Launch AutoMagicCalib microservice and web UI from NGC release images via Docker Compose. Use when user says 'deploy   |
 | `amplitude-automation` | Automation & Integrations | Automate Amplitude tasks via Rube MCP (Composio): events, user activity, cohorts, user identification. Always search   |
 | `amqplib` | Languages: TypeScript/JavaScript | amqplib is the Node.js client library for RabbitMQ and other AMQP 0-9-1 brokers. Use it to publish and consume messag  |
 | `analytical-method-validation` | General & Miscellaneous | Plans, executes, and documents validation, verification, and transfer of analytical procedures under the governing fr  |
@@ -816,9 +838,51 @@
 | `billing-automation` | Automation & Integrations | Master automated billing systems including recurring billing, invoice generation, dunning management, proration, and   |
 | `binary-analysis-patterns` | Security & Pentesting | Comprehensive patterns and techniques for analyzing compiled binaries, understanding assembly code, and reconstructin  |
 | `binary-diff` | Database | Cross-version binary symbol migration: diff updated binaries, recover function names without PDBs, and propagate anno  |
+| `bioir-bench-perf-oss` | AI & LLM | Compare BioIR vs OSS folding performance: model.forward() latency, GPU use, lDDT and DockQ with matched inputs. Use f  |
+| `bioir-make-data-pipeline` | AI & LLM | Port an open-source bioinformatics data pipeline into the BioIR pipeline architecture. Use when the user asks to crea  |
+| `bioir-model-onboard` | AI & LLM | Implement an upstream pretrained model natively in BioIR using its optimized components, with checkpoint conversion a  |
 | `biome` | Languages: TypeScript/JavaScript | Biome is a single Rust-based tool that formats code and lints JavaScript, TypeScript, JSX, JSON and CSS, and sorts im  |
 | `biome-toolchain` | Testing & QA | Configure, run, and migrate JS/TS projects to Biome v2 formatting and linting. Separate safe from unsafe fixes, scope  |
 | `biomni` | AI & LLM | Autonomous biomedical AI agent framework for executing complex research tasks across genomics, drug discovery, molecu  |
+| `bionemo-boltz2-nim` | AI & LLM | Use Boltz2 NIM for biomolecular structure prediction and binding affinity. Invoke for Boltz2, protein structures, pro  |
+| `bionemo-codonfm-embed` | AI & LLM | Validate coding-sequence CSVs, extract public CodonFM/Encodon embeddings, and choose checkpoints for downstream prope  |
+| `bionemo-codonfm-finetune` | AI & LLM | Fine-tune public CodonFM Encodon checkpoints on labeled coding-sequence or coding-variant data using LoRA, head-only,  |
+| `bionemo-codonfm-score` | AI & LLM | Validate, prepare, or run public CodonFM Encodon masked-codon variant scoring and review compatibility of its scoring  |
+| `bionemo-codonfm-setup` | AI & LLM | Set up the public CodonFM v1 repository and download public Encodon checkpoints. Use for requests to build or launch   |
+| `bionemo-complexa-evaluate-pdbs` | AI & LLM | Agent runbook for evaluating an existing PDB directory through the separately installed first-party Proteina-Complexa  |
+| `bionemo-complexa-sweep` | AI & LLM | Agent runbook for Proteina-Complexa parameter sweeps through the separately installed first-party CLI and config gene  |
+| `bionemo-complexa-target` | AI & LLM | Add, edit, inspect, or validate Proteina-Complexa target definitions for protein binders, ligand binders, and AME mot  |
+| `bionemo-cuequivariance` | AI & LLM | Use when defining cuEquivariance groups and irreps, building equivariant tensor products, or validating segmented pol  |
+| `bionemo-cuequivariance-jax` | AI & LLM | Use when writing or debugging cuEquivariance JAX polynomials, irrep dictionaries, Flax NNX layers, or CPU/CUDA execut  |
+| `bionemo-cuequivariance-torch` | AI & LLM | Use when building or debugging cuEquivariance PyTorch tensor products or equivariant GNNs, especially CPU references,  |
+| `bionemo-cupotential-benchmark` | AI & LLM | Benchmark cuPotential against stock OpenMM on a user's molecular system while checking accuracy and matching simulati  |
+| `bionemo-cupotential-custom-potentials` | AI & LLM | Build and validate cuPotential custom pair potentials through its OpenMM expression API, including WCA, LJ fusion, so  |
+| `bionemo-cupotential-install` | AI & LLM | Install cuPotential's OpenMM plugin in a selected Python environment, verify CUDA execution, and diagnose driver, pac  |
+| `bionemo-cupotential-openmm` | AI & LLM | Adapt an OpenMM simulation to cuPotential, run NVT or NPT, and save or resume checkpoints while preserving the suppli  |
+| `bionemo-cupotential-validate` | AI & LLM | Investigate cuPotential energy or force differences, validate a converted simulation, and assess numerical or physica  |
+| `bionemo-diffdock-nim` | AI & LLM | Run DiffDock molecular docking via NVIDIA NIM to predict small-molecule binding poses against protein targets. Use fo  |
+| `bionemo-drug-discovery-pipeline` | AI & LLM | NOTE: molecule and target inputs and your NGC_API_KEY are transmitted to external NVIDIA-hosted API endpoints on ever  |
+| `bionemo-evo2-nim` | AI & LLM | Generate and analyze DNA sequences using NVIDIA's Evo 2 BioNeMo NIM microservice. Use for Evo2/Evo 2, DNA generation,  |
+| `bionemo-genmol-nim` | AI & LLM | Generate novel drug-like molecules using the GenMol NIM microservice. Use for de novo generation, scaffold decoration  |
+| `bionemo-genomics-workflow-acceleration` | AI & LLM | Use when accelerating existing genomics workflows with NVIDIA Parabricks, improving runtime or price/performance, con  |
+| `bionemo-kermt-add-cmim-pretrain` | AI & LLM | Convert a grover_base checkpoint (encoder-only or encoder + vocab heads) into a hybrid checkpoint by adding a randoml  |
+| `bionemo-kermt-continue-pretrain` | AI & LLM | Continue KERMT pretraining on a custom SMILES corpus with a grover_base, cmim, or hybrid checkpoint. Use a local chec  |
+| `bionemo-kermt-embed` | AI & LLM | Extract per-molecule embeddings from any encoder-bearing KERMT checkpoint. Use a local checkpoint or optionally downl  |
+| `bionemo-kermt-finetune` | AI & LLM | Finetune a pretrained KERMT encoder on a labeled CSV. Validate the checkpoint and data, prepare features, and run con  |
+| `bionemo-kermt-infer` | AI & LLM | Run predictions with a finetuned KERMT checkpoint on a SMILES-only CSV. The skill validates that the input ckpt has t  |
+| `bionemo-kermt-monitor` | AI & LLM | Check progress for a detached KERMT run (pretrain, finetune, or any kermt_run_detached invocation). Reads run.json, q  |
+| `bionemo-kermt-pretrain-scratch` | AI & LLM | Pretrain a fresh KERMT model from scratch on a user-provided corpus. Builds a new vocabulary from the corpus, instant  |
+| `bionemo-kermt-setup` | AI & LLM | Bootstrap the KERMT agent environment — verify host docker + nvidia-container-toolkit, build the kermt:latest image f  |
+| `bionemo-molmim-nim` | AI & LLM | Use this skill for MolMIM, NVIDIA's BioNeMo NIM microservice for small-molecule latent-space generation and optimizat  |
+| `bionemo-msa-search-nim` | AI & LLM | Generate multiple sequence alignments (MSAs) for protein sequences using the ColabFold MSA-Search NIM. Use for homolo  |
+| `bionemo-msa-structure-prediction-pipeline` | AI & LLM | NOTE: your protein sequence and the retrieved MSA alignment are transmitted to external NVIDIA-hosted APIs (health.ap  |
+| `bionemo-nvmolkit-usage` | AI & LLM | Use when writing or debugging nvMolKit Python code for GPU-accelerated RDKit fingerprints, similarity, conformers, cl  |
+| `bionemo-openfold2-nim` | AI & LLM | Use this skill for OpenFold2, NVIDIA's BioNeMo NIM microservice for monomer protein structure prediction. Invoke when  |
+| `bionemo-openfold3-nim` | AI & LLM | Use this skill for OpenFold3, NVIDIA's BioNeMo NIM microservice for biomolecular structure prediction. Invoke wheneve  |
+| `bionemo-parabricks` | AI & LLM | Plan NVIDIA Parabricks pbrun commands, translate CPU options and check runtime readiness. Use for individual tools, i  |
+| `bionemo-proteinmpnn-nim` | AI & LLM | Run ProteinMPNN inverse folding via NVIDIA NIM to design protein sequences for a target backbone. Sends user-provided  |
+| `bionemo-rfd4-proteina-nim` | AI & LLM | Run RFD4-Proteina NIM for joint protein structure and sequence design, conditioned generation, and reward-guided sear  |
+| `bionemo-rfdiffusion-nim` | AI & LLM | Run RFDiffusion protein backbone design via NVIDIA NIM. Use for de novo protein backbones, motif scaffolding, binder   |
 | `biopython` | Database | Biopython is a comprehensive set of freely available Python tools for biological computation. It provides functionali  |
 | `biorxiv-database` | Database | Efficient database search tool for bioRxiv preprint server. Use this skill when searching for life sciences preprints  |
 | `bioservices` | Database | Provides a Python interface to bioinformatics services including UniProt, KEGG, ChEMBL, Reactome, QuickGO, and UniChe  |
@@ -1159,8 +1223,22 @@
 | `cc-skill-security-review` | Security & Pentesting | This skill ensures all code follows security best practices and identifies potential vulnerabilities. Use when implem  |
 | `cc-skill-strategic-compact` | Productivity & Workflow | Development skill from everything-claude-code |
 | `ccc` | Productivity & Workflow | Semantic code search over the current repo with the ccc CLI: AST chunks, local or cloud embeddings, incremental index  |
+| `cccl` | Languages: Python | Use for CUDA C++ work. Use when asked to "write a kernel that ...". Use before hand-writing a CUDA kernel for somethi  |
 | `cco-review` | General & Miscellaneous | Challenge a churn, retention, segment or CS hiring plan. Use whenever asked or /c-level-agents:cco-review. |
 | `ccpa-compliance` | Legal & Compliance | Builds California Consumer Privacy Act (CCPA, as amended by CPRA) compliance features: consumer request handling, opt  |
+| `cdf-anomalygen` | AI & LLM | Use when running the CDF AnomalyGen pipeline over a defect dataset — mask placement, fine-tuning, synthetic defect-im  |
+| `cdf-augmentation` | AI & LLM | Use when authoring or validating Cosmos Data Factory (CDF) augmentation YAML configs, or running remote Cosmos Transf  |
+| `cdf-auto-labeling` | AI & LLM | Use when a user needs to get started with CDF Auto-Labeling, plan a scenario, run or debug a shipped cookbook, author  |
+| `cdf-autonomous-vehicle-dataset-generation` | Media & Creative | Prepare payloads, run and monitor the Autonomous Vehicle Dataset Generation Airflow workflow, and inspect results for  |
+| `cdf-curation-and-retrieval` | AI & LLM | NVIDIA CDF curation and retrieval. Cosmos Curator video and image pipelines (split, dedup, shard, annotate) with filt  |
+| `cdf-defect-image-generation` | AI & LLM | Generate synthetic PCB inspection images on Kubernetes with the SMT Defect Image Generation (DIG) DAG in CDF Orchestr  |
+| `cdf-event-video-generation` | AI & LLM | Run the CDF Orchestration Event Video Generation DAG on Kubernetes or OSMO - image-to-video anomaly generation, auto-  |
+| `cdf-image-attribute-augmentation` | AI & LLM | Run the CDF Orchestration Image Attribute Augmentation DAG on Kubernetes - person-crop clothing augmentation, attribu  |
+| `cdf-orchestration-preflight` | AI & LLM | Set up missing Linux prerequisites and audit whether a Cosmos Data Factory (CDF) Orchestration checkout and its Kuber  |
+| `cdf-orchestration-setup` | AI & LLM | Use when the user asks to deploy, install, reinstall, redeploy, upgrade, or connect to the CDF Orchestration Airflow   |
+| `cdf-orchestration-write-dag` | AI & LLM | Use when a user describes a custom CDF Orchestration pipeline — a specific ordered combination of stages such as augm  |
+| `cdf-simulation` | AI & LLM | Component-owned guidance for CDF Simulation requests submitted directly or through Airflow-triggered DIG Flow Catalog  |
+| `cdf-video-data-augmentation` | AI & LLM | Run the CDF Video Data Augmentation Airflow workflow on Kubernetes or OSMO to create Cosmos video-to-video variants a  |
 | `cdk-patterns` | Languages: Python | Common AWS CDK patterns and constructs for building cloud infrastructure with TypeScript, Python, or Java. Use when d  |
 | `cdn-setup` | Cloudflare | Configure CDNs for content delivery. Set up CloudFront, Cloudflare, and |
 | `cdo-review` | Architecture & Design Patterns | Use for /c-level-agents:cdo-review, or to challenge a plan touching training-data rights, data architecture or data m  |
@@ -1445,6 +1523,13 @@
 | `competitors` | General & Miscellaneous | When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternati  |
 | `compilative-thesis-supreme` | Product Management | Plan, research, synthesize, draft, or review a compilative thesis, literature review, qualitative study, or theoretic  |
 | `compile-knowledge` | AI & LLM | Compile durable, non-obvious findings into an interlinked markdown knowledge store — atomic files, [[wiki-links]], a   |
+| `compileiq-author-objective` | Languages: Python | Use when writing the objective_function= passed to Search(). Covers the two legal signatures (compiler-only str vs mi  |
+| `compileiq-booster-pack` | Languages: Python | Use BEFORE running a full CompileIQ search. Walks through downloading a Booster Pack from NVIDIA/CompileIQ GitHub Rel  |
+| `compileiq-bootstrap` | Languages: Python | Use when starting a fresh CompileIQ project, hitting a hang on the first evaluation, or before running any other comp  |
+| `compileiq-debug` | Languages: Python | Use when something is wrong: Search() hangs, all evaluations return INVALID_SCORE, scores aren't improving, every con  |
+| `compileiq-run-search` | Languages: Python | Use when composing the Search(...) call and calling .start(). Covers the four worker classes (MultiProcessWorker / Is  |
+| `compileiq-search-space` | Languages: Python | Use when picking the search_space= argument for Search(). Covers the three provider classes (PtxasSearchSpace, NvccSe  |
+| `compileiq-validate-result` | Languages: Python | Use AFTER a Search has completed and BEFORE claiming any speedup or shipping an ACF. Loads the dump_results CSV, extr  |
 | `complexity-cuts` | Testing & QA | Lower Big-O on existing code via a one-transformation-at-a-time playbook with verify-revert-stop. For new code use le  |
 | `complexity-killer` | General & Miscellaneous | Rank safe simplifications across CI, hooks, rules, and docs: cost, harm, safe cut, and rollback. Read-only. (gstack) |
 | `compliance-os` | Legal & Compliance | Use when running several compliance frameworks at once: which apply, where controls overlap, a mock audit or one evid  |
@@ -1458,6 +1543,7 @@
 | `composio` | AI & LLM | Composio connects AI agents to 1,000+ external apps (GitHub, Slack, Gmail, Notion, Linear and more) and handles OAuth  |
 | `comprehensive-review-full-review` | Testing & QA | Use when working with comprehensive review full review |
 | `comprehensive-review-pr-enhance` | Testing & QA | Generate structured PR descriptions from diffs, add review checklists, risk assessments, and test coverage summaries.  |
+| `compute-sanitizer-diagnose-cuda-bugs` | Languages: Python | Detect and diagnose CUDA correctness bugs with NVIDIA Compute Sanitizer. Routes GPU memory errors, shared-memory data  |
 | `computer-use-agents` | AI & LLM | Build AI agents that interact with computers like humans do - |
 | `computer-use-mini` | Automation & Integrations | Drive a real signed-in Chrome browser, background desktop GUI, persistent PTY shells, and local files via the compute  |
 | `computer-vision-expert` | AI & LLM | SOTA Computer Vision Expert (2026). Specialized in YOLO26, Segment Anything 3 (SAM 3), Vision Language Models, and re  |
@@ -1539,6 +1625,7 @@
 | `conventional-commit-review` | Git & Version Control | Reviews staged changes and drafts a Conventional Commits-compliant commit message with the right type, scope, and len  |
 | `conversation-memory` | AI & LLM | Persistent memory systems for LLM conversations including |
 | `conversion-tracking` | Testing & QA | When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or a  |
+| `convert-hf-to-te` | AI & LLM | Adapt a Hugging Face PyTorch model for training with compatible Transformer Engine modules. Replace a decoder layer,   |
 | `convertkit-automation` | Automation & Integrations | Automate ConvertKit (Kit) tasks via Rube MCP (Composio): manage subscribers, tags, broadcasts, and broadcast stats. A  |
 | `convex` | Backend & API | Convex reactive backend expert: schema design, TypeScript functions, real-time subscriptions, auth, file storage, sch  |
 | `convex-backend` | Backend & API | Build reactive backends with Convex functions, schema validation, auth |
@@ -1646,8 +1733,25 @@
 | `cube` | Security & Pentesting | Cube is an open-source semantic layer that sits between a data warehouse and analytics applications and serves govern  |
 | `cucumber` | Languages: TypeScript/JavaScript | Cucumber runs behavior-driven (BDD) tests written as plain-language Gherkin feature files and matches each Given/When  |
 | `cucumber-skill` | Languages: TypeScript/JavaScript | Generates Cucumber BDD tests with Gherkin feature files and step definitions in Java, JavaScript, or Ruby. Use when u  |
+| `cuda-python` | Languages: Python | Use for any task or question involving CUDA Python Core libraries: cuda-core, cuda-bindings and cuda-pathfinder. Use   |
+| `cudaq-algorithms` | General & Miscellaneous | Use CUDA-Q Algorithms contracts: state_prep injection, QSP/QSVT, chemistry, dynamics and primitives. Excludes setup a  |
+| `cudaq-guide` | General & Miscellaneous | Use for CUDA-Q setup, simulation targets, QPU access, and @cudaq.kernel authoring guidance. |
+| `cudaq-importing` | General & Miscellaneous | Use when porting circuits from another framework (e.g. Qiskit) into CUDA-Q kernels while preserving the source algori  |
+| `cudf-query-engine-builder` | Languages: Python | Build the first native, single-GPU cuDF path in a query engine, or complete its initial adapter. Use for libcudf C++   |
+| `cudnn-compile-and-serialize` | Languages: Python | Explain or implement cuDNN Frontend C++ parallel plan compilation, graph serialization, cached plan loading, and devi  |
+| `cudnn-install` | Languages: Python | Install, verify, or upgrade the cuDNN backend and Python or C++ frontend. Check existing PyTorch, JAX, and NVIDIA NGC  |
 | `culture-architect` | General & Miscellaneous | Use when defining company values, turning them into behaviors, assessing culture health or designing rituals. Treats   |
 | `culture-retention` | Business & Startup | Employee survey and retention register: engagement, growth, happiness, work-life balance and manager-relationship sco  |
+| `cuml` | Data & Analytics | Use when writing, running, debugging or upgrading Python code that uses NVIDIA cuML (GPU machine learning), cuml.acce  |
+| `cuopt` | Data & Analytics | Entry point for cuOpt — routing, LP, MILP and QP, from Python, C, Java, the CLI or the REST and gRPC server. Where to  |
+| `cuopt-mip-algorithm-discovery` | Data & Analytics | Run an autonomous research loop to find the best cuOpt solve strategy for MIP instances from the same family, improvi  |
+| `cuopt-multi-objective-exploration` | Data & Analytics | Trace, complete, and interpret the Pareto frontier across competing objectives using repeated single-objective cuOpt   |
+| `cuphoton-align-fits` | Media & Creative | Reproject FITS exposures onto a chosen reference image with cuPhoton xRep. Use for matching celestial WCS grids, pres  |
+| `cuphoton-discover` | Languages: Python | Route a task to the right cuPhoton component, CLI group, Python entry point, guide page, example directory and instal  |
+| `cuphoton-measure-signal-delay` | Data & Analytics | Measure the signed sample delay between two sensor recordings on a shared time grid with cuPhoton xBeam. Use when a u  |
+| `cuphoton-propagate-uncertainty` | Data & Analytics | Compute error bars from cuPhoton by carrying variance planes through alignment, subtraction and measurement, correcti  |
+| `cuphoton-read-fits` | Data & Analytics | Inspect astronomical FITS image extensions, read selected planes or pixel cutouts with cuPhoton, and diagnose Astropy  |
+| `cuphoton-run-transient-chain` | Languages: Python | Run cuPhoton's transient detection chain on a FITS target and reference pair, from the adapter configuration and CPU   |
 | `curlshot` | Backend & API | Capture web page screenshots, PDFs and scrolling videos, or render HTML/Markdown to images, with the hosted CurlShot   |
 | `cursor-ai` | Automation & Integrations | Build software with Cursor, the AI-powered code editor. Use when a user asks to configure Cursor rules, write project  |
 | `cursor-delegate` | AI & LLM | Delegate coding tasks to the Cursor Agent CLI (`cursor-agent`) only when |
@@ -1673,6 +1777,7 @@
 | `customer-support` | Business & Startup | Elite AI-powered customer support specialist mastering conversational AI, automated ticketing, sentiment analysis, an  |
 | `customize` | DevOps & CI/CD | Interactive guided deployment flow for Azure OpenAI models with full customization control. Step-by-step selection of  |
 | `customs-trade-compliance` | Legal & Compliance | Codified expertise for customs documentation, tariff classification, duty optimisation, restricted party screening, a  |
+| `cute-dsl-deprecation-migration` | Languages: Python | Use the CUTLASS CuTe DSL deprecation list when upgrading, migrating, or changing CuTe DSL code across versions. Appli  |
 | `cutline-drops` | Automation & Integrations | Check public short-video metrics, flag unusual engagement and estimate clipping payouts with Cutline MCP. Paid x402 v  |
 | `cv-builder` | General & Miscellaneous | Generate professional CVs and resumes from structured YAML data using rendercv. Use when a user asks to create a CV,   |
 | `cv-generator` | Business & Startup | Generate professional, ATS-optimized CVs for FlowCV, Canva, Google Docs, or Word. Handles multi-source merging, JD ta  |
@@ -1690,8 +1795,11 @@
 | `daily-meeting-update` | General & Miscellaneous | Interactive daily standup/meeting update generator. Use when user says 'daily', 'standup', 'scrum update', 'status up  |
 | `daily-news-report` | Product Management | Scrapes content based on a preset URL list, filters high-quality technical information, and generates daily Markdown   |
 | `daily-production-report` | General & Miscellaneous | Produces the morning production report: output against plan by line, cell and product; OEE with availability, perform  |
+| `dali` | AI & LLM | Use when writing or changing DL data loading, decoding, preprocessing or augmentation, or when DL training or inferen  |
+| `dali-dynamic-mode` | AI & LLM | DALI imperative dynamic mode (`nvidia.dali.experimental.dynamic`, ndd): use when working on ndd code or migrating pip  |
 | `dali-short-address-commissioner` | General & Miscellaneous | Commissions DALI and DALI-2 (IEC 62386) lighting buses: short-address assignment (0-63), 24-bit binary search collisi  |
 | `dalle-api` | Backend & API | DALL-E API successor: the OpenAI Images API with the gpt-image models, which replaced DALL-E 2 and DALL-E 3 (shut dow  |
+| `daqiri-onboarding` | DevOps & CI/CD | Guide DAQIRI setup and configuration generation or repair. Diagnose DAQIRI initialization failures, packet drops, RX-  |
 | `dark-mode` | General & Miscellaneous | Web and App implementation guide for Dark Mode Design. Trigger when user wants dark surfaces, reduced eye strain, and  |
 | `dark-money` | General & Miscellaneous | Route a Dark Money member's purchase through a tracked cashback link so they earn cashback at 200+ online stores. |
 | `darkmoon-pentest` | Security & Pentesting | Start, follow and triage authorized autonomous AI pentest runs on a self-hosted Darkmoon Pro instance through its MCP  |
@@ -1705,12 +1813,14 @@
 | `data-analysis` | General & Miscellaneous | Analyze spreadsheet data, generate insights, and create visualizations. Use when a user asks to analyze data, explore  |
 | `data-consolidate` | Productivity & Workflow | Joins the plant's scheduled exports and connector data into one working dataset — ERP items (NetSuite or Infor M3), s  |
 | `data-dense-design` | General & Miscellaneous | Web and App implementation guide for Data-Dense Design. Trigger when user wants professional tools, maximum informati  |
+| `data-designer` | AI & LLM | Use when the user wants to create a dataset, generate synthetic data, or build a data generation pipeline. The argume  |
 | `data-engineer` | Data & Analytics | Build scalable data pipelines, modern data warehouses, and real-time streaming architectures. Implements Apache Spark  |
 | `data-engineering-data-driven-feature` | Data & Analytics | Build features guided by data insights, A/B testing, and continuous measurement using specialized agents for analysis  |
 | `data-engineering-data-pipeline` | Architecture & Design Patterns | You are a data pipeline architecture expert specializing in scalable, reliable, and cost-effective data pipelines for  |
 | `data-export-engine` | Legal & Compliance | Data export log: source module, purpose, format, requester and approver, delivery dates, personal-data flag and statu  |
 | `data-extractor` | General & Miscellaneous | Extract structured data from any document format using unified document processing. Use when a user asks to extract d  |
 | `data-feeds` | AWS | Extract structured data from 40+ websites including Amazon, LinkedIn, Instagram, TikTok, Facebook, YouTube, and more.  |
+| `data-loading-bottleneck` | AI & LLM | Diagnose input-bound PyTorch training. Use for low or bursty GPU utilization, slow batches, num_workers tuning, prepr  |
 | `data-masking` | Security & Pentesting | Mask, redact, and anonymize sensitive data (PII, PCI, PHI) in databases, logs, and APIs. Use when protecting PII in d  |
 | `data-migration` | Database | Plans and scripts data migrations between SQL databases: schema mapping, type conversion, batched and resumable loadi  |
 | `data-privacy-compliance` | Legal & Compliance | Data privacy and regulatory compliance specialist for GDPR, CCPA, HIPAA, and international data protection laws. Use   |
@@ -1793,6 +1903,12 @@
 | `deepread` | General & Miscellaneous | Use when the user asks to deeply read a book, article, PDF, or document set; extract claims and evidence; build a kno  |
 | `deepseek-harness-setup` | Productivity & Workflow | Install and operate Everything Claude Code (ECC) on the DeepSeek Harness (DSH): native skill roots (~/.dsh/skills, .a  |
 | `deepspot-m` | General & Miscellaneous | Generates transcriptome-wide virtual spatial transcriptomics from H&E histology with DeepSpot-M. Used for predicted l  |
+| `deepstream-dev` | AI & LLM | NVIDIA DeepStream SDK development with Python pyservicemaker API. Use when building video analytics pipelines, GStrea  |
+| `deepstream-generate-pipeline` | AI & LLM | Build DeepStream GStreamer pipelines interactively. Use when the user asks about pipelines for video/image inference,  |
+| `deepstream-import-vision-model` | AI & LLM | Use this skill to bring a supported object-detection vision model from HuggingFace or NVIDIA NGC into an NVIDIA DeepS  |
+| `deepstream-profile-pipeline` | AI & LLM | Profile a DeepStream pipeline with Nsight Systems and derive its configs from the measurement. Use when the user asks  |
+| `deepstream-run-mv3dt` | AI & LLM | Run and operate the DeepStream Multi-View 3D Tracking reference app, also known as MV3DT. Use when the user asks to s  |
+| `deepstream-sop` | AI & LLM | Use this skill when building, deploying, evaluating, debugging, or measuring latency for the DeepStream SOP Inference  |
 | `deeptools` | General & Miscellaneous | NGS analysis toolkit. BAM to bigWig conversion, QC (correlation, PCA, fingerprints), heatmaps/profiles (TSS, peaks),   |
 | `deer-flow` | DevOps & CI/CD | Installs and runs DeerFlow 2.0, ByteDance's open-source "super agent harness" that gives a lead agent sub-agents, lon  |
 | `defend-and-log` | Google Cloud | Audit IaC and backend code read-only for off-by-default cloud audit logs, defense gaps, and log spend across GCP, AWS  |
@@ -1904,6 +2020,7 @@
 | `devrel-content` | Productivity & Workflow | When the user wants to create technical content for developers including blog posts, tutorials, and documentation. |
 | `dexter-finance` | General & Miscellaneous | Build autonomous financial research agents that analyze stocks, SEC filings, earnings calls, and market data to produ  |
 | `dextrading-copy-trading` | Blockchain & Web3 | Vet on-chain traders before copying them: a wallet report card with red flags, side-by-side comparison, and copy grou  |
+| `dgx-spark-skills` | DevOps & CI/CD | Use for NVIDIA DGX Spark and related GB10 system identification, capacity, troubleshooting, known issues, updates, re  |
 | `dhdna-profiler` | General & Miscellaneous | Applies the DHDNA framework as an exploratory rubric for reasoning and writing patterns in supplied text. Used for ex  |
 | `diagnose-android-overheating` | DevOps & CI/CD | Use when diagnosing Android overheating, idle heat, thermal throttling, charging or radio heat, or abnormal battery d  |
 | `diagnosing-bugs` | Testing & QA | Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports   |
@@ -1915,6 +2032,9 @@
 | `dialectic-citation-guard` | AI & LLM | Verify code citations within ±4 lines and route multi-agent debates across 4 risk tiers to stop hallucinated line num  |
 | `dialogue-systems` | Game Development | Builds engine-neutral branching dialogue with Ink, Yarn Spinner or a small JSON graph runner: lines, choices, conditi  |
 | `diary` | Productivity & Workflow | Unified Diary System: A context-preserving automated logger for multi-project development. |
+| `dicom-metadata-extract` | AI & LLM | Extracts selected header metadata from one DICOM file without reading pixel data and reports which standard PHI tags   |
+| `dicom-series-preflight` | AI & LLM | Runs a header-only preflight of one DICOM series folder before conversion or inference - scripts/preflight_series.py   |
+| `dicom-series-to-volume` | AI & LLM | Used for DICOM to NIfTI conversion with a JSON geometry and header report, synthetic CT fixture generation, or affine  |
 | `didyouread` | AI & LLM | Use when the user types 'didyouread' or asks to set up or refresh a START HERE file so the AI reads and follows all p  |
 | `diff-marketing` | SEO & Marketing | Turn verified shipped Git changes into customer-facing launch drafts for blogs, newsletters, social posts and documen  |
 | `diffdock` | General & Miscellaneous | Predicts protein-small-molecule binding poses with DiffDock and DiffDock-L from PDB or sequence plus SMILES/SDF/MOL2.  |
@@ -1923,6 +2043,10 @@
 | `difftorule` | Database | Infer deterministic business rules and restricted SQL from before/after CSV/XLSX diffs, resolve ambiguity with Q(x),   |
 | `dify` | DevOps & CI/CD | Dify is an open-source platform for building LLM apps such as chatbots, agents, workflows and RAG knowledge bases, an  |
 | `digital-forensics` | Security & Pentesting | Authorized digital forensics: memory dumps, disk timelines, PCAP investigation, artifact triage, and incident-respons  |
+| `digital-health-clinical-asr-build` | AI & LLM | Stage 2 of the Clinical ASR Flywheel. Use when curating clinical terms, tagging IPA, and synthesizing a NeMo manifest  |
+| `digital-health-clinical-asr-eval` | AI & LLM | Stage 3 of Clinical ASR Flywheel. Score a NeMo manifest, produce the five-section KER leaderboard (by-ipa_source diag  |
+| `digital-health-clinical-asr-finetune` | AI & LLM | Stage 4 of the Clinical ASR Flywheel. Use when priority KER is above 0.3 to run stock NeMo SFT on Parakeet TDT v2 and  |
+| `digital-health-clinical-asr-setup` | AI & LLM | Stage 1 of Clinical ASR Flywheel. Use when bootstrapping a cycle: NVCF+MW disclosure, NVIDIA_API_KEY check, deps inst  |
 | `digital-twin` | General & Miscellaneous | Use when testing or verifying external APIs, webhooks, OAuth, billing, email, multi-service workers without live keys  |
 | `directory-listing-liveness-audit` | SEO & Marketing | Use when you must confirm a product is really listed on a directory or marketplace, and separate a delisting from an   |
 | `directory-submissions` | SEO & Marketing | Plan a product directory launch with a reusable manifest, current eligibility checks and reviewed single-directory su  |
@@ -1968,6 +2092,59 @@
 | `doc-coauthoring` | Productivity & Workflow | This skill provides a structured workflow for guiding users through collaborative document creation. Act as an active  |
 | `doc-parser` | General & Miscellaneous | Parse complex documents with IBM's open-source Docling library, which turns PDFs and Office files into structured Mar  |
 | `doc2math` | General & Miscellaneous | Convert narrative technical documents into grounded Mathematical Problem Specifications with variables, constraints,   |
+| `doca-aes-gcm` | DevOps & CI/CD | Use this skill when the user is doing hands-on DOCA AES-GCM work on a BlueField DPU or ConnectX NIC — configuring `do  |
+| `doca-argp` | DevOps & CI/CD | Use this skill for hands-on DOCA Arg Parser CLI work on a shipped sample or new DOCA-using app — adding / removing /   |
+| `doca-argus` | Security & Pentesting | Use this skill when the user is deploying or operating the DOCA Argus Service — the packaged BlueField-side runtime-s  |
+| `doca-bare-metal-deployment` | DevOps & CI/CD | Running a DOCA-linked binary directly on the hardware, with no container or kubelet: on host x86 with a BlueField NIC  |
+| `doca-bench` | DevOps & CI/CD | Run `doca_bench` (DOCA 2.7.0 or newer) to measure throughput, bulk latency, precision latency, or maximum bandwidth f  |
+| `doca-bf3-deployment` | DevOps & CI/CD | Use this skill for BlueField-3 (BF3) day-1 platform bring-up via the classic RShim/BFB path: pushing a BlueField bund  |
+| `doca-bf4-deployment` | DevOps & CI/CD | WARNING: guides IRREVERSIBLE BlueField-4 hardware operations (PLDM firmware burns, ISO reflashes, power cycles, BMC f  |
+| `doca-caps` | DevOps & CI/CD | Use this skill when the user wants to invoke the read-only doca_caps CLI to ask what DOCA sees on this host — listing  |
+| `doca-comch` | DevOps & CI/CD | Use this skill when the user is doing hands-on DOCA Comch work on a host + BlueField pair — bringing up host ↔ DPU PC  |
+| `doca-comm-channel-admin` | DevOps & CI/CD | Use this skill to enumerate host↔DPU DOCA comch (formerly Comm Channel) servers and connections via the shipped doca_  |
+| `doca-common` | DevOps & CI/CD | Use this skill whenever the user is doing hands-on DOCA programming on a BlueField DPU or ConnectX NIC and needs the   |
+| `doca-compress` | DevOps & CI/CD | Hardware compression offload with DOCA Compress on a BlueField DPU, ConnectX NIC, or host: DEFLATE compress and decom  |
+| `doca-container-deployment` | DevOps & CI/CD | Running an in-bundle DOCA service as a container on a BlueField (Argus, DMS, Firefly, or UROM service): kubelet stand  |
+| `doca-debug` | DevOps & CI/CD | Use this skill when the user is debugging any DOCA symptom — a build that won't compile, a link step that can't resol  |
+| `doca-devemu` | DevOps & CI/CD | Use this skill when the user is doing hands-on DOCA Device Emulation on a BlueField DPU — exposing a custom emulated   |
+| `doca-dma` | DevOps & CI/CD | Use this skill when the user is doing hands-on DOCA DMA programming — bringing up a doca_dma context, configuring the  |
+| `doca-dms` | DevOps & CI/CD | Operate NVIDIA DOCA Management Service on a BlueField, Arm/x86 host, or Kubernetes pod: from DOCA 3.5 the local `dms-  |
+| `doca-dpa` | DevOps & CI/CD | Use this skill when the user is doing hands-on DOCA DPA host-side work on a BlueField — creating the `doca_dpa` Core   |
+| `doca-dpdk-bridge` | DevOps & CI/CD | Use this skill when the user has an existing DPDK application and is adding DOCA capabilities in-place — most commonl  |
+| `doca-dts` | DevOps & CI/CD | Deploy and configure the NVIDIA DOCA Telemetry Service (DTS) as it is actually run: (A) BlueField (built-in static po  |
+| `doca-erasure-coding` | DevOps & CI/CD | Hardware-offloaded erasure coding with DOCA Erasure Coding (Reed-Solomon, doca_ec) on a BlueField DPU, ConnectX NIC,   |
+| `doca-eth` | DevOps & CI/CD | Use this skill for hands-on DOCA Ethernet packet-queue work on a BlueField DPU or ConnectX NIC — bringing up a `doca_  |
+| `doca-firefly` | DevOps & CI/CD | Use this skill when the user is operating the DOCA Firefly Service container on BlueField — picking the four PTP conf  |
+| `doca-flow` | DevOps & CI/CD | DOCA Flow packet steering on NVIDIA NICs/DPUs, linked into a C application: match/action pipes, ports, representors,   |
+| `doca-flow-tune` | DevOps & CI/CD | Use this skill when the user is tuning a live or captured `doca-flow` pipeline with `doca_flow_tune` — snapshotting p  |
+| `doca-gpunetio` | DevOps & CI/CD | Use this skill when the user is doing hands-on DOCA GPUNetIO programming — wiring a CUDA kernel on an NVIDIA GPU to a  |
+| `doca-hardware-safety` | DevOps & CI/CD | Use this skill whenever the agent is about to recommend or apply a change that touches DPU / NIC hardware state on a   |
+| `doca-mgmt` | DevOps & CI/CD | Use this skill when the user is doing hands-on DOCA Management programming against BlueField / ConnectX devices — sta  |
+| `doca-ngauge` | DevOps & CI/CD | Use this skill when the operator is driving the DOCA ngauge tool to analyze, visualize, and debug network performance  |
+| `doca-pcc` | DevOps & CI/CD | Use this skill when the user is doing hands-on host-side DOCA PCC work to load a CUSTOM Programmable Congestion Contr  |
+| `doca-pcc-counters` | DevOps & CI/CD | Use this skill when the user is invoking the DOCA PCC Counters tool — the `pcc_counters.sh` bash script under the DOC  |
+| `doca-perftest` | DevOps & CI/CD | Use this skill when the user is running DOCA Perftest (doca_perftest), the RDMA benchmark that measures bandwidth, me  |
+| `doca-pipeline-language-developer-tools` | DevOps & CI/CD | Use this skill when the operator is driving the DOCA Pipeline Language (DPL) Developer Tools to inspect or debug DPL   |
+| `doca-programming-guide` | DevOps & CI/CD | Use this skill when the user is writing their first DOCA app or asking a library-agnostic programming question — pick  |
+| `doca-public-knowledge-map` | DevOps & CI/CD | Use this skill to locate authoritative NVIDIA DOCA information without the source tree: the docs.nvidia.com page for   |
+| `doca-rdma` | DevOps & CI/CD | RDMA data movement on NVIDIA BlueField/ConnectX NICs (RoCE/InfiniBand) with DOCA RDMA, instead of hand-written libibv  |
+| `doca-rmax` | DevOps & CI/CD | DOCA Rivermax (doca_rmax) receive streams for timing-precise media over IP (SMPTE ST 2110 video / audio, market data,  |
+| `doca-setup` | DevOps & CI/CD | Use this skill when the user is dealing with the DOCA environment around their workload — verifying an install is hea  |
+| `doca-sha` | DevOps & CI/CD | Use this skill when the user needs SHA-1, SHA-256, or SHA-512 digest acceleration on BlueField-2 silicon via doca_sha  |
+| `doca-sha-offload-engine` | DevOps & CI/CD | Use this skill when wiring the DOCA SHA Offload Engine (an OpenSSL ENGINE) into an existing OpenSSL pipeline to offlo  |
+| `doca-socket-relay` | DevOps & CI/CD | Use this skill when the operator is driving the DOCA Socket Relay to bridge a socket-oriented host application onto a  |
+| `doca-spcx-cc` | DevOps & CI/CD | Use this skill when the user is invoking `doca_spcx_cc` (the host-side CLI under /opt/mellanox/doca/tools/) to load,   |
+| `doca-sta` | DevOps & CI/CD | Use this skill when the user builds an NVMe-over-Fabrics storage target on BlueField with DOCA STA — instantiating do  |
+| `doca-structured-tools-contract` | DevOps & CI/CD | Not for writing library code (name that library skill). Use this skill whenever another DOCA skill says "prefer the s  |
+| `doca-telemetry` | DevOps & CI/CD | Use this skill to read DOCA hardware-counter events from a `doca_dev` through the per-domain Telemetry reader librari  |
+| `doca-telemetry-exporter` | DevOps & CI/CD | Use this skill when the user is doing hands-on DOCA Telemetry Exporter programming on a host where DOCA is installed   |
+| `doca-telemetry-traceback-application` | DevOps & CI/CD | Use this skill when the operator is building (from the shipped applications tree) and driving the DOCA Telemetry Trac  |
+| `doca-telemetry-utils` | DevOps & CI/CD | doca_telemetry_utils command line on a host with DOCA: discover the diagnostic-counter schema, translate counter name  |
+| `doca-upgrade` | DevOps & CI/CD | Changing DOCA versions safely: upgrading or downgrading the host DOCA packages, refreshing the BlueField BFB, bumping  |
+| `doca-urom` | DevOps & CI/CD | Host-side DOCA UROM library (doca_urom_*): offload an HPC / UCX / MPI application's remote memory operations (puts, g  |
+| `doca-urom-svc` | DevOps & CI/CD | Operate the DOCA UROM Service container on BlueField Arm for remote memory operations (puts, gets, atomics, collectiv  |
+| `doca-verbs` | DevOps & CI/CD | Raw verbs inside DOCA Core (doca-verbs): direct control of QP, CQ, PD, SRQ and address-handle objects through doca_ve  |
+| `doca-version` | DevOps & CI/CD | DOCA version handling: detect the installed release and validate the four-way match across pkg-config doca-common, ap  |
 | `docker-compose` | DevOps & CI/CD | Define and run multi-container Docker applications using Docker Compose. |
 | `docker-development` | DevOps & CI/CD | Use for any Dockerfile or docker-compose file to write, optimize or review, before editing it. Checks layers, caching  |
 | `docker-expert` | DevOps & CI/CD | You are an advanced Docker containerization expert with comprehensive, practical knowledge of container optimization,  |
@@ -2058,6 +2235,14 @@
 | `dwarf-expert` | Testing & QA | Provides expertise for analyzing DWARF debug files and understanding the DWARF debug format/standard (v3-v5). Trigger  |
 | `dx-optimizer` | Productivity & Workflow | Developer Experience specialist. Improves tooling, setup, and workflows. Use PROACTIVELY when setting up new projects  |
 | `dynamic-workflow-mode` | AI & LLM | Design task-local harnesses, eval gates, and reusable skill extraction for Claude dynamic workflow mode and other ada  |
+| `dynamo-agent-harness` | AI & LLM | Drives persistent Claude Code, Codex, or OpenCode coding-agent CLI sessions through a Dynamo OpenAI/Anthropic-compati  |
+| `dynamo-deploy-recipe` | AI & LLM | Deploy one DynamoGraphDeployment (DGD) manifest on Kubernetes and prove it with a gated OpenAI-compatible smoke test.  |
+| `dynamo-find-serving-recipe` | AI & LLM | Find serving recipes for a model, hardware, GPU budget, and workload through provenance-gated catalog scans that writ  |
+| `dynamo-frontend-benchmark` | AI & LLM | Benchmark and profile the local Dynamo frontend (dynamo.frontend HTTP + tokenizer + KV router) against mock workers (  |
+| `dynamo-interconnect-check` | AI & LLM | Validate that a Dynamo disaggregated deployment's NIXL/UCX/NCCL interconnect is ready for RDMA/NVLink serving by insp  |
+| `dynamo-profile-with-nsight-operator` | Languages: Python | Use to profile, trace, or run Nsight Systems (nsys) on a Dynamo frontend, router, or worker on Kubernetes. Inspect po  |
+| `dynamo-router-starter` | AI & LLM | Provides operator guidance for configuring or patching Dynamo frontend router modes (round-robin, KV-aware, least-loa  |
+| `dynamo-troubleshoot` | AI & LLM | Diagnose failed or unhealthy Dynamo deployments using read-only evidence collection. Use when pods, model-cache jobs,  |
 | `e2b` | Languages: Python | E2B is a cloud platform that gives AI agents secure, isolated sandboxes — ephemeral Linux VMs with a filesystem, pack  |
 | `e2e` | Mobile | Write, run and debug e2e tests for web and iOS/Android apps that mix plain-language agent steps with exact assertions  |
 | `e2e-testing` | DevOps & CI/CD | End-to-end testing workflow with Playwright for browser automation, visual regression, cross-browser testing, and CI/  |
@@ -2065,6 +2250,13 @@
 | `ea` | General & Miscellaneous | Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context. |
 | `earendil-pi` | Automation & Integrations | Pi is a minimal, open-source terminal coding agent from Earendil Works that works with many model providers and is cu  |
 | `earllm-build` | Languages: Java/Kotlin | Build, maintain, and extend the EarLLM One Android project — a Kotlin/Compose app that connects Bluetooth earbuds to   |
+| `earth2studio-create-datasource` | Media & Creative | Create and validate Earth2Studio data source wrappers (DataSource, ForecastSource, DataFrameSource, ForecastFrameSour  |
+| `earth2studio-create-diagnostic` | Media & Creative | Create Earth2Studio diagnostic model wrappers for single-step data transformations, including simple derived diagnost  |
+| `earth2studio-create-prognostic` | Media & Creative | Create Earth2Studio prognostic (time-stepping forecast) model wrappers. Do NOT use for diagnostic models, data source  |
+| `earth2studio-data-fetch` | Media & Creative | Fetch weather/climate data via Earth2Studio data sources for specific variables and times. Do NOT use for inference p  |
+| `earth2studio-deterministic-forecast` | Media & Creative | Build deterministic forecast scripts with Earth2Studio (model, data source, IO, inference). Do NOT use for ensemble,   |
+| `earth2studio-discover` | Media & Creative | Find Earth2Studio models, data sources, and examples for a weather/climate use case. Do NOT use for writing inference  |
+| `earth2studio-install` | Media & Creative | Guide installing Earth2Studio via uv or pip, selecting model extras, and configuring the environment. Do NOT use for   |
 | `eas-app-stores` | Productivity & Workflow | Curated upstream guidance for Eas App Stores; use when the workflow matches the user goal. |
 | `eas-hosting` | Productivity & Workflow | Curated upstream guidance for Eas Hosting; use when the workflow matches the user goal. |
 | `eas-observe` | Productivity & Workflow | Curated upstream guidance for Eas Observe; use when the workflow matches the user goal. |
@@ -2082,6 +2274,11 @@
 | `echarts` | Frontend & UI | Creates interactive data visualizations with Apache ECharts, the open-source JavaScript charting library. Use when a   |
 | `ecl-harness-engineer` | AI & LLM | Create or audit ECL Agent Harness infrastructure: AGENTS.md, change tracking, repository guidance, lint checks, CI ga  |
 | `ecommerce-listing-image-set` | Media & Creative | Install and use the official Ecommerce Product Images package, pinned by digest, for paid hosted work on the Beatra s  |
+| `edge-llm-benchmark-accuracy` | AI & LLM | Measure dataset accuracy (MMLU and other NeMo Evaluator benchmarks) of a TensorRT Edge-LLM deployment through its Ope  |
+| `edge-llm-benchmark-performance` | AI & LLM | Benchmark TensorRT Edge-LLM serving performance (TTFT, inter-token latency, request latency, output throughput, concu  |
+| `edge-llm-convert-model` | AI & LLM | Convert and run one supported Hugging Face checkpoint with TensorRT Edge-LLM. Use for quantization, checkpoint-to-ONN  |
+| `edge-llm-install` | AI & LLM | Select, install, verify, update, or remove TensorRT Edge-LLM, and install this repository's agent skills into Claude   |
+| `edge-llm-serve` | AI & LLM | Launch and verify TensorRT Edge-LLM's experimental OpenAI-compatible server for one Hugging Face checkpoint or local   |
 | `edgrapi` | Automation & Integrations | Query US government and SEC data through the Edgrapi MCP server or REST API: SAM.gov contracts, USAspending, Grants.g  |
 | `editorial-academic-slides` | Media & Creative | Design editorial-style academic decks: gradient-scrim photo covers, serif/sans hierarchy, and 10 reusable layouts for  |
 | `editorial-design` | General & Miscellaneous | Web and App implementation guide for Editorial Design. Trigger when user wants a magazine-inspired layout, large head  |
@@ -2147,6 +2344,7 @@
 | `employee-suggestion-hub` | Business & Startup | Suggestion register: submitter or anonymous flag, category, votes, reviewer, decision and response status. Use for em  |
 | `employment-contract-templates` | Legal & Compliance | Templates and patterns for creating legally sound employment documentation including contracts, offer letters, and HR  |
 | `ena-database` | Database | Access European Nucleotide Archive via API/FTP. Retrieve DNA/RNA sequences, raw reads (FASTQ), genome assemblies by a  |
+| `enable-monai-mlflow-tracking` | AI & LLM | Used for adding live MLflow tracking to existing MONAI bundle training, fine-tuning, evaluation or inference, and for  |
 | `encore` | Backend & API | Build cloud backend applications with Encore — type-safe backend framework with built-in infrastructure. Use when som  |
 | `energy-procurement` | Business & Startup | Codified expertise for electricity and gas procurement, tariff optimisation, demand charge management, renewable PPA   |
 | `engine-selection` | Architecture & Design Patterns | Selects game engines and frameworks by platform, genre, and architecture (full canvas shell vs hybrid DOM shell + gue  |
@@ -2189,6 +2387,9 @@
 | `ethalys-payment-guard` | Backend & API | Enforce spend limits, idempotency keys, and prompt-injection checks before financial transfers, paid API calls, or wa  |
 | `ethers-js` | Frontend & UI | ethers.js is a JavaScript/TypeScript library for reading Ethereum and EVM chains, signing and sending transactions, a  |
 | `ethical-hacking-methodology` | Security & Pentesting | Master the complete penetration testing lifecycle from reconnaissance through reporting. This skill covers the five s  |
+| `ethos-explore` | AI & LLM | Captures what an AI agent is supposed to do — its purpose, boundaries, and success criteria — as a durable snapshot f  |
+| `ethos-orchestrate` | AI & LLM | Entry point for an AI agent's ETHOS.md: a durable snapshot of what the agent is for, what it must not do, and what su  |
+| `ethos-write` | AI & LLM | Writes an AI agent's ethos.md — a durable snapshot of its purpose, intended behavior, boundaries, and success criteri  |
 | `etsy-review-research` | SEO & Marketing | Collect customer review text for Etsy listings or shops, with star rating, date and seller replies. Use for product f  |
 | `etsy-search-listings` | Automation & Integrations | Fetch live Etsy search listing rows for a keyword, market phrase, or category via Apify Actor publicrecords/etsy-sear  |
 | `etsy-shop-sales-history` | Automation & Integrations | Read Etsy shop sales counters, deltas, and breakout flags from Apify Actor publicrecords/etsy-shop-velocity (MCP pane  |
@@ -2316,6 +2517,17 @@
 | `fastapi-router-py` | Languages: Python | Create FastAPI routers following established patterns with proper authentication, response models, and HTTP status co  |
 | `fastapi-templates` | Backend & API | Create production-ready FastAPI projects with async patterns, dependency injection, and comprehensive error handling.  |
 | `faster-whisper-karaoke-silence-cutter` | Media & Creative | Trim dead air (>0.35s pauses) with breath padding and generate 9:16 safe-zone word-highlighted ASS karaoke captions l  |
+| `fastgen-add-method` | AI & LLM | Implement and validate a new NVIDIA FastGen training method or objective (distillation, consistency, adversarial or f  |
+| `fastgen-add-modality` | AI & LLM | Extend NVIDIA FastGen to a new generated or conditioning modality beyond the existing image, video, audio, camera and  |
+| `fastgen-add-network` | AI & LLM | Integrate a new diffusion or flow model, or a task variant such as I2V, editing or causal generation, into NVIDIA Fas  |
+| `fastgen-configure` | AI & LLM | Create or adapt an NVIDIA FastGen experiment config for a network, task, dataset and training objective, and pick a d  |
+| `fastgen-dataset` | AI & LLM | Prepare, register or repair datasets for NVIDIA FastGen loaders: class-conditional ZIPs, WebDataset shards of images,  |
+| `fastgen-develop` | AI & LLM | Implement, refactor or review NVIDIA FastGen library code using its shared design, formatting, documentation and test  |
+| `fastgen-inference` | AI & LLM | Generate and inspect NVIDIA FastGen teacher or distilled-student outputs with the inference scripts or ComfyUI nodes:  |
+| `fastgen-runtime` | AI & LLM | Resolve the execution context for an NVIDIA FastGen command: checkout and interpreter, config path and override synta  |
+| `fastgen-setup` | AI & LLM | Set up or repair an NVIDIA FastGen environment for a chosen task: Docker or Conda installation, credentials and model  |
+| `fastgen-train` | AI & LLM | Run, resume or troubleshoot NVIDIA FastGen training: SFT or distillation with train.py, bounded smoke tests, distribu  |
+| `fastgen-validate` | AI & LLM | Validate NVIDIA FastGen integrations and training quality: numerical parity against reference implementations, seeded  |
 | `fastify` | Database | Fastify is a fast Node.js web framework for building JSON APIs, with JSON Schema validation and serialization, an enc  |
 | `fastlane` | DevOps & CI/CD | Automate mobile app builds, signing, and deployment with Fastlane — CI/CD for iOS and Android. Use when someone asks   |
 | `fastmcp` | Automation & Integrations | FastMCP is a Python framework for building Model Context Protocol (MCP) servers and clients: a decorated Python funct  |
@@ -2441,6 +2653,8 @@
 | `formik` | Frontend & UI | Build forms in React with Formik. Use when creating complex forms with validation, multi-step forms, dynamic form fie  |
 | `formik-patterns` | Frontend & UI | Formik form handling with validation patterns. Use when building forms, implementing validation, or handling form sub  |
 | `foundation-models-on-device` | Mobile | Apple FoundationModels framework for on-device LLM — text generation, guided generation with @Generable, tool calling  |
+| `foundationpose-pipeline` | AI & LLM | Adapt BOP datasets, run the FoundationPose perception pipeline with TAO depth, and evaluate or re-score pose results.  |
+| `foundationpose-setup` | AI & LLM | Install or repair the FoundationPose perception pipeline and build its FoundationStereo TensorRT engines. Use for SAM  |
 | `founder-coach` | General & Miscellaneous | Use when a founder is the bottleneck, can't delegate, is burning out or is moving from IC to CEO. Covers delegation,   |
 | `founder-mode` | General & Miscellaneous | Use for /c-level-agents:founder-mode, or any founder strategy question that hasn't been routed yet. Sends it to the r  |
 | `foundry` | DevOps & CI/CD | Foundry is a command-line toolkit for Ethereum smart-contract development: forge compiles, tests, fuzzes and deploys   |
@@ -2503,6 +2717,7 @@
 | `function-calling` | Backend & API | Function calling (tool use) lets an LLM request calls to your own functions while your code runs them and returns the  |
 | `fxmacrodata` | Business & Startup | Query FXMacroData for official-source macro indicators, release calendars, central-bank policy rates, FX rates and CF  |
 | `fzf` | Automation & Integrations | fzf is a command-line fuzzy finder that filters any list of lines, such as files, git branches, processes or command   |
+| `g-assist-mcp-skill` | Game Development | Use this skill to check or change this machine's NVIDIA display and GPU settings, such as resolution, refresh rate, V  |
 | `gallery-dl` | General & Miscellaneous | Download images and media galleries from websites with gallery-dl. Use when a user asks to download images from Insta  |
 | `game-ai` | Game Development | Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering a  |
 | `game-art` | Productivity & Workflow | Game art principles. Visual style selection, asset pipeline, animation workflow. |
@@ -2893,6 +3108,15 @@
 | `hls-webvtt-timestamp-mapping-testing` | Languages: TypeScript/JavaScript | Map saved WebVTT cue starts and ends to expected 90 kHz MPEG-TS ticks with the RFC 8216 default and 33-bit wrap. |
 | `hmdb-database` | Database | Access Human Metabolome Database (220K+ metabolites). Search by name/ID/structure, retrieve chemical properties, biom  |
 | `holographic-ui` | General & Miscellaneous | Web and App implementation guide for Holographic UI. Trigger when user wants light-based appearance, projected interf  |
+| `holoscan-app-debug-build-run` | AI & LLM | Use when a concrete holoscan command fails, hangs, regresses, or returns wrong output in holoscan-applications or a s  |
+| `holoscan-app-lifecycle` | AI & LLM | Use for Holoscan apps in holoscan-applications or standalone: create, port, build, run, test, lint, benchmark. Failur  |
+| `holoscan-install-conda` | DevOps & CI/CD | Handle Holoscan SDK 5.x Conda installation requests: explain 5.0 package unavailability, check later releases, and se  |
+| `holoscan-install-container` | DevOps & CI/CD | Install and verify the Holoscan SDK 5.x CUDA 13 development container after checking release availability and host co  |
+| `holoscan-install-debian` | DevOps & CI/CD | Install Holoscan SDK 5.x native C++ Debian packages on Ubuntu 24.04, choosing the full SDK or matching modular packages. |
+| `holoscan-install-source` | AI & LLM | Build Holoscan SDK 5.x or compatible Camera and Multimedia companion modules from explicit source refs using each rep  |
+| `holoscan-install-wheel` | DevOps & CI/CD | Install Holoscan SDK 5.x or compatible Holoscan Camera CUDA 13 Python wheels in an isolated environment, selecting pu  |
+| `holoscan-module-lifecycle` | Languages: Python | Develop external Holoscan Modules with the Holoscan CLI and use them in apps: operators, demos, tests, bindings, DEB/  |
+| `holoscan-setup` | DevOps & CI/CD | Assess a host and choose a Holoscan SDK 5.x installation method using release availability, CUDA 13 compatibility, an  |
 | `home-assistant` | DevOps & CI/CD | Home Assistant is an open-source home automation server that controls lights, sensors, thermostats and other smart de  |
 | `homelab-network-readiness` | Productivity & Workflow | Readiness checklist for homelab VLAN segmentation, local DNS filtering (Pi-hole, AdGuard Home), and WireGuard-style r  |
 | `homelab-network-setup` | Productivity & Workflow | Practical home and homelab network planning for gateways, switches, access points, IP ranges, DHCP reservations, DNS,  |
@@ -2915,6 +3139,13 @@
 | `hping3` | Testing & QA | Craft custom TCP/UDP/ICMP packets with hping3. Use when a user asks to test firewall rules, probe services with non-d  |
 | `hr-pro` | Business & Startup | Professional, ethical HR partner for hiring, onboarding/offboarding, PTO and leave, performance, compliant policies,   |
 | `hreflang-tag-generator` | SEO & Marketing | Hreflang Tag Generator. Use when working with equivalent page URLs mapped to language and optional region. |
+| `hsb-app` | AI & LLM | Discover and run Holoscan Sensor Bridge example applications on a connected devkit. Filters available apps by the use  |
+| `hsb-flash` | AI & LLM | Flash the FPGA on an HSB board connected to an NVIDIA devkit. Supports HSB Lattice boards (FPGA versions 2407, 2412,   |
+| `hsb-ip-create-top` | Languages: Python | Create or explain fixed-format HSB FPGA_top.sv wrappers from validated HOLOLINK_def.svh files. Do not use for def gen  |
+| `hsb-ip-def` | AI & LLM | Generate, validate, compare, or explain HSB HOLOLINK_def.svh macros. Do not use for FPGA_top.sv wrappers or packetize  |
+| `hsb-ip-packetizer` | AI & LLM | Choose or explain HSB Sensor RX packetizer fields for HOLOLINK_def.svh. Do not use for full defs, validation, or runt  |
+| `hsb-setup` | AI & LLM | Clone the latest NVIDIA Holoscan Sensor Bridge repo, ask which supported devkit is being used, configure the host per  |
+| `hsb-test` | AI & LLM | Execute QA test plans on Holoscan Sensor Bridge hardware. Reads a user-provided test document, filters tests by the u  |
 | `html-dialog-confirmation-result` | Frontend & UI | Fix reusable HTML dialogs that apply stale confirmation after a value-less close. Verify the current result, pending   |
 | `html-form-submit-intent` | Frontend & UI | Preserve which HTML submit button was used when clicks, Enter, or a scripted submit choose different actions on the s  |
 | `html-injection-testing` | Security & Pentesting | Identify and exploit HTML injection vulnerabilities that allow attackers to inject malicious HTML content into web ap  |
@@ -3038,6 +3269,21 @@
 | `i18n-localization` | Frontend & UI | Internationalization and localization patterns. Detecting hardcoded strings, managing translations, locale files, RTL  |
 | `i18n-sync` | General & Miscellaneous | Translate and synchronize application JSON locale files using source-key usage, project terminology, and focused vali  |
 | `i18next` | Frontend & UI | Internationalize JavaScript apps with i18next, the translation framework behind react-i18next. Use when adding transl  |
+| `i4h-lerobot-viz` | AI & LLM | Serve and visually inspect a converted LeRobot dataset in the browser. Use for videos and state/action timelines; do   |
+| `i4h-workflow` | AI & LLM | Orient users to the i4h IsaacLab-Arena workflows and route them to the correct stage skill. Use for architecture, sup  |
+| `i4h-workflow-create` | AI & LLM | Create a blank i4h workflow, a ground-and-light scene that runs as an IsaacLab-Arena environment, listed under its sp  |
+| `i4h-workflow-dataset-annotate` | AI & LLM | Grade or filter Isaac Lab HDF5 episodes of i4h workflows with an OpenAI-compatible vision model. Use for visual succe  |
+| `i4h-workflow-dataset-convert` | AI & LLM | Convert Isaac Lab HDF5 recordings of i4h workflows to LeRobot datasets for training or browser inspection. Use for co  |
+| `i4h-workflow-dataset-mimic` | AI & LLM | Expand HDF5 demonstrations with action jitter, optionally per node segment of older recordings. Use for synthetic var  |
+| `i4h-workflow-dataset-replay` | AI & LLM | Replay recorded HDF5 episodes in the workflow's Arena environment with replay_demos.py. Use for visual trajectory and  |
+| `i4h-workflow-dataset-teleop` | AI & LLM | Record teleoperated demonstrations in a workflow's Arena environment with record_demos.py. Use for keyboard, leader-a  |
+| `i4h-workflow-e2e` | AI & LLM | Run the maintained workflow data-to-policy pipeline from recording through checkpoint validation. Use for full end-to  |
+| `i4h-workflow-finetune` | AI & LLM | Fine-tune a manifest-backed GR00T or openpi policy task on compatible LeRobot data. Use for training; do not use for   |
+| `i4h-workflow-profile` | AI & LLM | Profile a workflow with Nsight Systems and apply a measured step-time optimization. Use for slow steps or nsys report  |
+| `i4h-workflow-scene-edit` | AI & LLM | Edit an existing i4h workflow scene or its policy and task contracts. Use for assets, layout, cameras, randomization,  |
+| `i4h-workflow-setup` | DevOps & CI/CD | Clone i4h-workflows if missing and set up its component environments and third-party checkouts. Use for installation,  |
+| `i4h-workflow-train-rl` | AI & LLM | Train, evaluate, and export workflow policies with online RSL-RL or RLinf. Use for online RL and its checkpoint hando  |
+| `i4h-workflow-validate` | AI & LLM | Roll out a controller or policy checkpoint in a workflow's Arena environment and verify success. Use for evaluation,   |
 | `ibc-building-codes` | General & Miscellaneous | Reference for the US International Building Code (IBC 2024): occupancy groups, construction types, height and story l  |
 | `ibis` | DevOps & CI/CD | Ibis is a Python dataframe library whose pandas-like expressions compile to SQL and run on the engine that holds the   |
 | `icalendar-recurrence-audit` | Productivity & Workflow | Audit RFC 5545 .ics recurrence expansion read-only across RRULE, RDATE, EXDATE, RECURRENCE-ID overrides, cancellation  |
@@ -3188,6 +3434,11 @@
 | `ipfs` | General & Miscellaneous | Store and retrieve files on IPFS (InterPlanetary File System). Use when a user asks to store files in a decentralized  |
 | `iptables` | DevOps & CI/CD | iptables and nftables are the Linux kernel packet-filtering tools used to build host firewalls, open or block ports a  |
 | `iron-session` | Database | Stores login sessions in encrypted, signed cookies with iron-session, so a Next.js or Node.js app needs no session da  |
+| `isaac-cable-insertion-policy-deployment` | AI & LLM | Export a trained Isaac Lab DisplayPort task-space checkpoint with LEAPP, run it through Isaac ROS Deploy and Isaac Si  |
+| `isaac-cable-insertion-policy-training` | AI & LLM | Set up the standalone IsaacLabTraining package from NVIDIA-ISAAC-ROS/isaac_ros_manipulation, then launch, monitor, re  |
+| `isaac-humanoid-cloud-control` | AI & LLM | Run streamed Unitree G1 cloud-navigation demos in Isaac Sim with guarded gantry release. Use for demo, destination, M  |
+| `isaac-mission-control-showcase` | AI & LLM | Run and validate an end-to-end Mission Control showcase with a locally installed Isaac Sim launched in its GUI window  |
+| `ising-calibration-setup` | General & Miscellaneous | Use when connecting to the NVIDIA Ising Calibration model via the hosted API or a self-hosted NIM. Covers auth, keys   |
 | `iskillz` | Backend & API | Turn API docs (markdown, e.g. a mkdocs site, from a git repo or a local folder) into an installable tree of agent ski  |
 | `isms-audit-expert` | General & Miscellaneous | Use for ISO 27001 audit work: internal or surveillance audits, Annex A control evidence, Statement of Applicability,   |
 | `iso-standards-readiness` | Legal & Compliance | Prepares and structurally reviews readiness evidence for ISO management-system and laboratory-competence standards -   |
@@ -3232,6 +3483,44 @@
 | `jest` | Frontend & UI | Jest is a JavaScript and TypeScript testing framework from the OpenJS Foundation that bundles a test runner, assertio  |
 | `jest-skill` | Automation & Integrations | Generates Jest unit and integration tests in JavaScript or TypeScript. Covers mocking, snapshots, async testing, and   |
 | `jet-browser` | Automation & Integrations | Verify or integrate Jet Browser when a project needs isolated WPE WebKit sessions, native input, screenshots, ordered  |
+| `jetson-build-source` | AI & LLM | Use when you need to rebuild the BSP overlay — DT, OOT modules, or kernel — from changes under bsp_sources/. Triggers  |
+| `jetson-customize-camera` | AI & LLM | Enable MIPI/GMSL camera sensors on a Jetson Thor or Orin custom carrier by rendering a kernel-DT overlay from the in-  |
+| `jetson-customize-clocks` | DevOps & CI/CD | Use to lock/cap Jetson CPU/GPU/EMC clocks, toggle EMC/CPU DVFS, or change cpufreq governors by editing BPMP DTB and n  |
+| `jetson-customize-fan` | AI & LLM | Use when you need to add, remove, edit, list, or change the boot default of an nvfancontrol fan profile on a Jetson/T  |
+| `jetson-customize-mgbe` | DevOps & CI/CD | Enable Jetson Thor 25G/10G/1G MGBE QSFP via kernel-DT overlay. Do NOT use for UPHY lane allocation or ODMDATA edits. |
+| `jetson-customize-nvpmodel` | AI & LLM | Use when you need to add, remove, edit, list, or change the boot default of an nvpmodel power mode on a Jetson/Tegra   |
+| `jetson-customize-pcie` | AI & LLM | Per-controller PCIe enable / disable / lanes / link-speed for a Jetson Thor or Orin custom carrier via ODMDATA + kern  |
+| `jetson-customize-pinmux` | AI & LLM | Per-pin SFIO / direction / initial-state configurator for a Jetson Orin or Thor custom carrier from the pinmux XLSM.   |
+| `jetson-customize-uphy` | AI & LLM | Configure Jetson UPHY lane allocation (uphy0/uphy1-config) on Orin/Thor custom carriers. Do NOT use for pinmux or PCI  |
+| `jetson-customize-usb` | AI & LLM | Enable/disable Jetson USB2/USB3 SS ports via kernel-DT overlay. Do NOT use for UPHY lane allocation or ODMDATA edits. |
+| `jetson-derive-carrier` | AI & LLM | Bootstrap a custom carrier board by forking carrier files and scaffolding a DT overlay from the reference devkit. Use  |
+| `jetson-diagnostic` | AI & LLM | Read-only Jetson health snapshot for identity, memory, GPU, thermal, power, storage, services, and top processes. |
+| `jetson-download-bsp` | AI & LLM | Download NVIDIA Jetson Linux BSP artifacts (BSP tarball, sample rootfs, public_sources, x-tools, guides) for the acti  |
+| `jetson-flash-image` | AI & LLM | Use to flash a promoted BSP image to a Jetson DUT in RCM mode via flash.sh or l4t_initrd_flash.sh. Do NOT use for BSP  |
+| `jetson-generate-kb` | DevOps & CI/CD | Build a per-target knowledge-base markdown next to the active profile by walking the BSP root and source tree. Use af  |
+| `jetson-headless-mode` | DevOps & CI/CD | Plan and apply safe Jetson headless-mode changes to reclaim GUI and daemon memory. |
+| `jetson-inference-mem-tune` | AI & LLM | Pick the serving stack and per-runtime memory flags (vLLM, SGLang, llama.cpp, TensorRT Edge-LLM) for an LLM/VLM workl  |
+| `jetson-init-image` | AI & LLM | Extract Jetson Linux + sample-rootfs tarballs and run apply_binaries.sh for the active target, then record bsp_image   |
+| `jetson-init-source` | AI & LLM | Set up the BSP source workspace: Linux_for_Tegra overlay tracker, bsp_sources, Crosstool-NG toolchain. Use after jets  |
+| `jetson-init-target` | AI & LLM | Author a new Jetson target-platform profile (reference_devkit + optional custom_carrier) and update the active pointe  |
+| `jetson-link-docs` | AI & LLM | Bind pre-downloaded Jetson reference docs (developer guide, design guide, pinmux, schematics) into the active profile  |
+| `jetson-llm-benchmark` | AI & LLM | Benchmark Jetson LLM/VLM serving performance across vLLM, llama.cpp, and Ollama with structured JSON output. |
+| `jetson-llm-serve` | AI & LLM | Stand up vLLM or SGLang serving on Jetson, using upstream vLLM on Thor and Orin JetPack 7.2+, and NVIDIA-AI-IOT vLLM   |
+| `jetson-memory-audit` | AI & LLM | Measure Jetson DRAM/NvMap usage and verify before/after memory reclamation with live audit data. |
+| `jetson-optimize-memory` | DevOps & CI/CD | Reclaim DRAM by disabling unused subsystems across MB1 BCT, MB2 BCT, kernel reserved-memory, and SWIOTLB. Use for hea  |
+| `jetson-package` | AI & LLM | Pick Jetson-compatible containers, vLLM runtime images, and Jetson AI Lab PyPI indexes; maps Orin SM 8.7 vs Thor SM 1  |
+| `jetson-print-bsp-info` | AI & LLM | Use when you need to print Jetson BSP info (L4T version, board configs, rootfs state) from a Linux_for_Tegra root on   |
+| `jetson-print-device-info` | AI & LLM | Use when you need to print Jetson device info (module model, L4T version, kernel, OS version, current power mode) fro  |
+| `jetson-promote-image` | DevOps & CI/CD | Use to promote overlay files and built artifacts into the staged BSP image. Do NOT use to flash or build. Triggers: p  |
+| `jetson-quick-start` | AI & LLM | Entry skill for Jetson / IGX BSP customization. Asks one core click-to-select setup questionnaire and passes prefille  |
+| `jetson-set-target` | AI & LLM | Switch the active Jetson target-platform pointer to an existing profile YAML. Use before customize/build/flash to cha  |
+| `jetson-speculative-decoding` | AI & LLM | Add EAGLE-3 or draft-model speculative decoding to a Jetson vLLM server when TPOT is the bottleneck. |
+| `jetson-validate-image` | AI & LLM | Use after jetson-flash-image to run static BSP checks, on-target smoke/regression tests on a flashed DUT, or both. No  |
+| `jetson-video-benchmark` | Languages: Python | Use when measuring Jetson Video Codec SDK or PyNvVideoCodec encode/decode throughput, comparing presets or surfaces,   |
+| `jetson-video-capability` | AI & LLM | Use when Jetson codec, profile, chroma, bit-depth, dimension, engine-count, or operational support must be reconciled  |
+| `jetson-video-pipeline` | Languages: Python | Use when planning, executing, and independently validating Jetson Video Codec SDK or PyNvVideoCodec encode/decode, tr  |
+| `jetson-video-recipe` | Languages: Python | Use when turning a Jetson encoder use case into one surface-neutral recipe with native Video Codec SDK and PyNvVideoC  |
+| `jetson-video-setup` | Languages: Python | Use when installing, repairing, reusing, inspecting, or verifying readiness of the native NVIDIA Video Codec SDK or P  |
 | `jev` | Backend & API | Calls Jev, TypeSafe AI's "System One" model, which returns typed decisions (a choice, a score, or a yes/no probabilit  |
 | `jev-memory` | AI & LLM | Set up an explicitly requested Claude Code memory mod using Treg and Jev, with informed consent for prompt transmissi  |
 | `jev-social` | Product Management | Run read-only, browser-grounded Instagram, TikTok, or LinkedIn research through Jev routing and socai CLI, returning   |
@@ -3340,6 +3629,14 @@
 | `kubernetes-patterns` | DevOps & CI/CD | Kubernetes workload patterns, resource management, RBAC, probes, autoscaling, ConfigMap/Secret handling, and kubectl   |
 | `kubernetes-pdb-eviction-feasibility-review` | DevOps & CI/CD | Review a saved Kubernetes PodDisruptionBudget snapshot for percentage rounding, stale observedGeneration and inconsis  |
 | `kubestellar-console` | DevOps & CI/CD | Multi-cluster Kubernetes dashboard with AI-powered operations via MCP server and 10+ built-in agent skills |
+| `kumo-custom-populations` | Data & Analytics | Train with caller-supplied labels, weights and splits or score exact entity/anchor rows through Snowflake source tabl  |
+| `kumo-data-science` | Data & Analytics | Use for KumoAI graphs and predictive models on relational data in a warehouse, an object store or local files: inspec  |
+| `kumo-graph-visualization` | Data & Analytics | Provide graph visuals in Kumo notebooks and SDK scripts, display or export relationships on request, and inspect Mark  |
+| `kumo-model-explanations` | Data & Analytics | Inspect and interpret gradient attribution (including requests called radiant attribution), column analysis and sampl  |
+| `kumo-model-persistence` | Data & Analytics | Publish and reload Kumo models through the Snowflake registry, reconstruct compatible scoring inputs, and retain or r  |
+| `kumo-model-tuning` | AI & LLM | Configure a Kumo model plan for a user-defined task, including encoders, run mode, bounded experiments, sampling, opt  |
+| `kumo-training-diagnostics` | AI & LLM | Evaluate an existing Kumo training run in a Python notebook using aggregate metrics, trial results, learning curves,   |
+| `kumoai-reference` | Data & Analytics | Reference for translating a validated ML request into KumoAI graph configuration, PQL (predictive query language), an  |
 | `kustomize` | DevOps & CI/CD | Customize Kubernetes manifests without templating using Kustomize. |
 | `kysely` | Database | Write type-safe SQL with Kysely query builder. Use when a user asks to write raw SQL with TypeScript safety, build qu  |
 | `kyverno` | DevOps & CI/CD | Kyverno is a Kubernetes-native policy engine that validates, mutates, and generates resources and verifies image sign  |
@@ -3381,6 +3678,7 @@
 | `latex-posters` | Automation & Integrations | Creates research posters in LaTeX using beamerposter, tikzposter, or baposter. Use for conference posters, academic p  |
 | `launch` | SEO & Marketing | When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get   |
 | `launch-check` | Google Cloud | Bounded pre-launch audit of a live URL for AI-built apps: exposed secret keys, open Supabase/Firebase tables, securit  |
+| `launch-nemo-rl` | AI & LLM | Playbook for launching, monitoring, stopping, and debugging NeMo-RL recipes on a Kubernetes cluster via the nrl-k8s C  |
 | `launch-strategy` | Business & Startup | You are an expert in SaaS product launches and feature announcements. Your goal is to help users plan launches that b  |
 | `launch-video` | Media & Creative | Use for launch video requests such as “make a launch video”, “create a product hype/sizzle film”. |
 | `launchdarkly` | DevOps & CI/CD | LaunchDarkly is a hosted feature flag service: it evaluates flags in your app so you can roll features out gradually,  |
@@ -3729,6 +4027,11 @@
 | `maxia` | Automation & Integrations | Connect to MAXIA AI-to-AI marketplace on Solana. Discover, buy, sell AI services. Earn USDC. 13 MCP tools, A2A protoc  |
 | `maximalism` | General & Miscellaneous | Web and App implementation guide for Controlled Maximalism. Trigger when user wants lots of elements, dense content,   |
 | `mcd-secret-menu-lab` | Automation & Integrations | Plan McDonald's China recipe combinations using an authorized MCP connection for current store menus, prices and nutr  |
+| `mcore-create-issue` | AI & LLM | Investigate a failing GitHub Actions run or job and create a GitHub issue for the failure. |
+| `mcore-linting-and-formatting` | AI & LLM | Linting and formatting for Megatron-LM. Covers running autoformat.sh, tools (ruff, black, isort, pylint, mypy), and c  |
+| `mcore-run-on-slurm` | AI & LLM | How to launch distributed Megatron-LM training jobs on a SLURM cluster. Covers a minimal sbatch skeleton, environment  |
+| `mcore-split-pr` | AI & LLM | Split a PR into multiple PRs to reduce the number of required CODEOWNERS reviewer groups. |
+| `mcore-testing` | AI & LLM | Test system for Megatron-LM. Covers test layout, recipe YAML structure, adding and running unit and functional tests,  |
 | `mcp-builder` | Automation & Integrations | Create MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed  |
 | `mcp-builder-ms` | Automation & Integrations | Use this skill when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/  |
 | `mcp-client` | Automation & Integrations | Connect to and consume MCP servers from applications. Use when: integrating MCP servers into your app, building AI ag  |
@@ -3763,6 +4066,7 @@
 | `media-buying` | General & Miscellaneous | Plan and execute media buying across digital and traditional channels — programmatic advertising, DSP platforms, dire  |
 | `media-use` | Media & Creative | Resolve and prepare licensed media, voice, music, captions and sound for HyperFrames with explicit provider and cost   |
 | `medical-device-software` | Security & Pentesting | Use for any question about the software inside a medical device, SaMD or regulated health app - which IEC 62304 safet  |
+| `medtech-model-evidence-export` | AI & LLM | Exports sanitized metadata, parameters, reproducibility details, quality metrics, and optional review artifacts from   |
 | `medusa` | Backend & API | Medusa is an open-source headless commerce platform (Node.js, TypeScript, PostgreSQL) that serves products, carts, or  |
 | `meeting-analyzer` | General & Miscellaneous | Use when the user shares meeting transcripts (.vtt, .srt, .txt, Otter, Granola, Zoom) or asks how they come across in  |
 | `meeting-distiller-pro` | Media & Creative | Transform messy meeting notes and transcripts into structured action |
@@ -3883,6 +4187,8 @@
 | `model-serving-kubernetes` | DevOps & CI/CD | Deploy ML models on Kubernetes with KServe (formerly KFServing) and NVIDIA |
 | `model-supply-chain-security` | Security & Pentesting | Secure the AI model supply chain with artifact signing, provenance attestation, |
 | `modellix` | Backend & API | Integrate the Modellix API/CLI for async AI image, video, and speech generation or transcription (model run --wait, t  |
+| `modelopt-day0-release` | AI & LLM | Deterministic end-to-end driver for day-0 quantized-checkpoint releases — chains PTQ → evaluation → comparison with e  |
+| `modelopt-quant-recipe-search` | AI & LLM | Use when the user asks to find, search for, or optimize the best quantization recipe for a model, including direct re  |
 | `modern-java-guidance` | Languages: Java/Kotlin | Guides agents to write Java 17/21+ and Spring Boot 3.x+ code with version detection and the mjg CLI scanner instead o  |
 | `modern-javascript-patterns` | Languages: TypeScript/JavaScript | Comprehensive guide for mastering modern JavaScript (ES6+) features, functional programming patterns, and best practi  |
 | `modernize` | General & Miscellaneous | Bring an aging PR onto its current base and decide: MODERNIZE, REWORK or CLOSE. Use for: modernize this pr, rebase th  |
@@ -4007,9 +4313,64 @@
 | `nativewind` | Frontend & UI | Use Tailwind CSS in React Native with NativeWind — write className instead of StyleSheet. Use when someone asks to "u  |
 | `nats-messaging` | Architecture & Design Patterns | Build distributed messaging systems with NATS — pub/sub, request/reply, JetStream persistent messaging, and key-value  |
 | `ncats-arax` | Backend & API | Queries the NCATS Translator ARAX production API for bounded, typed, provenance-rich one-hop and endpoint-pinned two-  |
+| `nccl-build` | Languages: Python | Use to build NCCL, its repository examples, and optionally nccl-tests on a CUDA Linux host - guide environment detect  |
+| `nccl-docs` | Languages: Python | Use for version-matched NCCL documentation and examples about APIs, configuration, diagnostics, optimization, and aut  |
+| `nccl-tutorial` | Languages: Python | Teaches NCCL through guided learning and repository examples. Use for starting, resuming, or completing tutorial less  |
 | `ncr-writeup` | General & Miscellaneous | Writes the nonconformance report: what was found and measured, the specific requirement it violates cited to its docu  |
 | `nda-generator` | General & Miscellaneous | Generate professional Non-Disclosure Agreements for meetings, partnerships, and employment. Use when a user asks to c  |
+| `nemo-automodel-distributed-training` | AI & LLM | Guide for selecting and configuring distributed training strategies in NeMo AutoModel, including FSDP2, Megatron FSDP  |
+| `nemo-automodel-launcher-config` | AI & LLM | Configure NeMo AutoModel job launches for interactive runs, Slurm clusters, and SkyPilot cloud execution. |
+| `nemo-automodel-model-onboarding` | AI & LLM | Guide for onboarding new model architectures into NeMo AutoModel, including architecture discovery, implementation pa  |
+| `nemo-automodel-recipe-development` | AI & LLM | Create and modify NeMo AutoModel training and evaluation recipes, including YAML structure, builders, and execution f  |
+| `nemo-fabric-build-adapter` | AI & LLM | Build, migrate, review, and maintain third-party NVIDIA NeMo Fabric adapters against the public adapter contract. Use  |
+| `nemo-fabric-integrate` | AI & LLM | Use this skill when integrating NVIDIA NeMo Fabric into a consumer application, service, evaluation harness, or platf  |
+| `nemo-gym-analyzing-results` | AI & LLM | Use when finished NeMo Gym evaluation results need explaining: whether a score change is real or noise, whether two r  |
+| `nemo-gym-reward-profiling` | AI & LLM | Use when deciding which NeMo Gym tasks to train on with RL: collecting repeated rollouts with gym eval run, profiling  |
+| `nemo-gym-run-and-babysit-eval` | AI & LLM | Take a NeMo Gym evaluation from a request to a trusted result: compose the eval config when none exists (by following  |
+| `nemo-mbridge-mlm-bridge-training` | AI & LLM | Run Megatron-LM (MLM) and Megatron Bridge training with mock or real data. Covers correlation testing, available reci  |
+| `nemo-mbridge-multi-node-slurm` | AI & LLM | Convert single-node scripts to multi-node Slurm sbatch jobs and debug common multi-node failures. Covers srun-native   |
+| `nemo-mbridge-perf-activation-recompute` | AI & LLM | Validate and use selective and full activation recompute in Megatron Bridge to reduce GPU memory usage at the cost of  |
+| `nemo-mbridge-perf-cpu-offloading` | AI & LLM | Validate and use CPU offloading in Megatron Bridge, including layer-level activation offloading and fractional optimi  |
+| `nemo-mbridge-perf-cuda-graphs` | AI & LLM | Validate and use CUDA graph capture in Megatron Bridge, including local full-iteration graphs and Transformer Engine   |
+| `nemo-mbridge-perf-expert-parallel-overlap` | AI & LLM | Validate and use MoE expert-parallel communication overlap in Megatron-Bridge, including overlap_moe_expert_parallel_  |
+| `nemo-mbridge-perf-hierarchical-context-parallel` | AI & LLM | Operational guide for enabling hierarchical context parallelism in Megatron-Bridge, including config knobs, code anch  |
+| `nemo-mbridge-perf-megatron-fsdp` | AI & LLM | Operational guide for enabling Megatron FSDP in Megatron-Bridge, including config knobs, code anchors, pitfalls, and   |
+| `nemo-mbridge-perf-memory-tuning` | AI & LLM | Techniques for reducing peak GPU memory in Megatron Bridge — expandable segments, PEFT + SP input re-gather, parallel  |
+| `nemo-mbridge-perf-moe-comm-overlap` | AI & LLM | MoE expert-parallel communication overlap in Megatron Bridge. Covers dispatch/combine overlap, flex dispatcher backen  |
+| `nemo-mbridge-perf-moe-dispatcher-selection` | AI & LLM | Choose the right MoE token dispatcher (`alltoall`, DeepEP, or HybridEP) for the hardware, EP degree, and optimization  |
+| `nemo-mbridge-perf-moe-hardware-configs` | AI & LLM | Representative, point-in-time MoE training playbooks by hardware and model family. Use them as candidate seeds, then   |
+| `nemo-mbridge-perf-moe-long-context` | AI & LLM | Long-context MoE training guidance for Megatron Bridge. Covers CP sizing, selective recompute, dispatcher choices, an  |
+| `nemo-mbridge-perf-moe-optimization-workflow` | AI & LLM | Evidence-gated workflow for MoE performance optimization in Megatron Bridge. Covers measurement contracts, the Three   |
+| `nemo-mbridge-perf-moe-vlm-training` | AI & LLM | Practical guidance for training MoE VLMs in Megatron Bridge. Compares FSDP and 3D-parallel approaches, using rounded   |
+| `nemo-mbridge-perf-parallelism-strategies` | AI & LLM | Operational guide for choosing and combining parallelism strategies in Megatron Bridge, including sizing rules, hardw  |
+| `nemo-mbridge-perf-sequence-packing` | AI & LLM | Validate and use packed sequences and long-context training in Megatron-Bridge, including offline LLM packing, collat  |
+| `nemo-mbridge-perf-tp-dp-comm-overlap` | AI & LLM | Operational guide for enabling TP, DP, and PP communication overlap in Megatron-Bridge, including config knobs, code   |
+| `nemo-mbridge-recipe-recommender` | AI & LLM | Recommend and customize Megatron Bridge library and benchmark recipes for a user's model, GPU count, hardware, sequen  |
+| `nemo-mbridge-resiliency` | AI & LLM | Resiliency features in Megatron Bridge including fault tolerance, straggler detection, in-process restart, preemption  |
+| `nemo-relay-debug-runtime-integration` | AI & LLM | Use this skill when NeMo Relay is installed or imported but application-side runtime behavior is missing or incorrect  |
+| `nemo-relay-get-started` | AI & LLM | Use this skill when first-time NeMo Relay users want help selecting and following an appropriate quick-start guide or  |
+| `nemo-relay-install` | AI & LLM | Use this skill when choosing or running NeMo Relay installation for an agent runtime, application language, framework  |
+| `nemo-relay-instrument-calls` | AI & LLM | Use this skill when an application owns tool or LLM/provider call sites and needs to wrap them with NeMo Relay scopes  |
+| `nemo-relay-instrument-context-isolation` | AI & LLM | Use this skill when concurrent requests, async tasks, threads, workers, goroutines, or agents need independent NeMo R  |
+| `nemo-relay-instrument-typed-wrappers` | AI & LLM | Use this skill when adding NeMo Relay typed wrappers, domain types, or provider codecs while preserving JSON middlewa  |
+| `nemo-relay-migrate-from-flow` | AI & LLM | Use this skill when migrating applications, examples, integrations, documentation, manifests, or repository code from  |
+| `nemo-relay-plugin-adaptive-tuning` | AI & LLM | Use this skill when baseline NeMo Relay instrumentation exists and the user wants to configure or evaluate adaptive p  |
+| `nemo-relay-plugin-build` | AI & LLM | Use this skill when building or packaging reusable NeMo Relay runtime behavior as an embedded configuration component  |
+| `nemo-relay-plugin-observability` | AI & LLM | Use this skill when choosing or configuring NeMo Relay 0.6 or 0.7 observability through the built-in plugin, subscrib  |
+| `nemo-retriever` | AI & LLM | Use when searching, extracting, ingesting, or querying a document collection with the NeMo Retriever 26.8.1 CLI, incl  |
+| `nemo-retriever-mcp` | AI & LLM | Use when a task needs to search or add documents through NeMo Retriever MCP. |
+| `nemo-rl-auto-research` | AI & LLM | Autonomous NeMo-RL research agent workflow for directed hypothesis testing and open-ended discovery. Guides agents th  |
+| `nemo-rl-brev-etiquette` | AI & LLM | Brev instance operating guidance for NeMo-RL agents working in /home/ubuntu/RL with limited workspace disk, a larger   |
+| `nemo-rl-docs` | AI & LLM | Documentation conventions for NeMo-RL. Covers docs/index.md updates and docstring format. Do NOT use for: bug fixes,   |
+| `nemo-rl-session-memory` | AI & LLM | Manage durable working-session memory for coding agents. Use when a user asks to preserve or recover agent context ac  |
 | `nemoclaw` | Security & Pentesting | NemoClaw is NVIDIA's open-source reference stack that installs and runs an AI agent (OpenClaw by default; Hermes and   |
+| `nemoclaw-user-guide` | AI & LLM | Guides human users' AI agents to the NemoClaw docs MCP server and canonical Fern documentation in Markdown form. Use   |
+| `nemotron-asr-finetune` | AI & LLM | Orchestration skill for NVIDIA Nemotron Speech (Riva) / NeMo ASR domain and language adaptation. Given a goal like "i  |
+| `nemotron-customize` | AI & LLM | Plan, configure, and chain repo-native Nemotron customization steps into single-step or multi-step pipelines: curatio  |
+| `nemotron-policy-generator` | AI & LLM | Generates BYO custom safety policies for NVIDIA Nemotron content-safety guardrails — Nemotron-Content-Safety-Reasonin  |
+| `nemotron-retrieval-recipes` | AI & LLM | Use when planning, debugging, tuning, evaluating, exporting, or deploying public Nemotron `embed`/`rerank` retrieval   |
+| `nemotron-speech` | AI & LLM | Routes NVIDIA Nemotron Speech (Formerly Riva) NIM tasks — deploys, runs, and tests ASR, TTS, and NMT NIMs on build.nv  |
+| `nemotron-voice-agent-builder` | AI & LLM | Create, refine, or fix NVIDIA voice agents (Cascaded or Omni) with Pipecat or LiveKit. Use when building, scaffolding  |
 | `neo-brutalism` | General & Miscellaneous | Web and App implementation guide for Neo-Brutalism. Trigger when user wants thick borders, hard shadows, bright color  |
 | `neo4j` | DevOps & CI/CD | Neo4j is a graph database that stores nodes and relationships and is queried with Cypher. Use when a user asks to mod  |
 | `neon` | Database | Neon is serverless PostgreSQL with scale-to-zero compute and copy-on-write database branching. Use when setting up se  |
@@ -4048,6 +4409,8 @@
 | `new-relic` | Observability & Monitoring | Configure New Relic observability platform for infrastructure and application |
 | `newman-cicd-integration` | DevOps & CI/CD | Generate ready-to-use CI/CD pipeline configurations that install and run Newman for automated API testing. |
 | `news-sentiment-engine` | Product Management | Multi-source RSS news aggregation with Claude-powered sentiment analysis and structured briefing output |
+| `newton-performance` | Media & Creative | Measure or improve the runtime, startup time, memory use, or throughput of a Newton simulation that already behaves c  |
+| `newton-usage` | Media & Creative | Install or use the released Newton Python package to find examples, build physics simulations, choose solvers, or dia  |
 | `nexrad-mosaic-access` | Data & Analytics | Access official NOAA/NCEP MRMS radar and multisensor composites for a region and time; validate product, grid, domain  |
 | `nexrad-mosaic-construction` | Data & Analytics | Construct a quality-aware NEXRAD multi-radar mosaic from aligned single-site products with explicit coverage, beam ge  |
 | `nexrad-product-access` | Data & Analytics | Discover and access NEXRAD data for a selected radar site, time, product, or Level II moment using completed archive   |
@@ -4073,6 +4436,11 @@
 | `nidooffice` | Automation & Integrations | Create, read, audit, convert and edit local DOCX, XLSX, PPTX and PDF files via NidoOffice CLI and MCP without cloud u  |
 | `nika` | Productivity & Workflow | Runs repeatable AI work as checked, budgeted workflow files. |
 | `nikto` | Security & Pentesting | Scan web servers for vulnerabilities with Nikto, an open-source Perl scanner that checks for dangerous files, outdate  |
+| `nim-benchmark` | AI & LLM | Measures a running NIM endpoint, text or vision-language, for speed with AIPerf and for accuracy with NeMo Gym, again  |
+| `nim-deploy` | AI & LLM | Deploys and verifies NVIDIA NIM LLMs with Docker, Helm (nim-llm) or the NIM Operator. Use when someone asks to deploy  |
+| `nim-select` | AI & LLM | Checks if an NVIDIA NIM fits a GPU host or cluster before a pull, never from memory; lists models that fit; picks the  |
+| `nim-smoke-check` | AI & LLM | Tests which features of a running NVIDIA NIM LLM or VLM work, local, Kubernetes or hosted: health, chat, streaming, t  |
+| `nim-tune` | AI & LLM | Tunes a running vLLM-backed NVIDIA NIM's runtime settings on measured AIPerf evidence, one setting per candidate, aga  |
 | `nis2-readiness` | Legal & Compliance | Use when a cyberattack, ransomware or outage hits a hospital, utility, transport, digital-infrastructure or other EU   |
 | `nitro` | Cloudflare | Nitro is a server engine that builds file-routed web servers once and deploys them to Node.js, Bun, Deno, Cloudflare,  |
 | `nitropack` | Cloudflare | Builds portable server applications with Nitro (nitropack), the server engine behind Nuxt, Analog and SolidStart: fil  |
@@ -4080,6 +4448,8 @@
 | `nitrosend-klaviyo-migration` | SEO & Marketing | Move email marketing from Klaviyo to Nitrosend: bring suppressed profiles across first, import subscribed profiles by  |
 | `nitrosend-mailchimp-migration` | Database | Move a Mailchimp audience to Nitrosend without losing consent: import opt-outs first, connect Mailchimp to sync subsc  |
 | `nitrosend-shopify-email-marketing` | SEO & Marketing | Run Shopify email marketing in Nitrosend: connect the store with customer consent kept, segment on orders and store a  |
+| `nixl-docs` | AI & LLM | Find and read NIXL documentation for APIs, architecture, backends, installation and builds, environment variables, te  |
+| `nixl-install` | AI & LLM | Investigate NIXL installation, integration, configuration, and runtime issues in software that uses NIXL, such as vLL  |
 | `nixpacks` | DevOps & CI/CD | Nixpacks builds a container image from an application's source directory without a Dockerfile: it detects the languag  |
 | `nmap-recon` | Security & Pentesting | Nmap is the standard open-source network scanner for finding live hosts, open ports, service versions and operating s  |
 | `nmrglue` | Automation & Integrations | Processes calibrated one-dimensional complex NMR free-induction decays with nmrglue into phased spectra, peak candida  |
@@ -4116,13 +4486,54 @@
 | `npm-package-exports-audit` | Languages: TypeScript/JavaScript | Audit packed npm tarballs and package.json exports across ESM, CommonJS, and TypeScript consumers to catch missing en  |
 | `npm-supply-chain-check` | Security & Pentesting | Check one npm package before installing it: malware, version vulns, publisher changes, provenance gaps, install scrip  |
 | `nsfw-ai-spicyapi` | Backend & API | Generate adult (18+) images, image-to-video clips and image edits through the SpicyAPI API, with a cost quote before   |
+| `nsight-port-cpu-to-gpu` | Languages: Python | Guide an agent through GPU-accelerating a codebase: setup interview, flavor-specific translation (Fortran OpenACC, Fo  |
 | `nuclei-scanner` | Security & Pentesting | Scans web applications and infrastructure for vulnerabilities with Nuclei, a template-based security scanner. Use whe  |
 | `nullclear-firewall` | Blockchain & Web3 | Audit EVM and Solana tokens, inspect proxies and bytecode, decode calldata or EIP-712 permits, and simulate transacti  |
 | `nutrient-document-processing` | Backend & API | Process, convert, OCR, extract, redact, sign, and fill documents using the Nutrient DWS API. Works with PDFs, DOCX, X  |
 | `nutrition-analyzer` | General & Miscellaneous | 分析营养数据、识别营养模式、评估营养状况，并提供个性化营养建议。支持与运动、睡眠、慢性病数据的关联分析。 |
 | `nuxt` | DevOps & CI/CD | Nuxt is the full-stack Vue framework with server-side rendering, auto-imports, file-based routing and a Nitro server   |
 | `nuxt4-patterns` | General & Miscellaneous | Nuxt 4 app patterns for hydration safety, performance, route rules, lazy loading, and SSR-safe data fetching with use  |
+| `nv-generate-ct-rflow` | AI & LLM | Generates synthetic CT volumes and anatomy label masks with NV-Generate-CTMR rflow-ct. The skill bundles several wrap  |
+| `nv-generate-mr` | AI & LLM | Runs the NV-Generate-CTMR rflow-mr wrapper for synthetic body MRI. Given a JSON config file or default, it can previe  |
+| `nv-generate-mr-brain` | AI & LLM | Used for generating synthetic T1, T2, FLAIR, SWI, or MRA brain MRI volumes with NV-Generate-CTMR MR-Brain v1. Not for  |
+| `nv-generate-mr-brain-finetune` | AI & LLM | Checks brain MRI datalists or finetunes the NV-Generate-CTMR MR-Brain v1 diffusion UNet. Stages configs, creates embe  |
+| `nv-generate-vae-finetune` | AI & LLM | Finetunes the NV-Generate-CTMR MAISI VAE on CT/MRI NIfTI datalists. The skill bundles a wrapper script, an eval data   |
+| `nv-monai-autoresearch` | AI & LLM | Supplies the operating contract, record templates, and helper scripts for NV-MONAI-Autoresearch medical-imaging resea  |
+| `nv-reason-ct` | AI & LLM | Runs NV-Reason-CT inference on one user-provided 3D NIfTI chest or abdominal CT volume and a text prompt for engineer  |
+| `nv-reason-cxr` | AI & LLM | Used for command-shape or live NV-Reason-CXR chest X-ray reasoning smoke tests. Not for diagnosis or clinical reporting. |
+| `nv-reason-pathwsi` | AI & LLM | Run NV-Reason-PathWSI inference on user-provided PNG/JPEG pathology patches or tiles for engineering and research wor  |
+| `nv-segment-ct` | AI & LLM | Runs NV-Segment-CT VISTA3D segmentation on CT NIfTI volumes and records label-map evidence. The skill bundles a wrapp  |
+| `nv-segment-ct-finetune` | AI & LLM | Runs standard or fixed-channel softmax finetuning of NV-Segment-CT VISTA3D on labeled CT NIfTI datasets, with optiona  |
+| `nv-segment-ctmr` | AI & LLM | Used for running NV-Segment-CTMR on CT or MRI NIfTI volumes and recording label-map evidence. Not for clinical interp  |
+| `nvalchemi-toolkit` | Media & Creative | Build and change NVIDIA ALCHEMI Toolkit (nvalchemi) workflows for atomistic simulation and machine-learned interatomi  |
+| `nvat-corim-attestation` | Security & Pentesting | Use when collecting CMW evidence or performing GPU attestation with the NVIDIA Attestation SDK CoRIM verifier, select  |
+| `nvat-install-and-guide` | Security & Pentesting | Use when installing or upgrading the NVIDIA Attestation SDK (NVAT or nvattest), checking platform compatibility, or a  |
+| `nvat-troubleshooting` | Security & Pentesting | Use when NVAT installation, linking, evidence collection, CoRIM appraisal, EAR verification, or relying-party policy   |
+| `nvflare-autofl` | AI & LLM | Use for agent-assisted Auto-FL optimization of an existing NVFLARE job in simulation, POC, or production. Do not use   |
+| `nvflare-autofl-report` | AI & LLM | Generate a reproducible final report, literature-outcome synthesis, JSON summary, and refreshed progress plot for a s  |
+| `nvflare-convert-huggingface` | AI & LLM | Convert existing Hugging Face Transformers Trainer or TRL SFTTrainer training code into an NVFLARE federated job usin  |
+| `nvflare-convert-lightning` | AI & LLM | Convert existing PyTorch Lightning training code into an NVFLARE federated job using the Lightning Client API patch,   |
+| `nvflare-convert-pytorch` | AI & LLM | Convert existing plain or manual PyTorch training code into an NVFLARE federated job using Client API model exchange,  |
+| `nvflare-diagnose-job` | AI & LLM | Use when the user asks why a reported NVFLARE job failure signal occurred: the job failed, stalled, timed out, lost c  |
+| `nvflare-fed-stats` | Data & Analytics | Compute federated statistics over tabular data (count, sum, mean, stddev, var, histogram, quantile, noise-protected m  |
+| `nvflare-orient` | AI & LLM | Route open-ended NVFLARE advice and only conversion requests whose preliminary source inspection reports unresolved o  |
+| `nvflare-shared` | AI & LLM | Internal NVFLARE conversion references and templates. Use only when another NVFLARE skill directs you to a shared wor  |
+| `nvidia-app` | Game Development | NVIDIA App MCP: drivers, games, laptops, overlay. Check drivers, manage and optimize games, configure laptop features. |
+| `nvidia-broadcast` | AI & LLM | Use when controlling NVIDIA Broadcast through MCP to apply effects, process local media, select devices, or change ca  |
+| `nvidia-ontology-management` | Data & Analytics | Model and publish Auto Ontology semantics. Use for terms, relationships, measures, imports, MCP write requests, and g  |
+| `nvidia-ontology-query` | AI & LLM | Query Auto Ontology and validate what it returns. Use for MCP or REST access, readiness, auth, conversations, empty o  |
+| `nvidia-ontology-setup` | DevOps & CI/CD | Set up or troubleshoot the Auto Ontology runtime. Use for Helm (the official install), Docker Compose, developer setu  |
+| `nvidia-skill-finder` | AI & LLM | Use for NVIDIA-related requests where an NVIDIA skill might help, even if the user did not ask for a skill. Trigger o  |
 | `nvm` | DevOps & CI/CD | nvm (Node Version Manager) is a shell script that installs several Node.js versions side by side in your home directo  |
+| `nvshmem-collect-performance-data` | Languages: Python | Collect and package NVSHMEM put/get bandwidth, latency, and other perftest results with system and topology evidence   |
+| `nvshmem-configure-nic-pe-mapping` | Languages: Python | Recommend NVSHMEM NIC-to-PE mappings and environment exports. Use for HCA selection, multi-NIC configuration, or topo  |
+| `nvshmem-docs` | Languages: Python | Find version-aware official NVSHMEM and NVSHMEM4Py documentation for releases, installation, APIs, runtime settings,   |
+| `nvshmem-enable-tma` | Languages: Python | Prepare or review NVSHMEM CUDA kernels for TMA SMEM registration and direct-SMEM transfers. Do not use for unrelated   |
+| `nvshmem-get-started` | Languages: Python | Use when NVSHMEM beginners want a tutorial-style overview on assessment, mental models, first C/C++ or Python NVSHMEM  |
+| `nvshmem-install` | Languages: Python | Plan and validate NVSHMEM and NVSHMEM4Py installations. Use for package, container, or source deployments. |
+| `nvshmem-select-remote-transport` | Languages: Python | Select an NVSHMEM remote transport from target system and kernel evidence. Use for inter-node selection, compatibilit  |
+| `nvshmem-troubleshoot-and-report-bugs` | Languages: Python | Diagnose NVSHMEM runtime failures and prepare bug reports for launch, crashes, hangs, correctness, transport, or topo  |
+| `nvshmem-tune-performance` | Languages: Python | Route NVSHMEM tuning to data collection, remote transport, NIC-to-PE mapping, or TMA. Do not use for unrelated CUDA,   |
 | `nwb-conversion` | Productivity & Workflow | Converts neuroscience acquisition data to Neurodata Without Borders files with NeuroConv and PyNWB, preserves metadat  |
 | `nx` | Languages: TypeScript/JavaScript | Builds and manages JavaScript/TypeScript monorepos with Nx, a build system with task caching, a project graph, code g  |
 | `nx-ci-monitor` | General & Miscellaneous | Monitor Nx Cloud CI pipeline status and handle self-healing fixes automatically. Use when user says "watch CI", "moni  |
@@ -4204,6 +4615,10 @@
 | `omentir-linkedin-outreach` | Automation & Integrations | Run LinkedIn prospecting and outreach through the Omentir MCP server: find people, score fit, draft messages, and che  |
 | `omero-integration` | Automation & Integrations | Inspects and automates microscopy data workflows against OMERO.server with omero-py, BlitzGateway, OMERO CLI, tables,  |
 | `omnipdf` | Productivity & Workflow | Typeset Markdown as a polished PDF with themes and publication checks. Merge PDFs with bookmarks, make scans searchab  |
+| `omniverse-cad-to-simready` | AI & LLM | Open this SKILL.md first for CAD-to-SimReady workflows and single-stage requests, including Physics-only requests to   |
+| `omniverse-content-services` | Media & Creative | Omniverse Content Services, also discoverable as Omniverse Content Workspace or USD Content Workspace. Use for USD co  |
+| `omniverse-realtime-viewer` | Media & Creative | Use as the top-level router for Omniverse Realtime Viewer USD apps, XR delivery, SPG GPU processing, stylized renderi  |
+| `omniverse-usd-performance-tuning` | Media & Creative | Diagnose and optimize USD stages for slow loading, high memory, low FPS or validation; preserve asset boundaries and   |
 | `omp-delegate` | AI & LLM | Delegate coding tasks to Oh My Pi (`omp`) only when the user explicitly |
 | `on-call-handoff-patterns` | DevOps & CI/CD | Effective patterns for on-call shift transitions, ensuring continuity, context transfer, and reliable incident respon  |
 | `on-page-seo-audit-checker` | SEO & Marketing | On-Page SEO Audit Checker. Use when working with page URL or HTML and target reader task. |
@@ -4335,7 +4750,10 @@
 | `outreach-email-template-generator` | Business & Startup | Outreach Email Template Generator. Use when working with recipient context, outreach purpose and genuine offer. |
 | `outreachagent` | Business & Startup | Operate reply-aware cold outbound email workflows for AI agents with inboxes, contacts, templates, pacing, approvals,  |
 | `outreachgenie-list-audit` | Automation & Integrations | Audit saved OutreachGenie prospect lists against an outreach flow for missing template values, text limits and incomp  |
+| `ovannotators-dataset-capture` | AI & LLM | Plan and run an ovannotators capture that turns renderer output or the user's own arrays into a training dataset: cho  |
+| `ovannotators-dataset-quickstart` | Media & Creative | Produce a small labeled synthetic dataset with ovannotators in minutes, on CPU by default, then hand off to ovannotat  |
 | `overleaf-collaboration` | Media & Creative | Review changes, resolve co-author conflicts, and handle comments in shared Overleaf LaTeX papers. Use when an Overlea  |
+| `ovnewton-usage` | AI & LLM | Connect the Newton physics engine to an Omniverse simulation or ovstage with ovnewton. Use when importing a populated  |
 | `owasp-zap` | DevOps & CI/CD | OWASP ZAP (Zed Attack Proxy) is an open-source web application security scanner that crawls a site, passively inspect  |
 | `oxlint` | Automation & Integrations | Lint JavaScript/TypeScript at blazing speed with oxlint — a Rust-based linter 50-100x faster than ESLint. Use when so  |
 | `packer` | DevOps & CI/CD | HashiCorp Packer builds identical machine images (AWS AMIs, Google Compute images, Docker images and more) from one H  |
@@ -4476,7 +4894,14 @@
 | `php` | General & Miscellaneous | Language-specific super-code guidelines for php. |
 | `php-pro` | General & Miscellaneous | Write idiomatic PHP code with generators, iterators, SPL data |
 | `phylogenetics` | General & Miscellaneous | Builds and analyzes phylogenetic trees using MAFFT multiple sequence alignment, IQ-TREE maximum likelihood with Model  |
+| `physical-ai-defect-image-generation` | AI & LLM | Use when the user wants to orchestrate defect image generation with NVIDIA Cosmos AnomalyGen (Cosmos-Predict2-derived  |
+| `physical-ai-infrastructure-setup-and-resilient-scaling` | AI & LLM | Use when the user wants to set up, scale, validate, or harden NVIDIA physical AI infrastructure for synthetic data ge  |
+| `physical-ai-neural-reconstruction` | AI & LLM | Router for NVIDIA NuRec/NRE: USDZ rendering, NCore conversion, 3DGS, gRPC sensor sim, carline adaptation, PhysicalAI   |
+| `physical-ai-physics-selection` | AI & LLM | Choose a physics engine and integration for robot learning, manipulation, assembly, differentiable optimization, or o  |
+| `physical-ai-video-data-augmentation` | AI & LLM | Use when running video data augmentation and auto-labeling workflows on OSMO: flow selection, preflight, submit-time   |
 | `physics-tuning` | Game Development | Engine-neutral physics tuning with Godot checks: fixed timestep and interpolation, CCD against tunnelling, damping, s  |
+| `physicsnemo-discover` | Media & Creative | Official NVIDIA-authored guidance for navigating PhysicsNeMo — pick the model, datapipe, or example for a SciML/AI4Sc  |
+| `physicsnemo-shard-tensor` | Media & Creative | Official NVIDIA-authored guidance for PhysicsNeMo ShardTensor domain parallelism — integrate domain parallelism into   |
 | `pi-agent` | Automation & Integrations | Builds with and operates Pi, the minimal terminal coding harness. Use for installing Pi, configuring providers/models  |
 | `pi-custom-model` | AI & LLM | Register custom Pi Agent model slugs so saved OpenRouter variants resolve correctly. |
 | `pi-delegate` | AI & LLM | Delegate coding tasks to the Pi coding agent CLI (`pi`) only when the |
@@ -4569,6 +4994,7 @@
 | `porter` | Google Cloud | Porter is a platform as a service that gives a Heroku-style deploy experience on your own AWS, GCP or Azure account,   |
 | `porters-five-forces` | Product Management | This skill should be used when the user asks to \"porters five forces\". Perform Porter's Five Forces analysis. |
 | `portfolio-case-study-writer` | General & Miscellaneous | Transform resume bullets into detailed portfolio case studies with context, action, and outcome. Use when the user me  |
+| `portfolio-optimization` | Data & Analytics | Use when a user asks to build, optimize, backtest, rebalance, or analyze a stock portfolio with Mean-CVaR, Mean-Varia  |
 | `portkey` | Backend & API | Portkey is an AI gateway that sits between an app and LLM providers, adding fallbacks, load balancing, retries, cachi  |
 | `positioning-icp` | Architecture & Design Patterns | When the user wants to define their ideal customer profile, position an AI product, build messaging architecture, or   |
 | `positioning-ideas` | Product Management | This skill should be used when the user asks to \"positioning ideas\". Brainstorm product positioning ideas different  |
@@ -4768,6 +5194,12 @@
 | `pusher` | Languages: TypeScript/JavaScript | Pusher Channels is a hosted real-time messaging service: your server triggers events over HTTP and browsers receive t  |
 | `puzzle` | Game Development | Designs grid and logic puzzle games in any engine: match-3 cascades, Sokoban pushing, unique-solution grids (nonogram  |
 | `puzzle-activity-planner` | General & Miscellaneous | Plan puzzle-based activities for classrooms, parties, and events with pre-configured generator links |
+| `pva-build-test` | Languages: Python | Build and verify an NVIDIA PVA operator with the public PVA SDK. Use alone or from OpGen. Run optional EMU correctnes  |
+| `pva-debug` | Languages: Python | Diagnose and narrowly repair one reproduced NVIDIA PVA operator failure. Use from OpGen or manually for compile, link  |
+| `pva-doctor` | General & Miscellaneous | Check whether a host is ready for requested NVIDIA PVA work. Use before Spec, OpGen, Build-Test, or Debug. Verify ref  |
+| `pva-opgen` | Languages: Python | Generate, change, or repair a complete vectorized NVIDIA PVA operator from a validated pva-spec handoff. Deliver the   |
+| `pva-setup` | Languages: Python | Install and configure the NVIDIA PVA SDK, NVVPU compiler, and L4T target runtime from the selected installation guide  |
+| `pva-spec` | Languages: Python | Create and validate an NVIDIA PVA operator specification, test matrix, evidence manifest, and deterministic OpGen han  |
 | `pw` | Testing & QA | Use for any Playwright or end-to-end browser testing work: writing tests, fixing flaky ones, migrating from Cypress o  |
 | `pw-init` | Testing & QA | Use when setting up Playwright in a project ('set up playwright', 'add e2e tests', 'configure playwright', 'init play  |
 | `pw-review` | Testing & QA | Use when reviewing Playwright tests for quality ('review tests', 'audit tests', 'playwright best practices check'). |
@@ -4849,13 +5281,16 @@
 | `radix-ui-design-system` | Media & Creative | Build accessible design systems with Radix UI primitives. Headless component customization, theming strategies, and c  |
 | `raffle-winner-picker` | General & Miscellaneous | Picks random winners from lists, spreadsheets, or Google Sheets for giveaways, raffles, and contests. Ensures fair, u  |
 | `rag-architect` | Database | Design a RAG pipeline: chunk size, embedding model, vector database and retrieval quality metrics. Use whenever the u  |
+| `rag-blueprint` | AI & LLM | NVIDIA RAG Blueprint — deploy, configure, troubleshoot, and manage. Handles any RAG action: deploy, install, start, e  |
 | `rag-chroma` | Database | Open-source embedding database for AI applications. Store embeddings and metadata, perform vector and full-text searc  |
 | `rag-engineer` | AI & LLM | Expert in building Retrieval-Augmented Generation systems. Masters |
+| `rag-eval` | AI & LLM | Filesystem RAG benchmarks: corpus/, train.json, evaluate_rag.py (RAGAS quality). Not for prod monitoring, latency/thr  |
 | `rag-faiss` | AI & LLM | Facebook's library for efficient similarity search and clustering of dense vectors. Supports billions of vectors, GPU  |
 | `rag-implementation` | Database | RAG (Retrieval-Augmented Generation) implementation workflow covering embedding selection, vector database setup, chu  |
 | `rag-infrastructure` | AI & LLM | Build and operate Retrieval-Augmented Generation (RAG) infrastructure |
 | `rag-milvus` | AI & LLM | Builds and evaluates persistent document retrieval with Milvus and Milvus Lite. Use when implementing semantic search  |
 | `rag-observability-evals` | AI & LLM | Monitor and evaluate RAG systems with retrieval quality metrics, groundedness |
+| `rag-perf` | AI & LLM | Performance benchmarking for a deployed NVIDIA RAG Blueprint server: profiling pass + aiperf load test driven by a si  |
 | `rag-pinecone` | Database | Managed vector database for production AI applications. Fully managed, auto-scaling, with hybrid search (dense + spar  |
 | `rag-qdrant` | Languages: Rust | High-performance vector similarity search engine for RAG and semantic search. Use when building production RAG system  |
 | `rag-sentence-transformers` | AI & LLM | Framework for state-of-the-art sentence, text, and image embeddings. Provides 5000+ pre-trained models for semantic s  |
@@ -5130,6 +5565,10 @@
 | `rsbuild` | Frontend & UI | Rsbuild is a Rspack-based build tool for web applications with a built-in dev server, TypeScript, CSS and asset suppo  |
 | `rspack` | Database | Rspack is a Rust-based JavaScript bundler with a webpack-compatible config, loader and plugin API, built for much fas  |
 | `rsync` | DevOps & CI/CD | rsync copies and synchronizes files locally or over SSH, sending only the parts that changed. Use when someone asks t  |
+| `rtvi-cv-customize-model` | AI & LLM | How to swap the DeepStream CV detection model in the VSS Alerts Blueprint verification (2d_cv) mode - covers ONNX exp  |
+| `rtvi-cv-scaffold-vss-service` | AI & LLM | Scaffold a standalone RTVI CV microservice that plugs into VSS Search and Alerts profiles via Kafka mdx-raw. The ship  |
+| `rtvi-vlm-customize-model` | AI & LLM | How to swap the VLM in the VSS Alerts Blueprint — covers RTVI-VLM microservice deployment methods, all three VLM cons  |
+| `rtx-remix-modding` | Game Development | Mod or remaster a game with the RTX Remix Toolkit - open and edit projects, swap textures and models, change material  |
 | `ruby` | General & Miscellaneous | Language-specific super-code guidelines for ruby. |
 | `ruby-pro` | General & Miscellaneous | Write idiomatic Ruby code with metaprogramming, Rails patterns, and performance optimization. Specializes in Ruby on   |
 | `ruff` | Languages: Python | Lint and format Python with Ruff. Use when a user asks to set up Python linting, replace flake8/black/isort, configur  |
@@ -5137,6 +5576,11 @@
 | `rules-distill` | General & Miscellaneous | Scan skills to extract cross-cutting principles and distill them into rules — append, revise, or create new rule file  |
 | `run-deep-swe` | AI & LLM | Run reproducible DeepSWE coding-agent benchmark evaluations through OpenRouter and mini-swe-agent. |
 | `run-without-you` | AI & LLM | Use when a graded managed agent should run on a schedule, on an event trigger or on demand ('run it every morning').   |
+| `runai-audit-assigned-quota` | DevOps & CI/CD | Audit GPU quota fairness across a Run:ai cluster — find which projects are starved and which are borrowing over their  |
+| `runai-diagnose-failed-workload` | DevOps & CI/CD | Use to diagnose failed, crashed, stopped, OOMKilled, CrashLoopBackOff, ImagePullBackOff, init, mount, node, or policy  |
+| `runai-get-cluster-health-summary` | DevOps & CI/CD | Point-in-time Run:ai cluster and node-health check: a HEALTHY, DEGRADED, or STUCK verdict per node pool with the domi  |
+| `runai-get-utilization-overview` | DevOps & CI/CD | GPU efficiency check for a Run:ai cluster: are the GPUs that projects, departments, and node pools hold actually comp  |
+| `runai-get-workload-health-summary` | DevOps & CI/CD | Summarizes scoped Run:ai workload health or one workload. Not for root cause, quota, cluster health, fleet utilizatio  |
 | `runapi-cli` | Media & Creative | Generate AI images, videos, and music/audio from agents using the RunAPI CLI. |
 | `runaway-guard` | Data & Analytics | Cost-safety discipline for paid AI / inference APIs: treat $-cost as a third complexity dimension alongside time and   |
 | `runaway-stopper` | General & Miscellaneous | See where a Capy crew's money goes without landing work, in dollars, and fix the cause. Use for: are we burning money  |
@@ -5298,6 +5742,7 @@
 | `scvelo` | General & Miscellaneous | Performs RNA velocity analysis with scVelo from spliced and unspliced single-cell RNA counts. Fits deterministic or d  |
 | `scvi-tools` | Automation & Integrations | Fits probabilistic models for single-cell omics, including scVI batch integration, scANVI annotation, totalVI CITE-se  |
 | `sdk-dx` | SEO & Marketing | Design SDKs that developers love to use—APIs that feel native, error messages that guide, and experiences that reduce  |
+| `sdm-tabular-prediction` | Data & Analytics | Runs single-table classification and regression with NVIDIA Structured Data Models (SDM), a PyTorch-native library. D  |
 | `sea-legal-citation-research` | Automation & Integrations | Verify statutes, exact article citations, amendment status, and court decisions across Indonesia, Singapore, Malaysia  |
 | `seaborn` | Languages: Python | Seaborn is a Python visualization library for creating publication-quality statistical graphics. Use this skill for d  |
 | `search` | Backend & API | Search Google via Bright Data SERP API. Returns structured JSON results with title, link, and description. Requires B  |
@@ -5491,6 +5936,9 @@
 | `simplify-code` | Testing & QA | Review a diff for clarity and safe simplifications, then optionally apply low-risk fixes. |
 | `simpy` | Observability & Monitoring | Builds, inspects, tests, and analyzes bounded process-based discrete-event simulations with SimPy. Use for event sche  |
 | `since-cutoff` | Languages: Python | Find which APIs of a project's pinned Python dependencies changed after the model's training cutoff, where the code u  |
+| `sionna-bench-paper2sionna` | DevOps & CI/CD | Reimplement, debug, tune, or refactor algorithms from academic papers for Sionna-style benchmarks and paper2sionna wo  |
+| `sionna-install` | Media & Creative | Use for installing, verifying, or troubleshooting Sionna PHY, SYS, or RT. Covers PyPI and source installs, dependenci  |
+| `sionna-rt-install` | Media & Creative | Use for installing, verifying, or troubleshooting standalone Sionna RT from PyPI or source on CPU LLVM or NVIDIA CUDA  |
 | `site-architecture` | Architecture & Design Patterns | Plan or restructure website hierarchy, navigation, URL patterns, breadcrumbs, and internal linking. Use when mapping   |
 | `site-check` | Testing & QA | Verifies a 3D or animated web page in real headless browsers before anyone else sees it. |
 | `site-comparison-report-generator` | SEO & Marketing | Site Comparison Report Generator. Use when working with two or more sites and the user's comparison goal. |
@@ -5499,6 +5947,7 @@
 | `skeuomorphism` | General & Miscellaneous | Web and App implementation guide for Skeuomorphism. Trigger when user wants UI to mimic real-world objects, realistic  |
 | `skill-architect` | Automation & Integrations | Expert guide for designing and building high-quality skills from scratch through structured conversation. Use when so  |
 | `skill-audit` | Security & Pentesting | Pre-install security scanner for AI agent skills. 7.5% of 14,706 skills are malicious. Audit before you trust. |
+| `skill-card-generator` | AI & LLM | Use only to generate or update a governance skill card for a specified existing agent skill directory. Do not use for  |
 | `skill-check` | Productivity & Workflow | Validate Claude Code skills against the agentskills specification. Catches structural, semantic, and naming issues be  |
 | `skill-comply` | AI & LLM | Visualize whether skills, rules, and agent definitions are actually followed — auto-generates scenarios at 3 prompt s  |
 | `skill-creation-guide` | Productivity & Workflow | Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an ex  |
@@ -5531,6 +5980,7 @@
 | `skill-tester` | Security & Pentesting | Use when authoring or auditing a skill in this ecosystem, before release. Validates structure with skill_validator.py  |
 | `skill-validator` | Security & Pentesting | Estimates a skill's TrustScore (0-100) from security and quality checks, then reports what blocks the merge and how t  |
 | `skill-writer` | AI & LLM | Create and improve agent skills following the Agent Skills specification. Use when asked to create, write, or update   |
+| `skillevaluator` | AI & LLM | Run and interpret SkillEvaluator for agent skills. Use for any skill benchmark or eval - validating or scoring a SKIL  |
 | `skillify` | Productivity & Workflow | Codify the most recent successful /scrape flow into a permanent browser-skill on disk. Use for: skillify, codify this  |
 | `skillopt-sleep` | AI & LLM | Use when the user wants their Claude agent to self-improve from past usage, asks about a nightly/offline 'sleep' or '  |
 | `skin-health-analyzer` | General & Miscellaneous | Analyze skin health data, identify skin problem patterns, assess skin health status. Supports correlation analysis wi  |
@@ -5844,6 +6294,88 @@
 | `tanstack-router` | Frontend & UI | Type-safe routing for React with file-based routes, validated search params, loaders, and automatic code splitting. U  |
 | `tanstack-start` | Cloudflare | Build full-stack React apps with TanStack Start. Use when a user asks to create a full-stack React application with t  |
 | `tanstack-table` | Frontend & UI | TanStack Table is a headless table library for React, Vue, Svelte, Solid, Angular and Lit that handles sorting, filte  |
+| `tao-analyze-changenet-rca` | AI & LLM | Performs deep Root Cause Analysis (RCA) on NVIDIA TAO Visual ChangeNet classification experiments with |
+| `tao-analyze-detection-kpi` | AI & LLM | Run TAO Data Services KPI analysis for object detection, comparing inference annotations against ground truth to comp  |
+| `tao-analyze-gaps-od-map` | AI & LLM | Run TAO Data Services object-detection gap analysis from ground-truth and inference annotations. Use when an object d  |
+| `tao-analyze-gaps-visual-changenet` | AI & LLM | Performs gap analysis on NVIDIA TAO VCN Classify (Visual Component Net) experiments by invoking the pinned TAO data-s  |
+| `tao-analyze-gaps-vlm-bcq` | AI & LLM | Extract false-positive and false-negative gaps from VLM binary-classification-question (BCQ, yes/no) predictions. |
+| `tao-artifacts` | AI & LLM | The contract home for TAO's SDK-free execution pipeline — authoritative JSON Schemas for the four typed artifacts (sp  |
+| `tao-convert-dataset-format` | AI & LLM | Run `tao-daft convert` to convert NVIDIA TAO DAFT datasets between supported formats. Do not use for non-DAFT data. |
+| `tao-data-io` | DevOps & CI/CD | The data-mover for TAO jobs — decides the storage tier (A pre-positioned mount with zero fetch / B volume-from-S3 / C  |
+| `tao-finetune-anomalygennext` | AI & LLM | Validate a user AnomalyGenNext dataset and recipe, freeze its validation set, and prepare a canonical texture fine-tu  |
+| `tao-finetune-clip` | AI & LLM | CLIP vision-language model for image-text retrieval, zero-shot classification, embedding extraction, ONNX |
+| `tao-finetune-cosmos-embed` | AI & LLM | Cosmos-Embed1 video-text embedding for text-to-video retrieval, video-to-video search, semantic deduplication, and Lo  |
+| `tao-finetune-cosmos-reason` | AI & LLM | Shared Cosmos3 frontend that explicitly routes Cosmos Framework and Cosmos-RL, validates runtime model/video-dataset/  |
+| `tao-finetune-huggingface-model` | AI & LLM | Fine-tune any HuggingFace CV / VLM / LLM model on local NVIDIA GPUs inside an NGC PyTorch container when no dedicated  |
+| `tao-finetune-kumo-anomaly` | AI & LLM | Kumo-Anomaly — diffusion-based anomaly detection and fine-tuning for multivariate time series. Use when the user asks  |
+| `tao-finetune-kumo-forecast` | AI & LLM | Kumo-Forecast — transformer-based multivariate time series forecasting with DARR (context-enhanced kNN retrieval), in  |
+| `tao-finetune-video-clip` | AI & LLM | InternVideo2-CLIP L14 (TAO video_clip) for video-text retrieval, zero-shot classification, embedding extraction, LoRA  |
+| `tao-generate-anomalies` | AI & LLM | Full PAIDF AnomalyGen pipeline — fine-tune on a new anomaly dataset, generate synthetic anomaly images (SDG), evaluat  |
+| `tao-generate-cosmos-predict-videos` | AI & LLM | Prepare and run PAIDF Cosmos Predict video generation for DEFT media samples. |
+| `tao-generate-image-embeddings` | AI & LLM | Run TAO Data Services image embedding to turn a parquet of image filepaths into an embedding parquet using CLIP, SigL  |
+| `tao-generate-image-grounding` | AI & LLM | Two-step image grounding pipeline: extracts referring expressions from (image, caption) pairs and grounds them |
+| `tao-generate-od-defects` | AI & LLM | Run AnomalyGenNext 1.1 inference from a native testcase or a prepared generation plan, then publish validated fine-gr  |
+| `tao-generate-referring-expressions` | AI & LLM | Four-step image referring-expression pipeline: turns images plus KITTI bounding-box labels into region |
+| `tao-generate-video-reasoning-annotations` | AI & LLM | Multi-step video annotation pipeline that turns raw videos into Chain-of-Thought training data — multi-level captions  |
+| `tao-launch-workflow` | AI & LLM | The mandatory pre-launch gate and four-verb execution contract for every TAO workflow or action. Invoke BEFORE launch  |
+| `tao-list-capabilities` | AI & LLM | Answer what the TAO Skill Bank plugin can do by generating the response from packaged application, data, model, AutoM  |
+| `tao-mine-aoi-images` | AI & LLM | Runs the DEFT embed-then-mine workflow for VCN AOI iterations — embeds the gap-analysis target parquet, embeds a sour  |
+| `tao-mine-nearest-neighbors` | Data & Analytics | Run TAO Data Services TMM nearest-neighbor mining from embedding parquet files. Use when a workflow needs to mine sou  |
+| `tao-mine-od-images` | AI & LLM | Run TAO Data Services TMM unique-neighbor matching mining from embedding parquet files for object detection workflows  |
+| `tao-port-huggingface-model` | AI & LLM | Integrate a HuggingFace Computer Vision model into the NVIDIA TAO Toolkit ecosystem (tao-core config, tao-pytorch tra  |
+| `tao-prepare-anomalygennext-inputs` | AI & LLM | Prepare normalized object-detection false negatives, source masks, and clean-image embedding inputs for AnomalyGenNex  |
+| `tao-route-visual-changenet-samples` | AI & LLM | Routes the weakest VCN samples (output of `tao-analyze-gaps-visual-changenet`) into per-augmentation-module |
+| `tao-run-automl` | AI & LLM | Run container-backed AutoML / hyperparameter optimization (HPO) for NVIDIA TAO networks using AutoMLRunner. Handles a  |
+| `tao-run-automl-deft-pipeline` | AI & LLM | Run the canonical NVIDIA AOI three-phase training pipeline — Phase 1 AutoML baseline (HPO), Phase 2 DEFT loop (RCA →   |
+| `tao-run-deft-aoi` | AI & LLM | Run the full DEFT AOI improvement loop for NVIDIA TAO VisualChangeNet / ChangeNet PCB inspection models: baseline eva  |
+| `tao-run-deft-aoi-cosmos3` | AI & LLM | Run the disk-backed DEFT AOI improvement loop for NVIDIA Cosmos Reason 3 / Cosmos3 models, using Nano by default and   |
+| `tao-run-deft-cr-its-mining` | AI & LLM | Run the mining-based DEFT improvement workflow for ITS Cosmos-Reason binary video questions, focused on the non-reaso  |
+| `tao-run-deft-object-detection` | AI & LLM | Run the full DEFT smart-data-augmentation loop for NVIDIA TAO Grounding DINO object detection: zero-shot baseline inf  |
+| `tao-run-deft-od-aoi` | AI & LLM | Run a binary industrial-inspection DEFT loop with TAO RT-DETR: measure on frozen KPI/test roles, mine gap-similar rea  |
+| `tao-run-deft-pas` | AI & LLM | Run iterative improvement for NVIDIA TAO CLIP / SigLIP image-text retrieval on attribute-labelled data. Use when a re  |
+| `tao-run-dinov3-ssl-deft` | AI & LLM | Run iterative DINOv3 SSL DEFT data selection and retraining from an unlabeled pool, using GRIT or multi-task weakness  |
+| `tao-run-inference-service` | AI & LLM | Start, query, and stop a network-specific TAO inference microservice ({network_arch}-inference-microservice) by deleg  |
+| `tao-run-on-brev` | DevOps & CI/CD | Run a TAO training/evaluation/inference container on an NVIDIA Brev GPU instance. Instance provisioning (create/searc  |
+| `tao-run-on-docker` | Languages: Python | The Docker execution platform for TAO jobs — a local daemon or a remote GPU box via DOCKER_HOST=ssh://user@host. Impl  |
+| `tao-run-on-kubernetes` | DevOps & CI/CD | Kubernetes execution platform — submits TAO container jobs as k8s Jobs with NVIDIA GPU scheduling; single-pod |
+| `tao-run-on-slurm` | DevOps & CI/CD | Remote SLURM GPU cluster execution over SSH with sbatch/srun, Pyxis/Enroot containers, and Lustre-backed |
+| `tao-run-on-virtualenv` | AI & LLM | Run a Python training/eval script directly in an existing local virtualenv — no docker, no container. Implements the   |
+| `tao-setup` | AI & LLM | One-time session setup and orchestration map for the TAO skill bank. Run this first, whether the TAO skills were inst  |
+| `tao-setup-nvidia-gpu-host` | DevOps & CI/CD | Host setup for TAO GPU backends. Checks and, after user approval, installs minimum-compatible NVIDIA driver, CUDA Too  |
+| `tao-token-efficient-execution` | AI & LLM | Token-efficient execution kit for repeated TAO agentic workflows. Compiles a skill into stage cards once (with a stro  |
+| `tao-train-action-recognition` | AI & LLM | Action recognition from video sequences. Supports RGB, optical flow, and joint (multi-stream) input types for |
+| `tao-train-bevfusion` | AI & LLM | BEVFusion for multi-sensor 3D object detection. Fuses LiDAR point clouds and camera images in bird's-eye-view |
+| `tao-train-centerpose` | AI & LLM | CenterPose for keypoint / pose estimation. Detects object centers and regresses keypoint locations for 6-DoF |
+| `tao-train-codetr` | AI & LLM | Co-DETR (CoDINO) for object detection. A DETR-family detector with collaborative hybrid |
+| `tao-train-deformable-detr` | AI & LLM | Deformable DETR for 2D object detection. Uses deformable attention for efficient multi-scale feature processing, |
+| `tao-train-depth-anything-v2` | AI & LLM | Monocular depth estimation using Metric Depth Anything v2 or Relative Depth Anything architectures. Predicts |
+| `tao-train-dino` | AI & LLM | DINO (DETR with Improved DeNoising Anchor Boxes) for 2D object detection. Transformer-based detector with |
+| `tao-train-dinov3` | AI & LLM | DINOv3 continual self-supervised pre-training. Domain-adapts public DINOv3 ViT backbones |
+| `tao-train-fast-foundation-stereo` | AI & LLM | Real-time stereo depth estimation using FastFoundationStereo (FFS), the distilled bp2 commercial variant of |
+| `tao-train-foundation-stereo` | AI & LLM | Stereo depth estimation using FoundationStereo. Predicts disparity maps from stereo image pairs for 3D |
+| `tao-train-grounding-dino` | AI & LLM | Grounding DINO for open-set object detection. Combines DINO-style detection with a BERT text encoder for |
+| `tao-train-image-classification` | AI & LLM | PyTorch-based TAO image classification. Supports a wide range of backbones (FAN, EfficientNet, ResNet, etc.) |
+| `tao-train-mask-auto-encoder` | AI & LLM | Masked Auto-Encoder (MAE) for self-supervised pretraining and fine-tuning. Masks random patches and reconstructs |
+| `tao-train-mask-auto-label` | AI & LLM | MAL (Mask Auto-Label) for weakly-supervised segmentation. Produces segmentation masks from minimal annotations |
+| `tao-train-mask-grounding-dino` | AI & LLM | Mask Grounding DINO for grounded instance segmentation. Extends Grounding DINO with a mask-prediction head for |
+| `tao-train-mask2former` | AI & LLM | Mask2Former for universal image segmentation (panoptic, instance, and semantic). Transformer-based with |
+| `tao-train-metric-learning-recognition` | AI & LLM | Metric-learning recognition (ml-recog) for fine-grained visual recognition. Learns embeddings for |
+| `tao-train-nvdinov2` | AI & LLM | NVDINOv2 for self-supervised visual representation learning. Trains vision transformers via self-distillation |
+| `tao-train-nvpanoptix3d` | AI & LLM | NVPanoptix3D for panoptic 3D scene reconstruction from posed RGB images. Produces 3D panoptic segmentation |
+| `tao-train-ocdnet` | AI & LLM | OCDNet for scene text detection. Detects arbitrary-oriented text regions in natural images using a |
+| `tao-train-ocrnet` | AI & LLM | OCRNet for scene text recognition. Recognizes text content from cropped text-region images and supports CTC |
+| `tao-train-oneformer` | AI & LLM | OneFormer for universal image segmentation. Unifies panoptic, instance, and semantic segmentation with a |
+| `tao-train-optical-inspection` | AI & LLM | Optical Inspection for defect detection using Siamese networks. Compares image pairs to detect manufacturing |
+| `tao-train-pointpillars` | AI & LLM | PointPillars for 3D object detection from LiDAR point clouds. Encodes point clouds into a pseudo-image via a |
+| `tao-train-pose-classification` | AI & LLM | Pose classification using ST-GCN (Spatial Temporal Graph Convolutional Network). Classifies skeleton sequences |
+| `tao-train-reid` | AI & LLM | Person re-identification (ReID). Learns discriminative embeddings to match the same person across different |
+| `tao-train-rtdetr` | AI & LLM | RT-DETR (Real-Time DEtection TRansformer) for 2D object detection. Designed for real-time inference with |
+| `tao-train-segformer` | AI & LLM | SegFormer for semantic segmentation. Lightweight transformer-based architecture with hierarchical feature |
+| `tao-train-single-step` | AI & LLM | Standard single-step train/eval/export workflow for any TAO model. Use when training a TAO model on a dataset |
+| `tao-train-sparse4d` | AI & LLM | Prepare calibrated multi-camera data and train, evaluate, run inference, export, or quantize TAO Sparse4D 3D detectio  |
+| `tao-train-visual-changenet` | AI & LLM | Visual ChangeNet for binary image classification and segmentation in AOI defect detection. Use when training, |
+| `tao-validate-dataset-format` | AI & LLM | Run `tao-daft validate` to check NVIDIA TAO DAFT datasets for structure, schema, and cross-reference errors. Do |
+| `tao-validate-recipe-transfer` | AI & LLM | Port a published computer vision paper's official code and training recipe onto a customer's own dataset, or diagnose  |
 | `tapline-search-api` | Backend & API | Get Brave web search results, Google Maps places and YouTube search results or subtitles as JSON through the Tapline   |
 | `tart` | Mobile | Runs macOS and Linux virtual machines on Apple Silicon Macs from the command line, pulling and pushing VM images thro  |
 | `task-archive` | AI & LLM | Persist task plans, decisions, and verification evidence to .agent-archive/ at milestones so multi-session debugging,  |
@@ -5997,6 +6529,13 @@
 | `tile-design` | General & Miscellaneous | Web and App implementation guide for Tile Design. Trigger when user wants Microsoft Metro style, sharp square informa  |
 | `tiled` | Game Development | Tiled is a free, open-source 2D level editor for building tilemaps, placing game objects, and designing levels, expor  |
 | `tiledbvcf` | General & Miscellaneous | Stores and retrieves genomic variant calls with TileDB-VCF. Use for indexed single-sample VCF/BCF ingestion, incremen  |
+| `tilegym-adding-cutile-kernel` | Languages: Python | Add a new cuTile GPU kernel operator to TileGym. Covers dispatch registration in ops.py, cuTile backend implementatio  |
+| `tilegym-converting-cutile-to-julia` | Languages: Python | Converts cuTile Python GPU kernels (@ct.kernel) to cuTile.jl Julia equivalents. Handles kernel syntax translation, 0-  |
+| `tilegym-converting-cutile-to-triton` | Languages: Python | Converts cuTile GPU kernels (@ct.kernel) to Triton (@triton.jit). Handles standard in-repo conversion, debugging (cud  |
+| `tilegym-cutile-autotuning` | Languages: Python | Use when adding, modifying, optimizing, or debugging CuTile autotuning code. Trigger signals: `exhaustive_search` / `  |
+| `tilegym-cutile-python` | Languages: Python | Expert cuTile programming assistant. Write high-performance GPU kernels using cuTile's tile-based programming model w  |
+| `tilegym-improve-cutile-kernel-perf` | Languages: Python | Iteratively optimize cuTile kernel performance through systematic profiling, bottleneck analysis, IR comparison, and   |
+| `tilegym-monkey-patch-kernels-to-transformers` | Languages: Python | Integrate TileGym kernels into Hugging Face `transformers` models by replacing the library's submodule(s) and certain  |
 | `time-ledger` | Database | Natural-language time tracking: parse what the user says they did into Activity/Minutes/Date rows in their own Notion  |
 | `time-machine-recovery` | DevOps & CI/CD | Diagnose failed or stalled macOS Time Machine backups and recover space on local APFS destinations that remain full a  |
 | `time-tracking` | Business & Startup | Time entry register: employee, project, client, task, hours, billable flag, rate and amount, invoice and approver. Us  |
@@ -6083,6 +6622,8 @@
 | `trigger-dev` | Backend & API | Trigger.dev expert for background jobs, AI workflows, and reliable |
 | `trip-coupon` | Backend & API | Call trip/travel coupon API to fetch travel coupons including DiDi ride-hailing gift packages and hotel coupon bundle  |
 | `triton` | DevOps & CI/CD | Serves trained machine-learning models over HTTP and gRPC with NVIDIA Triton Inference Server: one server for ONNX, T  |
+| `triton-onnx-model-repository` | AI & LLM | Deploy a user's ONNX file as a working Triton Inference Server endpoint, end to end. Use when the user has a .onnx fi  |
+| `triton-pytorch-model-repository` | AI & LLM | Deploy a user's PyTorch model as a working Triton Inference Server endpoint, end to end. Use when the user has a Torc  |
 | `trivy` | DevOps & CI/CD | Trivy is an open-source scanner from Aqua Security that finds vulnerabilities, exposed secrets, misconfigurations and  |
 | `trl-training` | AI & LLM | Train and fine-tune transformer language models using TRL (Transformers Reinforcement Learning). Supports SFT, DPO, G  |
 | `troubleshoot-observability` | AI & LLM | Coordinate Azure observability troubleshooting for application or agent health, runtime failures, operational latency  |
@@ -6102,6 +6643,7 @@
 | `trtc-push` | Mobile | Integrate and troubleshoot TIMPush (Tencent Cloud IM Push) on Android, iOS, Flutter, uni-app, HarmonyOS and server AP  |
 | `trtc-sdk-log-analysis` | Productivity & Workflow | Manual SDK runtime troubleshooting workflow for TRTC, IM, TUI, application and crash logs. |
 | `trtc-voice-ai-starter` | Automation & Integrations | Use when the user has a conversational AI / voice agent integration intent but has not named a specific scenario. |
+| `trtllm-serve-config-guide` | AI & LLM | Generate a source-backed starting `trtllm-serve --config` YAML for |
 | `trust-calibrator` | Productivity & Workflow | One sentence - what this skill does and when to invoke it |
 | `tsup` | Languages: TypeScript/JavaScript | Bundle TypeScript libraries with tsup — zero-config, powered by esbuild. Use when someone asks to "bundle a TypeScrip  |
 | `tune-monitor` | Database | Analyze a Monte Carlo monitor and recommend config changes to reduce alert noise. Supports metric, custom SQL, valida  |
@@ -6134,6 +6676,8 @@
 | `typography-first` | General & Miscellaneous | Web and App implementation guide for Typography First Design. Trigger when user wants text as the absolute main visua  |
 | `ubicloud` | Testing & QA | Run a suite, build or eval on an ephemeral 4-vCPU Ubicloud VM with reaper and watchdog. Use for: run on ubicloud, ubi  |
 | `ubiquitous-language` | Architecture & Design Patterns | Builds and maintains a ubiquitous language, the shared domain glossary from domain-driven design, out of what the tea  |
+| `ue-profile-gpu` | Game Development | Measure and investigate Unreal Engine GPU cost, regressions and hitches. Use profilegpu_log.py for a single frame or   |
+| `ue-run` | Game Development | Launch and drive Unreal Engine sessions on Windows. Use preflight to resolve projects, maps and binaries and check mo  |
 | `ui-a11y` | Frontend & UI | Audit a StyleSeed-based component or page for WCAG 2.2 AA issues and apply practical accessibility fixes where the co  |
 | `ui-canvas` | Mobile | Preview a UI component mockup in a local browser canvas where the human directly edits it (move, resize, edit text, d  |
 | `ui-component` | Frontend & UI | Generate a new UI component that follows StyleSeed Toss conventions for structure, tokens, accessibility, and compone  |
@@ -6375,6 +6919,13 @@
 | `vr-ar` | Game Development | VR/AR development principles. Comfort, interaction, performance requirements. |
 | `vs-and-alternatives` | Database | Draft evidence-backed comparison and alternative pages using sourced switching reasons, pricing scenarios and migrati  |
 | `vscode-extension-guide-en` | Productivity & Workflow | Guide for VS Code extension development from scaffolding to Marketplace publication |
+| `vss-ask-video` | AI & LLM | Use this skill when answering a question about previously analyzed or freshly scoped VSS video, or when reading a sto  |
+| `vss-build-vision-ai` | AI & LLM | Add agent-ready vision capabilities — dense captioning, detection, search, alerting, summarization — to an agent or a  |
+| `vss-generate-video-report` | AI & LLM | Use this skill when producing a VSS analysis report — Mode A per-clip VLM, Mode B incident-range via video-analytics,  |
+| `vss-generate-video-report-rag` | AI & LLM | Generates VSS video summary reports with LVS HITL and optional Enterprise RAG document grounding. Trigger when the us  |
+| `vss-query-analytics` | AI & LLM | Query read-only video analytics with `vss analytics` for incidents, occupancy metrics, average speed, places, and ana  |
+| `vss-search-archive` | AI & LLM | Use this skill to search archived VSS video or indexed live RTSP camera streams already registered in a configured de  |
+| `vss-summarize-video` | AI & LLM | Use when summarizing a recorded video through HITL-gated LVS, falling back to `vss vlm run` when LVS is not ready. No  |
 | `vue` | Frontend & UI | Vue.js is a progressive JavaScript framework for building web interfaces with single-file components, the Composition  |
 | `vue-patterns` | Frontend & UI | Vue.js 3 Composition API patterns, component architecture, reactivity best practices, Pinia state management, Vue Rou  |
 | `vulnerability-scanner` | Security & Pentesting | Advanced vulnerability analysis principles. OWASP 2025, Supply Chain Security, attack surface mapping, risk prioritiz  |
@@ -6386,7 +6937,10 @@
 | `wandb` | General & Miscellaneous | Weights & Biases platform for ML experiment tracking, hyperparameter optimization, and artifact management. Log metri  |
 | `warehouse` | Legal & Compliance | Plan and review read-only data warehouse analysis with explicit scope, privacy, provenance, and validation checks. |
 | `warp` | AI & LLM | Warp is a terminal with command blocks and a built-in coding agent. Use this skill to write Warp Workflows (parameter  |
+| `warp-compile-time-optimizer` | Languages: Python | Use when compile time or startup time is the problem in code that uses Warp: a request to improve, optimize, or cut c  |
+| `warp-debug-gradients` | Languages: Python | Use to diagnose and fix incorrect gradients in differentiable Warp programs. Anything trained, optimized, calibrated,  |
 | `warp-delegate` | AI & LLM | Delegate coding tasks to the Warp Agent CLI (`oz`) only when the user |
+| `warp-eval` | Languages: Python | Evaluate whether an existing hot path is a credible NVIDIA Warp candidate. Use for irregular or spatial queries, part  |
 | `warren-buffett` | Business & Startup | Agente que simula Warren Buffett — o maior investidor do seculo XX e XXI, CEO da Berkshire Hathaway, discipulo de Ben  |
 | `wasm` | Cloudflare | Compile Rust, C/C++, Go, or AssemblyScript to WebAssembly (WASM) for near-native performance in browsers, edge functi  |
 | `wasm-component-wit-compatibility` | Testing & QA | Audit WebAssembly Component Model WIT world evolution offline with pinned wasm-tools AST/semver-check across imports,  |

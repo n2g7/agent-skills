@@ -6,8 +6,8 @@ My curated, **agent-neutral**, **recommendation-enhanced** snapshot of the [Anti
 
 | | |
 |---|---|
-| **Skills** | 6,600+ `SKILL.md` playbooks in `skills/<category>/<skill-id>/` (35 categories) |
-| **Upstream** | [antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills) (MIT) |
+| **Skills** | 7,100+ `SKILL.md` playbooks in `skills/<category>/<skill-id>/` (35 categories) |
+| **Upstream** | [antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills) snapshot + [direct collections](docs/ATTRIBUTION.md), incl. [NVIDIA/skills](https://github.com/NVIDIA/skills) |
 | **License** | [MIT](LICENSE) (includes upstream attribution) |
 | **On-demand loading** | Every skill except `skill-recommender` uses `disable-model-invocation: true`: listed as a slash command, loaded only when you invoke it |
 
@@ -15,7 +15,7 @@ My curated, **agent-neutral**, **recommendation-enhanced** snapshot of the [Anti
 
 - **Any agent:** plain `SKILL.md` folders; no agent-specific wiring is checked in.
 - **Submodule-friendly:** drop into any project as a submodule.
-- **Find skills without loading 6,600 files:** `skill-recommender` + `_catalog/` index search by keyword/category.
+- **Find skills without loading 7,100 files:** `skill-recommender` + `_catalog/` index search by keyword/category.
 - **Lazy by design:** skills show up as slash commands but stay out of context until you call one.
 
 See [AGENTS.md](AGENTS.md) for agent behavior in this repo.

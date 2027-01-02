@@ -1,6 +1,7 @@
 # Credits
 
 - **[Antigravity Awesome Skills](https://github.com/sickn33/antigravity-awesome-skills)** — source library (MIT). Install upstream directly with `npx antigravity-awesome-skills` if you want their npm installer and plugin bundles.
+- **[NVIDIA/skills](https://github.com/NVIDIA/skills)** — NVIDIA-verified official agent skills (Apache-2.0 AND CC-BY-4.0); 554 skills imported 2027-01-02.
 - **[Apple coreai-models](https://github.com/apple/coreai-models)** — Core AI skills (`working-with-coreai`, `model-authoring`, `model-compression-exploration`), BSD-3-Clause.
 - **[Anthropic plugin-dev](https://github.com/anthropics/claude-code/tree/main/plugins/plugin-dev)** — Claude Code plugin toolkit (`agent-development`, `command-development`, `hook-development`, `mcp-integration`, `plugin-settings`, `plugin-structure`, `skill-development`, `create-plugin`, `plugin-validator`, `skill-reviewer`, `plugin-dev-agent-creator`). Plugin README claims MIT; see `SOURCE.md` in each skill folder.
 - **[PM Skills Marketplace](https://github.com/phuryn/pm-skills)** — Pawel Huryn's product-management workflows (MIT). Imported as on-demand skills with `source_repo: phuryn/pm-skills`. Folder clashes are prefixed `pm-` (`pm-competitor-analysis`, `pm-marketing-ideas`, `pm-pricing-strategy`, `pm-pricing`). See `SOURCE.md` in each imported folder.

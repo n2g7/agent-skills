@@ -32,6 +32,8 @@ This repository is a curated, agent-neutral snapshot of agent skills written by 
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | 0930287aff | 1 |
 | [obra/superpowers](https://github.com/obra/superpowers) | MIT | 522986dabe | 1 |
 
+| [NVIDIA/skills](https://github.com/NVIDIA/skills) | Apache-2.0 AND CC-BY-4.0 | c158da35d32 | 554 |
+
 ## Earlier imports and other sources
 
 - **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** (formerly antigravity-awesome-skills) — MIT — the upstream snapshot this library started from (4,148 skills after PR #10 sync).
