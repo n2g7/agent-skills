@@ -112,6 +112,13 @@
       "date": "2026-12-30",
       "license": "MIT",
       "skills_imported": 1
+    },
+    "NVIDIA/skills": {
+      "url": "https://github.com/NVIDIA/skills",
+      "commit": "c158da35d32f80adeccbc98b571706b53fb4e66c",
+      "date": "2027-01-02",
+      "license": "Apache-2.0 AND CC-BY-4.0",
+      "skills_imported": 554
     }
   },
   "legacy_sources": {

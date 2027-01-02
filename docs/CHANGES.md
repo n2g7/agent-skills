@@ -2,6 +2,13 @@
 
 Every change made after import is recorded here (newest first). Format: date — action — ids — source(s) — reason.
 
+## 2027-01-02 — NVIDIA/skills import
+- New direct source: [NVIDIA/skills](https://github.com/NVIDIA/skills) @ `c158da35d32f80adeccbc98b571706b53fb4e66c` (Apache-2.0 AND CC-BY-4.0); 554 skills imported into `skills/<category>/<id>/` (ai-llm 366, devops-cicd 79, languages-python 52, media-creative 23, data-analytics 20, general 5, game-development 5, security-pentesting 4).
+- Every imported skill got `SOURCE.md`, `source_repo: NVIDIA/skills`, `license_source`, and the `disable-model-invocation: true` stamp.
+- Category mapping follows NVIDIA's `skills.sh.json` groupings mapped to our 35 categories (ungrouped defaults to ai-llm).
+- Dedupe check before import: no id, name, body-hash or description overlap with the existing 6,638 skills (max description Jaccard 0.25); no existing skill removed.
+- Catalog: 6,638 → 7,192 skills (35 categories).
+
 ## 2026-12-31 — category reorg (PR reorg-by-category)
 - Moved all 6,637 skills from the repo root to `skills/<category>/<skill-id>/SKILL.md` (35 category folders; `skill-recommender/` stays at root).
 - Reclassified 1,494 of 2,335 General & Miscellaneous skills into the 34 primary categories using upstream `skills_index.json` tags (`TAG_MAP` in `scripts/reorg_by_category.py`); General now 841. Left in General: 750 with no upstream id + `programming-languages` 23, `health` 19, `development` 18, `lifestyle` 11, `science` 7, `education` 7, `embedded-systems` 6.
